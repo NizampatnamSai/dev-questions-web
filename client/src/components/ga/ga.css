@@ -1,0 +1,45 @@
+/* PDF text layer — the subset of pdfjs-dist/web/pdf_viewer.css the GA reader
+   needs, so the full viewer stylesheet isn't pulled in globally. The text is
+   transparent and sits over the canvas purely so it can be selected. */
+.ga-page .textLayer {
+  position: absolute;
+  text-align: initial;
+  inset: 0;
+  overflow: clip;
+  opacity: 1;
+  line-height: 1;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+  forced-color-adjust: none;
+  transform-origin: 0 0;
+  caret-color: CanvasText;
+  z-index: 2;
+}
+.ga-page .textLayer :is(span, br) {
+  color: transparent;
+  position: absolute;
+  white-space: pre;
+  cursor: text;
+  transform-origin: 0% 0%;
+}
+.ga-page .textLayer > :not(.markedContent),
+.ga-page .textLayer .markedContent span:not(.markedContent) { z-index: 1; }
+.ga-page .textLayer span.markedContent { top: 0; height: 0; }
+.ga-page .textLayer ::selection { background: rgba(37, 99, 235, 0.3); }
+.ga-page .textLayer br::selection { background: transparent; }
+.ga-page .textLayer .endOfContent {
+  display: block;
+  position: absolute;
+  inset: 100% 0 0;
+  z-index: 0;
+  cursor: default;
+  user-select: none;
+}
+.ga-page .textLayer.selecting .endOfContent { top: 0; }
+.ga-page .textLayer span.ga-search-hit {
+  background: rgba(234, 88, 12, 0.35);
+  border-radius: 2px;
+}
+
+/* The app's floating scroll-to-top button sits above every overlay (z-9998). */
+body[data-ga-reader] button.fixed.bottom-40.right-4 { display: none; }

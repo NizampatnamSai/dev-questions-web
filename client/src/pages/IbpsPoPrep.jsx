@@ -1,4 +1,4 @@
-import { useState, useMemo, useRef, useEffect } from "react";
+import { useState, useMemo, useRef, useEffect, lazy, Suspense } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { loadTopicsForCategory } from "../data/studyTopicsLoader";
 import api from "../api/axios";
@@ -29,6 +29,10 @@ import { loadPaperQuestions } from "../data/pyqLoader";
 import RecruitmentTracker from "../components/recruitment/RecruitmentTracker";
 import ConfirmModal from "../components/ConfirmModal";
 import useConfirm from "../hooks/useConfirm";
+
+// General Awareness (current affairs PDFs + AI) is its own module and pulls in
+// pdf.js — load it only when the tab is opened.
+const GeneralAwareness = lazy(() => import("../components/ga/GeneralAwareness"));
 
 // Official IBPS PO Prelims 2026 pattern: 100 questions / 100 marks / 60 minutes,
 // with 20 minutes of sectional timing per section (sections are attempted in
@@ -68,7 +72,7 @@ const RRB_SECTION_PLAN = [
 // behind them. Kept as one list because it is consulted in two places — the
 // loader guard and the sub-category strip — and a tab added to only one of them
 // renders an empty topic list or a stray filter bar.
-const STATIC_TABS = new Set(["pattern", "formulas", "rrb", "cutoffs", "vacancies", "tracker"]);
+const STATIC_TABS = new Set(["pattern", "formulas", "rrb", "cutoffs", "vacancies", "tracker", "ga"]);
 
 
 
@@ -1676,6 +1680,7 @@ export default function IbpsPoPrep() {
             { id: "interview", label: "🎯 Mock Interview" },
             { id: "mocktest", label: "✍️ Timed Mock Test" },
             { id: "formulas", label: "🧮 Formulas & Rules" },
+            { id: "ga", label: "📰 General Awareness" },
             { id: "pattern", label: "📊 Exam Pattern" },
             { id: "rrb", label: "🚉 RRB PO" },
             { id: "cutoffs", label: "📉 Cut-offs" },
@@ -3441,6 +3446,12 @@ export default function IbpsPoPrep() {
       {activeTab === "vacancies" && <VacancyTab />}
 
       {activeTab === "tracker" && <RecruitmentTracker onOpenMockTest={() => setActiveTab("mocktest")} />}
+
+      {activeTab === "ga" && (
+        <Suspense fallback={<div className="h-40 rounded-2xl bg-slate-100 dark:bg-slate-800/60 animate-pulse" aria-label="Loading General Awareness" />}>
+          <GeneralAwareness examLabel="IBPS PO" />
+        </Suspense>
+      )}
 
       {activeTab === "cutoffs" && (
         <div className="space-y-6">

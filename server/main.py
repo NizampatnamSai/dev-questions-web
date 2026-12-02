@@ -13,6 +13,8 @@ from routers import challenge, workboard, ask, feedback, profile, discussion, di
 from routers import vacancies
 from routers import govt_exams
 from routers import unfurl
+from routers import ga
+from utils.ga_storage import ensure_ga_indexes
 
 app = FastAPI(title="Dev Life API")
 
@@ -30,6 +32,11 @@ scheduler = AsyncIOScheduler()
 @app.on_event("startup")
 async def startup():
     await init_mongo()
+    try:
+        await ensure_ga_indexes()
+        await ga.resume_pending()
+    except Exception as e:
+        print(f"[startup] ⚠️  General Awareness init failed: {e}", flush=True)
 
     # backfill old schedule docs that were saved before the minute field was added
     await col_notify_schedules().update_many(
@@ -178,6 +185,7 @@ app.include_router(admin_chat.router,        prefix="/api/admin-chat")
 app.include_router(leaves.router,            prefix="/api/leaves")
 app.include_router(travel.router,            prefix="/api/travel")
 app.include_router(game.router,              prefix="/api/game")
+app.include_router(ga.router,                prefix="/api/ga")
 
 
 @app.get("/")
