@@ -34,11 +34,11 @@ from starlette.background import BackgroundTask
 
 from deps import current_user, is_locked_out, require_ai_enabled
 from db_mongo import col_users
-from utils import ga_ai, ga_extract
+from utils import ga_ai, ga_extract, ga_ocr, ga_pipeline, ga_query, ga_records
 from utils.ga_naming import (MONTHS, default_title, download_name, majority_month, month_bounds,
                              parse_date, period_label, search_blob, week_of_month)
 from utils.ga_storage import (col_ga_ai_saved, col_ga_bookmarks, col_ga_chunks, col_ga_highlights,
-                              col_ga_images, col_ga_pdfs, create_media_token, decode_media_token,
+                              col_ga_images, col_ga_pages, col_ga_pdfs, col_ga_records, create_media_token, decode_media_token,
                               ga_bucket)
 
 log = logging.getLogger(__name__)
@@ -46,9 +46,10 @@ router = APIRouter()
 
 SOURCES = ["Adda247", "Oliveboard", "Unicorn", "Other"]
 TYPES = ["weekly", "monthly"]
-CATEGORIES = ["Banking", "Economy", "Appointments", "Awards", "Schemes", "Sports", "International",
-              "National", "States", "Defence", "Science & Tech", "Reports & Indices", "Days & Events",
-              "Obituaries", "Static GK", "Other"]
+CATEGORIES = ga_records.CATEGORIES
+# Highlights saved before the category list was extended keep their old names.
+OLD_CATEGORIES = ["Banking", "Economy", "Awards", "Schemes", "International", "National", "States", "Science & Tech",
+                  "Reports & Indices", "Days & Events", "Obituaries", "Static GK", "Other"]
 COLORS = ["yellow", "green", "blue", "pink", "orange"]
 EXAM_IDS = list(ga_ai.EXAMS)
 
@@ -56,8 +57,6 @@ MAX_PDF_BYTES = int(os.getenv("GA_MAX_PDF_MB", "40")) * 1024 * 1024
 MAX_ZIP_BYTES = int(os.getenv("GA_MAX_ZIP_MB", "600")) * 1024 * 1024
 MAX_ZIP_FILES = 200
 
-_tasks: set[asyncio.Task] = set()
-_extract_slots = asyncio.Semaphore(int(os.getenv("GA_EXTRACT_CONCURRENCY", "1")))
 
 
 # ── helpers ───────────────────────────────────────────────────────────────────
@@ -80,7 +79,8 @@ def _out(doc: dict | None) -> dict | None:
     doc["id"] = str(doc.pop("_id"))
     for k in ("fileId",):
         doc.pop(k, None)
-    doc.pop("searchBlob", None)
+    for k in ("searchBlob", "leaseOwner", "leaseUntil", "imagesFor", "sha256"):
+        doc.pop(k, None)
     doc.pop("userId", None)
     return doc
 
@@ -224,106 +224,23 @@ async def _denormalise_children(pdf: dict):
                   "periodLabel": pdf["periodLabel"]}},
     )
     await col_ga_bookmarks().update_many({"pdfId": str(pdf["_id"])}, {"$set": {"pdfTitle": pdf["title"]}})
-
-
-async def _delete_images(pdf_id: str):
-    imgs = await col_ga_images().find({"pdfId": pdf_id}, {"fileId": 1}).to_list(1000)
-    await col_ga_images().delete_many({"pdfId": pdf_id})
-    for im in imgs:
-        # Identical images are stored once per user and shared — only drop the
-        # bytes when nothing else still points at them.
-        if not await col_ga_images().find_one({"fileId": im["fileId"]}, {"_id": 1}):
-            try:
-                await ga_bucket().delete(im["fileId"])
-            except Exception:
-                pass
-
-
-async def _clear_extracted(pdf_id: str):
-    await col_ga_chunks().delete_many({"pdfId": pdf_id})
-    await _delete_images(pdf_id)
-
-
-# ── background processing ─────────────────────────────────────────────────────
-
-def _queue(pdf_id: str):
-    t = asyncio.create_task(_process(pdf_id))
-    _tasks.add(t)
-    t.add_done_callback(_tasks.discard)
-
-
-async def _process(pdf_id: str):
-    async with _extract_slots:
-        pdfs = col_ga_pdfs()
-        doc = await pdfs.find_one({"_id": ObjectId(pdf_id)})
-        if not doc:
-            return
-        file_id = doc["fileId"]
-        await pdfs.update_one({"_id": doc["_id"]}, {"$set": {"extractedTextStatus": "processing",
-                                                              "imageExtractionStatus": "processing"}})
-        try:
-            stream = await ga_bucket().open_download_stream(file_id)
-            raw = await stream.read()
-            res = await asyncio.to_thread(ga_extract.extract, raw, True)
-        except Exception as e:
-            log.exception("GA extraction failed for %s", pdf_id)
-            await pdfs.update_one({"_id": doc["_id"]}, {"$set": {
-                "extractedTextStatus": "failed", "imageExtractionStatus": "failed",
-                "extractError": f"Couldn't read this PDF: {str(e)[:160]}"}})
-            return
-
-        # The PDF may have been deleted or replaced while we were working.
-        cur = await pdfs.find_one({"_id": doc["_id"]}, {"fileId": 1})
-        if not cur or cur["fileId"] != file_id:
-            return
-
-        await _clear_extracted(pdf_id)
-        uid = doc["userId"]
-        if res.chunks:
-            await col_ga_chunks().insert_many([{**c, "userId": uid, "pdfId": pdf_id} for c in res.chunks])
-        text_chars = sum(len(p) for p in res.pages)
-        text_status = "done" if text_chars >= 200 else "no_text"
-
-        saved = 0
-        for im in res.images:
-            existing = await col_ga_images().find_one({"userId": uid, "sha256": im.sha256}, {"fileId": 1})
-            if existing:
-                fid = existing["fileId"]
-            else:
-                fid = await ga_bucket().upload_from_stream(
-                    f"p{im.page}.{'jpg' if im.content_type == 'image/jpeg' else 'png'}", im.data,
-                    metadata={"userId": uid, "kind": "image", "contentType": im.content_type})
-            await col_ga_images().insert_one({
-                "userId": uid, "pdfId": pdf_id, "page": im.page, "fileId": fid,
-                "contentType": im.content_type, "width": im.width, "height": im.height,
-                "bytes": len(im.data), "sha256": im.sha256, "createdAt": _now()})
-            saved += 1
-
-        # Deleted mid-save? Clean up what we just wrote.
-        if not await pdfs.find_one({"_id": doc["_id"]}, {"_id": 1}):
-            await _clear_extracted(pdf_id)
-            return
-
-        await pdfs.update_one({"_id": doc["_id"]}, {"$set": {
-            "extractedTextStatus": text_status,
-            "imageExtractionStatus": "done" if not res.image_error else ("done" if saved else "failed"),
-            "pageCount": res.page_count,
-            "topicCount": len(res.chunks),
-            "imageCount": saved,
-            "textChars": text_chars,
-            "extractError": ("No selectable text found — this looks like a scanned PDF, so search and AI can't read it."
-                             if text_status == "no_text" else None),
-            "processedAt": _now(),
-        }})
+    await col_ga_records().update_many({"pdfId": str(pdf["_id"])}, {"$set": {
+        "pdfTitle": pdf["title"], "source": pdf["source"], "sourceName": pdf.get("sourceName", ""), "type": pdf["type"],
+        "year": pdf["year"], "month": pdf["month"], "startDate": pdf["startDate"], "endDate": pdf["endDate"],
+        "periodLabel": pdf["periodLabel"]}})
 
 
 async def resume_pending():
-    """Re-queue PDFs whose processing was cut off by a server restart."""
     try:
-        async for d in col_ga_pdfs().find({"extractedTextStatus": {"$in": ["pending", "processing"]}}, {"_id": 1}):
-            _queue(str(d["_id"]))
+        await ga_pipeline.resume_pending()
     except Exception as e:
         log.warning("GA resume_pending failed: %s", e)
+
+
+# What a newly uploaded or replaced file starts with.
+FRESH = {"processingStatus": "uploaded", "progress": {"done": 0, "total": 0}, "processingError": None, "extractError": None,
+         "extractedTextStatus": "pending", "imageExtractionStatus": "pending", "topicCount": 0, "imageCount": 0,
+         "failedPages": [], "promoPages": [], "imagesFor": None, "leaseUntil": None, "leaseOwner": None}
 
 
 # ── meta / stats ──────────────────────────────────────────────────────────────
@@ -350,7 +267,7 @@ async def stats(user=Depends(current_user)):
                     "images": {"$sum": {"$ifNull": ["$imageCount", 0]}}}},
     ]).to_list(10)
     by = {a["_id"]: a for a in agg}
-    processing = await col_ga_pdfs().count_documents({"userId": uid, "extractedTextStatus": {"$in": ["pending", "processing"]}})
+    processing = await col_ga_pdfs().count_documents({"userId": uid, "processingStatus": {"$in": ga_pipeline.ACTIVE}})
     return {
         "monthly": by.get("monthly", {}).get("n", 0),
         "weekly": by.get("weekly", {}).get("n", 0),
@@ -470,8 +387,7 @@ async def upload_pdf(
     fid = await ga_bucket().upload_from_stream(fname, data, metadata={"userId": uid, "kind": "pdf",
                                                                       "contentType": "application/pdf"})
     fields = {**meta, "fileName": fname, "fileSize": len(data), "sha256": sha,
-              "extractedTextStatus": "pending", "imageExtractionStatus": "pending", "extractError": None,
-              "topicCount": 0, "imageCount": 0, "updatedAt": _now()}
+              **FRESH, "updatedAt": _now()}
     fields["searchBlob"] = search_blob({**fields, "fileName": fname})
     try:
         fields["pageCount"] = await asyncio.to_thread(ga_extract.page_count, data)
@@ -481,7 +397,7 @@ async def upload_pdf(
     if target:
         old_fid = target["fileId"]
         await col_ga_pdfs().update_one({"_id": target["_id"]}, {"$set": {**fields, "fileId": fid}})
-        await _clear_extracted(str(target["_id"]))
+        await ga_pipeline.delete_extracted(str(target["_id"]))
         try:
             await ga_bucket().delete(old_fid)
         except Exception:
@@ -491,7 +407,7 @@ async def upload_pdf(
     else:
         r = await col_ga_pdfs().insert_one({**fields, "userId": uid, "fileId": fid, "uploadedAt": _now()})
         doc = await col_ga_pdfs().find_one({"_id": r.inserted_id})
-    _queue(str(doc["_id"]))
+    ga_pipeline.queue(str(doc["_id"]))
     return _out(doc)
 
 
@@ -554,24 +470,40 @@ async def replace_file(pdf_id: str, file: UploadFile = File(...), user=Depends(c
         pc = None
     await col_ga_pdfs().update_one({"_id": d["_id"]}, {"$set": {
         "fileId": fid, "fileName": fname, "fileSize": len(data), "sha256": sha, "pageCount": pc,
-        "extractedTextStatus": "pending", "imageExtractionStatus": "pending", "extractError": None,
-        "topicCount": 0, "imageCount": 0, "updatedAt": _now(),
+        **FRESH, "updatedAt": _now(),
         "searchBlob": search_blob({**d, "fileName": fname})}})
-    await _clear_extracted(pdf_id)
+    await ga_pipeline.delete_extracted(pdf_id)
     try:
         await ga_bucket().delete(d["fileId"])
     except Exception:
         pass
-    _queue(pdf_id)
+    ga_pipeline.queue(pdf_id)
     return _out(await col_ga_pdfs().find_one({"_id": d["_id"]}))
 
 
 @router.post("/pdfs/{pdf_id}/reprocess")
-async def reprocess(pdf_id: str, user=Depends(current_user)):
+async def reprocess(pdf_id: str, mode: str = Query(default="ocr", pattern="^(ocr|extract|categorize)$"), user=Depends(current_user)):
+    """Retry without re-uploading. Pages already read stay as they are: "ocr"
+    redoes pages whose OCR failed or fell back to the weaker engine, "extract"
+    redoes any unfinished page, "categorize" re-labels items (your own category
+    and priority changes are kept)."""
     d = await _own_pdf(user["id"], pdf_id)
-    await col_ga_pdfs().update_one({"_id": d["_id"]}, {"$set": {"extractedTextStatus": "pending",
-                                                                "imageExtractionStatus": "pending", "extractError": None}})
-    _queue(pdf_id)
+    busy = d.get("processingStatus") in ga_pipeline.ACTIVE and d.get("processingStatus") != "waiting"
+    if busy and d.get("leaseUntil") and d["leaseUntil"] > _now():
+        raise HTTPException(409, "This PDF is already being processed.")
+    pages = {"pdfId": pdf_id}
+    if mode == "ocr":
+        await col_ga_pages().update_many({**pages, "method": "ocr", "$or": [{"textStatus": "failed"}, {"engine": {"$in": ["tesseract", "none"]}}]},
+                                         {"$set": {"textStatus": "pending", "ocrStatus": "pending"}})
+    elif mode == "extract":
+        await col_ga_pages().update_many({**pages, "textStatus": "failed"}, {"$set": {"textStatus": "pending"}})
+        if not d.get("imageCount"):
+            await col_ga_pdfs().update_one({"_id": d["_id"]}, {"$set": {"imagesFor": None}})
+    elif not await col_ga_records().find_one({**pages, "labelled": False}, {"_id": 1}):
+        await col_ga_records().update_many(pages, {"$set": {"labelled": False}})
+    await col_ga_pdfs().update_one({"_id": d["_id"]}, {"$set": {
+        "processingStatus": "uploaded", "processingError": None, "extractError": None, "leaseUntil": None, "leaseOwner": None}})
+    ga_pipeline.queue(pdf_id)
     return {"ok": True}
 
 
@@ -580,7 +512,7 @@ async def delete_pdf(pdf_id: str, user=Depends(current_user)):
     uid = user["id"]
     d = await _own_pdf(uid, pdf_id)
     await col_ga_pdfs().delete_one({"_id": d["_id"]})
-    await _clear_extracted(pdf_id)
+    await ga_pipeline.delete_extracted(pdf_id)
     h = await col_ga_highlights().delete_many({"userId": uid, "pdfId": pdf_id})
     b = await col_ga_bookmarks().delete_many({"userId": uid, "pdfId": pdf_id})
     # Saved AI answers keep their text; their citations to this PDF are marked
@@ -715,6 +647,225 @@ async def image_file(image_id: str, user=Depends(media_user)):
         "X-Content-Type-Options": "nosniff"})
 
 
+# ── pages ─────────────────────────────────────────────────────────────────────
+
+@router.get("/pdfs/{pdf_id}/pages")
+async def pdf_pages(pdf_id: str, user=Depends(current_user)):
+    await _own_pdf(user["id"], pdf_id)
+    ps = await col_ga_pages().find({"pdfId": pdf_id}, {"page": 1, "method": 1, "engine": 1, "textStatus": 1, "ocrStatus": 1,
+                                                       "ocrConfidence": 1, "isPromo": 1, "thumbId": 1, "error": 1}).sort("page", 1).to_list(5000)
+    return {"pages": [{**{k: p.get(k) for k in ("page", "method", "engine", "textStatus", "ocrStatus", "ocrConfidence", "isPromo", "error")},
+                       "hasThumb": bool(p.get("thumbId"))} for p in ps]}
+
+
+@router.get("/pdfs/{pdf_id}/pages/{n}")
+async def pdf_page(pdf_id: str, n: int, user=Depends(current_user)):
+    await _own_pdf(user["id"], pdf_id)
+    p = await col_ga_pages().find_one({"pdfId": pdf_id, "page": n})
+    if not p:
+        raise HTTPException(404, "Page not processed yet")
+    return {k: p.get(k) for k in ("page", "method", "engine", "text", "lines", "ocrConfidence", "ocrAgreement", "isPromo")}
+
+
+@router.get("/pdfs/{pdf_id}/pages/{n}/thumb")
+async def page_thumb(pdf_id: str, n: int, user=Depends(media_user)):
+    await _own_pdf(user["id"], pdf_id)
+    p = await col_ga_pages().find_one({"pdfId": pdf_id, "page": n}, {"thumbId": 1})
+    if not p or not p.get("thumbId"):
+        raise HTTPException(404, "No preview yet")
+    gen, length = await _stream_file(p["thumbId"])
+    return StreamingResponse(gen, media_type="image/jpeg", headers={"Content-Length": str(length), "Cache-Control": "private, max-age=86400"})
+
+
+_render_lock = asyncio.Semaphore(1)
+_page_cache: dict = {}      # (fileId, page) -> JPEG, newest last
+
+
+async def _page_jpeg(d: dict, n: int) -> bytes:
+    """A page rendered at reading size. A few are kept in memory because a list
+    of records asks for the same page many times over."""
+    key = (str(d["fileId"]), n)
+    async with _render_lock:
+        if key not in _page_cache:
+            if not 1 <= n <= (d.get("pageCount") or 10000):
+                raise HTTPException(404, "No such page")
+            raw = await (await ga_bucket().open_download_stream(d["fileId"])).read()
+            _page_cache[key] = await asyncio.to_thread(lambda: ga_ocr.jpeg(ga_ocr.render(raw, n, 1400), 88))
+            while len(_page_cache) > 16:
+                _page_cache.pop(next(iter(_page_cache)))
+        return _page_cache[key]
+
+
+@router.get("/pdfs/{pdf_id}/pages/{n}/image")
+async def page_image(pdf_id: str, n: int, user=Depends(media_user)):
+    d = await _own_pdf(user["id"], pdf_id)
+    return Response(await _page_jpeg(d, n), media_type="image/jpeg", headers={"Cache-Control": "private, max-age=86400"})
+
+
+# ── current-affairs records ───────────────────────────────────────────────────
+
+def _rec_out(r: dict) -> dict:
+    r = _out(r)
+    r.pop("searchText", None)
+    r["hasImage"] = bool(r.get("rects"))
+    return r
+
+
+async def _find_records(uid: str, *, q="", category=None, exam=None, priority=None, source=None, year=None, month=None,
+                        date_from=None, date_to=None, pdf_id=None, highlighted=False, sort="priority", skip=0, limit=30,
+                        include_hidden=False):
+    understood = ga_query.parse(q) if q else {"text": ""}
+    category = category or understood.get("category")
+    exam = exam or understood.get("exam")
+    priority = priority or understood.get("priority")
+    year, month = year or understood.get("year"), month or understood.get("month")
+    f: dict = {"userId": uid}
+    if not include_hidden:
+        f["hidden"] = {"$ne": True}
+    for k, v in (("categories", category), ("source", source), ("year", year), ("month", month), ("pdfId", pdf_id)):
+        if v:
+            f[k] = v
+    if priority:
+        f[f"priorities.{exam or 'ibps-po'}"] = priority
+    if date_from:
+        f["endDate"] = {"$gte": date_from[:10]}
+    if date_to:
+        f["startDate"] = {"$lte": date_to[:10]}
+    hl = {h["recordId"]: str(h["_id"]) async for h in col_ga_highlights().find({"userId": uid, "recordId": {"$ne": None}}, {"recordId": 1})}
+    if highlighted:
+        f["_id"] = {"$in": [ObjectId(i) for i in hl if ObjectId.is_valid(i)]}
+    docs, total = [], 0
+    base_sort = [("year", -1), ("month", -1), ("startDate", -1), ("pdfId", 1), ("page", 1), ("seq", 1)]
+    for n_try, tq in enumerate(ga_query.text_queries(understood["text"]) or [None]):
+        g = {**f, "$text": {"$search": tq}} if tq else f
+        total = await col_ga_records().count_documents(g)
+        if not total:
+            continue
+        if sort == "priority":
+            ex = exam or "ibps-po"
+            pipe = [{"$match": g}, {"$addFields": {"_rank": {"$indexOfArray": [["high", "medium", "low"], f"$priorities.{ex}"]}}},
+                    {"$addFields": {"_rank": {"$cond": [{"$lt": ["$_rank", 0]}, 9, "$_rank"]}}},
+                    {"$sort": {"_rank": 1, **dict(base_sort)}}, {"$skip": skip}, {"$limit": limit}, {"$project": {"_rank": 0}}]
+            docs = await col_ga_records().aggregate(pipe).to_list(limit)
+        else:
+            docs = await col_ga_records().find(g).sort(base_sort).skip(skip).limit(limit).to_list(limit)
+        if n_try and total:
+            understood["partial"] = True     # only some of the words matched
+        break
+    items = []
+    for d in docs:
+        o = _rec_out(d)
+        o["highlightId"] = hl.get(o["id"])
+        items.append(o)
+    return items, total, {k: v for k, v in understood.items() if v and k != "text"}
+
+
+@router.get("/records")
+async def list_records(
+    q: str = "", category: str | None = None, exam: str | None = None, priority: str | None = None, source: str | None = None,
+    year: int | None = None, month: int | None = None, date_from: str | None = Query(default=None, alias="from"),
+    date_to: str | None = Query(default=None, alias="to"), pdfId: str | None = None, highlighted: bool = False,
+    sort: str = "priority", skip: int = Query(default=0, ge=0), limit: int = Query(default=30, le=100), user=Depends(current_user),
+):
+    if exam and exam not in ga_records.EXAM_ORDER:
+        raise HTTPException(422, "Unknown exam")
+    if priority and priority not in ga_records.PRIORITIES:
+        raise HTTPException(422, "Unknown priority")
+    items, total, understood = await _find_records(
+        user["id"], q=q.strip()[:200], category=category, exam=exam, priority=priority, source=source, year=year, month=month,
+        date_from=date_from, date_to=date_to, pdf_id=pdfId, highlighted=highlighted, sort=sort, skip=skip, limit=limit)
+    counts = {}
+    if skip == 0:
+        m = {"userId": user["id"], "hidden": {"$ne": True}}
+        if pdfId:
+            m["pdfId"] = pdfId
+        counts = {c["_id"] or "Not categorised": c["n"] for c in await col_ga_records().aggregate(
+            [{"$match": m}, {"$unwind": {"path": "$categories", "preserveNullAndEmptyArrays": True}}, {"$group": {"_id": "$categories", "n": {"$sum": 1}}}]).to_list(50)}
+    return {"items": items, "total": total, "hasMore": skip + len(items) < total, "categoryCounts": counts, "understood": understood}
+
+
+class RecordPatch(BaseModel):
+    category: str | None = None
+    priorities: dict[str, str] | None = None
+    hidden: bool | None = None
+
+
+@router.patch("/records/{rid}")
+async def edit_record(rid: str, body: RecordPatch, user=Depends(current_user)):
+    r = await col_ga_records().find_one({"_id": _oid(rid), "userId": user["id"]})
+    if not r:
+        raise HTTPException(404, "Item not found")
+    upd, man = {}, dict(r.get("manual") or {})
+    if body.category is not None:
+        if body.category not in CATEGORIES:
+            raise HTTPException(422, "Unknown category")
+        upd["category"], man["category"] = body.category, True
+        upd["categories"] = list(dict.fromkeys([body.category, *[c for c in r.get("categories") or [] if c != r.get("category")]]))
+    if body.priorities is not None:
+        if any(e not in ga_records.EXAM_ORDER or p not in ga_records.PRIORITIES for e, p in body.priorities.items()):
+            raise HTTPException(422, "Unknown exam or priority")
+        upd["priorities"] = {**(r.get("priorities") or {}), **body.priorities}
+        man["priorities"] = {**(man.get("priorities") or {}), **body.priorities}
+    if body.hidden is not None:
+        upd["hidden"] = body.hidden
+    upd["manual"] = man
+    upd["searchText"] = ga_records.search_text({**r, **upd})
+    await col_ga_records().update_one({"_id": r["_id"]}, {"$set": upd})
+    await ga_pipeline.tag_chunks({"_id": r["_id"]})
+    return _rec_out({**r, **upd})
+
+
+class RecordHighlight(BaseModel):
+    color: str = "yellow"
+    note: str = Field(default="", max_length=3000)
+    examRelevance: list[str] | None = None
+
+
+@router.post("/records/{rid}/highlight")
+async def highlight_record(rid: str, body: RecordHighlight, user=Depends(current_user)):
+    """Save a whole record to My Highlights (once - a repeat returns the same one)."""
+    r = await col_ga_records().find_one({"_id": _oid(rid), "userId": user["id"]})
+    if not r:
+        raise HTTPException(404, "Item not found")
+    old = await col_ga_highlights().find_one({"userId": user["id"], "recordId": rid})
+    if old:
+        return _out(old)
+    exams = body.examRelevance if body.examRelevance is not None else [e for e, p in (r.get("priorities") or {}).items() if p == "high"]
+    return await create_highlight(HighlightIn(
+        pdfId=r["pdfId"], page=r["page"], text=r["description"][:5000], color=body.color,
+        category=r.get("category") or "Other Important News", examRelevance=exams, note=body.note,
+        rects=[Rect(**x) for x in r.get("rects", [])], recordId=rid), user)
+
+
+@router.get("/records/{rid}/image")
+async def record_image(rid: str, user=Depends(media_user)):
+    """The part of the original page this record was printed on, with its
+    picture - cropped on request, so nothing is stored twice."""
+    r = await col_ga_records().find_one({"_id": _oid(rid), "userId": user["id"]})
+    if not r or not r.get("rects"):
+        raise HTTPException(404, "No image for this item")
+    d = await _own_pdf(user["id"], r["pdfId"])
+    page = await _page_jpeg(d, r["page"])
+
+    def crop():
+        import io
+        from PIL import Image
+        im = Image.open(io.BytesIO(page))
+        xs = r["rects"]
+        x0, y0 = min(q["x"] for q in xs), min(q["y"] for q in xs)
+        x1, y1 = max(q["x"] + q["w"] for q in xs), max(q["y"] + q["h"] for q in xs)
+        # Widen to the column the text sits in, where its picture is.
+        if x1 <= 0.56:
+            x0, x1 = 0.0, 0.5
+        elif x0 >= 0.44:
+            x0, x1 = 0.5, 1.0
+        else:
+            x0, x1 = 0.0, 1.0
+        y0, y1 = max(0, y0 - 0.018), min(1, y1 + 0.018)
+        return ga_ocr.jpeg(im.crop((int(x0 * im.width), int(y0 * im.height), int(x1 * im.width), int(y1 * im.height))), 88)
+    return Response(await asyncio.to_thread(crop), media_type="image/jpeg", headers={"Cache-Control": "private, max-age=86400"})
+
+
 # ── global search ─────────────────────────────────────────────────────────────
 
 @router.get("/search")
@@ -722,15 +873,29 @@ async def search(q: str, skip: int = 0, limit: int = Query(default=20, le=50), u
     uid = user["id"]
     q = q.strip()[:200]
     if len(q) < 2:
-        return {"pdfs": [], "pages": [], "highlights": [], "bookmarks": [], "hasMorePages": False}
+        return {"pdfs": [], "records": [], "pages": [], "highlights": [], "bookmarks": [], "hasMorePages": False}
     rx = {"$regex": re.escape(q), "$options": "i"}
     pdf_docs = await col_ga_pdfs().find({"userId": uid, "searchBlob": {"$regex": re.escape(q.lower())}}).sort(SORTS["latest"]).limit(20).to_list(20)
     pages, has_more = [], False
     try:
-        cur = col_ga_chunks().find({"userId": uid, "$text": {"$search": q}},
-                                   {"score": {"$meta": "textScore"}, "pdfId": 1, "page": 1, "heading": 1, "text": 1}
-                                   ).sort([("score", {"$meta": "textScore"})]).skip(skip).limit(limit + 1)
-        raw = await cur.to_list(limit + 1)
+        und = ga_query.parse(q)
+        cf: dict = {"userId": uid, "hidden": {"$ne": True}}
+        if und["category"]:
+            cf["categories"] = und["category"]
+        if und["priority"]:
+            cf[f"priorities.{und['exam'] or 'ibps-po'}"] = und["priority"]
+        if und["month"]:
+            mf = {"userId": uid, "month": und["month"], **({"year": und["year"]} if und["year"] else {})}
+            cf["pdfId"] = {"$in": [str(p["_id"]) async for p in col_ga_pdfs().find(mf, {"_id": 1})]}
+        raw = []
+        for tq in ga_query.text_queries(und["text"]):
+            raw = await col_ga_chunks().find({**cf, "$text": {"$search": tq}},
+                                             {"score": {"$meta": "textScore"}, "pdfId": 1, "page": 1, "heading": 1, "text": 1}
+                                             ).sort([("score", {"$meta": "textScore"})]).skip(skip).limit(limit + 1).to_list(limit + 1)
+            if raw or skip:
+                break
+        if not und["text"] and (und["category"] or und["priority"] or und["month"]):
+            raw = await col_ga_chunks().find(cf, {"pdfId": 1, "page": 1, "heading": 1, "text": 1}).sort([("pdfId", 1), ("page", 1), ("seq", 1)]).skip(skip).limit(limit + 1).to_list(limit + 1)
         has_more = len(raw) > limit
         raw = raw[:limit]
         pmeta = {str(p["_id"]): p for p in await col_ga_pdfs().find(
@@ -752,7 +917,8 @@ async def search(q: str, skip: int = 0, limit: int = Query(default=20, le=50), u
         log.warning("GA search failed: %s", e)
     hl = await col_ga_highlights().find({"userId": uid, "$or": [{"text": rx}, {"note": rx}, {"pdfTitle": rx}]}).sort("createdAt", -1).limit(20).to_list(20)
     bm = await col_ga_bookmarks().find({"userId": uid, "$or": [{"title": rx}, {"note": rx}]}).sort("createdAt", -1).limit(20).to_list(20)
-    return {"pdfs": [_out(d) for d in pdf_docs], "pages": pages, "hasMorePages": has_more,
+    recs, rec_total, understood = await _find_records(uid, q=q, limit=20) if skip == 0 else ([], 0, {})
+    return {"pdfs": [_out(d) for d in pdf_docs], "records": recs, "recordTotal": rec_total, "understood": understood, "pages": pages, "hasMorePages": has_more,
             "highlights": [_out(h) for h in hl], "bookmarks": [_out(b) for b in bm]}
 
 
@@ -774,6 +940,7 @@ class HighlightIn(BaseModel):
     examRelevance: list[str] = []
     note: str = Field(default="", max_length=3000)
     rects: list[Rect] = []
+    recordId: str | None = None
 
 
 class HighlightPatch(BaseModel):
@@ -787,7 +954,7 @@ class HighlightPatch(BaseModel):
 def _clean_hl(color, category, exams):
     if color is not None and color not in COLORS:
         raise HTTPException(422, "Unknown colour")
-    if category is not None and category not in CATEGORIES:
+    if category is not None and category not in CATEGORIES and category not in OLD_CATEGORIES:
         raise HTTPException(422, "Unknown category")
     if exams is not None:
         exams = [e for e in exams if e in EXAM_IDS]
@@ -831,7 +998,7 @@ async def create_highlight(body: HighlightIn, user=Depends(current_user)):
     doc = {
         "userId": user["id"], "pdfId": body.pdfId, "page": body.page, "text": body.text.strip(),
         "color": body.color, "category": body.category, "examRelevance": exams, "note": body.note.strip(),
-        "rects": [r.model_dump() for r in body.rects[:60]],
+        "rects": [r.model_dump() for r in body.rects[:60]], "recordId": body.recordId,
         "pdfTitle": p["title"], "source": p["source"], "sourceName": p.get("sourceName", ""), "type": p["type"],
         "year": p["year"], "month": p["month"], "periodLabel": p["periodLabel"],
         "createdAt": _now(), "updatedAt": _now(),
@@ -947,6 +1114,7 @@ class Scope(BaseModel):
     # highlight filters (kind == "highlights")
     category: str | None = None
     source: str | None = None
+    priority: str | None = None   # high | medium | low, for the chosen exam
 
 
 class AskBody(BaseModel):
@@ -1022,12 +1190,14 @@ def _hl_filter(scope: Scope) -> dict:
     return f
 
 
-def _no_content(pdfs: list[dict], highlights: bool) -> str:
+def _no_content(pdfs: list[dict], highlights: bool, filtered: bool = False) -> str:
     if highlights:
         return "You don't have any highlights in this scope yet — highlight text while reading a PDF, then ask again."
+    if pdfs and filtered:
+        return "No items in this context match that category or priority. Try a wider context or remove the filter."
     if not pdfs:
         return "There are no uploaded PDFs in this scope. Upload a PDF or pick a different context."
-    if any(p.get("extractedTextStatus") in ("pending", "processing") for p in pdfs):
+    if any(p.get("processingStatus") in ga_pipeline.ACTIVE for p in pdfs):
         return "These PDFs are still being processed — text extraction takes a minute. Try again shortly."
     return "I couldn't find readable text in these PDFs (they may be scanned images), so I can't answer from them."
 
@@ -1042,14 +1212,18 @@ async def ai_ask(body: AskBody, user=Depends(require_ai_enabled)):
     spread = bool(re.search(r"summar|overview|revision|revise|important|focus|highlights?|key|compare|all|list|top", q, re.I))
     context, sources, coverage = await ga_ai.retrieve(uid, pdfs, q, body.exam, ga_ai.ANSWER_BUDGET, spread,
                                             highlights_only=body.scope.kind == "highlights",
-                                            highlight_filter=_hl_filter(body.scope))
+                                            highlight_filter=_hl_filter(body.scope),
+                                            category=body.scope.category, priority=body.scope.priority)
     if not context:
-        return {"reply": _no_content(pdfs, body.scope.kind == "highlights"), "sources": [], "empty": True}
+        return {"reply": _no_content(pdfs, body.scope.kind == "highlights", bool(body.scope.category or body.scope.priority)), "sources": [], "empty": True}
     history = [t for t in body.history if isinstance(t, dict)]
     reply = await ga_ai.answer(q, context, body.exam, history, label)
+    reply = re.sub(r"【\s*(S\d+(?:\s*[,;]\s*S\d+)*)[^】]*】", r"[\1]", reply)   # full-width brackets
+    reply = re.sub(r"\[((?:S\d+\s*[,;]\s*)+S\d+)\]", lambda m: " ".join(f"[{x}]" for x in re.findall(r"S\d+", m.group(1))), reply)
+    texts = (coverage or {}).pop("texts", {})
     cited = set(re.findall(r"\[(S\d+)\]", reply))
     return {"reply": reply, "sources": [s for s in sources if s["id"] in cited] or sources[:8],
-            "coverage": coverage, "scopeLabel": label}
+            "coverage": coverage or None, "unsupported": ga_ai.unsupported(reply, texts), "scopeLabel": label}
 
 
 @router.post("/ai/mcq")
@@ -1070,9 +1244,10 @@ async def ai_mcq(body: McqBody, user=Depends(require_ai_enabled)):
                                                 ga_ai.MCQ_BUDGET, spread=not body.topic,
                                                 highlights_only=body.scope.kind == "highlights",
                                                 highlight_filter=_hl_filter(body.scope),
-                                                part=min(body.part, body.parts - 1), parts=body.parts)
+                                                part=min(body.part, body.parts - 1), parts=body.parts,
+                                                category=body.scope.category, priority=body.scope.priority)
         if not context:
-            raise HTTPException(422, _no_content(pdfs, body.scope.kind == "highlights"))
+            raise HTTPException(422, _no_content(pdfs, body.scope.kind == "highlights", bool(body.scope.category or body.scope.priority)))
     qs = await ga_ai.mcqs(context, body.exam, body.count, body.avoid, {s["id"] for s in sources})
     if not qs:
         raise HTTPException(502, "The AI didn't return usable questions — try again.")

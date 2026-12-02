@@ -9,7 +9,16 @@ export const TYPES = [
 ];
 export const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 
-export const CATEGORIES = ["Banking", "Economy", "Appointments", "Awards", "Schemes", "Sports", "International", "National", "States", "Defence", "Science & Tech", "Reports & Indices", "Days & Events", "Obituaries", "Static GK", "Other"];
+// Keep in step with server/utils/ga_records.py.
+export const CATEGORIES = ["National Affairs", "International Affairs", "State Affairs", "Banking & Economy", "RBI Updates", "Business & Corporate Affairs", "Appointments", "Awards & Honours", "Government Schemes", "Important Reports & Indexes", "Defence", "Science & Technology", "Sports", "Books & Authors", "Important Days & Anniversaries", "Summits & Conferences", "Environment & Ecology", "Other Important News"];
+export const DEFAULT_CATEGORY = "Other Important News";
+
+export const PRIORITIES = {
+  high: { label: "Must Read", short: "High", dot: "🔴", cls: "bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-200" },
+  medium: { label: "Important", short: "Medium", dot: "🟠", cls: "bg-orange-100 text-orange-800 dark:bg-orange-900/40 dark:text-orange-200" },
+  low: { label: "Additional", short: "Low", dot: "🔵", cls: "bg-sky-100 text-sky-800 dark:bg-sky-900/40 dark:text-sky-200" },
+};
+export const RATED_EXAMS = ["ibps-po", "sbi-po", "ibps-clerk", "sbi-clerk", "ibps-rrb-po", "rbi-grade-b", "rbi-assistant", "nabard-grade-a"];
 
 // Highlight colours. `overlay` is drawn over the PDF canvas with
 // mix-blend-multiply so the text underneath stays readable.
@@ -124,15 +133,30 @@ export function groupLibrary(items, sort = "latest") {
   return list;
 }
 
-export const isProcessing = (p) => p && (p.extractedTextStatus === "pending" || p.extractedTextStatus === "processing");
-
-export const STATUS_META = {
-  pending: { label: "Queued", cls: "bg-slate-100 text-slate-600 dark:bg-slate-800 dark:text-slate-300" },
-  processing: { label: "Extracting text…", cls: "bg-indigo-100 text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300" },
-  done: { label: "Searchable", cls: "bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300" },
-  no_text: { label: "Scanned — no text", cls: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300" },
-  failed: { label: "Extraction failed", cls: "bg-red-100 text-red-700 dark:bg-red-900/40 dark:text-red-300" },
+export const STAGES = {
+  uploaded: "Uploaded", checking: "Checking PDF", native_text: "Extracting text", ocr: "Running OCR", images: "Extracting images",
+  categorizing: "Categorising", indexing: "Building search index", ai_context: "Preparing AI context", waiting: "Waiting for AI capacity",
+  completed: "Completed", failed: "Failed",
 };
+export const STAGE_ORDER = ["uploaded", "checking", "native_text", "ocr", "images", "categorizing", "indexing", "ai_context", "completed"];
+
+// PDFs from before the OCR pipeline only carry extractedTextStatus.
+export const stageOf = (p) => p?.processingStatus || ({ done: "completed", pending: "uploaded", processing: "native_text", failed: "failed" }[p?.extractedTextStatus] || "completed");
+export const isProcessing = (p) => !!p && !["completed", "failed"].includes(stageOf(p));
+
+/** Short status for pills: { label, cls, busy, title }. */
+export function statusInfo(p) {
+  const st = stageOf(p);
+  const pr = p.progress;
+  const count = pr?.total > 1 && pr.done < pr.total && ["native_text", "ocr", "images", "categorizing"].includes(st) ? ` ${pr.done}/${pr.total}` : "";
+  if (st === "failed") return { label: "Failed", cls: "bg-red-100 text-red-700 dark:bg-red-900/40 dark:text-red-300", title: p.processingError || p.extractError };
+  if (st === "completed") {
+    if (p.extractedTextStatus === "no_text") return { label: "No text found", cls: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300", title: p.processingError || p.extractError };
+    if (p.failedPages?.length) return { label: `${p.failedPages.length} page${p.failedPages.length > 1 ? "s" : ""} failed`, cls: "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300", title: p.processingError };
+    return { label: p.extractionMethod === "ocr" || p.extractionMethod === "mixed" ? "Searchable · OCR" : "Searchable", cls: "bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300", title: p.processingError || (p.ocrConfidence ? `OCR confidence ${p.ocrConfidence}%` : "Ready for search and AI") };
+  }
+  return { label: `${STAGES[st]}${count}`, cls: st === "waiting" ? "bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-300" : "bg-indigo-100 text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300", busy: st !== "waiting", title: p.processingError || STAGES[st] };
+}
 
 export function apiError(err, fallback = "Something went wrong — try again.") {
   const s = err?.response?.status;

@@ -43,6 +43,10 @@ export function imageUrlWith(token, id) {
   return `${apiBase()}/ga/images/${id}?t=${encodeURIComponent(token)}`;
 }
 
+export const recordImageWith = (token, id) => `${apiBase()}/ga/records/${id}/image?t=${encodeURIComponent(token)}`;
+export const pageThumbWith = (token, pdfId, n) => `${apiBase()}/ga/pdfs/${pdfId}/pages/${n}/thumb?t=${encodeURIComponent(token)}`;
+export const pageImageWith = (token, pdfId, n) => `${apiBase()}/ga/pdfs/${pdfId}/pages/${n}/image?t=${encodeURIComponent(token)}`;
+
 function clickLink(href, filename) {
   const a = document.createElement("a");
   a.href = href;
@@ -94,10 +98,15 @@ export const ga = {
   upload: (form, onUploadProgress) => api.post("/ga/pdfs", form, { onUploadProgress }).then((r) => r.data),
   edit: (id, body) => api.patch(`/ga/pdfs/${id}`, body).then((r) => r.data),
   replaceFile: (id, form, onUploadProgress) => api.put(`/ga/pdfs/${id}/file`, form, { onUploadProgress }).then((r) => r.data),
-  reprocess: (id) => api.post(`/ga/pdfs/${id}/reprocess`).then((r) => r.data),
+  reprocess: (id, mode = "ocr") => api.post(`/ga/pdfs/${id}/reprocess`, null, { params: { mode } }).then((r) => r.data),
   remove: (id) => api.delete(`/ga/pdfs/${id}`).then((r) => r.data),
   searchIn: (id, q) => api.get(`/ga/pdfs/${id}/search`, { params: { q } }).then((r) => r.data),
   images: (id) => api.get(`/ga/pdfs/${id}/images`).then((r) => r.data),
+  records: (params) => api.get("/ga/records", { params }).then((r) => r.data),
+  editRecord: (id, body) => api.patch(`/ga/records/${id}`, body).then((r) => r.data),
+  highlightRecord: (id, body = {}) => api.post(`/ga/records/${id}/highlight`, body).then((r) => r.data),
+  pages: (id) => api.get(`/ga/pdfs/${id}/pages`).then((r) => r.data),
+  page: (id, n) => api.get(`/ga/pdfs/${id}/pages/${n}`).then((r) => r.data),
   search: (q, skip = 0) => api.get("/ga/search", { params: { q, skip } }).then((r) => r.data),
   highlights: (params) => api.get("/ga/highlights", { params }).then((r) => r.data),
   addHighlight: (body) => api.post("/ga/highlights", body).then((r) => r.data),

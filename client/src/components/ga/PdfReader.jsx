@@ -3,8 +3,8 @@ import toast from "react-hot-toast";
 import * as pdfjsLib from "pdfjs-dist/legacy/build/pdf.mjs";
 import workerUrl from "pdfjs-dist/legacy/build/pdf.worker.min.mjs?url";
 import "./ga.css";
-import { downloadPdf, ga, imageUrlWith, mediaToken, pdfFileUrl } from "./gaApi";
-import { COLORS, COLOR_IDS, apiError, examName, fmtBytes, periodText, sourceLabel } from "./gaModel";
+import { downloadPdf, ga, imageUrlWith, mediaToken, pageThumbWith, pdfFileUrl } from "./gaApi";
+import { COLORS, COLOR_IDS, DEFAULT_CATEGORY, STAGES, apiError, examName, isProcessing, stageOf, fmtBytes, periodText, sourceLabel } from "./gaModel";
 import HighlightDialog from "./HighlightDialog";
 import { ProgressBar, Spinner, btn, inputCls } from "./ui";
 
@@ -36,7 +36,22 @@ function mergeRects(rects) {
 
 const round4 = (n) => Math.round(n * 10000) / 10000;
 
-const PageView = memo(function PageView({ doc, pageNumber, scale, baseSize, near, highlights, searchQuery, onSize, onHighlightClick }) {
+function placeOcrLines(root, lines, viewport) {
+  root.replaceChildren();
+  const ctx = document.createElement("canvas").getContext("2d");
+  for (const ln of lines) {
+    const s = document.createElement("span");
+    s.textContent = ln.t;
+    const h = ln.h * viewport.height;
+    const size = Math.max(4, h * 0.85);
+    ctx.font = `${size}px sans-serif`;
+    const w = ctx.measureText(ln.t).width || 1;
+    Object.assign(s.style, { left: `${ln.x * 100}%`, top: `${ln.y * 100}%`, fontSize: `${size}px`, lineHeight: `${h}px`, fontFamily: "sans-serif", transform: `scaleX(${(ln.w * viewport.width) / w})` });
+    root.append(s, document.createElement("br"));
+  }
+}
+
+const PageView = memo(function PageView({ doc, pageNumber, scale, baseSize, near, highlights, searchQuery, onSize, onHighlightClick, ocr, loadLines }) {
   const canvasRef = useRef(null);
   const textRef = useRef(null);
   const [size, setSize] = useState(null);
@@ -68,6 +83,11 @@ const PageView = memo(function PageView({ doc, pageNumber, scale, baseSize, near
       textRef.current.replaceChildren();
       textLayer = new pdfjsLib.TextLayer({ textContentSource: page.streamTextContent(), container: textRef.current, viewport });
       await textLayer.render();
+      // A scanned page has no text of its own: lay the OCR lines over the image
+      // so its words can be selected and highlighted like any other page.
+      if (!cancelled && ocr && textRef.current && textRef.current.textContent.trim().length < 80) {
+        try { placeOcrLines(textRef.current, await loadLines(pageNumber), viewport); } catch { /* reading still works without it */ }
+      }
       if (!cancelled) setRendered(true);
     })().catch((e) => {
       if (e?.name !== "RenderingCancelledException" && !cancelled) console.warn("PDF page render failed", e);
@@ -81,7 +101,7 @@ const PageView = memo(function PageView({ doc, pageNumber, scale, baseSize, near
       if (canvasRef.current) { canvasRef.current.width = 0; canvasRef.current.height = 0; }
       textRef.current?.replaceChildren();
     };
-  }, [near, doc, pageNumber, scale, onSize]);
+  }, [near, doc, pageNumber, scale, onSize, ocr, loadLines]);
 
   // Mark spans matching the in-PDF search.
   useEffect(() => {
@@ -150,6 +170,8 @@ export default function PdfReader({ pdf: initialPdf, initialPage = 1, onClose, o
   const [bookmarks, setBookmarks] = useState([]);
   const [images, setImages] = useState(null);
   const [token, setToken] = useState(null);
+  const [pages, setPages] = useState([]);
+  const lineCache = useRef(new Map());
   const [lightbox, setLightbox] = useState(null);
   const [sel, setSel] = useState(null); // { page, text, rects }
   const [hlDialog, setHlDialog] = useState(null); // { value, editableText }
@@ -189,9 +211,24 @@ export default function PdfReader({ pdf: initialPdf, initialPage = 1, onClose, o
 
   useEffect(() => () => { doc?.destroy(); }, [doc]);
 
-  // Refresh the record so status/counts are current (it may still be processing).
+  // Keep status and page details current while the PDF is being processed.
+  const busy = isProcessing(pdf);
   useEffect(() => {
-    ga.get(initialPdf.id).then(setPdf).catch(() => {});
+    const refresh = () => {
+      ga.get(initialPdf.id).then(setPdf).catch(() => {});
+      ga.pages(initialPdf.id).then((r) => setPages(r.pages)).catch(() => {});
+    };
+    refresh();
+    if (!busy) return undefined;
+    const t = setInterval(refresh, 5000);
+    return () => clearInterval(t);
+  }, [initialPdf.id, busy]);
+  useEffect(() => { if (panel === "pages" && !token) mediaToken().then(setToken).catch(() => {}); }, [panel, token]);
+  const ocrKey = pages.filter((p) => p.method === "ocr" && p.ocrStatus === "done").map((p) => p.page).join(",");
+  const ocrPages = useMemo(() => new Set(ocrKey ? ocrKey.split(",").map(Number) : []), [ocrKey]);
+  const loadLines = useCallback(async (n) => {
+    if (!lineCache.current.has(n)) lineCache.current.set(n, (await ga.page(initialPdf.id, n)).lines || []);
+    return lineCache.current.get(n);
   }, [initialPdf.id]);
 
   const loadAnnotations = useCallback(async () => {
@@ -334,7 +371,7 @@ export default function PdfReader({ pdf: initialPdf, initialPage = 1, onClose, o
     }
   };
 
-  const quickHighlight = (color) => sel && saveHighlight({ ...sel, color, category: "Other", examRelevance: [], note: "" });
+  const quickHighlight = (color) => sel && saveHighlight({ ...sel, color, category: DEFAULT_CATEGORY, examRelevance: [], note: "" });
 
   const removeHighlight = async (h) => {
     try {
@@ -449,6 +486,7 @@ export default function PdfReader({ pdf: initialPdf, initialPage = 1, onClose, o
     { id: "highlights", label: "Highlights", count: highlights.length, icon: "🖍" },
     { id: "bookmarks", label: "Bookmarks", count: bookmarks.length, icon: "🔖" },
     { id: "images", label: "Images", count: pdf.imageCount, icon: "🖼️" },
+    { id: "pages", label: "Pages", icon: "📑" },
     { id: "search", label: "Search", icon: "🔍" },
   ];
 
@@ -491,11 +529,9 @@ export default function PdfReader({ pdf: initialPdf, initialPage = 1, onClose, o
         </div>
       </div>
 
-      {pdf.extractedTextStatus && pdf.extractedTextStatus !== "done" && (
-        <div className="px-3 py-1.5 text-[11.5px] bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200 border-b border-amber-200/60 dark:border-amber-900">
-          {pdf.extractedTextStatus === "no_text" || pdf.extractedTextStatus === "failed"
-            ? `⚠️ ${pdf.extractError || "Text couldn't be extracted."} You can still read it and add notes to pages from the Highlights panel.`
-            : "⏳ Text is still being extracted — highlights work now; AI and library search will include this PDF in a minute."}
+      {(busy || pdf.processingError) && (
+        <div className="px-3 py-1.5 text-[11.5px] bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200 border-b border-amber-200/60 dark:border-amber-900" role="status">
+          {busy ? `⏳ ${STAGES[stageOf(pdf)]}${pdf.progress?.total > 1 ? ` ${pdf.progress.done}/${pdf.progress.total}` : ""} — you can keep reading. ${pdf.processingError || ""}` : `⚠️ ${pdf.processingError} Retry from the ⋮ menu in the library.`}
         </div>
       )}
 
@@ -526,6 +562,8 @@ export default function PdfReader({ pdf: initialPdf, initialPage = 1, onClose, o
                   searchQuery={activeSearch}
                   onSize={onSize}
                   onHighlightClick={openHighlight}
+                  ocr={ocrPages.has(n)}
+                  loadLines={loadLines}
                 />
               ))}
             </div>
@@ -550,7 +588,7 @@ export default function PdfReader({ pdf: initialPdf, initialPage = 1, onClose, o
             <div className="flex-1 overflow-y-auto p-3 space-y-2">
               {panel === "highlights" && (
                 <>
-                  <button type="button" className={`${btn.secondary} w-full`} onClick={() => setHlDialog({ value: { page, text: "", color: "yellow", category: "Other", examRelevance: [], note: "" }, editableText: true })}>
+                  <button type="button" className={`${btn.secondary} w-full`} onClick={() => setHlDialog({ value: { page, text: "", color: "yellow", category: DEFAULT_CATEGORY, examRelevance: [], note: "" }, editableText: true })}>
                     ＋ Add note to page {page}
                   </button>
                   {highlights.length === 0 ? (
@@ -601,6 +639,20 @@ export default function PdfReader({ pdf: initialPdf, initialPage = 1, onClose, o
                 )
               )}
 
+              {panel === "pages" && (
+                <div className="grid grid-cols-2 gap-2">
+                  {pages.map((p) => (
+                    <button key={p.page} type="button" onClick={() => goTo(p.page)} className={`rounded-lg overflow-hidden border text-left ${p.page === page ? "border-amber-500" : "border-slate-200 dark:border-slate-700"}`}>
+                      {p.hasThumb && token ? <img src={pageThumbWith(token, pdf.id, p.page)} alt="" loading="lazy" className="w-full" /> : <div className="aspect-[3/4] bg-slate-100 dark:bg-slate-800" />}
+                      <span className="block px-1.5 py-1 text-[10px] text-slate-500">
+                        Page {p.page} · {p.isPromo ? "advertisement" : p.textStatus === "failed" ? "OCR failed" : p.method === "ocr" ? (p.ocrStatus === "done" ? `OCR${p.ocrConfidence ? ` ${p.ocrConfidence}%` : ""}` : "OCR pending") : p.method === "blank" ? "blank" : "text"}
+                      </span>
+                    </button>
+                  ))}
+                  {pages.length === 0 && <p className="col-span-2 text-[12.5px] text-slate-500 text-center py-6">Page previews appear once processing starts.</p>}
+                </div>
+              )}
+
               {panel === "search" && (
                 <>
                   <form onSubmit={runSearch} className="flex gap-2">
@@ -639,7 +691,7 @@ export default function PdfReader({ pdf: initialPdf, initialPage = 1, onClose, o
               <button key={c} type="button" onMouseDown={(e) => e.preventDefault()} onClick={() => quickHighlight(c)} aria-label={`Highlight ${COLORS[c].label}`} className={`w-7 h-7 rounded-full ${COLORS[c].dot} border-2 border-white/30 hover:scale-110 transition-transform`} />
             ))}
             <span className="w-px h-5 bg-white/20 mx-0.5" />
-            <button type="button" onMouseDown={(e) => e.preventDefault()} onClick={() => setHlDialog({ value: { ...sel, color: "yellow", category: "Other", examRelevance: [], note: "" }, editableText: false })} className="text-xs font-semibold px-2 py-1 rounded-lg hover:bg-white/10">📝 Note</button>
+            <button type="button" onMouseDown={(e) => e.preventDefault()} onClick={() => setHlDialog({ value: { ...sel, color: "yellow", category: DEFAULT_CATEGORY, examRelevance: [], note: "" }, editableText: false })} className="text-xs font-semibold px-2 py-1 rounded-lg hover:bg-white/10">📝 Note</button>
             <button type="button" onMouseDown={(e) => e.preventDefault()} onClick={() => { const t = sel.text; clearSelection(); onAskAi({ kind: "pdf", pdfId: pdf.id, label: pdf.title }, `Explain this news in simple English and give the exam-relevant facts:\n\n"${t.slice(0, 1200)}"`); }} className="text-xs font-semibold px-2 py-1 rounded-lg hover:bg-white/10">✨ Explain</button>
             <button type="button" onClick={clearSelection} aria-label="Dismiss" className="text-xs px-1.5 py-1 rounded-lg hover:bg-white/10">✕</button>
           </div>

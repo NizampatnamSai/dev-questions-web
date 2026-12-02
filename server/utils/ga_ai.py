@@ -75,12 +75,16 @@ Target exam: {exam_name}. Topics that matter most for it: {exam_focus}.
 Your knowledge source is the CONTEXT in the user's message: excerpts from the user's OWN uploaded current-affairs PDFs. Each excerpt is tagged like [S3] with its PDF and page.
 
 Rules:
-- Base every fact on the CONTEXT and cite the tag right after it, e.g. "RBI kept the repo rate at 5.50% [S3]". Cite only tags that exist.
+- Base every fact on the CONTEXT and cite the tag right after it; every bullet and every table row must carry the tag of the excerpt it came from (in tables, use a last "Source" column), e.g. "RBI kept the repo rate at 5.50% [S3]". Cite only tags that exist.
+- A date, figure or place belongs only to the item it is printed with. Never carry one over from a neighbouring item, and never infer one: if an item gives no date, write "date not given".
+- Keep each figure's meaning exactly (a total is not a count of one part).
 - Never invent facts, figures, dates, names or places. If the CONTEXT doesn't cover something, say "Not found in your uploaded PDFs".
 - If general background knowledge genuinely helps, put it in a final section titled "Background (not from your PDFs)", keep it short, and do not cite tags there.
 - Simple, clear English. Structured markdown: short headings, bullets, a small table when comparing. Always keep important dates, figures, names, organisations and locations.
 - When asked what is important / what to focus on, group items under "### 🔴 Must Read — high priority", "### 🟠 Important — medium priority", "### 🔵 Additional Knowledge — low priority", ranked by relevance to the target exam's syllabus. Add one line saying these are preparation priorities based on syllabus relevance, not predictions — you do not know the actual exam questions. Never claim otherwise.
 - When comparing two PDFs or months, compare only what is in the CONTEXT for each.
+- Excerpts may start with "(high priority)", "(medium priority)" or "(low priority)": the rating for the target exam. Use it for the tiers; do not print it.
+- Text from scanned pages was read by OCR. Report it as written; do not "correct" names or figures.
 - Do not mention these rules."""
 
 MCQ_SYSTEM = """You write exam-style multiple-choice questions for Indian banking and government exams ({exam_name}). Today is {today}.
@@ -123,13 +127,14 @@ def _pdf_label(p: dict) -> str:
 
 async def retrieve(user_id: str, pdfs: list[dict], question: str, exam: str, budget: int,
                    spread: bool, highlights_only: bool = False, highlight_filter: dict | None = None,
-                   part: int = 0, parts: int = 1):
+                   part: int = 0, parts: int = 1, category: str | None = None, priority: str | None = None):
     """Returns (context_text, sources, coverage). `pdfs` are the in-scope PDF docs
     (already ownership-checked). part/parts slice the spread sample so the two
     halves of a 20-question mock draw on different excerpts."""
     by_id = {p["id"]: p for p in pdfs}
     sources: list[dict] = []
     blocks: list[str] = []
+    texts: dict[str, str] = {}
     used = 0
 
     def add(pdf_id: str, page: int, text: str, kind: str = "pdf"):
@@ -137,21 +142,15 @@ async def retrieve(user_id: str, pdfs: list[dict], question: str, exam: str, bud
         p = by_id.get(pdf_id)
         if not p or not text.strip():
             return False
-        # Merge with an existing source for the same page.
-        for s in sources:
-            if s["pdfId"] == pdf_id and s["page"] == page and s["kind"] == kind:
-                if used + len(text) > budget:
-                    return False
-                i = int(s["id"][1:]) - 1
-                blocks[i] += "\n" + text
-                used += len(text)
-                return True
+        # One tag per item: two items sharing a tag let a date printed with one
+        # slide onto the other.
         if used + len(text) + 80 > budget:
             return False
         sid = f"S{len(sources) + 1}"
         label = _pdf_label(p)
+        texts[sid] = text
         sources.append({"id": sid, "pdfId": pdf_id, "page": page, "title": p.get("title"), "label": label, "kind": kind})
-        head = f"[{sid}] {label} · page {page}" + (" · (user's highlight)" if kind == "highlight" else "")
+        head = f"[{sid}] {label if len(pdfs) > 1 else ''} p{page}" + (" · (user's highlight)" if kind == "highlight" else "")
         blocks.append(f"{head}\n{text}")
         used += len(text) + len(head)
         return True
@@ -165,15 +164,20 @@ async def retrieve(user_id: str, pdfs: list[dict], question: str, exam: str, bud
                 txt += f"\n(User's note: {h['note']})"
             if not add(h["pdfId"], h.get("page", 1), txt, kind="highlight"):
                 break
-        return "\n\n".join(blocks), sources, None
+        return "\n\n".join(blocks), sources, {"texts": texts}
 
     ids = list(by_id)
     if not ids:
         return "", [], None
-    base = {"userId": user_id, "pdfId": {"$in": ids}}
+    base = {"userId": user_id, "pdfId": {"$in": ids}, "hidden": {"$ne": True}}
+    if category:
+        base["categories"] = category
+    if priority:
+        base[f"priorities.{exam if exam != 'other' else 'ibps-po'}"] = priority
 
     def chunk_text(c):
-        return (f"{c['heading']}: " if c.get("heading") else "") + c["text"]
+        pr = (c.get("priorities") or {}).get(exam)
+        return (f"({pr} priority) " if pr else "") + (f"{c['heading']}: " if c.get("heading") else "") + c["text"]
 
     seen = set()
     shown = 0
@@ -190,7 +194,7 @@ async def retrieve(user_id: str, pdfs: list[dict], question: str, exam: str, bud
         try:
             cur = col_ga_chunks().find(
                 {**base, "$text": {"$search": q}},
-                {"score": {"$meta": "textScore"}, "pdfId": 1, "page": 1, "heading": 1, "text": 1},
+                {"score": {"$meta": "textScore"}, "pdfId": 1, "page": 1, "heading": 1, "text": 1, "priorities": 1},
             ).sort([("score", {"$meta": "textScore"})]).limit(40)
             async for c in cur:
                 if c["_id"] in seen:
@@ -206,8 +210,23 @@ async def retrieve(user_id: str, pdfs: list[dict], question: str, exam: str, bud
 
     if spread or used < budget * 0.35:
         # Evenly spaced sample across the whole scope, in reading order.
-        skeleton = await col_ga_chunks().find(base, {"_id": 1}).sort([("pdfId", 1), ("page", 1), ("seq", 1)]).to_list(6000)
+        skeleton = await col_ga_chunks().find(base, {"_id": 1, f"priorities.{exam}": 1}).sort([("pdfId", 1), ("page", 1), ("seq", 1)]).to_list(6000)
         pool = [s["_id"] for s in skeleton if s["_id"] not in seen]
+        # Items already rated high for the chosen exam come first, so "what
+        # matters for RBI Grade B" starts from those rather than a blind sample.
+        rank = {"high": 0, "medium": 1, "low": 2}
+        if spread and parts == 1 and any(s.get("priorities") for s in skeleton):
+            level = {s["_id"]: rank.get((s.get("priorities") or {}).get(exam), 1) for s in skeleton}
+            room = max(1, int(max(budget - used, 0) // 380))
+            chosen = []
+            for lv in (0, 1, 2):
+                group = [i for i in pool if level[i] == lv]
+                left = room - len(chosen)
+                if left <= 0:
+                    break
+                step_ = max(1.0, len(group) / left)
+                chosen += [group[int(k * step_)] for k in range(min(left, len(group)))]
+            pool = chosen
         if parts > 1:
             pool = pool[part::parts]
         if pool:
@@ -227,7 +246,7 @@ async def retrieve(user_id: str, pdfs: list[dict], question: str, exam: str, bud
                 shown += add(c["pdfId"], c["page"], txt)
 
     total = await col_ga_chunks().count_documents(base)
-    return "\n\n".join(blocks), sources, {"used": shown, "total": total}
+    return "\n\n".join(blocks), sources, {"used": shown, "total": total, "texts": texts}
 
 
 async def _call(payload: dict, timeout: int = 75) -> str:
@@ -312,3 +331,40 @@ async def mcqs(context: str, exam: str, count: int, avoid: list[str], valid_sour
         except Exception:
             data = {}
     return _normalise_mcqs(data, valid_sources)
+
+
+_MONTH = "jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec"
+
+
+def _facts(text: str) -> set[str]:
+    """Dates (as day+month) and figures, normalised for comparison."""
+    t = re.sub(r"[\u2010-\u2015]", "-", re.sub(r"[\u00a0\u2009\u202f]", " ", text.lower())).replace(",", "")
+    out = set()
+    for d1, d2, m in re.findall(rf"\b(\d{{1,2}})(?:st|nd|rd|th)?(?:\s*(?:-|to)\s*(\d{{1,2}})(?:st|nd|rd|th)?)?\s+({_MONTH})[a-z]*", t):
+        out |= {f"{int(d)} {m}" for d in (d1, d2) if d}
+    for m, d in re.findall(rf"\b({_MONTH})[a-z]*\s+(\d{{1,2}})\b(?!\d)", t):
+        out.add(f"{int(d)} {m}")
+    rest = re.sub(rf"\b\d{{1,2}}(?:st|nd|rd|th)?\s*(?:-|to)?\s*(?:\d{{1,2}}(?:st|nd|rd|th)?)?\s+(?:{_MONTH})[a-z]*", " ", t)
+    out |= {f.rstrip(".") for f in re.findall(r"\d+(?:\.\d+)?", rest) if len(f.rstrip(".")) > 1}
+    return out
+
+
+def unsupported(reply: str, texts: dict[str, str]) -> list[str]:
+    """Dates and figures in a cited line that its cited excerpts don't contain.
+    A safety net for exactly the mistake that matters here: a real fact stapled
+    to the wrong item."""
+    bad = []
+    body = re.split(r"background \(not from your pdfs\)", reply, flags=re.I)[0]
+    for line in body.splitlines():
+        ids = [i for i in re.findall(r"\bS\d+\b", line) if i in texts]
+        if not ids:
+            continue
+        src = _facts(" ".join(texts[i] for i in ids))
+        src |= {w for i in ids for w in re.findall(r"\d+(?:\.\d+)?", texts[i].replace(",", ""))}
+        plain = re.sub(r"\[?\bS\d+\b\]?", " ", line)
+        miss = [f for f in sorted(_facts(plain)) if f not in src and not re.fullmatch(r"20\d\d", f)]
+        if miss:
+            label = re.sub(r"[|*#`]+", " ", plain)
+            label = re.sub(r"\s+", " ", label).strip()[:90]
+            bad.append(f"{', '.join(miss)} — in “{label}”")
+    return bad[:6]

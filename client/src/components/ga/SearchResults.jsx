@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
-import { ga } from "./gaApi";
+import { ga, mediaToken } from "./gaApi";
+import RecordCard from "./RecordCard";
 import { COLORS, apiError, periodText, sourceLabel } from "./gaModel";
 import { EmptyState, SkeletonRows, TypeBadge, btn } from "./ui";
 
@@ -14,6 +15,8 @@ export default function SearchResults({ q, onOpen, onClose }) {
   const [data, setData] = useState(null);
   const [error, setError] = useState("");
   const [more, setMore] = useState(false);
+  const [token, setToken] = useState(null);
+  useEffect(() => { mediaToken().then(setToken).catch(() => {}); }, []);
 
   useEffect(() => {
     let cancelled = false;
@@ -30,7 +33,7 @@ export default function SearchResults({ q, onOpen, onClose }) {
     } finally { setMore(false); }
   };
 
-  const total = data ? data.pdfs.length + data.pages.length + data.highlights.length + data.bookmarks.length : 0;
+  const total = data ? data.pdfs.length + data.records.length + data.pages.length + data.highlights.length + data.bookmarks.length : 0;
 
   return (
     <div className="space-y-4">
@@ -39,7 +42,7 @@ export default function SearchResults({ q, onOpen, onClose }) {
         <button type="button" className={`${btn.ghost} ml-auto`} onClick={onClose}>✕ Close search</button>
       </div>
       {error ? <p className="text-sm text-red-600">{error}</p> : !data ? <SkeletonRows rows={4} /> : total === 0 ? (
-        <EmptyState icon="🔎" title="Nothing found">No PDF titles, page text, highlights or notes match. Scanned PDFs without selectable text can't be searched.</EmptyState>
+        <EmptyState icon="🔎" title="Nothing found">No PDF titles, page text, highlights or notes match. If a PDF is still being processed, try again when it shows “Searchable”.</EmptyState>
       ) : (
         <div className="space-y-5">
           {data.pdfs.length > 0 && (
@@ -53,6 +56,15 @@ export default function SearchResults({ q, onOpen, onClose }) {
                     <p className="text-[11px] text-slate-400">{periodText(p)}</p>
                   </button>
                 ))}
+              </div>
+            </section>
+          )}
+          {data.records.length > 0 && (
+            <section>
+              <h4 className="text-[11px] font-bold uppercase tracking-wide text-slate-400 mb-2">Topics ({data.recordTotal}){data.recordTotal > data.records.length ? ` — first ${data.records.length}; use the Topics tab for the rest` : ""}</h4>
+              {data.understood?.partial && <p className="text-[12px] text-amber-700 dark:text-amber-300 mb-2">No topic has all of these words — showing topics with any of them.</p>}
+              <div className="grid gap-3 md:grid-cols-2">
+                {data.records.map((r) => <RecordCard key={r.id} record={r} exam={data.understood?.exam || "ibps-po"} token={token} onOpen={onOpen} onChange={(n) => setData((d) => ({ ...d, records: d.records.map((x) => (x.id === n.id ? n : x)) }))} />)}
               </div>
             </section>
           )}

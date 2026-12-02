@@ -6,6 +6,8 @@ import { ga } from "./gaApi";
 import { COLORS, apiError, periodText, sourceLabel } from "./gaModel";
 import Library from "./Library";
 import UploadDialog from "./UploadDialog";
+import RecordsView from "./RecordsView";
+import RevisionView from "./RevisionView";
 import HighlightsView from "./HighlightsView";
 import BookmarksView from "./BookmarksView";
 import AiAssistant from "./AiAssistant";
@@ -25,8 +27,10 @@ const PdfReader = lazy(() => import("./PdfReader"));
 const TABS = [
   { id: "overview", label: "Overview", icon: "🏠" },
   { id: "library", label: "Current Affairs Library", short: "Library", icon: "📚" },
+  { id: "topics", label: "Topics", icon: "🧩" },
   { id: "highlights", label: "My Highlights", short: "Highlights", icon: "🖍" },
   { id: "bookmarks", label: "Bookmarks", icon: "🔖" },
+  { id: "revision", label: "Revision", icon: "🔁" },
   { id: "ai", label: "AI Assistant", short: "Ask AI", icon: "✨" },
 ];
 
@@ -54,6 +58,7 @@ export default function GeneralAwareness({ examLabel = "IBPS PO" }) {
   const [years, setYears] = useState([]);
   const [dialog, setDialog] = useState(null); // { mode, pdf, preset }
   const [reader, setReader] = useState(null); // { pdf, page }
+  const [topicPreset, setTopicPreset] = useState(null);
   const [aiPreset, setAiPreset] = useState(null);
   const [aiMessages, setAiMessages] = useState([]);
   const [globalQ, setGlobalQ] = useState("");
@@ -69,7 +74,7 @@ export default function GeneralAwareness({ examLabel = "IBPS PO" }) {
   }, [statsKey, user?.isGuest]);
 
   useEffect(() => {
-    if (user?.isGuest || tab !== "overview") return;
+    if (user?.isGuest || (tab !== "overview" && years.length)) return;
     ga.list({ limit: 5, sort: "latest" }).then((d) => { setRecent(d.items); setYears(d.years || []); }).catch(() => setRecent([]));
     ga.highlights({ limit: 3 }).then((d) => setRecentHl(d.items)).catch(() => setRecentHl([]));
   }, [tab, statsKey, dataKey, user?.isGuest]);
@@ -144,7 +149,7 @@ export default function GeneralAwareness({ examLabel = "IBPS PO" }) {
             role="tab"
             type="button"
             aria-selected={tab === t.id && !searching}
-            onClick={() => { setTab(t.id); setGlobalQ(""); }}
+            onClick={() => { if (t.id === "topics") setTopicPreset(null); setTab(t.id); setGlobalQ(""); }}
             className={`flex-shrink-0 whitespace-nowrap px-3.5 py-2 rounded-xl text-[13px] font-bold transition-colors ${
               tab === t.id && !searching ? "bg-slate-800 text-white dark:bg-slate-100 dark:text-slate-900" : "text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800"
             }`}
@@ -164,12 +169,12 @@ export default function GeneralAwareness({ examLabel = "IBPS PO" }) {
               <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
                 <StatCard icon="🗓️" label="Monthly PDFs" value={stats?.monthly} tone="bg-amber-100 dark:bg-amber-900/40" onClick={() => setTab("library")} />
                 <StatCard icon="📅" label="Weekly PDFs" value={stats?.weekly} tone="bg-sky-100 dark:bg-sky-900/40" onClick={() => setTab("library")} />
-                <StatCard icon="🧩" label="CA Topics" value={stats?.topics} sub="news items detected in your PDFs" tone="bg-violet-100 dark:bg-violet-900/40" onClick={() => setTab("library")} />
+                <StatCard icon="🧩" label="CA Topics" value={stats?.topics} sub="news items detected in your PDFs" tone="bg-violet-100 dark:bg-violet-900/40" onClick={() => { setTopicPreset(null); setTab("topics"); }} />
                 <StatCard icon="🖍" label="Highlights" value={stats?.highlights} sub={stats ? `${stats.bookmarks} bookmarks · ${stats.images} images` : null} tone="bg-yellow-100 dark:bg-yellow-900/40" onClick={() => setTab("highlights")} />
               </div>
               {stats?.processing > 0 && (
                 <p className="text-[12.5px] text-indigo-700 dark:text-indigo-300 bg-indigo-50 dark:bg-indigo-950/30 rounded-xl px-3 py-2" role="status">
-                  ⏳ Extracting text and images from {stats.processing} PDF{stats.processing > 1 ? "s" : ""}… You can already open and read them.
+                  ⏳ Processing (text, OCR and categories) {stats.processing} PDF{stats.processing > 1 ? "s" : ""}… You can already open and read them.
                 </p>
               )}
 
@@ -244,8 +249,11 @@ export default function GeneralAwareness({ examLabel = "IBPS PO" }) {
               onReplace={(pdf) => setDialog({ mode: "replace", pdf })}
               onAskAi={(scope) => askAi(scope)}
               onChanged={bumpStats}
+              onViewTopics={(p) => { setTopicPreset({ pdfId: p.id, pdfTitle: p.title, sort: "page" }); setTab("topics"); }}
             />
           )}
+          {tab === "topics" && <RecordsView key={topicPreset?.pdfId || "all"} preset={topicPreset} refreshKey={dataKey} onOpen={openPdf} onChanged={bumpStats} years={years} />}
+          {tab === "revision" && <RevisionView refreshKey={dataKey} onOpen={openPdf} years={years} />}
           {tab === "highlights" && <HighlightsView refreshKey={dataKey} onOpen={openPdf} onChanged={bumpStats} years={years} />}
           {tab === "bookmarks" && <BookmarksView refreshKey={dataKey} onOpen={openPdf} onChanged={bumpStats} />}
           {tab === "ai" && <AiAssistant preset={aiPreset} onPresetUsed={clearPreset} onOpen={openPdf} messages={aiMessages} setMessages={setAiMessages} />}

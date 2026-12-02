@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { CATEGORIES, COLORS, COLOR_IDS, EXAMS } from "./gaModel";
+import { CATEGORIES, DEFAULT_CATEGORY, COLORS, COLOR_IDS, EXAMS } from "./gaModel";
 import { Field, Modal, btn, inputCls } from "./ui";
 
 /**
@@ -9,7 +9,7 @@ import { Field, Modal, btn, inputCls } from "./ui";
  */
 export default function HighlightDialog({ open, value, editableText, onClose, onSave, onDelete, saving }) {
   const [v, setV] = useState(value || {});
-  useEffect(() => { if (open) setV({ color: "yellow", category: "Other", examRelevance: [], note: "", text: "", ...value }); }, [open, value]);
+  useEffect(() => { if (open) setV({ color: "yellow", category: DEFAULT_CATEGORY, examRelevance: [], note: "", text: "", ...value }); }, [open, value]);
   const set = (k, x) => setV((s) => ({ ...s, [k]: x }));
   const toggleExam = (id) => set("examRelevance", v.examRelevance?.includes(id) ? v.examRelevance.filter((e) => e !== id) : [...(v.examRelevance || []), id]);
   const editing = !!v.id;
@@ -50,7 +50,7 @@ export default function HighlightDialog({ open, value, editableText, onClose, on
         <Field label="Category">
           {(id) => (
             <select id={id} className={inputCls} value={v.category} onChange={(e) => set("category", e.target.value)}>
-              {CATEGORIES.map((c) => <option key={c}>{c}</option>)}
+              {(v.category && !CATEGORIES.includes(v.category) ? [v.category, ...CATEGORIES] : CATEGORIES).map((c) => <option key={c}>{c}</option>)}
             </select>
           )}
         </Field>

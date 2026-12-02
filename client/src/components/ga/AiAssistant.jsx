@@ -4,7 +4,7 @@ import remarkGfm from "remark-gfm";
 import toast from "react-hot-toast";
 import { copyText } from "../formulas/shared.jsx";
 import { ga } from "./gaApi";
-import { CATEGORIES, EXAMS, apiError, examName, groupLibrary, monthLabel } from "./gaModel";
+import { CATEGORIES, EXAMS, PRIORITIES, RATED_EXAMS, apiError, examName, groupLibrary, monthLabel } from "./gaModel";
 import McqQuiz from "./McqQuiz";
 import { Chip, EmptyState, Spinner, btn, inputCls } from "./ui";
 
@@ -25,13 +25,14 @@ const CONTEXTS = [
 
 const PROMPTS = [
   "Summarise this in simple English",
+  "Give me a one-page revision summary",
+  "Extract all banking and economy updates",
   "What are the most important current affairs for my exam?",
   "Important banking and financial awareness topics",
   "Extract important appointments",
   "List important government schemes",
   "Important national and international news",
   "What are the important RBI updates?",
-  "Give me a revision summary",
   "What should I focus on for upcoming banking exams?",
 ];
 
@@ -106,7 +107,7 @@ function errorText(err) {
 
 export default function AiAssistant({ preset, onPresetUsed, onOpen, messages, setMessages }) {
   const [pdfs, setPdfs] = useState(null);
-  const [ctx, setCtx] = useState({ kind: "all", pdfId: "", pdfLabel: "", weekKey: "", monthKey: "", start: "", end: "", pdfIds: [], category: "" });
+  const [ctx, setCtx] = useState({ kind: "all", pdfId: "", pdfLabel: "", weekKey: "", monthKey: "", start: "", end: "", pdfIds: [], category: "", topic: "", priority: "" });
   const [exam, setExam] = useState(() => localStorage.getItem("ga.exam") || "ibps-po");
   const [input, setInput] = useState("");
   const [busy, setBusy] = useState(false);
@@ -170,7 +171,14 @@ export default function AiAssistant({ preset, onPresetUsed, onOpen, messages, se
     }
   }
 
-  const current = buildScope();
+  // Category and priority narrow any context (highlights have their own filter).
+  function narrowed(sc) {
+    if (!sc || sc.scope.kind === "highlights") return sc;
+    const extra = { category: ctx.topic || undefined, priority: ctx.priority || undefined };
+    const tags = [ctx.topic, ctx.priority && `${PRIORITIES[ctx.priority].label} only`].filter(Boolean);
+    return { scope: { ...sc.scope, ...extra }, label: [sc.label, ...tags].join(" · ") };
+  }
+  const current = narrowed(buildScope());
 
   useEffect(() => { endRef.current?.scrollIntoView({ behavior: "smooth", block: "end" }); }, [messages, busy, mcqBusy]);
 
@@ -185,7 +193,7 @@ export default function AiAssistant({ preset, onPresetUsed, onOpen, messages, se
     setBusy(true);
     try {
       const d = await ga.ask({ question, scope: sc.scope, exam, history });
-      setMessages((ms) => [...ms, { role: "assistant", content: d.reply, sources: d.sources, question, scopeLabel: sc.label, exam, empty: d.empty, coverage: d.coverage }]);
+      setMessages((ms) => [...ms, { role: "assistant", content: d.reply, sources: d.sources, question, scopeLabel: sc.label, exam, empty: d.empty, coverage: d.coverage, unsupported: d.unsupported }]);
     } catch (err) {
       setMessages((ms) => [...ms, { role: "assistant", content: errorText(err), error: true }]);
     } finally {
@@ -299,6 +307,19 @@ export default function AiAssistant({ preset, onPresetUsed, onOpen, messages, se
           </select>
         )}
 
+        {ctx.kind !== "highlights" && (
+          <div className="grid grid-cols-1 gap-2">
+            <select aria-label="Only this category" className={inputCls} value={ctx.topic} onChange={(e) => set("topic", e.target.value)}>
+              <option value="">Any category</option>
+              {CATEGORIES.map((c) => <option key={c}>{c}</option>)}
+            </select>
+            <select aria-label="Only this priority" className={inputCls} value={ctx.priority} disabled={!RATED_EXAMS.includes(exam)} onChange={(e) => set("priority", e.target.value)}>
+              <option value="">Any priority</option>
+              {Object.entries(PRIORITIES).map(([k, v]) => <option key={k} value={k}>{v.dot} {v.label} for {examName(exam)}</option>)}
+            </select>
+          </div>
+        )}
+
         <div>
           <p className="text-xs font-bold uppercase tracking-wide text-slate-400 mb-1.5">Target exam</p>
           <select aria-label="Target exam" className={inputCls} value={exam} onChange={(e) => setExam(e.target.value)}>
@@ -395,6 +416,12 @@ export default function AiAssistant({ preset, onPresetUsed, onOpen, messages, se
                     {!m.error && !m.empty && (
                       <>
                         <SourceList sources={m.sources} onOpenSource={openSource} />
+                        {m.unsupported?.length > 0 && (
+                          <div className="mt-2 rounded-lg bg-amber-50 dark:bg-amber-950/40 text-amber-900 dark:text-amber-200 px-3 py-2 text-[12px]">
+                            <strong>⚠️ Check these against the PDF</strong> — not found in the source cited for that line:
+                            <ul className="list-disc pl-5">{m.unsupported.map((u) => <li key={u}>{u}</li>)}</ul>
+                          </div>
+                        )}
                         {m.coverage && m.coverage.used < m.coverage.total && (
                           <p className="text-[11px] text-slate-400 mt-1">Based on {m.coverage.used} of {m.coverage.total} sections in this context — narrow the context or ask about a topic for fuller coverage.</p>
                         )}

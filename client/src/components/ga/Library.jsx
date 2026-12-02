@@ -38,9 +38,11 @@ function PdfRow({ pdf, nested, checked, onCheck, onOpen, menu }) {
         <p className="text-[13.5px] font-semibold text-slate-800 dark:text-slate-100 leading-snug mt-0.5 line-clamp-2 group-hover:text-amber-700 dark:group-hover:text-amber-400">{pdf.title}</p>
         <p className="text-[11px] text-slate-400 mt-0.5">
           {[pdf.pageCount ? `${pdf.pageCount} pages` : null, fmtBytes(pdf.fileSize), pdf.topicCount ? `${pdf.topicCount} topics` : null, pdf.imageCount ? `${pdf.imageCount} images` : null].filter(Boolean).join(" · ")}
+          {pdf.promoPages?.length > 0 && <span> · {pdf.promoPages.length} ad page{pdf.promoPages.length > 1 ? "s" : ""} skipped</span>}
           {pdf.highlightCount > 0 && <span className="ml-1.5 text-yellow-600 dark:text-yellow-400">🖍 {pdf.highlightCount}</span>}
           {pdf.bookmarkCount > 0 && <span className="ml-1.5 text-sky-600 dark:text-sky-400">🔖 {pdf.bookmarkCount}</span>}
         </p>
+        {pdf.processingError && <p className="text-[11px] text-amber-700 dark:text-amber-300 mt-0.5">{pdf.processingError}</p>}
       </button>
       <button type="button" className={`${btn.icon} hidden sm:inline-flex`} onClick={() => downloadPdf(pdf)} title="Download PDF" aria-label={`Download ${pdf.title}`}>⬇️</button>
       <ActionMenu items={menu} label={`Actions for ${pdf.title}`} />
@@ -48,7 +50,7 @@ function PdfRow({ pdf, nested, checked, onCheck, onOpen, menu }) {
   );
 }
 
-export default function Library({ refreshKey, onOpen, onUpload, onEdit, onReplace, onAskAi, onChanged, initialFilters }) {
+export default function Library({ refreshKey, onOpen, onUpload, onEdit, onReplace, onAskAi, onChanged, onViewTopics, initialFilters }) {
   const [filters, setFilters] = useState({ ...EMPTY_FILTERS, ...initialFilters });
   const [showFilters, setShowFilters] = useState(false);
   const [items, setItems] = useState([]);
@@ -177,8 +179,8 @@ export default function Library({ refreshKey, onOpen, onUpload, onEdit, onReplac
     });
   };
 
-  const retry = async (pdf) => {
-    try { await ga.reprocess(pdf.id); toast.success("Re-extracting text…"); load({ silent: true, limit: Math.max(items.length, PAGE) }); }
+  const retry = async (pdf, mode, msg) => {
+    try { await ga.reprocess(pdf.id, mode); toast.success(msg); load({ silent: true, limit: Math.max(items.length, PAGE) }); }
     catch (err) { toast.error(apiError(err)); }
   };
 
@@ -188,7 +190,11 @@ export default function Library({ refreshKey, onOpen, onUpload, onEdit, onReplac
     { icon: "🔁", label: "Replace PDF", onClick: () => onReplace(pdf) },
     { icon: "⬇️", label: "Download", onClick: () => downloadPdf(pdf) },
     { icon: "✨", label: "Ask AI about this PDF", onClick: () => onAskAi({ kind: "pdf", pdfId: pdf.id, label: pdf.title }) },
-    (pdf.extractedTextStatus === "failed" || pdf.extractedTextStatus === "no_text") && { icon: "♻️", label: "Retry text extraction", onClick: () => retry(pdf) },
+    !isProcessing(pdf) && pdf.extractedTextStatus === "done" && { icon: "🧩", label: "View topics", onClick: () => onViewTopics(pdf) },
+    "divider",
+    { icon: "♻️", label: "Retry OCR", disabled: isProcessing(pdf) && pdf.processingStatus !== "waiting", onClick: () => retry(pdf, "ocr", "Retrying OCR…") },
+    { icon: "📄", label: "Retry extraction", disabled: isProcessing(pdf) && pdf.processingStatus !== "waiting", onClick: () => retry(pdf, "extract", "Retrying extraction…") },
+    { icon: "🏷️", label: "Retry categorising", disabled: isProcessing(pdf) && pdf.processingStatus !== "waiting", onClick: () => retry(pdf, "categorize", "Categorising again…") },
     "divider",
     { icon: "🗑", label: "Delete", danger: true, onClick: () => askDelete(pdf) },
   ];

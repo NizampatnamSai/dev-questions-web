@@ -1,6 +1,6 @@
 import { useEffect, useId, useLayoutEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
-import { STATUS_META } from "./gaModel";
+import { statusInfo } from "./gaModel";
 
 // Small presentational pieces shared across the GA module.
 
@@ -144,11 +144,10 @@ export function TypeBadge({ type }) {
 }
 
 export function StatusPill({ pdf }) {
-  const s = STATUS_META[pdf.extractedTextStatus] || STATUS_META.pending;
-  const spinning = pdf.extractedTextStatus === "processing" || pdf.extractedTextStatus === "pending";
+  const s = statusInfo(pdf);
   return (
-    <span title={pdf.extractError || s.label} className={`inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full whitespace-nowrap ${s.cls}`}>
-      {spinning && <span className="w-2.5 h-2.5 rounded-full border-2 border-current border-t-transparent animate-spin" aria-hidden="true" />}
+    <span title={s.title} className={`inline-flex items-center gap-1 text-[10px] font-semibold px-2 py-0.5 rounded-full whitespace-nowrap ${s.cls}`}>
+      {s.busy && <span className="w-2.5 h-2.5 rounded-full border-2 border-current border-t-transparent animate-spin" aria-hidden="true" />}
       {s.label}
     </span>
   );

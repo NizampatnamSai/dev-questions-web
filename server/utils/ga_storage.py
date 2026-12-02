@@ -46,6 +46,8 @@ def ga_db():
 
 def col_ga_pdfs():        return ga_db()["ga_pdfs"]
 def col_ga_chunks():      return ga_db()["ga_chunks"]
+def col_ga_pages():       return ga_db()["ga_pages"]
+def col_ga_records():     return ga_db()["ga_records"]
 def col_ga_images():      return ga_db()["ga_images"]
 def col_ga_highlights():  return ga_db()["ga_highlights"]
 def col_ga_bookmarks():   return ga_db()["ga_bookmarks"]
@@ -71,6 +73,12 @@ async def ensure_ga_indexes():
         default_language="english",
     )
     await db["ga_chunks"].create_index([("pdfId", 1), ("page", 1), ("seq", 1)])
+    await db["ga_pages"].create_index([("pdfId", 1), ("page", 1)], unique=True)
+    await db["ga_records"].create_index([("pdfId", 1), ("page", 1), ("seq", 1)], unique=True)
+    await db["ga_records"].create_index([("userId", 1), ("year", -1), ("month", -1), ("category", 1)])
+    await db["ga_records"].create_index([("userId", 1), ("title", "text"), ("searchText", "text")],
+                                        weights={"title": 3, "searchText": 1}, name="ga_records_text",
+                                        default_language="english")
     await db["ga_images"].create_index([("pdfId", 1), ("page", 1)])
     await db["ga_highlights"].create_index([("userId", 1), ("createdAt", -1)])
     await db["ga_highlights"].create_index([("pdfId", 1), ("page", 1)])
