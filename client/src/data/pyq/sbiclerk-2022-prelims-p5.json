@@ -1,0 +1,1271 @@
+{
+ "id": "sbiclerk-2022-prelims-p5",
+ "questions": [
+  {
+   "id": "2022-q1",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Which among the following statement(s) is/are true?\nI. More than three boxes are kept below box A\nII. Box G is kept just above box E\nIII. Box F is kept below box D",
+   "options": {
+    "A": "Only III",
+    "B": "Both II and III",
+    "C": "All I, II and III",
+    "D": "Only II",
+    "E": "None is true"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q2",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "How many boxes are kept between box B and box C?",
+   "options": {
+    "A": "None",
+    "B": "Three",
+    "C": "Two",
+    "D": "One",
+    "E": "More than three"
+   },
+   "correctAnswer": "B",
+   "explanation": "FOURTH sentence of the rearranged paragraph?\nTHIRD sentence of the rearranged paragraph?\nLAST sentence of the rearranged paragraph?\ne SECOND sentence of the rearranged paragraph?\nSolutions"
+  },
+  {
+   "id": "2022-q3",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "If all the boxes are kept in alphabetical order from top to bottom, then the position of how\nmany boxes remains unchanged?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "None",
+    "E": "Four"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q4",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If box F is related to box G, in the similar way box E is related\nto box C then which among the following box is related to box D?",
+   "options": {
+    "A": "Box G",
+    "B": "Box B",
+    "C": "Box A",
+    "D": "Box E",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2022-q5",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following box is kept third",
+   "options": {
+    "A": "Box E",
+    "B": "Box C",
+    "C": "Box D",
+    "D": "Box G",
+    "E": "Box A"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2022-q10",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit in the linear row?",
+   "options": {
+    "A": "21",
+    "B": "17",
+    "C": "20",
+    "D": "13",
+    "E": "19"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (10-12): Study the following information carefully and answer the questions given\nbelow:\nA certain number of persons sit in a linear row and all of them face towards north direction. Five persons\nsit between T and W. S sits to the immediate left of W. Two persons sit between T and U. Not more than\none person sits between S and U. Six persons sit between L and U. L sits to the right of W. The number of\npersons sit to the left of T is same as the number of persons sit between L and S. One person sits between\nR and U. P sits adjacent to R. Even number of persons sit to the right of L but not more than the persons\nsit between P and S."
+  },
+  {
+   "id": "2022-q11",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following statement is not true?",
+   "options": {
+    "A": "T sits fifth from the left end",
+    "B": "Odd number of persons sit between T and W",
+    "C": "L sits fifth from the right end",
+    "D": "R sits adjacent to T",
+    "E": "All are true"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (10-12): Study the following information carefully and answer the questions given\nbelow:\nA certain number of persons sit in a linear row and all of them face towards north direction. Five persons\nsit between T and W. S sits to the immediate left of W. Two persons sit between T and U. Not more than\none person sits between S and U. Six persons sit between L and U. L sits to the right of W. The number of\npersons sit to the left of T is same as the number of persons sit between L and S. One person sits between\nR and U. P sits adjacent to R. Even number of persons sit to the right of L but not more than the persons\nsit between P and S."
+  },
+  {
+   "id": "2022-q12",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the position of P with respect to S?",
+   "options": {
+    "A": "Second to the left",
+    "B": "Third to the right",
+    "C": "Fourth to the right",
+    "D": "Third to the left",
+    "E": "Immediate left"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (10-12): Study the following information carefully and answer the questions given\nbelow:\nA certain number of persons sit in a linear row and all of them face towards north direction. Five persons\nsit between T and W. S sits to the immediate left of W. Two persons sit between T and U. Not more than\none person sits between S and U. Six persons sit between L and U. L sits to the right of W. The number of\npersons sit to the left of T is same as the number of persons sit between L and S. One person sits between\nR and U. P sits adjacent to R. Even number of persons sit to the right of L but not more than the persons\nsit between P and S."
+  },
+  {
+   "id": "2022-q13",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nOnly a few cups are mugs.\nOnly a few mugs are glass.\nSome plate is glass.\nConclusions:\nI. All mugs being glass is a possibility.\nII. Some glass is not plate.",
+   "options": {
+    "A": "If only conclusion II follows.",
+    "B": "If both conclusions I and II follow.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If only conclusion I follows.",
+    "E": "If neither conclusion I nor II follows."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (13-15): In each of the questions below some statements are given followed by two\nconclusions. You have to take the given statements to be true even if they seem to be at variance\nwith commonly known facts. Read all the conclusions and then decide which of the given\nconclusions logically follows from the given statements disregarding commonly known facts."
+  },
+  {
+   "id": "2022-q14",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nAll apple are mango.\nOnly a few grapes are mango.\nNo grapes are papaya.\nConclusions:\nI. Some apple are not papaya.\nII. Some mango is not papaya.",
+   "options": {
+    "A": "If either conclusion I or II follows.",
+    "B": "If both conclusions I and II follow.",
+    "C": "If only conclusion II follows.",
+    "D": "If only conclusion I follows.",
+    "E": "If neither conclusion I nor II follows."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (13-15): In each of the questions below some statements are given followed by two\nconclusions. You have to take the given statements to be true even if they seem to be at variance\nwith commonly known facts. Read all the conclusions and then decide which of the given\nconclusions logically follows from the given statements disregarding commonly known facts."
+  },
+  {
+   "id": "2022-q15",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nNo paper is money.\nOnly a few money is coin.\nAll bank is money.\nConclusions:\nI. No bank is paper.\nII. Some bank is not coin.",
+   "options": {
+    "A": "If either conclusion I or II follows.",
+    "B": "If both conclusions I and II follow.",
+    "C": "If only conclusion II follows.",
+    "D": "If only conclusion I follows.",
+    "E": "If neither conclusion I nor II follows."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (13-15): In each of the questions below some statements are given followed by two\nconclusions. You have to take the given statements to be true even if they seem to be at variance\nwith commonly known facts. Read all the conclusions and then decide which of the given\nconclusions logically follows from the given statements disregarding commonly known facts."
+  },
+  {
+   "id": "2022-q16",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If we arranged all the numbers in descending order\nnumbers which are 2nd from left end and 2nd from right end?",
+   "options": {
+    "A": "1442",
+    "B": "1421",
+    "C": "1481",
+    "D": "1491",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (16-20): Following questions are based on the\ngiven information and answer the following questions.\n842 639 285 721 945"
+  },
+  {
+   "id": "2022-q17",
+   "section": "Reasoning Ability",
+   "topic": "Word Swap",
+   "question": "If we interchanged first and second digit of each nu\nnumber thus obtained?",
+   "options": {
+    "A": "842",
+    "B": "721",
+    "C": "945",
+    "D": "639",
+    "E": "None of these\nfive numbers given below, Study the\nr from left then, find the sum of the\number then, find the second smallest"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (16-20): Following questions are based on the\ngiven information and answer the following questions.\n842 639 285 721 945"
+  },
+  {
+   "id": "2022-q18",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the sum of the second digit of third number from the left end and second digit of the\nsecond number from the right end?",
+   "options": {
+    "A": "8",
+    "B": "6",
+    "C": "7",
+    "D": "10",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (16-20): Following questions are based on the\ngiven information and answer the following questions.\n842 639 285 721 945"
+  },
+  {
+   "id": "2022-q19",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If we arrange the numbers in descending order from left to right then which of the following\nnumber is second from the right end?",
+   "options": {
+    "A": "639",
+    "B": "842",
+    "C": "721",
+    "D": "945",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (16-20): Following questions are based on the\ngiven information and answer the following questions.\n842 639 285 721 945"
+  },
+  {
+   "id": "2022-q20",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If we add all the digits within the given numbers, then how many numbers thus formed are\ndivisible by 2?",
+   "options": {
+    "A": "One",
+    "B": "Three",
+    "C": "None",
+    "D": "More than three",
+    "E": "Two"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (16-20): Following questions are based on the\ngiven information and answer the following questions.\n842 639 285 721 945"
+  },
+  {
+   "id": "2022-q21",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who lives on the same floor with O?",
+   "options": {
+    "A": "M",
+    "B": "S",
+    "C": "Q",
+    "D": "L",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (21-25): Study the following information carefully to answer the given questions:\nEight persons L, M, N, O, P, Q, R and S are living in a four-storey building such that ground floor is\nnumbered as 1, just above it is floor 2 then topmost floor is numbered as 4. Each of the floor has 2 flats in\nit as flat-A and flat-B. Flat-A of floor-2 is immediately above flat-A of floor-1 and immediately below flat-A\nof floor-3 and so on. In the same way flat-B of floor-2 is immediately above flat-B of floor-1 and\nimmediately below flat-B of floor-3 and so on. Flat-A is in west of flat-B.\nL lives two floors below M but both live in different named flat. P lives in the south-west of O who lives on\nan odd numbered floor. N lives on the same floor with P. M and P live in different named flat. Q lives just\nabove S’s flat."
+  },
+  {
+   "id": "2022-q22",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who lives just north-east of R?",
+   "options": {
+    "A": "S",
+    "B": "L",
+    "C": "No one",
+    "D": "N",
+    "E": "P"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (21-25): Study the following information carefully to answer the given questions:\nEight persons L, M, N, O, P, Q, R and S are living in a four-storey building such that ground floor is\nnumbered as 1, just above it is floor 2 then topmost floor is numbered as 4. Each of the floor has 2 flats in\nit as flat-A and flat-B. Flat-A of floor-2 is immediately above flat-A of floor-1 and immediately below flat-A\nof floor-3 and so on. In the same way flat-B of floor-2 is immediately above flat-B of floor-1 and\nimmediately below flat-B of floor-3 and so on. Flat-A is in west of flat-B.\nL lives two floors below M but both live in different named flat. P lives in the south-west of O who lives on\nan odd numbered floor. N lives on the same floor with P. M and P live in different named flat. Q lives just\nabove S’s flat."
+  },
+  {
+   "id": "2022-q23",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who lives just above P’s flat?",
+   "options": {
+    "A": "L",
+    "B": "R",
+    "C": "M",
+    "D": "Either R or M",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (21-25): Study the following information carefully to answer the given questions:\nEight persons L, M, N, O, P, Q, R and S are living in a four-storey building such that ground floor is\nnumbered as 1, just above it is floor 2 then topmost floor is numbered as 4. Each of the floor has 2 flats in\nit as flat-A and flat-B. Flat-A of floor-2 is immediately above flat-A of floor-1 and immediately below flat-A\nof floor-3 and so on. In the same way flat-B of floor-2 is immediately above flat-B of floor-1 and\nimmediately below flat-B of floor-3 and so on. Flat-A is in west of flat-B.\nL lives two floors below M but both live in different named flat. P lives in the south-west of O who lives on\nan odd numbered floor. N lives on the same floor with P. M and P live in different named flat. Q lives just\nabove S’s flat."
+  },
+  {
+   "id": "2022-q24",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and hence form a group. Who among the\nfollowing does not belong to that group?",
+   "options": {
+    "A": "M",
+    "B": "S",
+    "C": "O",
+    "D": "N",
+    "E": "R"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (21-25): Study the following information carefully to answer the given questions:\nEight persons L, M, N, O, P, Q, R and S are living in a four-storey building such that ground floor is\nnumbered as 1, just above it is floor 2 then topmost floor is numbered as 4. Each of the floor has 2 flats in\nit as flat-A and flat-B. Flat-A of floor-2 is immediately above flat-A of floor-1 and immediately below flat-A\nof floor-3 and so on. In the same way flat-B of floor-2 is immediately above flat-B of floor-1 and\nimmediately below flat-B of floor-3 and so on. Flat-A is in west of flat-B.\nL lives two floors below M but both live in different named flat. P lives in the south-west of O who lives on\nan odd numbered floor. N lives on the same floor with P. M and P live in different named flat. Q lives just\nabove S’s flat."
+  },
+  {
+   "id": "2022-q25",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following combination is correct?",
+   "options": {
+    "A": "L – Flat A of floor 2",
+    "B": "N – Flat A of floor 1",
+    "C": "S - Flat B of floor 3",
+    "D": "M – Flat A of floor 4",
+    "E": "All are correct"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (21-25): Study the following information carefully to answer the given questions:\nEight persons L, M, N, O, P, Q, R and S are living in a four-storey building such that ground floor is\nnumbered as 1, just above it is floor 2 then topmost floor is numbered as 4. Each of the floor has 2 flats in\nit as flat-A and flat-B. Flat-A of floor-2 is immediately above flat-A of floor-1 and immediately below flat-A\nof floor-3 and so on. In the same way flat-B of floor-2 is immediately above flat-B of floor-1 and\nimmediately below flat-B of floor-3 and so on. Flat-A is in west of flat-B.\nL lives two floors below M but both live in different named flat. P lives in the south-west of O who lives on\nan odd numbered floor. N lives on the same floor with P. M and P live in different named flat. Q lives just\nabove S’s flat."
+  },
+  {
+   "id": "2022-q26",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the shortest distance between point A and point N?",
+   "options": {
+    "A": "4m",
+    "B": "1m",
+    "C": "8m",
+    "D": "3m",
+    "E": "7m"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (26-27): Study the following information carefully and answer the questions given\nbelow:\nA person starts walk from point A after walking 11 in east direction he reaches at point D. From point D\nhe takes left turn and walks 7m to reach point F. From point F he takes two consecutive right turn of 10m\nand 8m and reaches at point T and point G respectively. From point G he walks 4m in south and reaches\nat point K. From point K he walks some distance and reaches at point M which is south of point F. From\npoint M he takes a right turn and walks 4m to reach at point O. From point O he walks 11 m and reaches\nat point N which is to the south of point A."
+  },
+  {
+   "id": "2022-q27",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In which direction is point T with respect to point N?",
+   "options": {
+    "A": "North -west",
+    "B": "South -east",
+    "C": "South- west",
+    "D": "North- east",
+    "E": "West"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (26-27): Study the following information carefully and answer the questions given\nbelow:\nA person starts walk from point A after walking 11 in east direction he reaches at point D. From point D\nhe takes left turn and walks 7m to reach point F. From point F he takes two consecutive right turn of 10m\nand 8m and reaches at point T and point G respectively. From point G he walks 4m in south and reaches\nat point K. From point K he walks some distance and reaches at point M which is south of point F. From\npoint M he takes a right turn and walks 4m to reach at point O. From point O he walks 11 m and reaches\nat point N which is to the south of point A."
+  },
+  {
+   "id": "2022-q28",
+   "section": "Reasoning Ability",
+   "topic": "Para Jumbles",
+   "question": "In the given number ‘432156789’, if all the digits are arranged in descending order within\nthe number from left to right. Then the position of how many digits remains at the same position\nafter rearrangement?",
+   "options": {
+    "A": "One",
+    "B": "None",
+    "C": "Three",
+    "D": "Four",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "explanation": "432156789\n987654321"
+  },
+  {
+   "id": "2022-q29",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "In which among the following month does D born?",
+   "options": {
+    "A": "January",
+    "B": "March",
+    "C": "May",
+    "D": "April",
+    "E": "September"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (29-33): Study the following information carefully and answer the questions given\nbelow:\nSeven persons named as A, B, C, D, E, F and G born in seven different months i.e. January, March, April,\nMay, July, September and October in the same year but not necessarily in the same order.\nThree persons born between F and C. F was born in the month having an odd number of days. A was born\nbefore C and born in the month having an even number of days. The number of persons born before A is\none more than the number of persons born after G. D was born before E and after B."
+  },
+  {
+   "id": "2022-q30",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "How many persons were born between F and D?",
+   "options": {
+    "A": "Two",
+    "B": "None",
+    "C": "Three",
+    "D": "Four",
+    "E": "Five"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (29-33): Study the following information carefully and answer the questions given\nbelow:\nSeven persons named as A, B, C, D, E, F and G born in seven different months i.e. January, March, April,\nMay, July, September and October in the same year but not necessarily in the same order.\nThree persons born between F and C. F was born in the month having an odd number of days. A was born\nbefore C and born in the month having an even number of days. The number of persons born before A is\none more than the number of persons born after G. D was born before E and after B."
+  },
+  {
+   "id": "2022-q31",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "If all the persons are arranged in alphabetical order from January to October, then the\nposition of how many persons remains unchanged?",
+   "options": {
+    "A": "Three",
+    "B": "Two",
+    "C": "None",
+    "D": "One",
+    "E": "More than three"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (29-33): Study the following information carefully and answer the questions given\nbelow:\nSeven persons named as A, B, C, D, E, F and G born in seven different months i.e. January, March, April,\nMay, July, September and October in the same year but not necessarily in the same order.\nThree persons born between F and C. F was born in the month having an odd number of days. A was born\nbefore C and born in the month having an even number of days. The number of persons born before A is\none more than the number of persons born after G. D was born before E and after B."
+  },
+  {
+   "id": "2022-q32",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Four of the following five are alike in a certain way and hence form a group. Who among the\nfollowing does not belong to that group?",
+   "options": {
+    "A": "D",
+    "B": "B",
+    "C": "F",
+    "D": "A",
+    "E": "E"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (29-33): Study the following information carefully and answer the questions given\nbelow:\nSeven persons named as A, B, C, D, E, F and G born in seven different months i.e. January, March, April,\nMay, July, September and October in the same year but not necessarily in the same order.\nThree persons born between F and C. F was born in the month having an odd number of days. A was born\nbefore C and born in the month having an even number of days. The number of persons born before A is\none more than the number of persons born after G. D was born before E and after B."
+  },
+  {
+   "id": "2022-q33",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "If F is related to D, in the similar manner A is related to G then who among the following is\nrelated to C?",
+   "options": {
+    "A": "D",
+    "B": "E",
+    "C": "B",
+    "D": "F",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (29-33): Study the following information carefully and answer the questions given\nbelow:\nSeven persons named as A, B, C, D, E, F and G born in seven different months i.e. January, March, April,\nMay, July, September and October in the same year but not necessarily in the same order.\nThree persons born between F and C. F was born in the month having an odd number of days. A was born\nbefore C and born in the month having an even number of days. The number of persons born before A is\none more than the number of persons born after G. D was born before E and after B."
+  },
+  {
+   "id": "2022-q34",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Find the odd one out?",
+   "options": {
+    "A": "AFC",
+    "B": "KQM",
+    "C": "SXU",
+    "D": "QVS",
+    "E": "EJG"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q35",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the given word “EXCEPTION” if all the vowels are changed to their just succeeding letter\nand all the consonants are changed to their just preceding letter according to alphabetical series\nand thus a new word is formed. Then how many letters are common in the given word and the\nword formed after arrangement?",
+   "options": {
+    "A": "Three",
+    "B": "Two",
+    "C": "None",
+    "D": "One",
+    "E": "More than three"
+   },
+   "correctAnswer": "B",
+   "explanation": "Given word – EXCEPTION\nAfter arrangement – FWBFOSJPM\nP and O are common in both the words."
+  },
+  {
+   "id": "2022-q36",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Find the difference between average number of all three items sold by X & Z?",
+   "options": {
+    "A": "72",
+    "B": "36",
+    "C": "56",
+    "D": "48",
+    "E": "64"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-40): Table shows total number of three items (A, B and C) sold by three different\nshops (X, Y and Z). Read the data carefully and answer the questions."
+  },
+  {
+   "id": "2022-q37",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Find the sum of total item B sold by X & total item C sold by Z together?",
+   "options": {
+    "A": "256",
+    "B": "244",
+    "C": "276",
+    "D": "274",
+    "E": "264"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (36-40): Table shows total number of three items (A, B and C) sold by three different\nshops (X, Y and Z). Read the data carefully and answer the questions.",
+   "explanation": "Required sum = (96 + 168) = 264"
+  },
+  {
+   "id": "2022-q38",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Find the ratio of total item A sold by all three shops to total item B sold by all three shops?",
+   "options": {
+    "A": "7 : 6",
+    "B": "7 : 9",
+    "C": "7 : 8",
+    "D": "7 : 5",
+    "E": "7 : 10"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-40): Table shows total number of three items (A, B and C) sold by three different\nshops (X, Y and Z). Read the data carefully and answer the questions.",
+   "explanation": "Required ratio = (84 + 112 + 140) : (96 + 128 +"
+  },
+  {
+   "id": "2022-q39",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Find the difference between maximum number of any given item sold and the minimum\nnumber of any given item sold from all three shops?",
+   "options": {
+    "A": "48",
+    "B": "62",
+    "C": "74",
+    "D": "84",
+    "E": "86"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (36-40): Table shows total number of three items (A, B and C) sold by three different\nshops (X, Y and Z). Read the data carefully and answer the questions.",
+   "explanation": "Required difference = 168 - 84=84"
+  },
+  {
+   "id": "2022-q40",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "If total item D sold by X is 36 more than total item A sold by same shop and total item E sold\nby Z is 10% less than total item B sold by same shop, then find difference between total item D\nsold by X & total item E sold by Z?",
+   "options": {
+    "A": "36",
+    "B": "32",
+    "C": "16",
+    "D": "24",
+    "E": "28"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (36-40): Table shows total number of three items (A, B and C) sold by three different\nshops (X, Y and Z). Read the data carefully and answer the questions."
+  },
+  {
+   "id": "2022-q41",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Pallavi can do a work in 18 days, while Himanshi is 100% more efficient than Pallavi. Find in\nhow many days Pallavi & Himanshi together can complete the same work?",
+   "options": {
+    "A": "3 days",
+    "B": "6 days",
+    "C": "9 days",
+    "D": "12 days",
+    "E": "7.5 days"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q42",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If the length of rectangle is 25% more than its breadth and the area of rectangle is 2880 m²,\nthen find the perimeter of rectangle?",
+   "options": {
+    "A": "216 meters",
+    "B": "256 meters",
+    "C": "192 meters",
+    "D": "224 meters",
+    "E": "288 meters"
+   },
+   "correctAnswer": "A",
+   "explanation": "160) = 336:384 = 7 : 8"
+  },
+  {
+   "id": "2022-q43",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A shopkeeper sold an article at Rs. 480 and make a loss of 20%. If he sold the same article at\nof profit, then what would be the selling price (in Rs.) of article?",
+   "options": {
+    "A": "800",
+    "B": "575",
+    "C": "675",
+    "D": "625",
+    "E": "725"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2022-q44",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If P + Q = 7 and P² + Q² = 25, then find the value of 50% of (P ×Q)?",
+   "options": {
+    "A": "6",
+    "B": "3",
+    "C": "4",
+    "D": "8",
+    "E": "2"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q45",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "X started a business with the capital of Rs. 3000 and after four months Y joined the business\nwith capital of Rs. (3000 + P). If at the end of years the ratio of profit share of X to Y is 9 : 10, then\nfind value of P (in Rs.)?",
+   "options": {
+    "A": "1200",
+    "B": "3000",
+    "C": "1500",
+    "D": "2000",
+    "E": "1000"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q46",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Total amount invested in scheme B is 50% more than that of in scheme A and schemes A & B\noffer compound interest annually at rate of 20% & 10% respectively. If a man gets a total interest\nof Rs. 151 after two years from both the schemes, then find total amount invested by man in both\nschemes?",
+   "options": {
+    "A": "800 Rs.",
+    "B": "1000 Rs.",
+    "C": "400 Rs.",
+    "D": "450 Rs.",
+    "E": "500 Rs."
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2022-q47",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The present age of A is 50% more than that of B and five years ago age of A was 50% of the\nage of B ten years hence will be. Find the difference between present age of A and B?",
+   "options": {
+    "A": "8 years",
+    "B": "6 years",
+    "C": "3 years",
+    "D": "5 years",
+    "E": "4 years"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q48",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If the speed of a boat in upstream in 70% of the speed of boat in downstream and speed of\nstream is 6 km/hr, then find time taken by boat to cover 55 km in downstream?",
+   "options": {
+    "A": "1 hours 40 minutes",
+    "B": "1 hours 10 minutes",
+    "C": "1 hours 30 minutes",
+    "D": "1 hours 22.5 minutes",
+    "E": "1 hours 15 minutes"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q49",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A vessel contains ‘q’ liters mixture of milk and water in ratio of 13 : 7 respectively. When 60\nliters mixture is taken out and 5 liters of milk is added, then water becomes 50% of milk in\nresulting mixture. Find the value of ‘q’?",
+   "options": {
+    "A": "160 liters",
+    "B": "140 liters",
+    "C": "180 liters",
+    "D": "200 liters",
+    "E": "150 liters"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q50",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A train running with speed of 108 kmph passes\nstation is 50% of the length of the train, Find the length",
+   "options": {
+    "A": "260",
+    "B": "225",
+    "C": "100",
+    "D": "150",
+    "E": "200"
+   },
+   "correctAnswer": "D",
+   "explanation": "Let the length of the train be 2n meters and that"
+  },
+  {
+   "id": "2022-q56",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "38, 39, 64, 145, 314, 602, 1044",
+   "options": {
+    "A": "39",
+    "B": "64",
+    "C": "602",
+    "D": "1044",
+    "E": "145"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (56-60): Find the wrong number in f"
+  },
+  {
+   "id": "2022-q57",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "2, 2.5, 5.5, 17, 68.5, 344, 2058.5",
+   "options": {
+    "A": "2058.5",
+    "B": "2.5",
+    "C": "5.5",
+    "D": "344",
+    "E": "68.5"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (56-60): Find the wrong number in f"
+  },
+  {
+   "id": "2022-q58",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "2, 4, 12, 50, 240, 1440, 10080",
+   "options": {
+    "A": "2",
+    "B": "1440",
+    "C": "240",
+    "D": "10080",
+    "E": "50"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (56-60): Find the wrong number in f"
+  },
+  {
+   "id": "2022-q59",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "18, 38, 61, 87, 116, 148, 185",
+   "options": {
+    "A": "38",
+    "B": "87",
+    "C": "148",
+    "D": "61",
+    "E": "185"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (56-60): Find the wrong number in f"
+  },
+  {
+   "id": "2022-q60",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "10, 60, 20, 120, 30, 240, 80",
+   "options": {
+    "A": "30",
+    "B": "10",
+    "C": "240",
+    "D": "80",
+    "E": "60\nfollowing number series."
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (56-60): Find the wrong number in f"
+  },
+  {
+   "id": "2022-q63",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "120 ×195 ÷13- ? = 16²",
+   "options": {
+    "A": "1534",
+    "B": "1554",
+    "C": "1444",
+    "D": "1544",
+    "E": "1564"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (61-70): What will come in the place of"
+  },
+  {
+   "id": "2022-q68",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "756 + 432 -361+?= 990",
+   "options": {
+    "A": "163",
+    "B": "153",
+    "C": "167",
+    "D": "143",
+    "E": "147"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (61-70): What will come in the place of",
+   "explanation": "? = 990 - 827\n? = 163"
+  },
+  {
+   "id": "2022-q71",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What demonstrates the significance of Earth Day?",
+   "options": {
+    "A": "It garners great interest and support from people across the world.",
+    "B": "Events are organised for the purpose of restoration of environment and spreading awareness.",
+    "C": "It is the only day of the year when environmental concerns are raised globally.",
+    "D": "both (a) and (b)",
+    "E": "All of the above"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-80): Read the given passage and answer the following questions accordingly.\nEvery year, people across the world celebrate Earth Day on April 22 to show their support for the\nprotection of the earth and the environment. Events on the day include plantation drives, protests,\nawareness sessions, competitions for children, and so on. Earth day is believed to be one of the largest\ncivic observances in the world.\nThe first-ever Earth Day was celebrated in 1970 and is attributed to Gaylord Nelson, a U.S. politician who\nserved as a Governor and a Senator during his career. In 1969, Santa Barbara in California was ravaged\nby a massive oil spill which served as a motivation for the Senator to work towards the protection of the\nenvironment.\nSenator Nelson was inspired by the student anti-war movement of the time and wanted to bring in its\nenergy into public consciousness about pollution. He partnered with Pete McCloskey, a Republican\nCongressman, for a teach-in, or an informal lecture, on college campuses to spread awareness about the\nenvironment. Senator Nelson also roped in Denis Hayes, a young activist, to organise the lectures and\nchose April 22, a weekday between Spring Break and final examinations, to maximise attendance.\nMr. Hayes realised the potential of the exercise and wanted all Americans to benefit from it, and hence he\nbuilt a national staff of 85 people to promote it far and wide. They were soon joined by others inspired to\nprotect the environment. The lecture day was renamed Earth Day, garnering media attention and\ninspiring around 20 million Americans to step out on the streets against the impact of decades of\nindustrial development with little care for the environment or its impact on human health. Earth Day\nregistered rare support from across the political spectrum — Republicans and Democrats, rich and poor,\nurban dwellers and farmers, business and labour leaders — all came together to show their support for\nthe planet.\nBy the end of 1970, the U.S. had set up the United States Environmental Protection Agency to take care of\nmatters related to environmental protection. The country also passed several environment-related laws\nincluding National Environmental Education Act, the Occupational Safety and Health Act, and the Clean\nAir Act. The Clean Water Act was passed by the U.S. Congress two years later, in 1972. This was followed\nby the Endangered Species Act enacted in 1973.\nMr. Hayes was approached by environmental leaders before the 1990 Earth Day to plan a worldwide\ncampaign. It was estimated that around 200 million people from over 140 countries would participate in\nactivities on Earth Day. It also __________ the way for the 1992 United Nations Earth Summit in Rio de\nJaneiro.\nIn 1995, former U.S. President Bill Clinton awarded Senator Nelson with the presidential medal of\nfreedom, the nation’s highest civilian honour, for his contribution towards saving the environment.\nMr. Hayes also spearheaded another global campaign for Earth Day 2000 and focused it on global\nwarming and a demand for clean energy. Around 5,000 environmental groups in 184 countries reached\nout to hundreds of millions of people around the world to spread the message of environmental\nprotection.",
+   "explanation": "Refer to the lines in the first paragraph, “Every year, people across the world celebrate Earth Day on\nApril 22 to show their support for the protection of the earth and the environment. Events on the day\ninclude plantation drives, protests, awareness sessions, competitions for children, and so on.”\nThis validates options (a) and (b).\nNo reference for justification of option (c) can be found in the passage.\nThus, option (d) should be marked as the answer."
+  },
+  {
+   "id": "2022-q72",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What drove Gaylord to act towards organising Earth Day for the first time?",
+   "options": {
+    "A": "trying to get the government’s attention",
+    "B": "the plague of environmental problems",
+    "C": "prospect of gaining popularity",
+    "D": "raising finances",
+    "E": "All of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-80): Read the given passage and answer the following questions accordingly.\nEvery year, people across the world celebrate Earth Day on April 22 to show their support for the\nprotection of the earth and the environment. Events on the day include plantation drives, protests,\nawareness sessions, competitions for children, and so on. Earth day is believed to be one of the largest\ncivic observances in the world.\nThe first-ever Earth Day was celebrated in 1970 and is attributed to Gaylord Nelson, a U.S. politician who\nserved as a Governor and a Senator during his career. In 1969, Santa Barbara in California was ravaged\nby a massive oil spill which served as a motivation for the Senator to work towards the protection of the\nenvironment.\nSenator Nelson was inspired by the student anti-war movement of the time and wanted to bring in its\nenergy into public consciousness about pollution. He partnered with Pete McCloskey, a Republican\nCongressman, for a teach-in, or an informal lecture, on college campuses to spread awareness about the\nenvironment. Senator Nelson also roped in Denis Hayes, a young activist, to organise the lectures and\nchose April 22, a weekday between Spring Break and final examinations, to maximise attendance.\nMr. Hayes realised the potential of the exercise and wanted all Americans to benefit from it, and hence he\nbuilt a national staff of 85 people to promote it far and wide. They were soon joined by others inspired to\nprotect the environment. The lecture day was renamed Earth Day, garnering media attention and\ninspiring around 20 million Americans to step out on the streets against the impact of decades of\nindustrial development with little care for the environment or its impact on human health. Earth Day\nregistered rare support from across the political spectrum — Republicans and Democrats, rich and poor,\nurban dwellers and farmers, business and labour leaders — all came together to show their support for\nthe planet.\nBy the end of 1970, the U.S. had set up the United States Environmental Protection Agency to take care of\nmatters related to environmental protection. The country also passed several environment-related laws\nincluding National Environmental Education Act, the Occupational Safety and Health Act, and the Clean\nAir Act. The Clean Water Act was passed by the U.S. Congress two years later, in 1972. This was followed\nby the Endangered Species Act enacted in 1973.\nMr. Hayes was approached by environmental leaders before the 1990 Earth Day to plan a worldwide\ncampaign. It was estimated that around 200 million people from over 140 countries would participate in\nactivities on Earth Day. It also __________ the way for the 1992 United Nations Earth Summit in Rio de\nJaneiro.\nIn 1995, former U.S. President Bill Clinton awarded Senator Nelson with the presidential medal of\nfreedom, the nation’s highest civilian honour, for his contribution towards saving the environment.\nMr. Hayes also spearheaded another global campaign for Earth Day 2000 and focused it on global\nwarming and a demand for clean energy. Around 5,000 environmental groups in 184 countries reached\nout to hundreds of millions of people around the world to spread the message of environmental\nprotection.",
+   "explanation": "Refer to the lines in the second paragraph where it is stated that, “In 1969, Santa Barbara in\nCalifornia was ravaged by a massive oil spill which served as a motivation for the Senator to work\ntowards the protection of the environment.”\nThis corroborates the truth of option (b).\nOptions (a), (c), and (d) find no references in the given passage. So, option (b) is the correct answer."
+  },
+  {
+   "id": "2022-q73",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following options demonstrate(s) the efforts made by Gaylord towards the\nEarth Day 1970?",
+   "options": {
+    "A": "organising lectures",
+    "B": "interacted with activists and pulled in prominent politicians",
+    "C": "advocated the cause via organised teams",
+    "D": "both (a) and (b)",
+    "E": "All of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-80): Read the given passage and answer the following questions accordingly.\nEvery year, people across the world celebrate Earth Day on April 22 to show their support for the\nprotection of the earth and the environment. Events on the day include plantation drives, protests,\nawareness sessions, competitions for children, and so on. Earth day is believed to be one of the largest\ncivic observances in the world.\nThe first-ever Earth Day was celebrated in 1970 and is attributed to Gaylord Nelson, a U.S. politician who\nserved as a Governor and a Senator during his career. In 1969, Santa Barbara in California was ravaged\nby a massive oil spill which served as a motivation for the Senator to work towards the protection of the\nenvironment.\nSenator Nelson was inspired by the student anti-war movement of the time and wanted to bring in its\nenergy into public consciousness about pollution. He partnered with Pete McCloskey, a Republican\nCongressman, for a teach-in, or an informal lecture, on college campuses to spread awareness about the\nenvironment. Senator Nelson also roped in Denis Hayes, a young activist, to organise the lectures and\nchose April 22, a weekday between Spring Break and final examinations, to maximise attendance.\nMr. Hayes realised the potential of the exercise and wanted all Americans to benefit from it, and hence he\nbuilt a national staff of 85 people to promote it far and wide. They were soon joined by others inspired to\nprotect the environment. The lecture day was renamed Earth Day, garnering media attention and\ninspiring around 20 million Americans to step out on the streets against the impact of decades of\nindustrial development with little care for the environment or its impact on human health. Earth Day\nregistered rare support from across the political spectrum — Republicans and Democrats, rich and poor,\nurban dwellers and farmers, business and labour leaders — all came together to show their support for\nthe planet.\nBy the end of 1970, the U.S. had set up the United States Environmental Protection Agency to take care of\nmatters related to environmental protection. The country also passed several environment-related laws\nincluding National Environmental Education Act, the Occupational Safety and Health Act, and the Clean\nAir Act. The Clean Water Act was passed by the U.S. Congress two years later, in 1972. This was followed\nby the Endangered Species Act enacted in 1973.\nMr. Hayes was approached by environmental leaders before the 1990 Earth Day to plan a worldwide\ncampaign. It was estimated that around 200 million people from over 140 countries would participate in\nactivities on Earth Day. It also __________ the way for the 1992 United Nations Earth Summit in Rio de\nJaneiro.\nIn 1995, former U.S. President Bill Clinton awarded Senator Nelson with the presidential medal of\nfreedom, the nation’s highest civilian honour, for his contribution towards saving the environment.\nMr. Hayes also spearheaded another global campaign for Earth Day 2000 and focused it on global\nwarming and a demand for clean energy. Around 5,000 environmental groups in 184 countries reached\nout to hundreds of millions of people around the world to spread the message of environmental\nprotection.",
+   "explanation": "Referring to the third paragraph, “Senator Nelson was inspired by the …. and final examinations, to\nmaximise attendance.”, options (a) and (b) can be justified.\nBut it was Hayes and not Nelson who organised teams to promote the event.\nThis can be verified by referring to the first sentence of the fourth paragraph, where it is stated that, “Mr.\nHayes realised the potential of the exercise and wanted all Americans to benefit from it, and hence he\nbuilt a national staff of 85 people to promote it far and wide.”\nThis makes option (c) irrelevant.\nThus, option (d) is to be marked as the correct choice."
+  },
+  {
+   "id": "2022-q74",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How was Earth Day 1970 received?",
+   "options": {
+    "A": "United Nations lent its support to the cause",
+    "B": "A demand for clean fuel resounded in people’s voices",
+    "C": "The initiative was supported by people regardless of social and political divisions",
+    "D": "Industries adopted eco-friendly measures of operation",
+    "E": "All of the above"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (71-80): Read the given passage and answer the following questions accordingly.\nEvery year, people across the world celebrate Earth Day on April 22 to show their support for the\nprotection of the earth and the environment. Events on the day include plantation drives, protests,\nawareness sessions, competitions for children, and so on. Earth day is believed to be one of the largest\ncivic observances in the world.\nThe first-ever Earth Day was celebrated in 1970 and is attributed to Gaylord Nelson, a U.S. politician who\nserved as a Governor and a Senator during his career. In 1969, Santa Barbara in California was ravaged\nby a massive oil spill which served as a motivation for the Senator to work towards the protection of the\nenvironment.\nSenator Nelson was inspired by the student anti-war movement of the time and wanted to bring in its\nenergy into public consciousness about pollution. He partnered with Pete McCloskey, a Republican\nCongressman, for a teach-in, or an informal lecture, on college campuses to spread awareness about the\nenvironment. Senator Nelson also roped in Denis Hayes, a young activist, to organise the lectures and\nchose April 22, a weekday between Spring Break and final examinations, to maximise attendance.\nMr. Hayes realised the potential of the exercise and wanted all Americans to benefit from it, and hence he\nbuilt a national staff of 85 people to promote it far and wide. They were soon joined by others inspired to\nprotect the environment. The lecture day was renamed Earth Day, garnering media attention and\ninspiring around 20 million Americans to step out on the streets against the impact of decades of\nindustrial development with little care for the environment or its impact on human health. Earth Day\nregistered rare support from across the political spectrum — Republicans and Democrats, rich and poor,\nurban dwellers and farmers, business and labour leaders — all came together to show their support for\nthe planet.\nBy the end of 1970, the U.S. had set up the United States Environmental Protection Agency to take care of\nmatters related to environmental protection. The country also passed several environment-related laws\nincluding National Environmental Education Act, the Occupational Safety and Health Act, and the Clean\nAir Act. The Clean Water Act was passed by the U.S. Congress two years later, in 1972. This was followed\nby the Endangered Species Act enacted in 1973.\nMr. Hayes was approached by environmental leaders before the 1990 Earth Day to plan a worldwide\ncampaign. It was estimated that around 200 million people from over 140 countries would participate in\nactivities on Earth Day. It also __________ the way for the 1992 United Nations Earth Summit in Rio de\nJaneiro.\nIn 1995, former U.S. President Bill Clinton awarded Senator Nelson with the presidential medal of\nfreedom, the nation’s highest civilian honour, for his contribution towards saving the environment.\nMr. Hayes also spearheaded another global campaign for Earth Day 2000 and focused it on global\nwarming and a demand for clean energy. Around 5,000 environmental groups in 184 countries reached\nout to hundreds of millions of people around the world to spread the message of environmental\nprotection.",
+   "explanation": "Although references for some of the options can be found in the passage, the only valid justification\nfor how Earth Day was received by the public is provided by the statement given by option (c). The\nvalidity of option (c), moreover can be verified by referring to the second part of the fourth paragraph,\n“The lecture day was renamed Earth Day, garnering media attention and inspiring around 20 million\nAmericans to step out … business and labour leaders — all came together to show their support for the\nplanet.”\nThus, option (c) is the most suitable answer to the given question."
+  },
+  {
+   "id": "2022-q75",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How did the concept of Earth Day benefit America?",
+   "options": {
+    "A": "Politicians organised more such events in the following years",
+    "B": "People applauded Senator Nelson for his efforts",
+    "C": "The government started taking environmental issues more seriously",
+    "D": "Gaylord Nelson was awarded the nation’s highest honours",
+    "E": "All of the above"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (71-80): Read the given passage and answer the following questions accordingly.\nEvery year, people across the world celebrate Earth Day on April 22 to show their support for the\nprotection of the earth and the environment. Events on the day include plantation drives, protests,\nawareness sessions, competitions for children, and so on. Earth day is believed to be one of the largest\ncivic observances in the world.\nThe first-ever Earth Day was celebrated in 1970 and is attributed to Gaylord Nelson, a U.S. politician who\nserved as a Governor and a Senator during his career. In 1969, Santa Barbara in California was ravaged\nby a massive oil spill which served as a motivation for the Senator to work towards the protection of the\nenvironment.\nSenator Nelson was inspired by the student anti-war movement of the time and wanted to bring in its\nenergy into public consciousness about pollution. He partnered with Pete McCloskey, a Republican\nCongressman, for a teach-in, or an informal lecture, on college campuses to spread awareness about the\nenvironment. Senator Nelson also roped in Denis Hayes, a young activist, to organise the lectures and\nchose April 22, a weekday between Spring Break and final examinations, to maximise attendance.\nMr. Hayes realised the potential of the exercise and wanted all Americans to benefit from it, and hence he\nbuilt a national staff of 85 people to promote it far and wide. They were soon joined by others inspired to\nprotect the environment. The lecture day was renamed Earth Day, garnering media attention and\ninspiring around 20 million Americans to step out on the streets against the impact of decades of\nindustrial development with little care for the environment or its impact on human health. Earth Day\nregistered rare support from across the political spectrum — Republicans and Democrats, rich and poor,\nurban dwellers and farmers, business and labour leaders — all came together to show their support for\nthe planet.\nBy the end of 1970, the U.S. had set up the United States Environmental Protection Agency to take care of\nmatters related to environmental protection. The country also passed several environment-related laws\nincluding National Environmental Education Act, the Occupational Safety and Health Act, and the Clean\nAir Act. The Clean Water Act was passed by the U.S. Congress two years later, in 1972. This was followed\nby the Endangered Species Act enacted in 1973.\nMr. Hayes was approached by environmental leaders before the 1990 Earth Day to plan a worldwide\ncampaign. It was estimated that around 200 million people from over 140 countries would participate in\nactivities on Earth Day. It also __________ the way for the 1992 United Nations Earth Summit in Rio de\nJaneiro.\nIn 1995, former U.S. President Bill Clinton awarded Senator Nelson with the presidential medal of\nfreedom, the nation’s highest civilian honour, for his contribution towards saving the environment.\nMr. Hayes also spearheaded another global campaign for Earth Day 2000 and focused it on global\nwarming and a demand for clean energy. Around 5,000 environmental groups in 184 countries reached\nout to hundreds of millions of people around the world to spread the message of environmental\nprotection.",
+   "explanation": "The only “benefit” to America among the given options is given by option (c), when the government\nstarted enacting acts and laws for the benefit of the environment. The reference for the same can be\nfound in the entirety of the fifth paragraph.\nTherefore, option (c) is the correct answer."
+  },
+  {
+   "id": "2022-q76",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following options state(s) Hayes’ endeavours towards environmental\nprotection?",
+   "options": {
+    "A": "Helped organise Earth Day 1990 and 2000 on a massive scale",
+    "B": "Helped highlight the issue of environmental pollution",
+    "C": "Raised the issue of global warming through his efforts",
+    "D": "both (a) and (c)",
+    "E": "All of the above"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (71-80): Read the given passage and answer the following questions accordingly.\nEvery year, people across the world celebrate Earth Day on April 22 to show their support for the\nprotection of the earth and the environment. Events on the day include plantation drives, protests,\nawareness sessions, competitions for children, and so on. Earth day is believed to be one of the largest\ncivic observances in the world.\nThe first-ever Earth Day was celebrated in 1970 and is attributed to Gaylord Nelson, a U.S. politician who\nserved as a Governor and a Senator during his career. In 1969, Santa Barbara in California was ravaged\nby a massive oil spill which served as a motivation for the Senator to work towards the protection of the\nenvironment.\nSenator Nelson was inspired by the student anti-war movement of the time and wanted to bring in its\nenergy into public consciousness about pollution. He partnered with Pete McCloskey, a Republican\nCongressman, for a teach-in, or an informal lecture, on college campuses to spread awareness about the\nenvironment. Senator Nelson also roped in Denis Hayes, a young activist, to organise the lectures and\nchose April 22, a weekday between Spring Break and final examinations, to maximise attendance.\nMr. Hayes realised the potential of the exercise and wanted all Americans to benefit from it, and hence he\nbuilt a national staff of 85 people to promote it far and wide. They were soon joined by others inspired to\nprotect the environment. The lecture day was renamed Earth Day, garnering media attention and\ninspiring around 20 million Americans to step out on the streets against the impact of decades of\nindustrial development with little care for the environment or its impact on human health. Earth Day\nregistered rare support from across the political spectrum — Republicans and Democrats, rich and poor,\nurban dwellers and farmers, business and labour leaders — all came together to show their support for\nthe planet.\nBy the end of 1970, the U.S. had set up the United States Environmental Protection Agency to take care of\nmatters related to environmental protection. The country also passed several environment-related laws\nincluding National Environmental Education Act, the Occupational Safety and Health Act, and the Clean\nAir Act. The Clean Water Act was passed by the U.S. Congress two years later, in 1972. This was followed\nby the Endangered Species Act enacted in 1973.\nMr. Hayes was approached by environmental leaders before the 1990 Earth Day to plan a worldwide\ncampaign. It was estimated that around 200 million people from over 140 countries would participate in\nactivities on Earth Day. It also __________ the way for the 1992 United Nations Earth Summit in Rio de\nJaneiro.\nIn 1995, former U.S. President Bill Clinton awarded Senator Nelson with the presidential medal of\nfreedom, the nation’s highest civilian honour, for his contribution towards saving the environment.\nMr. Hayes also spearheaded another global campaign for Earth Day 2000 and focused it on global\nwarming and a demand for clean energy. Around 5,000 environmental groups in 184 countries reached\nout to hundreds of millions of people around the world to spread the message of environmental\nprotection.",
+   "explanation": "All of the options are correct, and referencing the sixth and the last paragraphs of the passage.\n“Mr. Hayes was approached by environmental … 1992 United Nations Earth Summit in Rio de Janeiro.”\n“Mr. Hayes also spearheaded another global campaign for … spread the message of environmental\nprotection.”\nThus, option (e) is to be marked as the correct choice."
+  },
+  {
+   "id": "2022-q77",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following is a factor for the endurance of an event like Earth Day?",
+   "options": {
+    "A": "The importance of the health of environment is being realised",
+    "B": "Resources are being allocated for environmental groups across the world",
+    "C": "More days are being celebrated to signify environmental issues",
+    "D": "Governments and authorities take part in the organisation of Earth Day",
+    "E": "The environment is gradually getting back on course of recovery"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-80): Read the given passage and answer the following questions accordingly.\nEvery year, people across the world celebrate Earth Day on April 22 to show their support for the\nprotection of the earth and the environment. Events on the day include plantation drives, protests,\nawareness sessions, competitions for children, and so on. Earth day is believed to be one of the largest\ncivic observances in the world.\nThe first-ever Earth Day was celebrated in 1970 and is attributed to Gaylord Nelson, a U.S. politician who\nserved as a Governor and a Senator during his career. In 1969, Santa Barbara in California was ravaged\nby a massive oil spill which served as a motivation for the Senator to work towards the protection of the\nenvironment.\nSenator Nelson was inspired by the student anti-war movement of the time and wanted to bring in its\nenergy into public consciousness about pollution. He partnered with Pete McCloskey, a Republican\nCongressman, for a teach-in, or an informal lecture, on college campuses to spread awareness about the\nenvironment. Senator Nelson also roped in Denis Hayes, a young activist, to organise the lectures and\nchose April 22, a weekday between Spring Break and final examinations, to maximise attendance.\nMr. Hayes realised the potential of the exercise and wanted all Americans to benefit from it, and hence he\nbuilt a national staff of 85 people to promote it far and wide. They were soon joined by others inspired to\nprotect the environment. The lecture day was renamed Earth Day, garnering media attention and\ninspiring around 20 million Americans to step out on the streets against the impact of decades of\nindustrial development with little care for the environment or its impact on human health. Earth Day\nregistered rare support from across the political spectrum — Republicans and Democrats, rich and poor,\nurban dwellers and farmers, business and labour leaders — all came together to show their support for\nthe planet.\nBy the end of 1970, the U.S. had set up the United States Environmental Protection Agency to take care of\nmatters related to environmental protection. The country also passed several environment-related laws\nincluding National Environmental Education Act, the Occupational Safety and Health Act, and the Clean\nAir Act. The Clean Water Act was passed by the U.S. Congress two years later, in 1972. This was followed\nby the Endangered Species Act enacted in 1973.\nMr. Hayes was approached by environmental leaders before the 1990 Earth Day to plan a worldwide\ncampaign. It was estimated that around 200 million people from over 140 countries would participate in\nactivities on Earth Day. It also __________ the way for the 1992 United Nations Earth Summit in Rio de\nJaneiro.\nIn 1995, former U.S. President Bill Clinton awarded Senator Nelson with the presidential medal of\nfreedom, the nation’s highest civilian honour, for his contribution towards saving the environment.\nMr. Hayes also spearheaded another global campaign for Earth Day 2000 and focused it on global\nwarming and a demand for clean energy. Around 5,000 environmental groups in 184 countries reached\nout to hundreds of millions of people around the world to spread the message of environmental\nprotection.",
+   "explanation": "The reason for the continual organisation of Earth Day can only be justified by option (a), as the\nwhole paragraph states how individuals and organisations enthusiastically take measures for the\nbetterment of the environment and spread awareness about environmental issues, and this can be the\nonly factor for the growing support of Earth Day and its continuing legacy.\nThus, option (a) is the correct answer."
+  },
+  {
+   "id": "2022-q78",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following options can be a suitable substitution for the blank given in the\npassage?",
+   "options": {
+    "A": "culminated",
+    "B": "paved",
+    "C": "signalled",
+    "D": "waved",
+    "E": "generated"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-80): Read the given passage and answer the following questions accordingly.\nEvery year, people across the world celebrate Earth Day on April 22 to show their support for the\nprotection of the earth and the environment. Events on the day include plantation drives, protests,\nawareness sessions, competitions for children, and so on. Earth day is believed to be one of the largest\ncivic observances in the world.\nThe first-ever Earth Day was celebrated in 1970 and is attributed to Gaylord Nelson, a U.S. politician who\nserved as a Governor and a Senator during his career. In 1969, Santa Barbara in California was ravaged\nby a massive oil spill which served as a motivation for the Senator to work towards the protection of the\nenvironment.\nSenator Nelson was inspired by the student anti-war movement of the time and wanted to bring in its\nenergy into public consciousness about pollution. He partnered with Pete McCloskey, a Republican\nCongressman, for a teach-in, or an informal lecture, on college campuses to spread awareness about the\nenvironment. Senator Nelson also roped in Denis Hayes, a young activist, to organise the lectures and\nchose April 22, a weekday between Spring Break and final examinations, to maximise attendance.\nMr. Hayes realised the potential of the exercise and wanted all Americans to benefit from it, and hence he\nbuilt a national staff of 85 people to promote it far and wide. They were soon joined by others inspired to\nprotect the environment. The lecture day was renamed Earth Day, garnering media attention and\ninspiring around 20 million Americans to step out on the streets against the impact of decades of\nindustrial development with little care for the environment or its impact on human health. Earth Day\nregistered rare support from across the political spectrum — Republicans and Democrats, rich and poor,\nurban dwellers and farmers, business and labour leaders — all came together to show their support for\nthe planet.\nBy the end of 1970, the U.S. had set up the United States Environmental Protection Agency to take care of\nmatters related to environmental protection. The country also passed several environment-related laws\nincluding National Environmental Education Act, the Occupational Safety and Health Act, and the Clean\nAir Act. The Clean Water Act was passed by the U.S. Congress two years later, in 1972. This was followed\nby the Endangered Species Act enacted in 1973.\nMr. Hayes was approached by environmental leaders before the 1990 Earth Day to plan a worldwide\ncampaign. It was estimated that around 200 million people from over 140 countries would participate in\nactivities on Earth Day. It also __________ the way for the 1992 United Nations Earth Summit in Rio de\nJaneiro.\nIn 1995, former U.S. President Bill Clinton awarded Senator Nelson with the presidential medal of\nfreedom, the nation’s highest civilian honour, for his contribution towards saving the environment.\nMr. Hayes also spearheaded another global campaign for Earth Day 2000 and focused it on global\nwarming and a demand for clean energy. Around 5,000 environmental groups in 184 countries reached\nout to hundreds of millions of people around the world to spread the message of environmental\nprotection.",
+   "explanation": "A blank provided in context is “It also __________ the way for the…”\nculminated – to have reached a climax or point of highest development\npaved (the way for) – to have made it possible for someone to do something or for something to happen\nsignalled – convey information or instructions by means of a gesture, action, or sound\nwaved – move one's hand to and fro in greeting or as a signal\ngenerated – produce or create\nOnly “paved” completes the sentence contextually and structurally, while being grammatically sound.\nThus, option (b) is the answer."
+  },
+  {
+   "id": "2022-q79",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the option that is the most opposite in meaning to the highlighted word SEVERAL as given\nin context of the passage.",
+   "options": {
+    "A": "bountiful",
+    "B": "limited",
+    "C": "diverse",
+    "D": "inundated",
+    "E": "multitude"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-80): Read the given passage and answer the following questions accordingly.\nEvery year, people across the world celebrate Earth Day on April 22 to show their support for the\nprotection of the earth and the environment. Events on the day include plantation drives, protests,\nawareness sessions, competitions for children, and so on. Earth day is believed to be one of the largest\ncivic observances in the world.\nThe first-ever Earth Day was celebrated in 1970 and is attributed to Gaylord Nelson, a U.S. politician who\nserved as a Governor and a Senator during his career. In 1969, Santa Barbara in California was ravaged\nby a massive oil spill which served as a motivation for the Senator to work towards the protection of the\nenvironment.\nSenator Nelson was inspired by the student anti-war movement of the time and wanted to bring in its\nenergy into public consciousness about pollution. He partnered with Pete McCloskey, a Republican\nCongressman, for a teach-in, or an informal lecture, on college campuses to spread awareness about the\nenvironment. Senator Nelson also roped in Denis Hayes, a young activist, to organise the lectures and\nchose April 22, a weekday between Spring Break and final examinations, to maximise attendance.\nMr. Hayes realised the potential of the exercise and wanted all Americans to benefit from it, and hence he\nbuilt a national staff of 85 people to promote it far and wide. They were soon joined by others inspired to\nprotect the environment. The lecture day was renamed Earth Day, garnering media attention and\ninspiring around 20 million Americans to step out on the streets against the impact of decades of\nindustrial development with little care for the environment or its impact on human health. Earth Day\nregistered rare support from across the political spectrum — Republicans and Democrats, rich and poor,\nurban dwellers and farmers, business and labour leaders — all came together to show their support for\nthe planet.\nBy the end of 1970, the U.S. had set up the United States Environmental Protection Agency to take care of\nmatters related to environmental protection. The country also passed several environment-related laws\nincluding National Environmental Education Act, the Occupational Safety and Health Act, and the Clean\nAir Act. The Clean Water Act was passed by the U.S. Congress two years later, in 1972. This was followed\nby the Endangered Species Act enacted in 1973.\nMr. Hayes was approached by environmental leaders before the 1990 Earth Day to plan a worldwide\ncampaign. It was estimated that around 200 million people from over 140 countries would participate in\nactivities on Earth Day. It also __________ the way for the 1992 United Nations Earth Summit in Rio de\nJaneiro.\nIn 1995, former U.S. President Bill Clinton awarded Senator Nelson with the presidential medal of\nfreedom, the nation’s highest civilian honour, for his contribution towards saving the environment.\nMr. Hayes also spearheaded another global campaign for Earth Day 2000 and focused it on global\nwarming and a demand for clean energy. Around 5,000 environmental groups in 184 countries reached\nout to hundreds of millions of people around the world to spread the message of environmental\nprotection.",
+   "explanation": "“Several” can be defined as “being a great many”.\nbountiful – large in quantity; abundant\nlimited – restricted in size, amount, or extent; few, small, or short\ndiverse – showing a great deal of variety; very different\ninundated – to be overwhelmed (someone) with things or people to be dealt with\nmultitude – a large number of people or things"
+  },
+  {
+   "id": "2022-q80",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following options can be a suitable synonym for the highlighted word PARTICIPATE\nas given in context of the passage?",
+   "options": {
+    "A": "engage",
+    "B": "revel",
+    "C": "accompany",
+    "D": "refrain",
+    "E": "account"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-80): Read the given passage and answer the following questions accordingly.\nEvery year, people across the world celebrate Earth Day on April 22 to show their support for the\nprotection of the earth and the environment. Events on the day include plantation drives, protests,\nawareness sessions, competitions for children, and so on. Earth day is believed to be one of the largest\ncivic observances in the world.\nThe first-ever Earth Day was celebrated in 1970 and is attributed to Gaylord Nelson, a U.S. politician who\nserved as a Governor and a Senator during his career. In 1969, Santa Barbara in California was ravaged\nby a massive oil spill which served as a motivation for the Senator to work towards the protection of the\nenvironment.\nSenator Nelson was inspired by the student anti-war movement of the time and wanted to bring in its\nenergy into public consciousness about pollution. He partnered with Pete McCloskey, a Republican\nCongressman, for a teach-in, or an informal lecture, on college campuses to spread awareness about the\nenvironment. Senator Nelson also roped in Denis Hayes, a young activist, to organise the lectures and\nchose April 22, a weekday between Spring Break and final examinations, to maximise attendance.\nMr. Hayes realised the potential of the exercise and wanted all Americans to benefit from it, and hence he\nbuilt a national staff of 85 people to promote it far and wide. They were soon joined by others inspired to\nprotect the environment. The lecture day was renamed Earth Day, garnering media attention and\ninspiring around 20 million Americans to step out on the streets against the impact of decades of\nindustrial development with little care for the environment or its impact on human health. Earth Day\nregistered rare support from across the political spectrum — Republicans and Democrats, rich and poor,\nurban dwellers and farmers, business and labour leaders — all came together to show their support for\nthe planet.\nBy the end of 1970, the U.S. had set up the United States Environmental Protection Agency to take care of\nmatters related to environmental protection. The country also passed several environment-related laws\nincluding National Environmental Education Act, the Occupational Safety and Health Act, and the Clean\nAir Act. The Clean Water Act was passed by the U.S. Congress two years later, in 1972. This was followed\nby the Endangered Species Act enacted in 1973.\nMr. Hayes was approached by environmental leaders before the 1990 Earth Day to plan a worldwide\ncampaign. It was estimated that around 200 million people from over 140 countries would participate in\nactivities on Earth Day. It also __________ the way for the 1992 United Nations Earth Summit in Rio de\nJaneiro.\nIn 1995, former U.S. President Bill Clinton awarded Senator Nelson with the presidential medal of\nfreedom, the nation’s highest civilian honour, for his contribution towards saving the environment.\nMr. Hayes also spearheaded another global campaign for Earth Day 2000 and focused it on global\nwarming and a demand for clean energy. Around 5,000 environmental groups in 184 countries reached\nout to hundreds of millions of people around the world to spread the message of environmental\nprotection.",
+   "explanation": "“Participate” is defined as “take part in an action or endeavour”.\nengage – participate or become involved in\nrevel – get great pleasure from (a situation or experience)\naccompany – go somewhere with (someone) as a companion or escort\nrefrain – stop oneself from doing something\naccount – consider or regard in a specified way"
+  },
+  {
+   "id": "2022-q81",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "India has been criticized in the United States (A)/as well as by several other countries, for\nfail (B)/to take a strongly stand against Russia and for not(C)/ directly condemning its aggression\nto Ukraine (D)/No Error (E).",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (81-85): Each question is divided into four parts, in which every part contains an error\nexcept only one part which is grammatically correct. Choose the correct part as your answer. If all\nthe given parts of the sentence are correct, choose “No error” as your answer.",
+   "explanation": "In part B, “fail” must be replaced with “failing”, as we use “for + -ing” to refer to the reason for\nsomething. In part C, ”strongly”(adverb) must be replaced with ‘stronger’ (adjective) for noun ‘stand”. In\npart D, “to” preposition must be replaced with “against”, as “aggression” word comes with preposition\n“against”."
+  },
+  {
+   "id": "2022-q82",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "A preprint claimed that the fitness(A)/ of the SARS-CoV-2 virus is increasing (B)/ because of\nthe natural phenomenon(C)/ of purifying selection of the spike protein (D)/No error (E).",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (81-85): Each question is divided into four parts, in which every part contains an error\nexcept only one part which is grammatically correct. Choose the correct part as your answer. If all\nthe given parts of the sentence are correct, choose “No error” as your answer.",
+   "explanation": "Every part of the sentence is correct and requires no change."
+  },
+  {
+   "id": "2022-q83",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "To study the behavior to the star, (A)/you could plotted a graph of the color of a star, (B)/\nwhich is a indication of its surface temperature, against its magnitude, (C)/which is related to the\ntotal energy given off by it (D)/ No Error (E).",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (81-85): Each question is divided into four parts, in which every part contains an error\nexcept only one part which is grammatically correct. Choose the correct part as your answer. If all\nthe given parts of the sentence are correct, choose “No error” as your answer.",
+   "explanation": "In part A, “to” preposition should be replaced with “of” as “of” indicates an association between two\nentities. In B, “plotted” must be replaced with “plot”, as after could/would base form of the verb is used.\nIn part C, “an” should be used before “indication”."
+  },
+  {
+   "id": "2022-q84",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "On the 1985 science fiction film (A)/Back to the Future, a flamboyant inventor (B)/modify\nhis car into a plutonium-powered(C)/ time machine and traveled back and forth in time (D)/No\nError (E)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (81-85): Each question is divided into four parts, in which every part contains an error\nexcept only one part which is grammatically correct. Choose the correct part as your answer. If all\nthe given parts of the sentence are correct, choose “No error” as your answer.",
+   "explanation": "In part A, “on” should be replaced with “in”, as “in” is used to specify inclusion. In part C, “modify”\nmust be replaced with “modifies” as we need third person singular verb which ends with –s or -es that's\nconventionally added to the base form of a verb in the present tense when it follows a singular subject in\nthe third person (for example, \"She waits and watches\"). In part D, “traveled” should be replaced with\n“travels” because of rule of parallelism which states if two or more verbs are parallel, they should be\nexpressed in parallel grammatical form."
+  },
+  {
+   "id": "2022-q85",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "In the burn of wood, carbon (A)/and hydrogen is oxidized in a heat-generating (B)/reaction,\nthe end products of(C)/ which is carbon dioxide and water (D)/No error (E).",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (81-85): Each question is divided into four parts, in which every part contains an error\nexcept only one part which is grammatically correct. Choose the correct part as your answer. If all\nthe given parts of the sentence are correct, choose “No error” as your answer.",
+   "explanation": "In A, “burning” should replace “burn” as the required form is gerund. a verb form which functions as\na noun. In English ending with -ing. Ex- As a food blogger, eating is an involved production for\nShoshanna. In part B, “is” should be replaced with “are” because there is more than one given component\nmentioned in the sentence. In part D, again “is” is wrongly used and should be replaced with “are”\nbecause the mentioned products are more than one."
+  },
+  {
+   "id": "2022-q86",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "Laptop’s name (A) comes from lap, as it was deemed placed (B) to be practical (C) on a person's\nlap when being used (D).",
+   "options": {
+    "A": "(A) – (C)",
+    "B": "(C) – (D)",
+    "C": "(B) – (C)",
+    "D": "(A) - (D)",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (86-90): In each of the questions given below, four words are given in bold. These four\nwords may or may not be in their correct position. The sentence is then followed by options with\nthe correct combination of words that should interchange with each other in order to make the\nsentence grammatically and contextually correct. Find the correct combination of the words that\nreplace each other. If the sentence is correct as it is, then select option (E) as your choice.",
+   "explanation": "We need to interchange (B)-(C) to make sentence contextually meaningful. Therefore the correct\nsentence will be “Laptop’s name comes from lap, as it was deemed practical to be placed on a person's\nlap when being used."
+  },
+  {
+   "id": "2022-q87",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "Fatigue has a report (A) as a vague and difficult problem (B) for doctors to investigate (C), and\nmany people with fatigue do not reputation (D) it to their doctor.",
+   "options": {
+    "A": "(A) – (C)",
+    "B": "(C) – (D)",
+    "C": "(B) – (D)",
+    "D": "(A) - (D)",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (86-90): In each of the questions given below, four words are given in bold. These four\nwords may or may not be in their correct position. The sentence is then followed by options with\nthe correct combination of words that should interchange with each other in order to make the\nsentence grammatically and contextually correct. Find the correct combination of the words that\nreplace each other. If the sentence is correct as it is, then select option (E) as your choice.",
+   "explanation": "We need to interchange (A)-(D) to make sentence contextually meaningful. Therefore the correct\nsentence will be “Fatigue has a reputation as a vague and difficult problem for doctors to investigate,\nand many people with fatigue do not report it to their doctor.”"
+  },
+  {
+   "id": "2022-q88",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "The way nutrition (A) obtain consumers (B) information has changed substantially (C) in the\npast two decades (D).",
+   "options": {
+    "A": "(A) – (B)",
+    "B": "(C) – (D)",
+    "C": "(B) – (D)",
+    "D": "(A) - (D)",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (86-90): In each of the questions given below, four words are given in bold. These four\nwords may or may not be in their correct position. The sentence is then followed by options with\nthe correct combination of words that should interchange with each other in order to make the\nsentence grammatically and contextually correct. Find the correct combination of the words that\nreplace each other. If the sentence is correct as it is, then select option (E) as your choice.",
+   "explanation": "We need to interchange (A)-(B) to make sentence contextually meaningful. Therefore the correct\nsentence will be “The way consumers obtain nutrition information has changed substantially in the\npast two decades.”"
+  },
+  {
+   "id": "2022-q89",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "Improving (A) the performance of contexts (B) systems, and reducing their environmental impact\nare crucial (C) in the current and future world grazing (D).",
+   "options": {
+    "A": "(A) – (C)",
+    "B": "(C) – (D)",
+    "C": "(B) – (D)",
+    "D": "(A) - (D)",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (86-90): In each of the questions given below, four words are given in bold. These four\nwords may or may not be in their correct position. The sentence is then followed by options with\nthe correct combination of words that should interchange with each other in order to make the\nsentence grammatically and contextually correct. Find the correct combination of the words that\nreplace each other. If the sentence is correct as it is, then select option (E) as your choice.",
+   "explanation": "We need to interchange (B)-(D) to make sentence contextually meaningful. Therefore, the correct\nsentence will be “Improving the performance of grazing systems, and reducing their environmental\nimpact are crucial in the current and future world contexts.”"
+  },
+  {
+   "id": "2022-q90",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "Mortality (A) leads to defective (B) childbirths\nworld (D).",
+   "options": {
+    "A": "(B) – (C)",
+    "B": "(A) – (C)",
+    "C": "(B) – (D)",
+    "D": "(C) - (D)",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (86-90): In each of the questions given below, four words are given in bold. These four\nwords may or may not be in their correct position. The sentence is then followed by options with\nthe correct combination of words that should interchange with each other in order to make the\nsentence grammatically and contextually correct. Find the correct combination of the words that\nreplace each other. If the sentence is correct as it is, then select option (E) as your choice.",
+   "explanation": "We need to interchange (A)-(C) to make sentence contextually meaningful. Therefore the correct\nsentence will be “Pollution leads to defective childbirths and high mortality rates in many parts of the\nworld.”"
+  },
+  {
+   "id": "2022-q91",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Both countries must ensure more _______________\nthe near future\n(i) concerted\n(ii) ignited\n(iii) collective",
+   "options": {
+    "A": "Both (i) & (iii)",
+    "B": "Both (ii) & (iii)",
+    "C": "Only (i)",
+    "D": "Only (ii)",
+    "E": "All of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (91-95): Each question given below has\nhas been omitted. Find out which word(s) can be us\nit grammatically as well as contextually correct.",
+   "explanation": "The correct words for the given blank are ‘concerted’ and ‘collective’.\nconcerted means jointly arranged or carried out; coordinated.\nignited means catch fire or cause to catch fire.\ncollective means relating to or shared by all the members of a group."
+  },
+  {
+   "id": "2022-q92",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The national week has great ______________in the\n(i) significance\n(ii) importance\n(iii) incentive",
+   "options": {
+    "A": "Both (i) & (ii)",
+    "B": "Both (ii) & (iii)",
+    "C": "Only (i)",
+    "D": "Only (ii)",
+    "E": "All of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (91-95): Each question given below has\nhas been omitted. Find out which word(s) can be us\nit grammatically as well as contextually correct.",
+   "explanation": "The correct words for the given blank are ‘significance’ and ‘importance’\nsignificance means the quality of being worthy of attention; importance.\nincentive means a thing that motivates or encourages someone to do something."
+  },
+  {
+   "id": "2022-q93",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Societies and economies in the world became\nglobal prosperity.\n(i) repercussion\n(ii) pursuit\n(iii)vivid",
+   "options": {
+    "A": "Both (i) & (iii)",
+    "B": "Both (ii) & (iii)",
+    "C": "Only (i)",
+    "D": "Only (ii)",
+    "E": "All of these\nand high pollution (C) rates in many parts of the\none blank, which is indicating that something\nsed to fill up the blank in the sentence to make\n_efforts to bring those agreements to a finale in\neyes of patriotic Indians.\ne intertwined closely in the ____________of shared"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (91-95): Each question given below has\nhas been omitted. Find out which word(s) can be us\nit grammatically as well as contextually correct.",
+   "explanation": "The correct word for the given blank is ‘pursuit’\nrepercussion means an unintended consequence of an event or action, especially an unwelcome one.\npursuit means the action of pursuing someone or something.\nvivid means producing powerful feelings or strong, clear images in the mind."
+  },
+  {
+   "id": "2022-q94",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Training the future leaders of public transporter in the _________evolving logistics sector is the\nmost important task ahead.\n(i) swiftly\n(ii) rapidly\n(iii) briskly",
+   "options": {
+    "A": "Both (i) & (ii)",
+    "B": "Both (ii) & (iii)",
+    "C": "Only (i)",
+    "D": "Only (ii)",
+    "E": "All of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (91-95): Each question given below has\nhas been omitted. Find out which word(s) can be us\nit grammatically as well as contextually correct.",
+   "explanation": "All the given words can be filled in the blank to make sentence meaningful.\nswiftly means at high speed; quickly.\nbriskly means in an active, quick, or energetic way."
+  },
+  {
+   "id": "2022-q95",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Children who tested positive have been ____________from their parents.\n(i) distinguish\n(ii) separated\n(iii) myriad",
+   "options": {
+    "A": "Both (i) & (ii)",
+    "B": "Both (ii) & (iii)",
+    "C": "Only (i)",
+    "D": "Only (ii)",
+    "E": "All of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (91-95): Each question given below has\nhas been omitted. Find out which word(s) can be us\nit grammatically as well as contextually correct.",
+   "explanation": "The correct word for the given blank is ‘separated’\ndistinguish means recognize or treat (someone or something) as different.\nseparated means cause to move or be apart.\nmyriad means a countless or extremely great number of people or things."
+  },
+  {
+   "id": "2022-q96",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following will be the FIRST sentence of the rearranged paragraph?",
+   "options": {
+    "A": "A",
+    "B": "D",
+    "C": "E",
+    "D": "B",
+    "E": "C"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (96-100): Rearrange the given sentence (A), (B), (C), (D), and (E) to form a meaningful\nparagraph and answer the questions that follow.\n(A) The side-effects of working at a young age are: risks of contracting occupational diseases like skin\ndiseases, diseases of the lungs, weak eyesight etc.; vulnerability to sexual exploitation at the workplace;\ndeprived of education\n(B) Child labour refers to the employment of children in any work that deprives them of their childhood,\ninterferes with their ability to attend regular school, and that is mentally, physically, socially or morally\ndangerous and harmful.\n(C) In a sense, child labour is open exploitation as it deprives children of education and pushes them into\nexploitative situations.\n(D) In the same manner, Child Labour (Prohibition & Regulation) Amendment Act 2016 prohibits the\nemployment of Children below 14 years in all employment and with the provisions for prohibition on\nemployment of adolescents (14-18 Years) in the scheduled hazardous occupations and processes.\n(E) In Indian constitution, Article 24 states that a child under 14 years cannot be employed to perform\nany hazardous work",
+   "explanation": "Statement (B) clearly can be termed as the first statement of this rearrangement as it introduced the\ntheme with the definition of “child labour” and that proceeded in option (C). Statement (A) states the\ncomplicacies that child labour brings to those children who are associated with these kinds of\noccupations at their tender age. In order to prohibit any such act, government had enacted constitutional\nright debarring children below 14 years to engage in any kind of hazardous work, this is mentioned in\nStatement (E). With continuation to that, to further strengthen the law, Child Labour (Prohibition &\nRegulation) Amendment Act 2016 was introduced including the provisions for prohibition on\nemployment of adolescents, that is mentioned in Statement (D), and thus justifiably concluded the\npassage. Hence the correct rearrangement will be BCAED."
+  },
+  {
+   "id": "2022-q97",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following will be the",
+   "options": {
+    "A": "A",
+    "B": "D",
+    "C": "E",
+    "D": "B",
+    "E": "C"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (96-100): Rearrange the given sentence (A), (B), (C), (D), and (E) to form a meaningful\nparagraph and answer the questions that follow.\n(A) The side-effects of working at a young age are: risks of contracting occupational diseases like skin\ndiseases, diseases of the lungs, weak eyesight etc.; vulnerability to sexual exploitation at the workplace;\ndeprived of education\n(B) Child labour refers to the employment of children in any work that deprives them of their childhood,\ninterferes with their ability to attend regular school, and that is mentally, physically, socially or morally\ndangerous and harmful.\n(C) In a sense, child labour is open exploitation as it deprives children of education and pushes them into\nexploitative situations.\n(D) In the same manner, Child Labour (Prohibition & Regulation) Amendment Act 2016 prohibits the\nemployment of Children below 14 years in all employment and with the provisions for prohibition on\nemployment of adolescents (14-18 Years) in the scheduled hazardous occupations and processes.\n(E) In Indian constitution, Article 24 states that a child under 14 years cannot be employed to perform\nany hazardous work",
+   "explanation": "Statement (B) clearly can be termed as the first statement of this rearrangement as it introduced the\ntheme with the definition of “child labour” and that proceeded in option (C). Statement (A) states the\ncomplicacies that child labour brings to those children who are associated with these kinds of\noccupations at their tender age. In order to prohibit any such act, government had enacted constitutional\nright debarring children below 14 years to engage in any kind of hazardous work, this is mentioned in\nStatement (E). With continuation to that, to further strengthen the law, Child Labour (Prohibition &\nRegulation) Amendment Act 2016 was introduced including the provisions for prohibition on\nemployment of adolescents, that is mentioned in Statement (D), and thus justifiably concluded the\npassage. Hence the correct rearrangement will be BCAED"
+  },
+  {
+   "id": "2022-q98",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following will be the",
+   "options": {
+    "A": "A",
+    "B": "D",
+    "C": "E",
+    "D": "B",
+    "E": "C"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (96-100): Rearrange the given sentence (A), (B), (C), (D), and (E) to form a meaningful\nparagraph and answer the questions that follow.\n(A) The side-effects of working at a young age are: risks of contracting occupational diseases like skin\ndiseases, diseases of the lungs, weak eyesight etc.; vulnerability to sexual exploitation at the workplace;\ndeprived of education\n(B) Child labour refers to the employment of children in any work that deprives them of their childhood,\ninterferes with their ability to attend regular school, and that is mentally, physically, socially or morally\ndangerous and harmful.\n(C) In a sense, child labour is open exploitation as it deprives children of education and pushes them into\nexploitative situations.\n(D) In the same manner, Child Labour (Prohibition & Regulation) Amendment Act 2016 prohibits the\nemployment of Children below 14 years in all employment and with the provisions for prohibition on\nemployment of adolescents (14-18 Years) in the scheduled hazardous occupations and processes.\n(E) In Indian constitution, Article 24 states that a child under 14 years cannot be employed to perform\nany hazardous work",
+   "explanation": "Statement (B) clearly can be termed as the first statement of\nthis rearrangement as it introduced the theme with the definition of\n“child labour” and that proceeded in option (C). Statement (A) states\nthe complicacies that child labour brings to those children who are\nassociated with these kinds of occupations at their tender age. In\norder to prohibit any such act, government had enacted\nconstitutional right debarring children below 14 years to engage in\nany kind of hazardous work, this is mentioned in Statement (E).\nWith continuation to that, to further strengthen the law, Child\nLabour (Prohibition & Regulation) Amendment Act 2016 was\nintroduced including the provisions for prohibition on employment\nof adolescents, that is mentioned in Statement (D), and thus\njustifiably concluded the passage. Hence the correct rearrangement will be BCAED"
+  },
+  {
+   "id": "2022-q99",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following will be the",
+   "options": {
+    "A": "A",
+    "B": "D",
+    "C": "E",
+    "D": "B",
+    "E": "C"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (96-100): Rearrange the given sentence (A), (B), (C), (D), and (E) to form a meaningful\nparagraph and answer the questions that follow.\n(A) The side-effects of working at a young age are: risks of contracting occupational diseases like skin\ndiseases, diseases of the lungs, weak eyesight etc.; vulnerability to sexual exploitation at the workplace;\ndeprived of education\n(B) Child labour refers to the employment of children in any work that deprives them of their childhood,\ninterferes with their ability to attend regular school, and that is mentally, physically, socially or morally\ndangerous and harmful.\n(C) In a sense, child labour is open exploitation as it deprives children of education and pushes them into\nexploitative situations.\n(D) In the same manner, Child Labour (Prohibition & Regulation) Amendment Act 2016 prohibits the\nemployment of Children below 14 years in all employment and with the provisions for prohibition on\nemployment of adolescents (14-18 Years) in the scheduled hazardous occupations and processes.\n(E) In Indian constitution, Article 24 states that a child under 14 years cannot be employed to perform\nany hazardous work",
+   "explanation": "Statement (B) clearly can be termed as the first statement of this rearrangement as it introduced the\ntheme with the definition of “child labour” and that proceeded in option (C). Statement (A) states the\ncomplicacies that child labour brings to those children who are associated with these kinds of\noccupations at their tender age. In order to prohibit any such act, government had enacted constitutional\nright debarring children below 14 years to engage in any kind of hazardous work, this is mentioned in\nStatement (E). With continuation to that, to further strengthen the law, Child Labour (Prohibition &\nRegulation) Amendment Act 2016 was introduced including the provisions for prohibition on\nemployment of adolescents, that is mentioned in Statement (D), and thus justifiably concluded the\npassage. Hence the correct rearrangement will be BCAED"
+  },
+  {
+   "id": "2022-q100",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following will be the",
+   "options": {
+    "A": "A",
+    "B": "D",
+    "C": "E",
+    "D": "B",
+    "E": "C\nS1. Ans.(d)\nSol.\nS2. Ans.(b)\nSol.\nFOURTH sentence of the rearranged paragraph?\nTHIRD sentence of the rearranged paragraph?\nLAST sentence of the rearranged paragraph?\ne SECOND sentence of the rearranged paragraph?\nSolutions\nS3. Ans.(a)\nSol.\nS4. Ans.(c)\nSol.\nS5. Ans.(e)\nSol.\nS6. Ans.(d)\nSol.\nS7. Ans.(b)\nSol.\nS8. Ans.(d)\nSol.\n\nS9. Ans.(a)\nSol.\nS10. Ans.(b)\nSol.\nS11. Ans.(c)\nSol.\nS12. Ans.(d)\nSol.\nS13. Ans.(e)\nSol.\nS14. Ans.(c)\nSol.\nS15. Ans.(d)\nSol.\n\nS16. Ans.(c)\nS17. Ans.(d)\nS18. Ans.(d)\nS19. Ans.(a)\nS20. Ans.(d)\nS21. Ans.(b)\nSol.\nS22. Ans.(c)\nSol.\nS23. Ans.(a)\nSol.\nS24. Ans.(b)\nSol.\n\nS25. Ans.(a)\nSol.\nS26. Ans.(b)\nSol.\nS27. Ans.(d)\nSol.\nS28. Ans.(a)\nSol. 432156789\n987654321\nS29. Ans.(c)\nSol.\n\nS30. Ans.(a)\nSol.\nS31. Ans.(b)\nSol.\nS32. Ans.(d)\nSol.\nS33. Ans.(c)\nSol.\nS34. Ans.(b)\n\nS35. Ans.(b)\nSol. Given word – EXCEPTION\nAfter arrangement – FWBFOSJPM\nP and O are common in both the words.\nS36. Ans.(c)\nSol.\nS37. Ans.(e)\nSol. Required sum = (96 + 168) = 264\nS38. Ans.(c)\nSol. Required ratio = (84 + 112 + 140) : (96 + 128 +\nS39. Ans.(d)\nSol. Required difference = 168 - 84=84\nS40. Ans.(d)\nSol.\nS41. Ans.(b)\nSol.\nS42. Ans.(a)\nSol.\n160) = 336:384 = 7 : 8\nS43. Ans.(c)\nSol.\nS44. Ans.(a)\nSol.\nS45. Ans.(d)\nSol.\nS46. Ans.(e)\nSol.\nS47. Ans.(d)\nSol.\n\nS48. Ans.(d)\nSol.\nS49. Ans.(a)\nSol.\nS50. Ans.(d)\nSol. Let the length of the train be 2n meters and that\nS51. Ans.(c)\nSol.\nof station be n meters\nS52. Ans.(e)\nSol.\nS53. Ans.(b)\nSol.\nS54. Ans.(a)\nSol.\nS55. Ans.(e)\nSol.\nS56. Ans.(c)\nSol.\n\nS57. Ans.(d)\nSol.\nS58. Ans.(e)\nSol.\nS59. Ans.(e)\nSol.\nS60. Ans.(a)\nSol.\nS61. Ans.(d)\nSol.\n\nS62. Ans.(d)\nSol.\nS63. Ans.(d)\nSol.\nS64. Ans.(a)\nSol.\nS65. Ans.(c)\nSol.\nS66. Ans.(d)\nSol.\nS67. Ans.(e)\nSol.\nS68. Ans.(a)\nSol. ? = 990 - 827\n? = 163\nS69. Ans.(d)\nSol.\nS70. Ans.(b)\nSol.\n\nS71. Ans.(d)\nSol. Refer to the lines in the first paragraph, “Every year, people across the world celebrate Earth Day on\nApril 22 to show their support for the protection of the earth and the environment. Events on the day\ninclude plantation drives, protests, awareness sessions, competitions for children, and so on.”\nThis validates options (a) and (b).\nNo reference for justification of option (c) can be found in the passage.\nThus, option (d) should be marked as the answer.\nS72. Ans.(b)\nSol. Refer to the lines in the second paragraph where it is stated that, “In 1969, Santa Barbara in\nCalifornia was ravaged by a massive oil spill which served as a motivation for the Senator to work\ntowards the protection of the environment.”\nThis corroborates the truth of option (b).\nOptions (a), (c), and (d) find no references in the given passage. So, option (b) is the correct answer.\nS73. Ans.(d)\nSol. Referring to the third paragraph, “Senator Nelson was inspired by the …. and final examinations, to\nmaximise attendance.”, options (a) and (b) can be justified.\nBut it was Hayes and not Nelson who organised teams to promote the event.\nThis can be verified by referring to the first sentence of the fourth paragraph, where it is stated that, “Mr.\nHayes realised the potential of the exercise and wanted all Americans to benefit from it, and hence he\nbuilt a national staff of 85 people to promote it far and wide.”\nThis makes option (c) irrelevant.\nThus, option (d) is to be marked as the correct choice.\nS74. Ans.(c)\nSol. Although references for some of the options can be found in the passage, the only valid justification\nfor how Earth Day was received by the public is provided by the statement given by option (c). The\nvalidity of option (c), moreover can be verified by referring to the second part of the fourth paragraph,\n“The lecture day was renamed Earth Day, garnering media attention and inspiring around 20 million\nAmericans to step out … business and labour leaders — all came together to show their support for the\nplanet.”\nThus, option (c) is the most suitable answer to the given question.\nS75. Ans.(c)\nSol. The only “benefit” to America among the given options is given by option (c), when the government\nstarted enacting acts and laws for the benefit of the environment. The reference for the same can be\nfound in the entirety of the fifth paragraph.\nTherefore, option (c) is the correct answer.\nS76. Ans.(e)\nSol. All of the options are correct, and referencing the sixth and the last paragraphs of the passage.\n“Mr. Hayes was approached by environmental … 1992 United Nations Earth Summit in Rio de Janeiro.”\n“Mr. Hayes also spearheaded another global campaign for … spread the message of environmental\nprotection.”\nThus, option (e) is to be marked as the correct choice.\nS77. Ans.(a)\nSol. The reason for the continual organisation of Earth Day can only be justified by option (a), as the\nwhole paragraph states how individuals and organisations enthusiastically take measures for the\nbetterment of the environment and spread awareness about environmental issues, and this can be the\nonly factor for the growing support of Earth Day and its continuing legacy.\nThus, option (a) is the correct answer.\nS78. Ans.(b)\nSol. A blank provided in context is “It also __________ the way for the…”\nculminated – to have reached a climax or point of highest development\npaved (the way for) – to have made it possible for someone to do something or for something to happen\nsignalled – convey information or instructions by means of a gesture, action, or sound\nwaved – move one's hand to and fro in greeting or as a signal\ngenerated – produce or create\nOnly “paved” completes the sentence contextually and structurally, while being grammatically sound.\nThus, option (b) is the answer.\nS79. Ans.(b)\nSol. “Several” can be defined as “being a great many”.\nbountiful – large in quantity; abundant\nlimited – restricted in size, amount, or extent; few, small, or short\ndiverse – showing a great deal of variety; very different\ninundated – to be overwhelmed (someone) with things or people to be dealt with\nmultitude – a large number of people or things\nS80. Ans.(a)\nSol. “Participate” is defined as “take part in an action or endeavour”.\nengage – participate or become involved in\nrevel – get great pleasure from (a situation or experience)\naccompany – go somewhere with (someone) as a companion or escort\nrefrain – stop oneself from doing something\naccount – consider or regard in a specified way\nS81. Ans.(a)\nSol. In part B, “fail” must be replaced with “failing”, as we use “for + -ing” to refer to the reason for\nsomething. In part C, ”strongly”(adverb) must be replaced with ‘stronger’ (adjective) for noun ‘stand”. In\npart D, “to” preposition must be replaced with “against”, as “aggression” word comes with preposition\n“against”.\nS82. Ans.(e)\nSol. Every part of the sentence is correct and requires no change.\nS83. Ans.(d)\nSol. In part A, “to” preposition should be replaced with “of” as “of” indicates an association between two\nentities. In B, “plotted” must be replaced with “plot”, as after could/would base form of the verb is used.\nIn part C, “an” should be used before “indication”.\nS84. Ans.(b)\nSol. In part A, “on” should be replaced with “in”, as “in” is used to specify inclusion. In part C, “modify”\nmust be replaced with “modifies” as we need third person singular verb which ends with –s or -es that's\nconventionally added to the base form of a verb in the present tense when it follows a singular subject in\nthe third person (for example, \"She waits and watches\"). In part D, “traveled” should be replaced with\n“travels” because of rule of parallelism which states if two or more verbs are parallel, they should be\nexpressed in parallel grammatical form.\nS85. Ans.(c)\nSol. In A, “burning” should replace “burn” as the required form is gerund. a verb form which functions as\na noun. In English ending with -ing. Ex- As a food blogger, eating is an involved production for\nShoshanna. In part B, “is” should be replaced with “are” because there is more than one given component\nmentioned in the sentence. In part D, again “is” is wrongly used and should be replaced with “are”\nbecause the mentioned products are more than one.\nS86. Ans.(c)\nSol. We need to interchange (B)-(C) to make sentence contextually meaningful. Therefore the correct\nsentence will be “Laptop’s name comes from lap, as it was deemed practical to be placed on a person's\nlap when being used.\nS87. Ans.(d)\nSol. We need to interchange (A)-(D) to make sentence contextually meaningful. Therefore the correct\nsentence will be “Fatigue has a reputation as a vague and difficult problem for doctors to investigate,\nand many people with fatigue do not report it to their doctor.”\nS88. Ans.(a)\nSol. We need to interchange (A)-(B) to make sentence contextually meaningful. Therefore the correct\nsentence will be “The way consumers obtain nutrition information has changed substantially in the\npast two decades.”\nS89. Ans.(c)\nSol. We need to interchange (B)-(D) to make sentence contextually meaningful. Therefore, the correct\nsentence will be “Improving the performance of grazing systems, and reducing their environmental\nimpact are crucial in the current and future world contexts.”\nS90. Ans.(b)\nSol. We need to interchange (A)-(C) to make sentence contextually meaningful. Therefore the correct\nsentence will be “Pollution leads to defective childbirths and high mortality rates in many parts of the\nworld.”\nS91. Ans.(a)\nSol. The correct words for the given blank are ‘concerted’ and ‘collective’.\nconcerted means jointly arranged or carried out; coordinated.\nignited means catch fire or cause to catch fire.\ncollective means relating to or shared by all the members of a group.\nS92. Ans.(a)\nSol. The correct words for the given blank are ‘significance’ and ‘importance’\nsignificance means the quality of being worthy of attention; importance.\nincentive means a thing that motivates or encourages someone to do something.\nS93. Ans.(d)\nSol. The correct word for the given blank is ‘pursuit’\nrepercussion means an unintended consequence of an event or action, especially an unwelcome one.\npursuit means the action of pursuing someone or something.\nvivid means producing powerful feelings or strong, clear images in the mind.\nS94. Ans.(e)\nSol. All the given words can be filled in the blank to make sentence meaningful.\nswiftly means at high speed; quickly.\nbriskly means in an active, quick, or energetic way.\nS95. Ans.(d)\nSol. The correct word for the given blank is ‘separated’\ndistinguish means recognize or treat (someone or something) as different.\nseparated means cause to move or be apart.\nmyriad means a countless or extremely great number of people or things.\nS96. Ans.(d)\nSol. Statement (B) clearly can be termed as the first statement of this rearrangement as it introduced the\ntheme with the definition of “child labour” and that proceeded in option (C). Statement (A) states the\ncomplicacies that child labour brings to those children who are associated with these kinds of\noccupations at their tender age. In order to prohibit any such act, government had enacted constitutional\nright debarring children below 14 years to engage in any kind of hazardous work, this is mentioned in\nStatement (E). With continuation to that, to further strengthen the law, Child Labour (Prohibition &\nRegulation) Amendment Act 2016 was introduced including the provisions for prohibition on\nemployment of adolescents, that is mentioned in Statement (D), and thus justifiably concluded the\npassage. Hence the correct rearrangement will be BCAED.\nS97. Ans.(c)\nSol. Statement (B) clearly can be termed as the first statement of this rearrangement as it introduced the\ntheme with the definition of “child labour” and that proceeded in option (C). Statement (A) states the\ncomplicacies that child labour brings to those children who are associated with these kinds of\noccupations at their tender age. In order to prohibit any such act, government had enacted constitutional\nright debarring children below 14 years to engage in any kind of hazardous work, this is mentioned in\nStatement (E). With continuation to that, to further strengthen the law, Child Labour (Prohibition &\nRegulation) Amendment Act 2016 was introduced including the provisions for prohibition on\nemployment of adolescents, that is mentioned in Statement (D), and thus justifiably concluded the\npassage. Hence the correct rearrangement will be BCAED\nS98. Ans.(a)\nSol. Statement (B) clearly can be termed as the first statement of\nthis rearrangement as it introduced the theme with the definition of\n“child labour” and that proceeded in option (C). Statement (A) states\nthe complicacies that child labour brings to those children who are\nassociated with these kinds of occupations at their tender age. In\norder to prohibit any such act, government had enacted\nconstitutional right debarring children below 14 years to engage in\nany kind of hazardous work, this is mentioned in Statement (E).\nWith continuation to that, to further strengthen the law, Child\nLabour (Prohibition & Regulation) Amendment Act 2016 was\nintroduced including the provisions for prohibition on employment\nof adolescents, that is mentioned in Statement (D), and thus\njustifiably concluded the passage. Hence the correct rearrangement will be BCAED\nS99. Ans.(b)\nSol. Statement (B) clearly can be termed as the first statement of this rearrangement as it introduced the\ntheme with the definition of “child labour” and that proceeded in option (C). Statement (A) states the\ncomplicacies that child labour brings to those children who are associated with these kinds of\noccupations at their tender age. In order to prohibit any such act, government had enacted constitutional\nright debarring children below 14 years to engage in any kind of hazardous work, this is mentioned in\nStatement (E). With continuation to that, to further strengthen the law, Child Labour (Prohibition &\nRegulation) Amendment Act 2016 was introduced including the provisions for prohibition on\nemployment of adolescents, that is mentioned in Statement (D), and thus justifiably concluded the\npassage. Hence the correct rearrangement will be BCAED\nS100. Ans.(e)\nSol. Statement (B) clearly can be termed as the first statement of this rearrangement as it introduced the\ntheme with the definition of “child labour” and that proceeded in option (C). Statement (A) states the\ncomplicacies that child labour brings to those children who are associated with these kinds of\noccupations at their tender age. In order to prohibit any such act, government had enacted constitutional\nright debarring children below 14 years to engage in any kind of hazardous work, this is mentioned in\nStatement (E). With continuation to that, to further strengthen the law, Child Labour (Prohibition &\nRegulation) Amendment Act 2016 was introduced including the provisions for prohibition on\nemployment of adolescents, that is mentioned in Statement (D), and thus justifiably concluded the\npassage. Hence the correct rearrangement will be BCAED"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (96-100): Rearrange the given sentence (A), (B), (C), (D), and (E) to form a meaningful\nparagraph and answer the questions that follow.\n(A) The side-effects of working at a young age are: risks of contracting occupational diseases like skin\ndiseases, diseases of the lungs, weak eyesight etc.; vulnerability to sexual exploitation at the workplace;\ndeprived of education\n(B) Child labour refers to the employment of children in any work that deprives them of their childhood,\ninterferes with their ability to attend regular school, and that is mentally, physically, socially or morally\ndangerous and harmful.\n(C) In a sense, child labour is open exploitation as it deprives children of education and pushes them into\nexploitative situations.\n(D) In the same manner, Child Labour (Prohibition & Regulation) Amendment Act 2016 prohibits the\nemployment of Children below 14 years in all employment and with the provisions for prohibition on\nemployment of adolescents (14-18 Years) in the scheduled hazardous occupations and processes.\n(E) In Indian constitution, Article 24 states that a child under 14 years cannot be employed to perform\nany hazardous work",
+   "explanation": "Statement (B) clearly can be termed as the first statement of this rearrangement as it introduced the\ntheme with the definition of “child labour” and that proceeded in option (C). Statement (A) states the\ncomplicacies that child labour brings to those children who are associated with these kinds of\noccupations at their tender age. In order to prohibit any such act, government had enacted constitutional\nright debarring children below 14 years to engage in any kind of hazardous work, this is mentioned in\nStatement (E). With continuation to that, to further strengthen the law, Child Labour (Prohibition &\nRegulation) Amendment Act 2016 was introduced including the provisions for prohibition on\nemployment of adolescents, that is mentioned in Statement (D), and thus justifiably concluded the\npassage. Hence the correct rearrangement will be BCAED"
+  }
+ ]
+}

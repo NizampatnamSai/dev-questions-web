@@ -8,6 +8,8 @@ import mockTestData from "../data/ibpspo-mock-test.json";
 import pyqData from "../data/ibpspo-pyq.json";
 import { ENGLISH_RULES, QUANT_FORMULAS, REASONING_RULES } from "../data/ibpspo-formulas";
 import { QUANT_CATEGORIES } from "../data/formula-reference";
+import { buildMockProfiles, MOCK_EXAM_GROUPS, MOCK_EXCLUDED_NOTE, MOCK_STAGES, inferMockExam, switchStage } from "../data/mock-exam-profiles";
+import { DescriptiveAnswer, DescriptiveEvaluation } from "../components/mock/Descriptive";
 import FormulaReference from "../components/formulas/FormulaReference";
 import FormulaLibrary from "../components/formulas/FormulaLibrary";
 import {
@@ -68,10 +70,7 @@ const RRB_SECTION_PLAN = [
 // renders an empty topic list or a stray filter bar.
 const STATIC_TABS = new Set(["pattern", "formulas", "rrb", "cutoffs", "vacancies", "tracker"]);
 
-const EXAM_PROFILES = {
-  ibps: { id: "ibps", label: "IBPS PO", plan: SECTION_PLAN },
-  rrb:  { id: "rrb",  label: "IBPS RRB PO", plan: RRB_SECTION_PLAN },
-};
+
 
 // Per-section attack plan. Weights are the typical question counts seen in recent
 // IBPS PO Prelims papers, which is what should drive both preparation and the
@@ -226,6 +225,18 @@ function buildStrategyContext() {
 }
 
 const SECTION_NAMES = SECTION_PLAN.map((s) => s.name);
+// Compact section label for paper cards ("39 Eng / 35 Quant / 50 Reas").
+// Keyed on the NAME, not the medium — "Reasoning & Computer Aptitude" is set
+// in English too, and labelling it "Eng" made a card read like two English blocks.
+function shortSection(name) {
+  if (/^English/.test(name)) return "Eng";
+  if (/^Quant/.test(name)) return "Quant";
+  if (/^Reasoning/.test(name)) return "Reas";
+  if (/^Data Analysis/.test(name)) return "DAI";
+  if (/^Computer/.test(name)) return "Comp";
+  if (/Awareness|Knowledge/.test(name)) return "GA";
+  return name.split(" ")[0];
+}
 // Sections present in a given question set, in official order. Used to scope an
 // attempt to what the paper actually contains — see examPlan below.
 function planFor(questions, plan = SECTION_PLAN) {
@@ -262,6 +273,12 @@ const MAINS_TOTAL_MARKS = MAINS_PLAN.reduce((n, s) => n + s.marks, 0);          
 const MAINS_OBJECTIVE_MARKS = MAINS_OBJECTIVE.reduce((n, s) => n + s.marks, 0); // 200
 const MAINS_TOTAL_MINUTES = MAINS_PLAN.reduce((n, s) => n + s.seconds, 0) / 60; // 210
 
+// Mock exam profiles — Prelims and Mains. IBPS PO / RRB PO Prelims and IBPS PO
+// Mains use the plans above; every other exam (SBI PO, the clerk exams, RBI
+// Assistant, LIC AAO, PSU insurers, ESIC SSO) is defined in
+// data/mock-exam-profiles.js from the Jobs Tracker patterns.
+const EXAM_PROFILES = buildMockProfiles({ ibps: SECTION_PLAN, rrb: RRB_SECTION_PLAN, ibpsMains: MAINS_PLAN });
+
 const TOTAL_QUESTIONS = SECTION_PLAN.reduce((n, s) => n + s.questions, 0);
 const TOTAL_MARKS = SECTION_PLAN.reduce((n, s) => n + s.marks, 0);
 const TOTAL_MINUTES = SECTION_PLAN.reduce((n, s) => n + s.seconds, 0) / 60;
@@ -293,10 +310,13 @@ const shuffled = (arr) => {
 
 // Pick a correctly proportioned paper out of the bundled bank. Slicing the first
 // N of a section-ordered file is what previously produced an all-English paper.
-function pickFallbackPaper(bank) {
+function pickFallbackPaper(bank, examPlan = SECTION_PLAN) {
   const out = [];
-  SECTION_PLAN.forEach((plan) => {
-    const quota = GROUP_QUOTA[plan.name] || { other: plan.questions };
+  // GROUP_QUOTA is calibrated to IBPS PO's 30/35/35; any other exam takes its
+  // own section counts straight from its plan.
+  const ibpsShape = examPlan === SECTION_PLAN;
+  examPlan.forEach((plan) => {
+    const quota = (ibpsShape && GROUP_QUOTA[plan.name]) || { other: plan.questions };
     const taken = [];
     Object.entries(quota).forEach(([group, n]) => {
       const pool = shuffled(bank.filter((q) => q.section === plan.name && groupOf(q) === group));
@@ -889,7 +909,9 @@ export default function IbpsPoPrep() {
   // Which exam the running attempt belongs to. Set when a paper is started;
   // the AI mock stays on the IBPS profile.
   const [examProfile, setExamProfile] = useState("ibps");
-  const [mockExam, setMockExam] = useState("ibps");   // which exam the AI mock imitates
+  const [mockExam, setMockExam] = useState("ibps");   // which exam the AI mock imitates (profile id, e.g. "sbi-po:mains")
+  const [genProgress, setGenProgress] = useState(null); // Mains: { done, total, current } while sections generate
+  const [descScore, setDescScore] = useState(null);     // AI-evaluated descriptive { total, max } for the open result
   const activePlan = EXAM_PROFILES[examProfile]?.plan || SECTION_PLAN;
   const examPlan = useMemo(() => planFor(examQuestions, activePlan), [examQuestions, activePlan]);
   const examSectionNames = useMemo(() => examPlan.map((s) => s.name), [examPlan]);
@@ -1018,32 +1040,62 @@ export default function IbpsPoPrep() {
     // A single-section drill is still an AI mock, but its history entry has to
     // say WHICH section — "Mock Test — 1 Aug" tells you nothing when half your
     // attempts are 20-minute English drills.
-    // Which exam shape to generate. RRB is 40+40 across two sections with no
-    // English, so the request has to say so — generating the IBPS mix and
-    // relabelling it would produce a paper RRB never sets.
-    const profile = EXAM_PROFILES[mockExam]?.plan || SECTION_PLAN;
+    // Which exam shape to generate comes from its profile: sections, counts,
+    // marking and difficulty differ per exam and per stage.
+    const prof = EXAM_PROFILES[mockExam] || EXAM_PROFILES.ibps;
+    const profile = prof.plan;
+    const isMains = prof.stage === "mains";
     setExamProfile(mockExam);
+    const examLabel = `${prof.label}${isMains ? " Mains" : ""}`;
     setPaperTitle(
       examSectionChoice === "all"
-        ? (mockExam === "rrb" ? "IBPS RRB PO — AI Mock" : null)
-        : `${examSectionChoice} — Sectional`,
+        ? (mockExam === "ibps" ? null : `${examLabel} — AI Mock`)
+        : `${mockExam === "ibps" ? "" : `${examLabel} · `}${examSectionChoice} — Sectional`,
     );
+    const sections = examSectionChoice === "all" ? profile : profile.filter((x) => x.name === examSectionChoice);
     try {
-      const { data } = await api.post("/study/ibps-po/generate-mock", {
-        count: examSectionChoice === "all"
-          ? profile.reduce((n, x) => n + x.questions, 0)
-          : (profile.find((x) => x.name === examSectionChoice) || { questions: 35 }).questions,
-        section: examSectionChoice === "all" ? undefined : examSectionChoice,
-        exam: mockExam,
-      });
-      if (data && data.questions && data.questions.length > 0) {
-        setGeneratedQuestions(orderBySection(data.questions));
-        setSavedTestId(null); // fresh generation, not yet saved
-        toast.success(`${data.questions.length} questions generated! Start or save for later.`);
+      let questions = [];
+      if (isMains) {
+        // A full Mains paper is ~155 questions. Generating it section by
+        // section keeps each request short, shows progress, and means one
+        // failed section does not lose the rest.
+        const failed = [];
+        for (let i = 0; i < sections.length; i++) {
+          setGenProgress({ done: i, total: sections.length, current: sections[i].name });
+          try {
+            const { data } = await api.post("/study/ibps-po/generate-mock", {
+              exam: prof.base, stage: "mains", section: sections[i].name, count: sections[i].questions,
+            }, { timeout: 300000 });
+            // Ids restart per request — prefix with the section index.
+            questions.push(...(data.questions || []).map((q) => ({ ...q, id: `m${i}-${q.id}` })));
+            const got = (data.questions || []).length;
+            if (got < sections[i].questions) failed.push(`${sections[i].name} (${got}/${sections[i].questions})`);
+          } catch {
+            failed.push(`${sections[i].name} (0/${sections[i].questions})`);
+          }
+        }
+        if (!questions.length) throw new Error("No questions returned");
+        if (failed.length) toast(`Some sections came out short: ${failed.join(", ")}. You can still sit the paper.`, { icon: "⚠️", duration: 7000 });
       } else {
-        throw new Error("No questions returned");
+        const { data } = await api.post("/study/ibps-po/generate-mock", {
+          count: sections.reduce((n, x) => n + x.questions, 0),
+          section: examSectionChoice === "all" ? undefined : examSectionChoice,
+          exam: prof.base,
+          stage: "prelims",
+        });
+        questions = data?.questions || [];
+        if (!questions.length) throw new Error("No questions returned");
       }
+      setGeneratedQuestions(orderBySection(questions, profile));
+      setSavedTestId(null); // fresh generation, not yet saved
+      toast.success(`${questions.length} questions generated! Start or save for later.`);
     } catch (err) {
+      if (isMains) {
+        // The offline bank holds Prelims questions only — substituting them for
+        // a Mains paper would be a different exam, so say so instead.
+        toast.error("Couldn't generate the Mains paper right now — the AI is busy. Try again in a minute, or sit a single section.");
+        return;
+      }
       toast.error("AI generation failed. Loaded a paper from the offline bank.");
       // Honour the section choice in the fallback too — asking for a 20-minute
       // English drill and being handed a 60-minute full paper is not a fallback.
@@ -1051,43 +1103,73 @@ export default function IbpsPoPrep() {
         examSectionChoice === "all"
           ? mockTestData.questions
           : mockTestData.questions.filter((q) => q.section === examSectionChoice);
-      setGeneratedQuestions(orderBySection(pickFallbackPaper(bank)));
+      // The offline bank is IBPS-calibrated; mark scoring to this exam's plan
+      // so the paper is timed and marked as the exam the user picked.
+      const paper = pickFallbackPaper(bank, sections).map((q) => {
+        const sp = profile.find((x) => x.name === q.section);
+        return sp ? { ...q, marks: sp.perQuestion, negativeMarks: sp.negative, qualifying: !!sp.qualifying } : q;
+      });
+      setGeneratedQuestions(orderBySection(paper, profile));
       setSavedTestId(null);
     } finally {
       setGenerating(false);
+      setGenProgress(null);
     }
   };
 
   // Paper METADATA only — name, year and per-section counts, enough to render
   // the cards. The questions are fetched by loadPaperQuestions when an attempt
   // starts; see pyqLoader.js for why they are not bundled here.
-  // Papers now span three exams (IBPS PO, SBI PO, IBPS RRB PO), so the list is
-  // filtered rather than shown as one undifferentiated run of 20 cards.
-  const [paperExam, setPaperExam] = useState("all");
+  // Papers span nine exams across Prelims and Mains, so the list is filtered
+  // by stage and then by exam — never shown as one flat run of ~100 cards.
+  // A paper's `exam` is the Timed Mock Test profile it runs under ("sbi-clerk",
+  // "sbi-po:mains"); the original bank's papers carry "ibps" / "rrb".
   const allPyqPapers = useMemo(() => pyqData.papers || [], []);
-  const paperExamCounts = useMemo(() => {
-    const c = { all: allPyqPapers.length };
+  const paperProfile = (p) => EXAM_PROFILES[p.exam || "ibps"] || EXAM_PROFILES.ibps;
+  const [pyqStage, setPyqStage] = useState("prelims");
+  const [paperExam, setPaperExam] = useState("ibps"); // profile base
+  const paperCounts = useMemo(() => {
+    const c = { prelims: 0, mains: 0, byBase: {} };
     allPyqPapers.forEach((p) => {
-      const k = p.id.startsWith("sbipo") ? "sbi" : p.exam || "ibps";
-      c[k] = (c[k] || 0) + 1;
+      const prof = paperProfile(p);
+      c[prof.stage] += 1;
+      const k = `${prof.stage}:${prof.base}`;
+      c.byBase[k] = (c.byBase[k] || 0) + 1;
     });
     return c;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [allPyqPapers]);
+  // Exams with papers in the chosen stage, in the AI picker's group order.
+  const pyqExamChips = useMemo(() => {
+    const groupRank = Object.fromEntries(MOCK_EXAM_GROUPS.map((g, i) => [g.id, i]));
+    return Object.values(EXAM_PROFILES)
+      .filter((prof) => prof.stage === pyqStage && paperCounts.byBase[`${pyqStage}:${prof.base}`])
+      .sort((x, y) => groupRank[x.group] - groupRank[y.group])
+      .map((prof) => ({ base: prof.base, id: prof.id, label: prof.short, count: paperCounts.byBase[`${pyqStage}:${prof.base}`] }));
+  }, [pyqStage, paperCounts]);
+  // Keep the exam chip valid when the stage changes (SBI PO has both; RBI
+  // Assistant has Prelims papers only).
+  useEffect(() => {
+    if (pyqExamChips.length && !pyqExamChips.some((c) => c.base === paperExam)) setPaperExam(pyqExamChips[0].base);
+  }, [pyqExamChips, paperExam]);
+  const pyqProfileId = pyqExamChips.find((c) => c.base === paperExam)?.id || "ibps";
+  const pyqPlan = (EXAM_PROFILES[pyqProfileId]?.plan || SECTION_PLAN).filter((sct) => !sct.descriptive);
   const pyqPapers = useMemo(
-    () =>
-      paperExam === "all"
-        ? allPyqPapers
-        : allPyqPapers.filter(
-            (p) => (p.id.startsWith("sbipo") ? "sbi" : p.exam || "ibps") === paperExam,
-          ),
-    [allPyqPapers, paperExam],
+    () => allPyqPapers.filter((p) => paperProfile(p).id === pyqProfileId),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [allPyqPapers, pyqProfileId],
   );
+  // A section picked for one exam may not exist in the next ("Computer
+  // Knowledge" is RRB-only), so the sectional choice resets with the exam.
+  useEffect(() => {
+    if (testMode === "pyq") setExamSectionChoice("all");
+  }, [pyqProfileId, testMode]);
 
   const startPyqPaper = async (paper) => {
     if (!paper.total) return toast.error("This paper has no questions loaded yet.");
     setLoadingPaperId(paper.id);
     try {
-      const paperPlan = EXAM_PROFILES[paper.exam || "ibps"]?.plan || SECTION_PLAN;
+      const paperPlan = (EXAM_PROFILES[paper.exam || "ibps"]?.plan || SECTION_PLAN).filter((sct) => !sct.descriptive);
       const all = await loadPaperQuestions(paper.id, paperPlan);
       // Sectional drill on a real paper — planFor() then runs it as a single
       // 20-minute section, so the same engine covers both without a second path.
@@ -1104,7 +1186,7 @@ export default function IbpsPoPrep() {
       setSavedTestId(null);
       setGeneratedQuestions([]);
       setPaperTitle(title);
-      beginExam(questions);
+      beginExam(questions, null, paperPlan);
       toast.success(`Started: ${title}`);
     } catch {
       toast.error("Could not load that paper. Please try again.");
@@ -1144,19 +1226,24 @@ export default function IbpsPoPrep() {
     });
   };
 
-  const orderBySection = (questions) =>
-    SECTION_NAMES.flatMap((name) => groupSets(questions.filter((q) => q.section === name))).concat(
-      questions.filter((q) => !SECTION_NAMES.includes(q.section))
+  // Sections in the exam's own order — RRB and the insurance AOs open with
+  // Reasoning, not English.
+  const orderBySection = (questions, plan = activePlan) => {
+    const names = plan.map((s) => s.name);
+    return names.flatMap((name) => groupSets(questions.filter((q) => q.section === name))).concat(
+      questions.filter((q) => !names.includes(q.section))
     );
+  };
 
   // Step 2a: Begin the exam. Pass `progress` to resume a paused attempt at the
   // exact question, section and remaining sectional time it was left at.
-  const beginExam = (rawQuestions, progress = null) => {
-    const questions = orderBySection(rawQuestions);
-    // Derived from the local list, not the examPlan memo — setExamQuestions has
-    // not flushed yet at this point, so the memo still holds the PREVIOUS
-    // attempt's plan.
-    const plan = planFor(questions, activePlan);
+  const beginExam = (rawQuestions, progress = null, basePlan = activePlan) => {
+    setDescScore(null);
+    const questions = orderBySection(rawQuestions, basePlan);
+    // Derived from the local list and the plan passed in, not the examPlan memo
+    // or activePlan — a setExamProfile() just before this call has not flushed
+    // yet, so both still describe the PREVIOUS exam.
+    const plan = planFor(questions, basePlan);
     setExamQuestions(questions);
     setReviewMode(false);
     autoSaveCalledRef.current = false;
@@ -1189,7 +1276,7 @@ export default function IbpsPoPrep() {
       let id = savedTestId;
       if (!id) {
         const title = makeTestTitle();
-        const { data } = await api.post("/study/ibps-po/mock-tests/save", { title, questions: examQuestions });
+        const { data } = await api.post("/study/ibps-po/mock-tests/save", { title, questions: examQuestions, exam: examProfile });
         id = data.id;
         setSavedTestId(id);
       }
@@ -1221,7 +1308,10 @@ export default function IbpsPoPrep() {
       autoSaveCalledRef.current = true;   // never re-save a test we are only reading
       setSavedTestId(testId);
       setGeneratedQuestions([]);
-      setExamQuestions(orderBySection(data.questions));
+      setDescScore(null);
+      const solExam = EXAM_PROFILES[data.exam] ? data.exam : inferMockExam(data.title);
+      setExamProfile(solExam);
+      setExamQuestions(orderBySection(data.questions, EXAM_PROFILES[solExam].plan));
       setExamAnswers(data.answers || {});
       setReviewMode(true);
       setExamStarted(true);
@@ -1237,7 +1327,7 @@ export default function IbpsPoPrep() {
     setSavingTest(true);
     try {
       const title = makeTestTitle();
-      const { data } = await api.post("/study/ibps-po/mock-tests/save", { title, questions });
+      const { data } = await api.post("/study/ibps-po/mock-tests/save", { title, questions, exam: mockExam });
       setSavedTestId(data.id);
       setGeneratedQuestions([]); // clear preview
       toast.success("Test saved! You can start it anytime from 'My Saved Tests'.");
@@ -1257,10 +1347,15 @@ export default function IbpsPoPrep() {
       setSavedTestId(testId);
       setGeneratedQuestions([]);
       const progress = resume && data.status === "paused" ? data.progress : null;
-      beginExam(data.questions, progress);
+      // Run it as the exam it was generated for — its own timing and marking —
+      // whatever exam happens to be selected in the picker now.
+      const savedExam = EXAM_PROFILES[data.exam] ? data.exam : inferMockExam(data.title);
+      const savedPlan = EXAM_PROFILES[savedExam].plan;
+      setExamProfile(savedExam);
+      beginExam(data.questions, progress, savedPlan);
       toast.success(
         progress
-          ? `Resumed: ${data.title} — ${SECTION_NAMES[progress.sectionIdx || 0]}, ${formatTime(progress.timeLeft || 0)} left`
+          ? `Resumed: ${data.title} — ${(planFor(data.questions, savedPlan)[progress.sectionIdx || 0] || savedPlan[0]).name}, ${formatTime(progress.timeLeft || 0)} left`
           : `Loaded: ${data.title}`
       );
     } catch {
@@ -1299,7 +1394,7 @@ export default function IbpsPoPrep() {
       // Auto-save since user actually attempted it
       try {
         const title = makeTestTitle();
-        const { data } = await api.post("/study/ibps-po/mock-tests/save", { title, questions: examQuestions });
+        const { data } = await api.post("/study/ibps-po/mock-tests/save", { title, questions: examQuestions, exam: examProfile });
         const newId = data.id;
         await api.post(`/study/ibps-po/mock-tests/${newId}/submit`, {
           answers: examAnswers,
@@ -1399,14 +1494,22 @@ export default function IbpsPoPrep() {
       const isSkipped = studentAns === null;
       // Marks differ per section (English 1.00, Quant 0.86, Reasoning 1.14) and
       // the penalty is one quarter of that question's own marks.
+      // Descriptive (typed) answers are marked separately by AI — they are not
+      // right/wrong and never touch the objective score.
+      if (q.type === "descriptive") {
+        return { ...q, studentAnswer: studentAns, status: (studentAns || "").trim() ? "Written" : "Not attempted" };
+      }
       const qMarks = typeof q.marks === "number" ? q.marks : 1.0;
       const qNeg = typeof q.negativeMarks === "number" ? Math.abs(q.negativeMarks) : qMarks / 4;
+      // Qualifying-only sections (LIC AAO English) count for attempts and
+      // accuracy, never for the score.
+      const counts = !q.qualifying;
       if (isCorrect) {
         correct++;
-        score += qMarks;
+        if (counts) score += qMarks;
       } else if (!isSkipped) {
         wrong++;
-        score -= qNeg;
+        if (counts) score -= qNeg;
       }
       return {
         ...q,
@@ -1422,7 +1525,7 @@ export default function IbpsPoPrep() {
     // Base the cut-off on marks available, not question count — the two differ
     // per section now (Quant is 35 questions for 30 marks).
     const marksAvailable = examQuestions.reduce(
-      (sum, q) => sum + (typeof q.marks === "number" ? q.marks : 1.0), 0
+      (sum, q) => sum + (q.qualifying || q.type === "descriptive" ? 0 : typeof q.marks === "number" ? q.marks : 1.0), 0
     );
     const passThreshold = marksAvailable * 0.55;
 
@@ -1445,16 +1548,25 @@ export default function IbpsPoPrep() {
         skipped: qs.length - c - w,
         score: Math.round(marks * 100) / 100,
         accuracy: c + w > 0 ? ((c / (c + w)) * 100).toFixed(1) : "0.0",
+        qualifying: qs.some((d) => d.qualifying),
+        descriptive: qs.some((d) => d.type === "descriptive"),
       };
     }).filter((s) => s.total > 0);
 
     // IBPS eliminates on sectional cut-offs FIRST. Judging on the total alone
     // told someone with a strong overall score but a failed Quant section that
     // they had "Likely Qualified" — the one verdict the real exam would not give.
-    const failedSections = sectionwise.filter(
-      (s) => SECTIONAL_CUTOFF_ESTIMATE[s.name] != null && s.score < SECTIONAL_CUTOFF_ESTIMATE[s.name],
-    );
-    const cutoffPrediction = failedSections.length
+    // The sectional estimates are IBPS PO figures. Applying them to SBI Clerk
+    // or LIC AAO would invent a verdict, so other exams get none.
+    const hasCutoffs = !!EXAM_PROFILES[examProfile]?.hasCutoffEstimate;
+    const failedSections = hasCutoffs
+      ? sectionwise.filter(
+          (s) => SECTIONAL_CUTOFF_ESTIMATE[s.name] != null && s.score < SECTIONAL_CUTOFF_ESTIMATE[s.name],
+        )
+      : [];
+    const cutoffPrediction = !hasCutoffs
+      ? "No cut-off estimate"
+      : failedSections.length
       ? `Below cut-off in ${failedSections.map((s) => s.name.split(" ")[0]).join(", ")}`
       : score >= passThreshold
         ? "Likely Qualified"
@@ -1479,7 +1591,7 @@ export default function IbpsPoPrep() {
     };
 
     return resultsObj;
-  }, [examSubmitted, examAnswers, examQuestions]);
+  }, [examSubmitted, examAnswers, examQuestions, examProfile, examSectionNames]);
 
   // Auto-save results once after submission (side effect — must not be inside useMemo).
   // Skipped in review mode: reopening an old attempt must never overwrite it.
@@ -1687,7 +1799,7 @@ export default function IbpsPoPrep() {
               <div className="flex gap-2 p-1 bg-slate-100 dark:bg-slate-800/80 rounded-2xl">
                 {[
                   { id: "ai", label: "🤖 AI Mock Test" },
-                  { id: "pyq", label: `📚 Previous Year Papers${pyqPapers.length ? ` (${pyqPapers.length})` : ""}` },
+                  { id: "pyq", label: `📚 Previous Year Papers${allPyqPapers.length ? ` (${allPyqPapers.length})` : ""}` },
                 ].map((m) => (
                   <button
                     key={m.id}
@@ -1703,37 +1815,76 @@ export default function IbpsPoPrep() {
                 ))}
               </div>
 
-              {/* Which exam to imitate. The two have different papers entirely —
-                  IBPS PO is 100 questions over 3 sections in 60 minutes, RRB PO
-                  is 80 over 2 sections in 45 with no English at all. */}
+              {/* Which exam to imitate. Each is a different Prelims — sections,
+                  counts, timing, marking and difficulty all come from its
+                  profile (data/mock-exam-profiles.js), grouped like the Jobs
+                  Tracker tabs. */}
               {testMode === "ai" && (
-                <div className="space-y-2">
-                  <p className="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wide">Exam</p>
-                  <div className="flex flex-wrap gap-2">
-                    {Object.values(EXAM_PROFILES).map((ex) => {
-                      const on = mockExam === ex.id;
-                      const q = ex.plan.reduce((n, x) => n + x.questions, 0);
-                      const mins = ex.plan.reduce((n, x) => n + x.seconds, 0) / 60;
-                      return (
-                        <button
-                          key={ex.id}
-                          onClick={() => { setMockExam(ex.id); setExamSectionChoice("all"); }}
-                          className={`flex-1 min-w-[160px] px-3 py-2.5 rounded-xl border text-left transition-all ${
-                            on
-                              ? "border-amber-500 bg-amber-50 dark:bg-amber-900/20"
-                              : "border-slate-200 dark:border-slate-700 hover:border-slate-300 dark:hover:border-slate-600"
-                          }`}
-                        >
-                          <span className={`block text-sm font-bold ${on ? "text-amber-700 dark:text-amber-300" : "text-slate-700 dark:text-slate-200"}`}>
-                            {ex.label}
-                          </span>
-                          <span className="block text-[10px] text-slate-400 mt-0.5">
-                            {q} Qs · {ex.plan.length} sections · {mins} min
-                          </span>
-                        </button>
-                      );
-                    })}
+                <div className="space-y-3">
+                  <div className="flex flex-wrap items-center justify-between gap-2">
+                    <p className="text-xs font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wide">Exam</p>
+                    <div className="flex gap-1 p-1 rounded-xl bg-slate-100 dark:bg-slate-800" role="group" aria-label="Exam stage">
+                      {MOCK_STAGES.map((st) => {
+                        const on = (EXAM_PROFILES[mockExam]?.stage || "prelims") === st.id;
+                        return (
+                          <button
+                            key={st.id}
+                            type="button"
+                            aria-pressed={on}
+                            onClick={() => { setMockExam(switchStage(EXAM_PROFILES, mockExam, st.id)); setExamSectionChoice("all"); }}
+                            className={`px-4 py-1.5 rounded-lg text-xs font-bold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 ${
+                              on ? "bg-amber-500 text-white shadow-sm" : "text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-slate-200"
+                            }`}
+                          >
+                            {st.label}
+                          </button>
+                        );
+                      })}
+                    </div>
                   </div>
+                  {MOCK_EXAM_GROUPS.map((g) => {
+                    const stage = EXAM_PROFILES[mockExam]?.stage || "prelims";
+                    const exams = Object.values(EXAM_PROFILES).filter((ex) => ex.group === g.id && ex.stage === stage);
+                    if (!exams.length) return null;
+                    return (
+                      <div key={g.id} className="space-y-1.5">
+                        <p className="text-[10px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-wider">{g.label}</p>
+                        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2">
+                          {exams.map((ex) => {
+                            const on = mockExam === ex.id;
+                            const q = ex.plan.reduce((n, x) => n + x.questions, 0);
+                            const mins = ex.plan.reduce((n, x) => n + x.seconds, 0) / 60;
+                            return (
+                              <button
+                                key={ex.id}
+                                type="button"
+                                aria-pressed={on}
+                                onClick={() => { setMockExam(ex.id); setExamSectionChoice("all"); }}
+                                className={`px-3 py-2.5 rounded-xl border text-left transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-400 ${
+                                  on
+                                    ? "border-amber-500 bg-amber-50 dark:bg-amber-900/20"
+                                    : "border-slate-200 dark:border-slate-700 hover:border-slate-300 dark:hover:border-slate-600"
+                                }`}
+                              >
+                                <span className={`block text-sm font-bold leading-tight ${on ? "text-amber-700 dark:text-amber-300" : "text-slate-700 dark:text-slate-200"}`}>
+                                  {ex.label}
+                                </span>
+                                <span className="block text-[10px] text-slate-400 mt-0.5">
+                                  {q} Qs · {ex.plan.length} sections · {mins} min
+                                </span>
+                              </button>
+                            );
+                          })}
+                        </div>
+                      </div>
+                    );
+                  })}
+                  {EXAM_PROFILES[mockExam]?.note && (
+                    <p className="text-[11.5px] text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/30 rounded-xl px-3 py-2">
+                      <strong>{EXAM_PROFILES[mockExam].label}:</strong> {EXAM_PROFILES[mockExam].note}
+                    </p>
+                  )}
+                  <p className="text-[10.5px] text-slate-400 dark:text-slate-500">{MOCK_EXCLUDED_NOTE}</p>
                 </div>
               )}
 
@@ -1747,14 +1898,14 @@ export default function IbpsPoPrep() {
                 <div className="flex flex-wrap gap-2">
                   {[
                     ...(() => {
-                      const pl = testMode === "ai" ? (EXAM_PROFILES[mockExam]?.plan || SECTION_PLAN) : SECTION_PLAN;
+                      const pl = testMode === "ai" ? (EXAM_PROFILES[mockExam]?.plan || SECTION_PLAN) : pyqPlan;
                       return [{
                         id: "all",
                         label: "Full Paper",
                         meta: `${pl.reduce((n, x) => n + x.questions, 0)} Qs · ${pl.reduce((n, x) => n + x.seconds, 0) / 60} min`,
                       }];
                     })(),
-                    ...(testMode === "ai" ? (EXAM_PROFILES[mockExam]?.plan || SECTION_PLAN) : SECTION_PLAN).map((s) => ({
+                    ...(testMode === "ai" ? (EXAM_PROFILES[mockExam]?.plan || SECTION_PLAN) : pyqPlan).map((s) => ({
                       id: s.name,
                       label: s.name.replace(" Language", "").replace(" Aptitude", "").replace(" Ability", ""),
                       meta: `${s.questions} Qs · ${s.seconds / 60} min`,
@@ -1788,9 +1939,9 @@ export default function IbpsPoPrep() {
                     <span className="text-5xl">📚</span>
                     <h2 className="text-2xl font-bold text-slate-800 dark:text-slate-100">Previous Year Papers</h2>
                     <p className="text-sm text-slate-500">
-                      Sat under real conditions — {SECTION_PLAN[0].seconds / 60} minutes per section, attempted in
-                      order and not revisitable, with the same pause, history and solutions as the AI mock. A paper
-                      covering only some sections runs only those, so its clock is shorter than the full {TOTAL_MINUTES} minutes.
+                      Sat under real conditions — each section on its own clock with that exam&apos;s timing and
+                      marking, attempted in order and not revisitable, with the same pause, history and solutions as
+                      the AI mock. A paper covering only some sections runs only those, so its clock is shorter.
                     </p>
                   </div>
 
@@ -1805,25 +1956,38 @@ export default function IbpsPoPrep() {
                     </div>
                   ) : (
                     <div className="space-y-3">
-                      {/* Exam filter — 20 papers across three different exams
-                          is unusable as a single flat list. */}
-                      <div className="flex flex-wrap gap-2 pb-1">
-                        {[
-                          { id: "all", label: "All papers" },
-                          { id: "ibps", label: "IBPS PO" },
-                          { id: "sbi", label: "SBI PO" },
-                          { id: "rrb", label: "IBPS RRB PO" },
-                        ].filter((f) => paperExamCounts[f.id]).map((f) => (
+                      {/* Stage, then exam — ~100 papers across nine exams is
+                          unusable as a single flat list. */}
+                      <div className="flex gap-2">
+                        {MOCK_STAGES.map((st) => (
                           <button
-                            key={f.id}
-                            onClick={() => setPaperExam(f.id)}
-                            className={`text-xs px-3 py-1.5 rounded-full font-bold transition-all border ${
-                              paperExam === f.id
+                            key={st.id}
+                            onClick={() => setPyqStage(st.id)}
+                            disabled={!paperCounts[st.id]}
+                            aria-pressed={pyqStage === st.id}
+                            className={`flex-1 py-2 text-xs font-bold rounded-xl border transition-all disabled:opacity-40 ${
+                              pyqStage === st.id
                                 ? "bg-amber-600 border-amber-600 text-white"
                                 : "bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-amber-400"
                             }`}
                           >
-                            {f.label} ({paperExamCounts[f.id]})
+                            {st.label} ({paperCounts[st.id]})
+                          </button>
+                        ))}
+                      </div>
+                      <div className="flex flex-wrap gap-2 pb-1">
+                        {pyqExamChips.map((f) => (
+                          <button
+                            key={f.id}
+                            onClick={() => setPaperExam(f.base)}
+                            aria-pressed={paperExam === f.base}
+                            className={`text-xs px-3 py-1.5 rounded-full font-bold transition-all border ${
+                              paperExam === f.base
+                                ? "bg-amber-600 border-amber-600 text-white"
+                                : "bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:border-amber-400"
+                            }`}
+                          >
+                            {f.label} ({f.count})
                           </button>
                         ))}
                       </div>
@@ -1837,17 +2001,17 @@ export default function IbpsPoPrep() {
                         // choice above — not what the paper contains in full.
                         // The paper's own profile — an RRB card must show 25+20
                         // minutes across two sections, not the IBPS 20/20/20.
-                        const cardPlan = EXAM_PROFILES[p.exam || "ibps"]?.plan || SECTION_PLAN;
+                        const cardPlan = paperProfile(p).plan.filter((sct) => !sct.descriptive);
                         const plan = cardPlan.filter(
                           (s) => present[s.name] && (examSectionChoice === "all" || s.name === examSectionChoice),
                         );
                         const runQs = plan.reduce((n, s) => n + present[s.name], 0);
                         const missingSection = examSectionChoice !== "all" && !present[examSectionChoice];
                         const counts = plan.map(
-                          (s) => `${present[s.name]} ${s.medium === "English" ? "Eng" : s.name.split(" ")[0]}`
+                          (s) => `${present[s.name]} ${shortSection(s.name)}`
                         );
                         const runMinutes = plan.reduce((n, s) => n + s.seconds, 0) / 60;
-                        const complete = p.total === TOTAL_QUESTIONS;
+                        const complete = p.total >= cardPlan.reduce((n, sct) => n + sct.questions, 0);
                         const busy = loadingPaperId === p.id;
                         return (
                           <div
@@ -1869,7 +2033,7 @@ export default function IbpsPoPrep() {
                                 {p.source === "memory-based" && (
                                   <span
                                     className="text-[9px] font-bold px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-700 text-slate-500 dark:text-slate-300 uppercase"
-                                    title="IBPS does not publish official papers — this is a memory-based reconstruction."
+                                    title="The exam body does not publish official papers — this is a memory-based reconstruction."
                                   >
                                     Memory-based
                                   </span>
@@ -1892,10 +2056,12 @@ export default function IbpsPoPrep() {
                   )}
 
                   <p className="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed border-t border-slate-100 dark:border-slate-800 pt-3">
-                    <strong className="text-slate-700 dark:text-slate-200">Note:</strong> IBPS does not publicly
-                    release its question papers or answer keys, so anything labelled a previous-year paper — here or
-                    anywhere else — is a memory-based reconstruction compiled from candidate recall, not an official
-                    document.
+                    <strong className="text-slate-700 dark:text-slate-200">Note:</strong> IBPS, SBI and RBI do not
+                    publicly release their question papers or answer keys, so anything labelled a previous-year paper —
+                    here or anywhere else — is a memory-based reconstruction compiled from candidate recall, not an
+                    official document. Questions whose chart, expression or options are images in the source are left
+                    out, so some papers run short. Mains reconstructions mostly omit General Awareness and never include
+                    the descriptive paper.
                   </p>
                 </div>
               )}
@@ -2015,7 +2181,9 @@ export default function IbpsPoPrep() {
                     {generating ? (
                       <>
                         <span className="w-4 h-4 border-2 border-white/40 border-t-white rounded-full animate-spin" />
-                        🤖 Generating AI Questions...
+                        {genProgress
+                          ? `🤖 Generating Mains — section ${genProgress.done + 1} of ${genProgress.total}: ${genProgress.current}…`
+                          : "🤖 Generating AI Questions..."}
                       </>
                     ) : (
                       "🤖 Generate Questions"
@@ -2310,7 +2478,15 @@ export default function IbpsPoPrep() {
                         {q.question}
                       </p>
 
-                      {/* Options (Radio buttons) */}
+                      {/* Descriptive (Mains essay / letter): typed answer */}
+                      {q.type === "descriptive" ? (
+                        <DescriptiveAnswer
+                          question={q}
+                          value={examAnswers[q.id]}
+                          onChange={(text) => handleSelectOption(q.id, text)}
+                        />
+                      ) : (
+                      /* Options (Radio buttons) */
                       <div className="grid grid-cols-1 gap-3">
                         {Object.entries(q.options).map(([key, opt]) => {
                           const selected = examAnswers[q.id] === key;
@@ -2337,6 +2513,7 @@ export default function IbpsPoPrep() {
                           );
                         })}
                       </div>
+                      )}
 
                       {/* Exam Controls */}
                       <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-100 dark:border-slate-700 pt-4">
@@ -2502,7 +2679,15 @@ export default function IbpsPoPrep() {
                   </button>
                 </div>
               )}
-              {/* Score summary panel */}
+              {/* Score summary panel. A Descriptive-only drill has no MCQs, so
+                  an objective score / accuracy / cut-off would all be meaningless
+                  zeros — the AI evaluation below is its whole result. */}
+              {examQuestions.every((q) => q.type === "descriptive") ? (
+                <div className="bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-3xl p-6 text-center space-y-1">
+                  <p className="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Descriptive paper</p>
+                  <p className="text-sm text-slate-600 dark:text-slate-300">No objective questions in this drill — your essay and letter are marked by AI below.</p>
+                </div>
+              ) : (
               <div className="bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-3xl p-6 grid grid-cols-1 md:grid-cols-4 gap-6 items-center">
                 <div className="text-center md:border-r border-slate-150 dark:border-slate-700 py-2 space-y-1">
                   <p className="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Overall score</p>
@@ -2544,21 +2729,39 @@ export default function IbpsPoPrep() {
                 <div className="text-center py-2 space-y-1.5">
                   <p className="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Cutoff Status</p>
                   <p className={`text-lg font-black ${
-                    results.cutoffPrediction === "Likely Qualified" ? "text-green-600" : results.cutoffPrediction === "Likely Borderline" ? "text-blue-500" : "text-red-500"
+                    results.cutoffPrediction === "Likely Qualified" ? "text-green-600" : results.cutoffPrediction === "Likely Borderline" ? "text-blue-500" : results.cutoffPrediction === "No cut-off estimate" ? "text-slate-500" : "text-red-500"
                   }`}>
                     {results.cutoffPrediction}
                   </p>
-                  <p className="text-[10px] text-slate-400">Predicted cutoff: 55% of marks available</p>
+                  <p className="text-[10px] text-slate-400">
+                    {results.cutoffPrediction === "No cut-off estimate"
+                      ? `The tracker has no cut-off data for ${EXAM_PROFILES[examProfile]?.label || "this exam"}${EXAM_PROFILES[examProfile]?.stage === "mains" ? " Mains" : ""} — compare with its previous cut-offs.`
+                      : "Predicted cutoff: 55% of marks available"}
+                  </p>
                 </div>
               </div>
+              )}
 
               {/* Section wise stats */}
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
                 {(results.sectionwise || []).map((sec) => {
-                  const plan = SECTION_PLAN.find((p) => p.name === sec.name);
+                  const plan = examPlan.find((p) => p.name === sec.name);
+                  if (sec.descriptive) {
+                    const written = results.details.filter((d) => d.section === sec.name && d.status === "Written").length;
+                    return (
+                      <div key={sec.name} className="bg-slate-50 dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 space-y-2">
+                        <h4 className="font-bold text-sm text-slate-800 dark:text-slate-100">{sec.name}</h4>
+                        <p className="text-xs text-slate-500 dark:text-slate-400">{written} of {sec.total} written · {plan ? plan.marks : ""} marks</p>
+                        <p className="text-xs text-indigo-600 dark:text-indigo-300 font-semibold">AI evaluation below ↓</p>
+                      </div>
+                    );
+                  }
                   return (
                     <div key={sec.name} className="bg-slate-50 dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800 rounded-2xl p-5 space-y-4">
-                      <h4 className="font-bold text-sm text-slate-800 dark:text-slate-100">{sec.name}</h4>
+                      <h4 className="font-bold text-sm text-slate-800 dark:text-slate-100">
+                        {sec.name}
+                        {sec.qualifying && <span className="ml-2 text-[9px] font-bold px-1.5 py-0.5 rounded bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 uppercase">Qualifying — not in score</span>}
+                      </h4>
                       <div className="grid grid-cols-3 gap-2 text-center text-xs">
                         <div>
                           <p className="text-[9px] text-slate-400 font-semibold uppercase">Score</p>
@@ -2588,7 +2791,7 @@ export default function IbpsPoPrep() {
                           estimates existed only on the Pattern tab, where they
                           could not be compared against an actual score. */}
                       {(() => {
-                        const cut = SECTIONAL_CUTOFF_ESTIMATE[sec.name];
+                        const cut = EXAM_PROFILES[examProfile]?.hasCutoffEstimate ? SECTIONAL_CUTOFF_ESTIMATE[sec.name] : null;
                         if (cut == null) return null;
                         const clear = sec.score >= cut;
                         const gap = Math.abs(sec.score - cut).toFixed(2);
@@ -2611,6 +2814,28 @@ export default function IbpsPoPrep() {
                   );
                 })}
               </div>
+
+              {/* Mains descriptive: typed answers marked by AI, shown separately
+                  and added to an overall Mains total that is labelled an estimate. */}
+              {results.details.some((d) => d.type === "descriptive") && (
+                <>
+                  <DescriptiveEvaluation
+                    questions={examQuestions.filter((q) => q.type === "descriptive")}
+                    answers={examAnswers}
+                    examLabel={`${EXAM_PROFILES[examProfile]?.label || "IBPS PO"}${EXAM_PROFILES[examProfile]?.stage === "mains" ? " Mains" : ""}`}
+                    onEvaluated={(total, max) => setDescScore({ total, max })}
+                  />
+                  {descScore && !examQuestions.some((q) => q.type === "descriptive" && q.qualifying) && (
+                    <div className="rounded-3xl border border-amber-200 dark:border-amber-900/60 bg-amber-50 dark:bg-amber-950/20 p-5 flex flex-wrap items-baseline justify-between gap-2">
+                      <p className="text-sm font-bold text-slate-800 dark:text-slate-100">Mains total (objective + descriptive)</p>
+                      <p className="text-xl font-black tabular-nums text-amber-700 dark:text-amber-300">
+                        {Math.round((results.score + descScore.total) * 100) / 100} / {Math.round((results.marksAvailable + descScore.max) * 100) / 100}
+                        <span className="ml-2 text-[10px] font-bold uppercase text-amber-600">descriptive part is an AI estimate</span>
+                      </p>
+                    </div>
+                  )}
+                </>
+              )}
 
               {/* AI performance analysis & Recommendations */}
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -2693,6 +2918,21 @@ export default function IbpsPoPrep() {
                 <h3 className="font-bold text-base text-slate-800 dark:text-slate-100 uppercase tracking-wide">Review All Questions</h3>
                 <div className="space-y-3">
                   {results.details.map((q, idx) => {
+                    if (q.type === "descriptive") {
+                      return (
+                        <div key={q.id} className="bg-white dark:bg-slate-800/80 border border-indigo-200 dark:border-indigo-900/60 rounded-2xl p-5 space-y-3">
+                          <div className="flex items-center justify-between border-b border-slate-100 dark:border-slate-700 pb-2.5">
+                            <span className="text-xs font-bold text-slate-400 uppercase tracking-wider">Question {idx + 1} · {q.topic}</span>
+                            <span className="text-xs font-bold px-2 py-0.5 rounded-full bg-indigo-100 text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300">{q.status}</span>
+                          </div>
+                          <p className="text-sm font-bold text-slate-800 dark:text-slate-100">{q.question}</p>
+                          <p className="text-[13px] text-slate-700 dark:text-slate-200 whitespace-pre-wrap bg-slate-50 dark:bg-slate-900/60 rounded-xl p-3">
+                            {(q.studentAnswer || "").trim() || "— not attempted —"}
+                          </p>
+                          <p className="text-[11px] text-slate-400">Marks and feedback are in the descriptive evaluation above.</p>
+                        </div>
+                      );
+                    }
                     const correct = q.status === "Correct";
                     const skipped = q.status === "Skipped";
                     return (

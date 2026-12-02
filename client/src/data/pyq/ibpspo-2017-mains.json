@@ -1,0 +1,1921 @@
+{
+ "id": "ibpspo-2017-mains",
+ "questions": [
+  {
+   "id": "2017-q1",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "In the line-4 UD, what is the distance between Arpita and point D?",
+   "options": {
+    "A": "14m",
+    "B": "16m",
+    "C": "22m",
+    "D": "24m",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2017-q2",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "If in line-1 RA, if peoples stand in distance of at multiples of 9 in the same order, and rest of\nthem move to line-2 SB and stands from left end in the same order. And if in line 4-UD, if people\nstand in distance at multiples of 11 in the same order and rest of them move to line-3 TC, stands\nfrom left end in the same order. Then total together how many people are standing in lines 2 and\n3?",
+   "options": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "explanation": "As only five people can stand in both lines RA\nrespectively, So one person from each line will mov"
+  },
+  {
+   "id": "2017-q3",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "If in line 4-UD, if people stand in multiples of 13 in the same order and rest of them move to\nline-3 TC and stands from left end in the same order. Then the distance between Anita and point\nC is?",
+   "options": {
+    "A": "2",
+    "B": "12",
+    "C": "14",
+    "D": "20",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "explanation": "As only four people can stand in line 4- UD at\nline 4-UD will move to line 3-TC respectively."
+  },
+  {
+   "id": "2017-q4",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Suppose line-1 RA is joined to line2-SB to form a new straight-line RB in such a way that\ndistance between point A and S is 5m. If the people in line-1 RA are made to stand in multiples of\n12, then how far is Sohan from point B?",
+   "options": {
+    "A": "16",
+    "B": "21",
+    "C": "26",
+    "D": "33",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "explanation": "4\nW\nand UD at a distance in multiples of 9m and 11m\nve to line 2-SD and line 3-TC respectively.\na distance in multiples of 13m, So two person from"
+  },
+  {
+   "id": "2017-q5",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "If in line-1 RA people stand in distance at multiples of 9 in the\nsame order and rest of them move to line-2 SB in the same order,\nthen who will be standing in line-2?",
+   "options": {
+    "A": "Ankit",
+    "B": "Sumit",
+    "C": "Sohan",
+    "D": "Sohan and Sumit",
+    "E": "None of these"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2017-q6",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "In the following question, three statements numbered I, II and III are given. Read all the\nstatements and determine the cause and effect relationship between them.\nI. In urban areas, the poor bear the brunt of environmental effects such as water or air pollution.\nII. The rapid urban development has outpaced the development of environmental infrastructure\nin many large cities.\nIII. Just for the own sake of profit, builders in urban areas are indulge in construction work\nwithout tendering about the environment and urban poor, who mostly dies from chronical\ndiseases.",
+   "options": {
+    "A": "Statement II is the cause, I and III are its effects.",
+    "B": "Statement I is the cause, I and III are its effects.",
+    "C": "Statement III is the cause, I and II are its effects.",
+    "D": "Statement III is the cause and II is its effects while statement I is an effect of some independent\ncause.",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "explanation": "Just because of builders which are indulge in\nand poor people which suffers most and dies due\nenvironment has lack behind due to rapid urban d\nII are its effect."
+  },
+  {
+   "id": "2017-q7",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Statement: Prime Minister Narendra Modi launched three mega flagship schemes aimed at\ntransforming Urban India, including the much talked about Smart Cities proposal, with a whopping\nRs.4 lakh crore kitty having been lined up for the projects. He also unveiled logo of the housing\nmission, which has his personal touch in the finalization of its design.\nSpeaking at the event, Modi said, “the decision to make cities smart will be taken not by\ngovernments but by the people of the city, the local administration. Let there be competition between\ncities in development so that smart cities come up.”\nWhich of the following will be an effect of the initiative taken by the government?",
+   "options": {
+    "A": "Ensuring water supply to each household, sewer connections, sanitation and solid waste\nmanagement in rural and urban governance would be the focus under the scheme.",
+    "B": "Quality of life will improve in rural and urban areas.",
+    "C": "Provision of roads and public transportation beside implementation of reforms in urban\ngovernance would be the focus under the scheme.",
+    "D": "Millions of jobs will be created and scarcity of houses will be removed in urban and rural areas.",
+    "E": "All of the above."
+   },
+   "correctAnswer": "C",
+   "explanation": "Note that we are talking about Smart Cities M\nbeyond the scope. Whereas, in option (c), we focus\nbe an effect of the statement.\nDirection (8-9):"
+  },
+  {
+   "id": "2017-q8",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "If A@B*D&G%E$F#D then how is F related to A?",
+   "options": {
+    "A": "Grandfather",
+    "B": "Grandson",
+    "C": "Daughter",
+    "D": "Wife",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (8-9): In the following questions, the symbols #, &, @, * , $, % and © are used with the\nfollowing meanings as illustrated below. Study the following information and answer the given\nquestions:\nP#Q - P is the son of Q.\nP@Q - Q is the child of P.\nP©Q - P is the parent of Q.\nP$Q - P is elder than Q.\nP*Q- P is the husband of Q.\nP&Q- Q is the daughter-in-law of P.\nP%Q- P is the wife of Q."
+  },
+  {
+   "id": "2017-q9",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "If H*M©O$N#M, the age of N is 20 years and age of H, is 40 years then what is the probable\nage of O?",
+   "options": {
+    "A": "17 years",
+    "B": "15 years",
+    "C": "23 years",
+    "D": "45 years",
+    "E": "12 years"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (8-9): In the following questions, the symbols #, &, @, * , $, % and © are used with the\nfollowing meanings as illustrated below. Study the following information and answer the given\nquestions:\nP#Q - P is the son of Q.\nP@Q - Q is the child of P.\nP©Q - P is the parent of Q.\nP$Q - P is elder than Q.\nP*Q- P is the husband of Q.\nP&Q- Q is the daughter-in-law of P.\nP%Q- P is the wife of Q.",
+   "explanation": "profit business without caring about environment\nto chronical diseases. And development of\ndevelopment. Thus, statement III is the cause, I and\nMission. Thus, anything related to rural areas is\ns only on urban development. Hence, option (c) will"
+  },
+  {
+   "id": "2017-q10",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "The difficulty with the proposed high-speed train line is that a used plane can be bought for\none-third the price of the train line, and the plane, which is just as fast, can fly anywhere. The\ntrain would be a fixed linear system, and we live in a world that is spreading out in all directions\nand in which consumers choose the free-wheel systems (cars, buses, aircraft), which do not have\nfixed routes. Thus a sufficient market for the train will not exist.\nWhich of the following, if true, most severely weakens the argument presented above?",
+   "options": {
+    "A": "Cars, buses, and planes require the efforts of drivers and pilots to guide them, whereas the train\nwill be guided mechanically.",
+    "B": "Cars and buses are not nearly as fast as the high-speed train will be.",
+    "C": "Planes are not a free-wheel system because they can fly only between airports, which are less\nconvenient for consumers than the high-speed train's stations would be.",
+    "D": "The high-speed train line cannot use currently underutilized train stations in large cities.",
+    "E": "For long trips, most people prefer to fly rather than to take ground-level transportation."
+   },
+   "correctAnswer": "C",
+   "explanation": "(a) The method of guidance is irrelevant to the argument about free-\nwheel versus fixed linear systems\n(b) The passage compares the speed and system models of airplanes\nand high-speed trains. The argument does not incorporate buses and\ncars, which are included only to give examples of free-wheel system,\nand so this statement is irrelevant.\n(c) Correct. This statement properly identifies the weakness in the\nargument: Airplanes are not truly a free-wheel system because they\nare restricted to traveling between airports. Additionally airports tend to be less conveniently located\nthan train terminals, which has further potential to weaken the argument in favour of airplans.\n(d) The inability of high-speed trains to use some convenient train stations strengthens, rather than\nweakens, the argument in favour of airplanes.\n(e) Consumer preference for air travel over ground travel on long trips strengthens, rather than\nweakens, the argument in favor of airplans.\nDirections (11-15):"
+  },
+  {
+   "id": "2017-q11",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "If A&B#&C$D&E@F are related to each other such that F is placed exactly between A and B\non line AB. Similarly D and A are vertically inline then what is the possible shortest distance\nbetween F and B when DE (length of segment DE) < DC/2 and EC< 10m?",
+   "options": {
+    "A": "12m",
+    "B": "5 m",
+    "C": "4 m",
+    "D": "6m",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (11-15): In the following questions, the symbols #, &, @ and $ are used with the\nfollowing meanings as illustrated below. Study the following information and answer the given\nquestions:\nNote: The directions which are given indicates exact directions.\nP#Q - Q is in the south direction of P.\nP@Q - Q is in the north direction of P\nP&Q - Q is in the east direction of P at distance of either 12m or 6m\nP$Q - Q is in the west direction of P at distance of either 15m or 3m.\nP#&Q - Q or P is in the southeast direction of P or Q.\nP@&Q - P or Q is in the northeast direction of Q or P.",
+   "explanation": "It is given that DE < DC/2 so the value of DC = 15m and AB= 12m or 6m\nD and A are vertically inline so DE=AF,\nDE = 6m, EC = 15-6 = 9m\nIt is given that EC<10 so DE= 6m and AB = 12m\nHence FB =6m"
+  },
+  {
+   "id": "2017-q12",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "If A&B#&C$D&E@F are related to each other such that D@&B then what is the probable\ndirection of A with respect to F?",
+   "options": {
+    "A": "North-west",
+    "B": "West",
+    "C": "South-west",
+    "D": "east",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (11-15): In the following questions, the symbols #, &, @ and $ are used with the\nfollowing meanings as illustrated below. Study the following information and answer the given\nquestions:\nNote: The directions which are given indicates exact directions.\nP#Q - Q is in the south direction of P.\nP@Q - Q is in the north direction of P\nP&Q - Q is in the east direction of P at distance of either 12m or 6m\nP$Q - Q is in the west direction of P at distance of either 15m or 3m.\nP#&Q - Q or P is in the southeast direction of P or Q.\nP@&Q - P or Q is in the northeast direction of Q or P.",
+   "explanation": "The direction of A with respect to F can’t be determined."
+  },
+  {
+   "id": "2017-q13",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "K#&T$M#&S&K&Z are related to each other such that K is in north of M then what is the\nprobable direction of Z with respect to M?",
+   "options": {
+    "A": "North-east",
+    "B": "West",
+    "C": "South-west",
+    "D": "east",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (11-15): In the following questions, the symbols #, &, @ and $ are used with the\nfollowing meanings as illustrated below. Study the following information and answer the given\nquestions:\nNote: The directions which are given indicates exact directions.\nP#Q - Q is in the south direction of P.\nP@Q - Q is in the north direction of P\nP&Q - Q is in the east direction of P at distance of either 12m or 6m\nP$Q - Q is in the west direction of P at distance of either 15m or 3m.\nP#&Q - Q or P is in the southeast direction of P or Q.\nP@&Q - P or Q is in the northeast direction of Q or P.",
+   "explanation": "There are four possible possibilities but two will cancel out\nand K is in north of M so the final figure is given below.\nIt is clear that Z is in north east from M."
+  },
+  {
+   "id": "2017-q14",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "K#&T$M#&S&K&Z are related to each other such that K is in north of M . M and K are\ninline vertically when MT>SK then what is the distance between S and Z When KZ=12 m?",
+   "options": {
+    "A": "24m",
+    "B": "18m",
+    "C": "15m",
+    "D": "Either (a) or (b)",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (11-15): In the following questions, the symbols #, &, @ and $ are used with the\nfollowing meanings as illustrated below. Study the following information and answer the given\nquestions:\nNote: The directions which are given indicates exact directions.\nP#Q - Q is in the south direction of P.\nP@Q - Q is in the north direction of P\nP&Q - Q is in the east direction of P at distance of either 12m or 6m\nP$Q - Q is in the west direction of P at distance of either 15m or 3m.\nP#&Q - Q or P is in the southeast direction of P or Q.\nP@&Q - P or Q is in the northeast direction of Q or P.",
+   "explanation": "It is given that MT>SK so MT=15m KZ= 12m and SK =12m\n(12+6)= 24m or 18 m"
+  },
+  {
+   "id": "2017-q15",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "K#&T$M#&S&K&Z are related to each other such that K is in north of M . M and K are\ninline vertically when MT>SK then what is the sum of SK and MT?",
+   "options": {
+    "A": "27m",
+    "B": "21m",
+    "C": "15m",
+    "D": "Either (a) or (b)",
+    "E": "Either (b) or (c)"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (11-15): In the following questions, the symbols #, &, @ and $ are used with the\nfollowing meanings as illustrated below. Study the following information and answer the given\nquestions:\nNote: The directions which are given indicates exact directions.\nP#Q - Q is in the south direction of P.\nP@Q - Q is in the north direction of P\nP&Q - Q is in the east direction of P at distance of either 12m or 6m\nP$Q - Q is in the west direction of P at distance of either 15m or 3m.\nP#&Q - Q or P is in the southeast direction of P or Q.\nP@&Q - P or Q is in the northeast direction of Q or P.",
+   "explanation": "It is given that MT>SK so MT=15m and SK =12m or 6m\nSK + MT = (12+15) or (15+6) = 27m or 21m\n7 Adda24\nWebsite:store.a\nby the condition that K is in east of S\nor 6m so the value of SZ= (12+12) or\n47 | No. 1 APP for Banking & SSC Preparation\nDirection (16-17):"
+  },
+  {
+   "id": "2017-q16",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many persons faces north direction?",
+   "options": {
+    "A": "Three",
+    "B": "Five",
+    "C": "Two",
+    "D": "One",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (16-17): Read the instruction carefully and give\nanswer.\nSix persons A, B, C, X, Y and Z are sitting in two parallel rows\nviz. row-1 and row-2. A, B and C are sitting in row-1, while X, Y\nand Z are sitting in another row. Some of them are facing north\nand some of them are facing south.\nX faces north. The one who sits opposite to X sits second to the\nright of C. B faces south and sits opposite to the one, who sits to\nthe immediate right of Y. Y sits second right of X. A faces\nopposite direction of C. Y sits immediate right of Z."
+  },
+  {
+   "id": "2017-q17",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following sits second right of A?",
+   "options": {
+    "A": "C",
+    "B": "X",
+    "C": "Y",
+    "D": "B",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (16-17): Read the instruction carefully and give\nanswer.\nSix persons A, B, C, X, Y and Z are sitting in two parallel rows\nviz. row-1 and row-2. A, B and C are sitting in row-1, while X, Y\nand Z are sitting in another row. Some of them are facing north\nand some of them are facing south.\nX faces north. The one who sits opposite to X sits second to the\nright of C. B faces south and sits opposite to the one, who sits to\nthe immediate right of Y. Y sits second right of X. A faces\nopposite direction of C. Y sits immediate right of Z."
+  },
+  {
+   "id": "2017-q18",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Statement A. City X has recently banned the sale of a drug –XYZ, citing its misuse by youths for\nother activities.\nStatement B. City Y has recently lifted its ban on the sale of the drug XYZ, after a sharp rise in the\nnumber of cases of Glaucoma.\nWhich of the following can be inferred from the above statements?",
+   "options": {
+    "A": "Drug XYZ is only used in the treatment of Glaucoma.",
+    "B": "The number of Glaucoma patients in city X is going to increase in the future.",
+    "C": "Drugs XYZ is also used by the sportspersons to enhance their athletic performance.",
+    "D": "Drug -XYZ can be used in the treatment of Glaucoma.",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "explanation": "Option (a) cannot be inferred because of the word –“only”. Option (b) cannot be inferred as we\ncannot say that the ban was the only factor that led to an increase in the number of glaucoma patients\nin city Y. Option (c) cannot be inferred as the given drug could have been used for recreational use\nalso. Option (d) can be inferred as the effectiveness of the given drug in the treatment of glaucoma\ncould be the reason why the ban was lifted.\nDirection (19-23):\nStep I: First let us start with seating arrangement of the circle. Eight persons Abhay, Isha, Riya,\nRahul, Piya, Diya, Sahil, Sanyam are sitting around the circle having eight vacant chairs. Four of them\nare facing towards the center while four are facing outside the center.\nOnly two persons are sitting between Isha and Abhay. Sahil sits second right of Abhay. Rahul and\nSahil are immediate neighbours. Riya sits third left of Rahul. Both Abhay and Isha are facing outside\nthe center. Rahul is facing opposite direction of Isha. Piya sits immediate right of Sahil who is facing\nsame direction as Abhay. Sanyam sits second left of Riya. Both Sanyam and Piya are facing same\ndirection.\nStep II: Now, according to the given conditions - 1"
+  },
+  {
+   "id": "2017-q19",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "After all persons changed their places based on the a\nfollowing is sitting at the corner 2 of the square?",
+   "options": {
+    "A": "Isha",
+    "B": "Diya",
+    "C": "Sahil",
+    "D": "Sanyam",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (19-23): Study the following information carefully and answer the question below-\n* Numbers are given in the figure considered as their positions.\nEight persons Abhay, Isha, Riya, Rahul, Piya, Diya, Sahil, Sanyam are sitting around the circle\nhaving eight vacant chairs. Four of them are facing towards the center while four are facing outside\nthe center.\nOnly two persons are sitting between Isha and Abhay. Sahil sits second right of Abhay. Rahul and\nSahil are immediate neighbours. Riya sits third left of Rahul. Both Abhay and Isha are facing outside\nthe center. Rahul is facing opposite direction of Isha. Piya sits immediate right of Sahil who is facing\nsame direction as Abhay. Sanyam sits second left of Riya. Both Sanyam and Piya are facing same\ndirection.\nNow they start playing cards game. They shuffled a pack of cards. 1. Isha draws one card and\nchanges her place according to the given conditions, 2. Abhay draws one card and changes his place\naccording to the given conditions similarly others draw cards given in the condition below-\nConditions:\n1. If the card drawn is spade, the person who draws first moves to position 5 facing opposite\ndirection of current direction, then the second person who also draw spade moves to position 6,\nsimilarly 7 and 8.\n2. If card drawn is heart, person remains on the same position facing same direction.\n3. If the card drawn is diamond, the person who draws first moves to corner 1 facing same direction,\nthen the second person, who also draw diamond moves to corner 2, similarly 3 and 4.\n4. If card drawn is club, person remains on the same position facing opposite direction of current\ndirection.\nDraws:\n1. Isha draws queen of Club\n2. Abhay draws Jack of Club\n3. Piya draws 3 of Spade\n4. Rahul draws a King of Diamond\n5. Diya draws Ace of Heart\n6. Sahil draws 9 of Heart\n7. Sanyam draws 7 of Diamond\n8. Riya draws 4 of Spade\n*Note- All the persons draws card in a serial way as given above.\n(ex- First Isha draws then Abhay draws ……..so on…..)"
+  },
+  {
+   "id": "2017-q20",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "After all persons changed their places based on the above\nremains in the circle?",
+   "options": {
+    "A": "Two",
+    "B": "Four",
+    "C": "One",
+    "D": "Three",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (19-23): Study the following information carefully and answer the question below-\n* Numbers are given in the figure considered as their positions.\nEight persons Abhay, Isha, Riya, Rahul, Piya, Diya, Sahil, Sanyam are sitting around the circle\nhaving eight vacant chairs. Four of them are facing towards the center while four are facing outside\nthe center.\nOnly two persons are sitting between Isha and Abhay. Sahil sits second right of Abhay. Rahul and\nSahil are immediate neighbours. Riya sits third left of Rahul. Both Abhay and Isha are facing outside\nthe center. Rahul is facing opposite direction of Isha. Piya sits immediate right of Sahil who is facing\nsame direction as Abhay. Sanyam sits second left of Riya. Both Sanyam and Piya are facing same\ndirection.\nNow they start playing cards game. They shuffled a pack of cards. 1. Isha draws one card and\nchanges her place according to the given conditions, 2. Abhay draws one card and changes his place\naccording to the given conditions similarly others draw cards given in the condition below-\nConditions:\n1. If the card drawn is spade, the person who draws first moves to position 5 facing opposite\ndirection of current direction, then the second person who also draw spade moves to position 6,\nsimilarly 7 and 8.\n2. If card drawn is heart, person remains on the same position facing same direction.\n3. If the card drawn is diamond, the person who draws first moves to corner 1 facing same direction,\nthen the second person, who also draw diamond moves to corner 2, similarly 3 and 4.\n4. If card drawn is club, person remains on the same position facing opposite direction of current\ndirection.\nDraws:\n1. Isha draws queen of Club\n2. Abhay draws Jack of Club\n3. Piya draws 3 of Spade\n4. Rahul draws a King of Diamond\n5. Diya draws Ace of Heart\n6. Sahil draws 9 of Heart\n7. Sanyam draws 7 of Diamond\n8. Riya draws 4 of Spade\n*Note- All the persons draws card in a serial way as given above.\n(ex- First Isha draws then Abhay draws ……..so on…..)"
+  },
+  {
+   "id": "2017-q21",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "After all persons changed their places based on the abov\nfollowing is sitting to the immediate right of Diya?",
+   "options": {
+    "A": "Sahil",
+    "B": "Riya",
+    "C": "Abhay",
+    "D": "Piya",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (19-23): Study the following information carefully and answer the question below-\n* Numbers are given in the figure considered as their positions.\nEight persons Abhay, Isha, Riya, Rahul, Piya, Diya, Sahil, Sanyam are sitting around the circle\nhaving eight vacant chairs. Four of them are facing towards the center while four are facing outside\nthe center.\nOnly two persons are sitting between Isha and Abhay. Sahil sits second right of Abhay. Rahul and\nSahil are immediate neighbours. Riya sits third left of Rahul. Both Abhay and Isha are facing outside\nthe center. Rahul is facing opposite direction of Isha. Piya sits immediate right of Sahil who is facing\nsame direction as Abhay. Sanyam sits second left of Riya. Both Sanyam and Piya are facing same\ndirection.\nNow they start playing cards game. They shuffled a pack of cards. 1. Isha draws one card and\nchanges her place according to the given conditions, 2. Abhay draws one card and changes his place\naccording to the given conditions similarly others draw cards given in the condition below-\nConditions:\n1. If the card drawn is spade, the person who draws first moves to position 5 facing opposite\ndirection of current direction, then the second person who also draw spade moves to position 6,\nsimilarly 7 and 8.\n2. If card drawn is heart, person remains on the same position facing same direction.\n3. If the card drawn is diamond, the person who draws first moves to corner 1 facing same direction,\nthen the second person, who also draw diamond moves to corner 2, similarly 3 and 4.\n4. If card drawn is club, person remains on the same position facing opposite direction of current\ndirection.\nDraws:\n1. Isha draws queen of Club\n2. Abhay draws Jack of Club\n3. Piya draws 3 of Spade\n4. Rahul draws a King of Diamond\n5. Diya draws Ace of Heart\n6. Sahil draws 9 of Heart\n7. Sanyam draws 7 of Diamond\n8. Riya draws 4 of Spade\n*Note- All the persons draws card in a serial way as given above.\n(ex- First Isha draws then Abhay draws ……..so on…..)"
+  },
+  {
+   "id": "2017-q22",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "After all persons changed their places based on the above\nconditions, then how many persons facing away from the\ncenter?",
+   "options": {
+    "A": "Two",
+    "B": "One",
+    "C": "Five",
+    "D": "Three",
+    "E": "None of these\n\nWebsite:store.add\nabove conditions, who among the\nconditions, how many persons are\nve conditions, then who among the\n| No. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (19-23): Study the following information carefully and answer the question below-\n* Numbers are given in the figure considered as their positions.\nEight persons Abhay, Isha, Riya, Rahul, Piya, Diya, Sahil, Sanyam are sitting around the circle\nhaving eight vacant chairs. Four of them are facing towards the center while four are facing outside\nthe center.\nOnly two persons are sitting between Isha and Abhay. Sahil sits second right of Abhay. Rahul and\nSahil are immediate neighbours. Riya sits third left of Rahul. Both Abhay and Isha are facing outside\nthe center. Rahul is facing opposite direction of Isha. Piya sits immediate right of Sahil who is facing\nsame direction as Abhay. Sanyam sits second left of Riya. Both Sanyam and Piya are facing same\ndirection.\nNow they start playing cards game. They shuffled a pack of cards. 1. Isha draws one card and\nchanges her place according to the given conditions, 2. Abhay draws one card and changes his place\naccording to the given conditions similarly others draw cards given in the condition below-\nConditions:\n1. If the card drawn is spade, the person who draws first moves to position 5 facing opposite\ndirection of current direction, then the second person who also draw spade moves to position 6,\nsimilarly 7 and 8.\n2. If card drawn is heart, person remains on the same position facing same direction.\n3. If the card drawn is diamond, the person who draws first moves to corner 1 facing same direction,\nthen the second person, who also draw diamond moves to corner 2, similarly 3 and 4.\n4. If card drawn is club, person remains on the same position facing opposite direction of current\ndirection.\nDraws:\n1. Isha draws queen of Club\n2. Abhay draws Jack of Club\n3. Piya draws 3 of Spade\n4. Rahul draws a King of Diamond\n5. Diya draws Ace of Heart\n6. Sahil draws 9 of Heart\n7. Sanyam draws 7 of Diamond\n8. Riya draws 4 of Spade\n*Note- All the persons draws card in a serial way as given above.\n(ex- First Isha draws then Abhay draws ……..so on…..)"
+  },
+  {
+   "id": "2017-q23",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "After all persons changed their places based on the above conditions, then who among the\nfollowing is sitting at the position 6 of the square?",
+   "options": {
+    "A": "Sahil",
+    "B": "Riya",
+    "C": "Piya",
+    "D": "Sanyam",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (19-23): Study the following information carefully and answer the question below-\n* Numbers are given in the figure considered as their positions.\nEight persons Abhay, Isha, Riya, Rahul, Piya, Diya, Sahil, Sanyam are sitting around the circle\nhaving eight vacant chairs. Four of them are facing towards the center while four are facing outside\nthe center.\nOnly two persons are sitting between Isha and Abhay. Sahil sits second right of Abhay. Rahul and\nSahil are immediate neighbours. Riya sits third left of Rahul. Both Abhay and Isha are facing outside\nthe center. Rahul is facing opposite direction of Isha. Piya sits immediate right of Sahil who is facing\nsame direction as Abhay. Sanyam sits second left of Riya. Both Sanyam and Piya are facing same\ndirection.\nNow they start playing cards game. They shuffled a pack of cards. 1. Isha draws one card and\nchanges her place according to the given conditions, 2. Abhay draws one card and changes his place\naccording to the given conditions similarly others draw cards given in the condition below-\nConditions:\n1. If the card drawn is spade, the person who draws first moves to position 5 facing opposite\ndirection of current direction, then the second person who also draw spade moves to position 6,\nsimilarly 7 and 8.\n2. If card drawn is heart, person remains on the same position facing same direction.\n3. If the card drawn is diamond, the person who draws first moves to corner 1 facing same direction,\nthen the second person, who also draw diamond moves to corner 2, similarly 3 and 4.\n4. If card drawn is club, person remains on the same position facing opposite direction of current\ndirection.\nDraws:\n1. Isha draws queen of Club\n2. Abhay draws Jack of Club\n3. Piya draws 3 of Spade\n4. Rahul draws a King of Diamond\n5. Diya draws Ace of Heart\n6. Sahil draws 9 of Heart\n7. Sanyam draws 7 of Diamond\n8. Riya draws 4 of Spade\n*Note- All the persons draws card in a serial way as given above.\n(ex- First Isha draws then Abhay draws ……..so on…..)"
+  },
+  {
+   "id": "2017-q24",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "In an attempt to check its increasing pollution, Litter City has introduced a levy of Rs. 100 on\nevery private car entering the city. The administration argues that the imposition of this levy, in\naddition of the existing toll at the entrance of the city, will switch people from using their cars to\nusing the public transport.\nWhich of the following, if true, provides the best evidence that the city administration’s argument is\nflawed?",
+   "options": {
+    "A": "The city administration is already facing the ire of taxi drivers whose demand for a rate hike was\nturned down by the administration.",
+    "B": "A recent survey has shown that people living in Litter city have fewer cars than those in the\nneighboring clean city.",
+    "C": "Hardly 10% of the regular bus passengers own their own cars.",
+    "D": "The recent hike in the toll for cars already makes it more expensive for people to take a private car\ninto the city than travel in a public transport.",
+    "E": "Both (a) and (d)"
+   },
+   "correctAnswer": "D",
+   "explanation": "Litter city has introduced a levy of Rs.100 on private cars entering the city. This levy is in\naddition to the toll already being levied. In the passage, the administration argues that this new levy\nwill force people from not using their cars and to take public transport. The administration thinks\nthat the decisive issue for car owners is saving money. If car owners are already paying more as toll\ncharges than they would pay in bus fares, money is not the reason for their using the car. That means\ncar owners are unlikely to change their way of commuting to save money. So, option (d) is the right\nanswer. Taxi drivers’ demand for rate hike is irrelevant to the argument, so (a) is ruled out. Option\n(b) is inapt because a comparison with the neighboring city doesn’t point to a flaw in the argument.\nPresent bus riders are irrelevant to the City’s plan. So (c) is also inapt."
+  },
+  {
+   "id": "2017-q25",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following statements above could be a possible conclusion from the above\npassage?",
+   "options": {
+    "A": "Only I",
+    "B": "Only II",
+    "C": "Only IV",
+    "D": "Both IV and II",
+    "E": "Only V"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (25-26): Read the following information answer the given questions.\nThe agitated guardians of grade IX students of a high-profile public school of North Carolina\nprotested against the newly introduced audio-visual aid of teaching methodology. According to\nthem, it is of benefit to a handful of students only, and majority of students will not be getting any\nhelp because of this technology.\nThese questions are based on the information given above and the sentences given below labeled as I,\nII, III, IV and V.\nI. Change is a gradual process and it takes some time for people to adjust to it.\nII. Guardians are happy with the new teaching methodology, i.e. via the use of audio-visual\ntechniques.\nIII. It is not the responsibility of the school to take care of the weaker students.\nIV. This modern technology of teaching should be scrapped as soon as possible.\nV. Guardians are unhappy with the new teaching methodology used in the school.",
+   "explanation": "Clear from the way the agitated guardians have protested against this newly introduced audio-\nvisual aid of teaching methodology, they are unhappy with the new teaching methodology."
+  },
+  {
+   "id": "2017-q26",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following could be a possible statement that should be used by the school\nmanagement to defend themselves?",
+   "options": {
+    "A": "Both II and V",
+    "B": "Only III",
+    "C": "Only I",
+    "D": "Only V",
+    "E": "Both IV and III"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (25-26): Read the following information answer the given questions.\nThe agitated guardians of grade IX students of a high-profile public school of North Carolina\nprotested against the newly introduced audio-visual aid of teaching methodology. According to\nthem, it is of benefit to a handful of students only, and majority of students will not be getting any\nhelp because of this technology.\nThese questions are based on the information given above and the sentences given below labeled as I,\nII, III, IV and V.\nI. Change is a gradual process and it takes some time for people to adjust to it.\nII. Guardians are happy with the new teaching methodology, i.e. via the use of audio-visual\ntechniques.\nIII. It is not the responsibility of the school to take care of the weaker students.\nIV. This modern technology of teaching should be scrapped as soon as possible.\nV. Guardians are unhappy with the new teaching methodology used in the school.",
+   "explanation": "Any new thing takes some time for its adjustment. So, school authority may defend themselves\nby saying this statement.\nDirection (27-30):\nIn this new pattern coding decoding each letter, except vowel, is assigned a number from 1-8 So, B-1,\nC-2, D-3, F-4, G-5, H-6, J-7, K-8, L-1, M-2, N-3, P-4, Q-5, R-6, S-7, T-8, V-1, W-2, X-3, Y-4, Z-5.\nEach vowel is assigned a different symbol as-%, #, $, @, &. So, for vowels the symbols are - A-$, E-%,\nI-#, O- @, U-&."
+  },
+  {
+   "id": "2017-q27",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Word Swap",
+   "question": "What can be the code of ‘Nothing perfect’?",
+   "options": {
+    "A": "3@86#53 4%64%28",
+    "B": "3@68#35 4%64%28",
+    "C": "3@86#35 4%64%38",
+    "D": "3@86#35 4%64%28",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (27-30): Study the following information and answer the given questions:\nIn alphabetical series A-Z each letter except vowels is assigned a different number from 1-8\n(for ex- B is coded as 1, C-2………..K-8)and again those numbers get repeated(for ex- L-1, M-2……..so\non).\nAlso each vowel is assigned a different symbol viz. #, $, %, @, &.\nIn coded language-\n“She is girl” is coded as - 76% #7 5#61\n“What did you like” is coded as - 26$8 3#3 4@& 1#8%\n“It is famous” is coded as - #8 #7 4$2@&7\n(i) If both first and last letter of a word is vowel then the codes of both the vowels are interchanged.\n(ii) If first letter of a word is vowel and last letter is consonant then both are to be coded as *.\n(If the word does not satisfy the conditions given above then the letters of that word are to be coded\nas per the directions given above)"
+  },
+  {
+   "id": "2017-q28",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Word Swap",
+   "question": "What can be the code of ‘Exam was easy’?",
+   "options": {
+    "A": "*3$* 2$7 *$7*",
+    "B": "*3$* 2$7 %$74",
+    "C": "%3$2 2$7 *$7*",
+    "D": "*3$* 2$7 $74%",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (27-30): Study the following information and answer the given questions:\nIn alphabetical series A-Z each letter except vowels is assigned a different number from 1-8\n(for ex- B is coded as 1, C-2………..K-8)and again those numbers get repeated(for ex- L-1, M-2……..so\non).\nAlso each vowel is assigned a different symbol viz. #, $, %, @, &.\nIn coded language-\n“She is girl” is coded as - 76% #7 5#61\n“What did you like” is coded as - 26$8 3#3 4@& 1#8%\n“It is famous” is coded as - #8 #7 4$2@&7\n(i) If both first and last letter of a word is vowel then the codes of both the vowels are interchanged.\n(ii) If first letter of a word is vowel and last letter is consonant then both are to be coded as *.\n(If the word does not satisfy the conditions given above then the letters of that word are to be coded\nas per the directions given above)",
+   "explanation": "The code will be- *3$* 2$7 *$7*"
+  },
+  {
+   "id": "2017-q29",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Word Swap",
+   "question": "What can be the code of ‘Create style’?",
+   "options": {
+    "A": "2#6$8% 7841%",
+    "B": "26%$8% 7814%",
+    "C": "26%$8% 7841%",
+    "D": "26%$6% 7841%",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (27-30): Study the following information and answer the given questions:\nIn alphabetical series A-Z each letter except vowels is assigned a different number from 1-8\n(for ex- B is coded as 1, C-2………..K-8)and again those numbers get repeated(for ex- L-1, M-2……..so\non).\nAlso each vowel is assigned a different symbol viz. #, $, %, @, &.\nIn coded language-\n“She is girl” is coded as - 76% #7 5#61\n“What did you like” is coded as - 26$8 3#3 4@& 1#8%\n“It is famous” is coded as - #8 #7 4$2@&7\n(i) If both first and last letter of a word is vowel then the codes of both the vowels are interchanged.\n(ii) If first letter of a word is vowel and last letter is consonant then both are to be coded as *.\n(If the word does not satisfy the conditions given above then the letters of that word are to be coded\nas per the directions given above)"
+  },
+  {
+   "id": "2017-q30",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Word Swap",
+   "question": "What can be the code of ‘Strength of god’?",
+   "options": {
+    "A": "768%3586 4@ 5@3",
+    "B": "786%3586 ** 5@3",
+    "C": "786%3586 @* 5@3",
+    "D": "786%3856 4@ 5@3",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (27-30): Study the following information and answer the given questions:\nIn alphabetical series A-Z each letter except vowels is assigned a different number from 1-8\n(for ex- B is coded as 1, C-2………..K-8)and again those numbers get repeated(for ex- L-1, M-2……..so\non).\nAlso each vowel is assigned a different symbol viz. #, $, %, @, &.\nIn coded language-\n“She is girl” is coded as - 76% #7 5#61\n“What did you like” is coded as - 26$8 3#3 4@& 1#8%\n“It is famous” is coded as - #8 #7 4$2@&7\n(i) If both first and last letter of a word is vowel then the codes of both the vowels are interchanged.\n(ii) If first letter of a word is vowel and last letter is consonant then both are to be coded as *.\n(If the word does not satisfy the conditions given above then the letters of that word are to be coded\nas per the directions given above)",
+   "explanation": "The code will be- ‘786%3586 ** 5@3’\nDirection (31-33):"
+  },
+  {
+   "id": "2017-q31",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many persons are sitting in the circular arr",
+   "options": {
+    "A": "14",
+    "B": "11",
+    "C": "12",
+    "D": "13",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (31-33): Read the questions carefully and an\nMore than 10 persons were sitting in a circular\nTwo person are sitting between D and B. A sits immed\nand E. Less than two person are sitting between D and"
+  },
+  {
+   "id": "2017-q32",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the position C with respect to A?",
+   "options": {
+    "A": "Third to the left",
+    "B": "Third to the right",
+    "C": "Fourth to the left",
+    "D": "Fifth to the right",
+    "E": "None of these\n12\nWeb\nnswer the following questions.\nrow facing the centre. B is 3rd to the left of C.\ndiate right of E. One person is sitting between C\nA. A does not sit second to the right of B.\nrangement?"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (31-33): Read the questions carefully and an\nMore than 10 persons were sitting in a circular\nTwo person are sitting between D and B. A sits immed\nand E. Less than two person are sitting between D and"
+  },
+  {
+   "id": "2017-q33",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many persons are sitting between B and A in anti-clockwise direction?",
+   "options": {
+    "A": "3",
+    "B": "4",
+    "C": "5",
+    "D": "6",
+    "E": "7"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (31-33): Read the questions carefully and an\nMore than 10 persons were sitting in a circular\nTwo person are sitting between D and B. A sits immed\nand E. Less than two person are sitting between D and"
+  },
+  {
+   "id": "2017-q34",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Five friends Q, R, S, T, V are married on different dates 12, 19, 21, 28, 31 but not necessarily in\nthe same order of the month of January and September on the same year. T is married on which of\nthe following date?\n(I) Both T and Q are not married on even date of the month. T is married before Q. Two persons are\nmarried in between T and V.\n(II) No body is married after R. S is married on a date in between T and Q. S is married on an even\ndate. More than three persons are married in the same month.",
+   "options": {
+    "A": "if the data in statement I alone are sufficient to answer the question, while the data in statement II\nalone are not sufficient to answer the question.",
+    "B": "if the data in statement II alone are sufficient to answer the question, while the data in statement I\nalone are not sufficient to answer the question.",
+    "C": "if the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+    "D": "if the data even in both statements I and II together are not sufficient to answer the question.",
+    "E": "if the data in both statements I and II together are necessary to answer the question."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (34-35): Each of the questions below consists of a question and two statements\nnumbered I and II given below it. You have to decide whether the data provided in the statements\nare sufficient to answer the question. Read both the statements and;",
+   "explanation": "From statement II- S can be married on either\nFrom statement I and II- When S is married on 28 J\nWhen S is married on 12 September\nBut it is given in statement II that More than three\nwill get that S is married on 12 September and fina\n28 January or 12 September.\nJanuary\npersons are married in the same month. So, we\nal arrangement from both statement I and II-"
+  },
+  {
+   "id": "2017-q35",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "Six boxes A, B, C, D, E, F of different colours are placed one above another. Also, each box\nhas different number of toffees. No box has same number of toffees. Only two boxes are placed in\nbetween B and Green box. No box is placed above B. Box D is placed immediately above Blue box.\nOnly Red box is placed in between Green box and A. Only one box is placed between Red and\nBlue box. Only one box is placed in between D and E. Only one box is placed between Orange box\nand C. Box C is not of Red colour. How many number of toffees does Blue box have?\n(I) Box E has more number of toffees than 8 while box C has more number of toffees than 20. Box D\nhas 21 toffees. The box which has lowest and 2nd lowest number of toffees has 10 and 12 toffees\nrespectively. Box A, C, D and F has odd number of toffees.\n(II) A has more number of toffees than B but not more than D. The difference in the number of toffees\nin box F and E is 7. The box which has highest number of toffees has 8 more toffees than box F. Total\nnumber of toffees in box B and A is 31.",
+   "options": {
+    "A": "if the data in statement I alone are sufficient to answer the question, while the data in statement II\nalone are not sufficient to answer the question.",
+    "B": "if the data in statement II alone are sufficient to answer the question, while the data in statement I\nalone are not sufficient to answer the question.",
+    "C": "if the data either in statement I alone or in statement II alone are sufficient to answer the question.",
+    "D": "if the data even in both statements I and II together are not sufficient to answer the question.",
+    "E": "if the data in both statements I and II together are necessary to answer the question."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (34-35): Each of the questions below consists of a question and two statements\nnumbered I and II given below it. You have to decide whether the data provided in the statements\nare sufficient to answer the question. Read both the statements and;",
+   "explanation": "Boxes Colours\nB Orange\nD -\nC Blue\nE Green\nF Red\nA -\nSo, it is clear that, Box C is of Blue color.\nFrom Statement I-\nFrom Statement II-\nTotal Number of toffees in box B+A= 31\nDifference in Number of toffees in box F-E=7\nNumber of toffees in box F+8= Box contains highest\nNow combining both Statement I and II-\nSo, Box C of Blue color contain 25 toffees.\nSol.\nDirections (36-40):"
+  },
+  {
+   "id": "2017-q36",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following is sitting in a row?",
+   "options": {
+    "A": "X",
+    "B": "V",
+    "C": "O",
+    "D": "U",
+    "E": "M"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-40): Study the following information carefully and answer the questions that\nfollow:\nSeven persons are sitting in a straight line. Four of them are facing south and remaining of\nthem are facing north. They also like different fruits Apple, banana, grapes, guava, kiwi, mango and\norange but not necessarily in the same order. Those seven people are also sitting in alphabetical order\nfrom left end.\nThe person who likes grapes sits second to the left of P. Two persons sit between the one who likes\ngrapes and the one who likes banana. The immediate neighbours of the one, who likes banana faces\nopposite directions (i.e. if one faces to north then the other faces to south vice versa). Q likes kiwi. The\none who likes mango sits second to the right to Q. Only one person sits between R and the one, who\nlikes guava. The persons who like banana and Apple are immediate neighbours. The one, who likes\norange sits third to the right of the person who likes Mango. Q and R face opposite directions (i.e. If\none faces north then the other faces south vice versa). The one who likes banana faces south. The\nperson who likes guava faces north."
+  },
+  {
+   "id": "2017-q37",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following person faces north\ndirection?",
+   "options": {
+    "A": "R",
+    "B": "S",
+    "C": "P",
+    "D": "Q",
+    "E": "O"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (36-40): Study the following information carefully and answer the questions that\nfollow:\nSeven persons are sitting in a straight line. Four of them are facing south and remaining of\nthem are facing north. They also like different fruits Apple, banana, grapes, guava, kiwi, mango and\norange but not necessarily in the same order. Those seven people are also sitting in alphabetical order\nfrom left end.\nThe person who likes grapes sits second to the left of P. Two persons sit between the one who likes\ngrapes and the one who likes banana. The immediate neighbours of the one, who likes banana faces\nopposite directions (i.e. if one faces to north then the other faces to south vice versa). Q likes kiwi. The\none who likes mango sits second to the right to Q. Only one person sits between R and the one, who\nlikes guava. The persons who like banana and Apple are immediate neighbours. The one, who likes\norange sits third to the right of the person who likes Mango. Q and R face opposite directions (i.e. If\none faces north then the other faces south vice versa). The one who likes banana faces south. The\nperson who likes guava faces north."
+  },
+  {
+   "id": "2017-q38",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following fruit does R like?",
+   "options": {
+    "A": "Grapes",
+    "B": "Guava",
+    "C": "Mango",
+    "D": "Apple",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (36-40): Study the following information carefully and answer the questions that\nfollow:\nSeven persons are sitting in a straight line. Four of them are facing south and remaining of\nthem are facing north. They also like different fruits Apple, banana, grapes, guava, kiwi, mango and\norange but not necessarily in the same order. Those seven people are also sitting in alphabetical order\nfrom left end.\nThe person who likes grapes sits second to the left of P. Two persons sit between the one who likes\ngrapes and the one who likes banana. The immediate neighbours of the one, who likes banana faces\nopposite directions (i.e. if one faces to north then the other faces to south vice versa). Q likes kiwi. The\none who likes mango sits second to the right to Q. Only one person sits between R and the one, who\nlikes guava. The persons who like banana and Apple are immediate neighbours. The one, who likes\norange sits third to the right of the person who likes Mango. Q and R face opposite directions (i.e. If\none faces north then the other faces south vice versa). The one who likes banana faces south. The\nperson who likes guava faces north."
+  },
+  {
+   "id": "2017-q39",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "If apple is related to P and Banana is related to Q then kiwi is related to whom?",
+   "options": {
+    "A": "R",
+    "B": "S",
+    "C": "T",
+    "D": "O",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (36-40): Study the following information carefully and answer the questions that\nfollow:\nSeven persons are sitting in a straight line. Four of them are facing south and remaining of\nthem are facing north. They also like different fruits Apple, banana, grapes, guava, kiwi, mango and\norange but not necessarily in the same order. Those seven people are also sitting in alphabetical order\nfrom left end.\nThe person who likes grapes sits second to the left of P. Two persons sit between the one who likes\ngrapes and the one who likes banana. The immediate neighbours of the one, who likes banana faces\nopposite directions (i.e. if one faces to north then the other faces to south vice versa). Q likes kiwi. The\none who likes mango sits second to the right to Q. Only one person sits between R and the one, who\nlikes guava. The persons who like banana and Apple are immediate neighbours. The one, who likes\norange sits third to the right of the person who likes Mango. Q and R face opposite directions (i.e. If\none faces north then the other faces south vice versa). The one who likes banana faces south. The\nperson who likes guava faces north."
+  },
+  {
+   "id": "2017-q40",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following combination is true?",
+   "options": {
+    "A": "P-Apple",
+    "B": "R-Banana",
+    "C": "S-orange",
+    "D": "O-grapes",
+    "E": "T-guava"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (36-40): Study the following information carefully and answer the questions that\nfollow:\nSeven persons are sitting in a straight line. Four of them are facing south and remaining of\nthem are facing north. They also like different fruits Apple, banana, grapes, guava, kiwi, mango and\norange but not necessarily in the same order. Those seven people are also sitting in alphabetical order\nfrom left end.\nThe person who likes grapes sits second to the left of P. Two persons sit between the one who likes\ngrapes and the one who likes banana. The immediate neighbours of the one, who likes banana faces\nopposite directions (i.e. if one faces to north then the other faces to south vice versa). Q likes kiwi. The\none who likes mango sits second to the right to Q. Only one person sits between R and the one, who\nlikes guava. The persons who like banana and Apple are immediate neighbours. The one, who likes\norange sits third to the right of the person who likes Mango. Q and R face opposite directions (i.e. If\none faces north then the other faces south vice versa). The one who likes banana faces south. The\nperson who likes guava faces north."
+  },
+  {
+   "id": "2017-q41",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "The US President has downsized his country’s nuclear arsenal, helped to negotiate a deal to\nhalt Iran’s nuclear-weapons programme and led a global initiative to secure radioactive materials.\nBut his legacy on nuclear issues remains uncertain, as the progress in securing nuclear materials\nhas been slow.\nWhich of the following is an assumption of the speaker?",
+   "options": {
+    "A": "There could be a break in the president’s initiative at securing radioactive materials.",
+    "B": "One’s lasting fame depends on the velocity with which one’s initiatives are carried out.",
+    "C": "The deteriorating progress will eventually lead to the failure of the initiative.",
+    "D": "The US can never convince a country to give up its nuclear initiatives.",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "explanation": "The argument in the given text is that the US president cannot sustain his legacy because of the\nslow progress of his initiative, i.e. ‘securing nuclear materials’, which, in other words, means that if\nhe can speed up his initiative, he can have a lasting glory. So, the underlying assumption here is that\nwhether one has a lasting glory or not depends on how fast their initiatives progress. The assumption\ncomes out only in option (b). Hence, it is the right answer.\nDirection (42-45):\nIn this new pattern coding decoding question only one word and one number is arranged in each\nstep. Let us understand the logic behind it- In each step the words and the numbers both are\narranged from the left end. For words- The word which has highest place value according to\nalphabetical series is arranged first and each letter of each word is replaced by its second succeeding\nletter according to alphabetical series and same will be followed in each step. For numbers- Numbers\nare arranged in descending order from left end in such a way that each number is multiplied by two.\nInput- olpu htqs 21 73 48 9 xcek bdgv\nStep I: zegm 146 olpu htqs 21 48 9 bdgv\nStep II: qnrw 96 zegm 146 htqs 21 9 bdgv\nStep III: "
+  },
+  {
+   "id": "2017-q42",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Para Jumbles",
+   "question": "What will be the resultant if fifth number fr\nfrom right end of step III?",
+   "options": {
+    "A": "153",
+    "B": "106",
+    "C": "117",
+    "D": "98",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (42-45): A word and number arrangement machine when given an input line of words\nand numbers rearranges them following a particular rule in each step. The following is an\nillustration of input and rearrangement.\nInput- njes glfu 53 18 31 44 wird dect\nStep I: yktf 106 njes glfu 18 31 44 dect\nStep II: plgu 88 yktf 106 glfu 18 31 dect\nStep III: inhw 62 plgu 88 yktf 106 18 dect\nStep IV: fgev 36 inhw 62 plgu 88 yktf 106\nAnswer the following questions based on the following input: -\nInput- olpu htqs 21 73 48 9 xcek bdgv"
+  },
+  {
+   "id": "2017-q43",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Para Jumbles",
+   "question": "What will be the third step of the given inpu",
+   "options": {
+    "A": "Step III-42 jvsu qnrw 96 zegm 146 9 bdgv",
+    "B": "Step III- jvsu 42 qnrw 96 zegm 146 bdgv 9",
+    "C": "Step III- jvsu 42 qnrw zegm 96 146 9 bdgv",
+    "D": "Step III- jvsu 42 qnrw 96 zegm 146 9 bdgv",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (42-45): A word and number arrangement machine when given an input line of words\nand numbers rearranges them following a particular rule in each step. The following is an\nillustration of input and rearrangement.\nInput- njes glfu 53 18 31 44 wird dect\nStep I: yktf 106 njes glfu 18 31 44 dect\nStep II: plgu 88 yktf 106 glfu 18 31 dect\nStep III: inhw 62 plgu 88 yktf 106 18 dect\nStep IV: fgev 36 inhw 62 plgu 88 yktf 106\nAnswer the following questions based on the following input: -\nInput- olpu htqs 21 73 48 9 xcek bdgv"
+  },
+  {
+   "id": "2017-q44",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Para Jumbles",
+   "question": "Which of the following word/number will\nstep II?",
+   "options": {
+    "A": "96",
+    "B": "146",
+    "C": "zegm",
+    "D": "bdgv",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (42-45): A word and number arrangement machine when given an input line of words\nand numbers rearranges them following a particular rule in each step. The following is an\nillustration of input and rearrangement.\nInput- njes glfu 53 18 31 44 wird dect\nStep I: yktf 106 njes glfu 18 31 44 dect\nStep II: plgu 88 yktf 106 glfu 18 31 dect\nStep III: inhw 62 plgu 88 yktf 106 18 dect\nStep IV: fgev 36 inhw 62 plgu 88 yktf 106\nAnswer the following questions based on the following input: -\nInput- olpu htqs 21 73 48 9 xcek bdgv"
+  },
+  {
+   "id": "2017-q45",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Para Jumbles",
+   "question": "What will be the twice of the difference of\nnumber from right end of step IV?",
+   "options": {
+    "A": "14",
+    "B": "12",
+    "C": "28",
+    "D": "44",
+    "E": "None of these\nrom the left end of step I is added to fifth number\nut?\nbe fourth to the left of sixth from the left end in\nsixth number from the left end of step I and fifth\nW"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (42-45): A word and number arrangement machine when given an input line of words\nand numbers rearranges them following a particular rule in each step. The following is an\nillustration of input and rearrangement.\nInput- njes glfu 53 18 31 44 wird dect\nStep I: yktf 106 njes glfu 18 31 44 dect\nStep II: plgu 88 yktf 106 glfu 18 31 dect\nStep III: inhw 62 plgu 88 yktf 106 18 dect\nStep IV: fgev 36 inhw 62 plgu 88 yktf 106\nAnswer the following questions based on the following input: -\nInput- olpu htqs 21 73 48 9 xcek bdgv"
+  },
+  {
+   "id": "2017-q46",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "(421.98 + 478.21) ÷ ? = 60.029",
+   "options": {
+    "A": "6",
+    "B": "8",
+    "C": "9",
+    "D": "12",
+    "E": "15"
+   },
+   "correctAnswer": "E",
+   "explanation": "(422 + 478) ÷ ? ≃ 60\n900\n?≃ = 15\n60"
+  },
+  {
+   "id": "2017-q47",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "√𝟐𝟓𝟕 × 19.17 + 8.15 × 13.78 = ?",
+   "options": {
+    "A": "406",
+    "B": "450",
+    "C": "432",
+    "D": "416",
+    "E": "392"
+   },
+   "correctAnswer": "D",
+   "explanation": "? ≃ √256 × 19 + 8 × 14\n? ≃ 16 × 19 + 8 × 14 = 416"
+  },
+  {
+   "id": "2017-q48",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "16.217 × 23.88 + ? = 18.98 × 32.12",
+   "options": {
+    "A": "216",
+    "B": "224",
+    "C": "200",
+    "D": "228",
+    "E": "250"
+   },
+   "correctAnswer": "B",
+   "explanation": "16 × 24 + ? ≃ 19 × 32\n? = 608 – 384 = 224"
+  },
+  {
+   "id": "2017-q49",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "27.897 × 16.21 = ? × 13.98 + 69.87",
+   "options": {
+    "A": "15",
+    "B": "22",
+    "C": "27",
+    "D": "32",
+    "E": "39"
+   },
+   "correctAnswer": "C",
+   "explanation": "28 × 16 ≃ ? × 14 + 70\n448 ≃ ? × 14 + 70\n378\n?= = 27\n14"
+  },
+  {
+   "id": "2017-q50",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "272.112 + 189.98 + 84.101 = ? × 12.89 × 6.11",
+   "options": {
+    "A": "5",
+    "B": "7",
+    "C": "9",
+    "D": "11",
+    "E": "13\n2\nWebsi\nEMORY BASED\nin place of question mark (?) in the following"
+   },
+   "correctAnswer": "B",
+   "explanation": "272 + 190 + 84 ≃ ? × 13 × 6\n546\n⇒ ?≃ = 7\n13×6"
+  },
+  {
+   "id": "2017-q51",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "117.5, 117, 119, 111, 143, ?",
+   "options": {
+    "A": "9",
+    "B": "12",
+    "C": "15",
+    "D": "18",
+    "E": "21"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (6-10): What will come in the place o\nseries?",
+   "explanation": "2\nW\nemory Based (Solutions)"
+  },
+  {
+   "id": "2017-q52",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "15, 12, 31, 148, ?",
+   "options": {
+    "A": "1039",
+    "B": "1011",
+    "C": "1012",
+    "D": "1024",
+    "E": "1027"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (6-10): What will come in the place o\nseries?"
+  },
+  {
+   "id": "2017-q53",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "1, 13, 83, 419, 1679, ?",
+   "options": {
+    "A": "5029",
+    "B": "5039",
+    "C": "5019",
+    "D": "5049",
+    "E": "5059"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (6-10): What will come in the place o\nseries?"
+  },
+  {
+   "id": "2017-q54",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "12, 25, 48, 99, 194, 393, ?",
+   "options": {
+    "A": "780",
+    "B": "786",
+    "C": "792",
+    "D": "783",
+    "E": "789"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (6-10): What will come in the place o\nseries?"
+  },
+  {
+   "id": "2017-q55",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "3, 11, 31, 69, 131, ?",
+   "options": {
+    "A": "215",
+    "B": "217",
+    "C": "221",
+    "D": "223",
+    "E": "213\n3\nW\nof the question mark (?) in the following number"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-10): What will come in the place o\nseries?"
+  },
+  {
+   "id": "2017-q56",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the ratio of number of tickets sold to males by C3\ntickets sold to females by C3 and C5 theatre together.",
+   "options": {
+    "A": "14 : 19",
+    "B": "15 : 17",
+    "C": "20 : 23",
+    "D": "16 : 19",
+    "E": "14 : 17"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (11-15): Table given below shows number of ticket\nof tickets sold to children and remaining ticket sold to adul\ncarefully and answer the following questions.\nTicket sold to Ticket sold to Adults\nTheatre\nchildren (Male : Female)\nC1 15 6 : 7\nC2 10 3 : 4\nC3 20 2 : 3\nC4 14 6 : 5\nC5 8 5 : 4\nC6 12 9 : 8\nTotal 80 tickets are sold in each theatre.",
+   "explanation": "Number of tickets sold to males by C3 and C6 theatre together\n2 9\n= (80 –20)× +(80 –12)×\n5 17\n2 9\n= 60× +68×\n5 17\n= 24+36\n= 60\nNumber of tickets sold to females by C3 and C5 theatre together\n3 4\n= (80 –20)× +(80 –8)×\n5 9\n3 4\n= 60× +72×\n5 9\n= 36 + 32\n= 68\n60 15\nRequired ratio = =\n68 17\n3 Adda24\nWebsite:store.a\n47 | No. 1 APP for Banking & SSC Preparation"
+  },
+  {
+   "id": "2017-q57",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Number of female who bought ticket from C2 and C4\nthan number of males who bought ticket from C5 theatre.\n1",
+   "options": {
+    "A": "33 %\n3",
+    "B": "50%\n2",
+    "C": "66 %\n3",
+    "D": "75%",
+    "E": "87.5%"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (11-15): Table given below shows number of ticket\nof tickets sold to children and remaining ticket sold to adul\ncarefully and answer the following questions.\nTicket sold to Ticket sold to Adults\nTheatre\nchildren (Male : Female)\nC1 15 6 : 7\nC2 10 3 : 4\nC3 20 2 : 3\nC4 14 6 : 5\nC5 8 5 : 4\nC6 12 9 : 8\nTotal 80 tickets are sold in each theatre.",
+   "explanation": "Number of female who bought ticket from C2 and C4 theatre\n4 5\n= (80 –10)× +(80–14)×\n7 11\n= 40 + 30\n= 70\nNumber of male who bought ticket from C5 theatre\n5\n= (80 –8)×\n9\n5\n= 72×\n9\n= 40\n70−40\nRequired % = ×100\n40\n30\n= ×100 = 75%\n40"
+  },
+  {
+   "id": "2017-q58",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If per ticket price for children, male and female is Rs.\nThen find the total revenue earn by C4 theater.",
+   "options": {
+    "A": "16600",
+    "B": "15400",
+    "C": "16800",
+    "D": "15800",
+    "E": "16400\n4 Adda2\nWebsite:store\nts sold in six different theatres, number\nlts [male and female]. Study the data\nand C6 theatre together to number of\ntheater together is what percent more\n150, Rs. 200 and Rs. 250 respectively.\n247 | No. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (11-15): Table given below shows number of ticket\nof tickets sold to children and remaining ticket sold to adul\ncarefully and answer the following questions.\nTicket sold to Ticket sold to Adults\nTheatre\nchildren (Male : Female)\nC1 15 6 : 7\nC2 10 3 : 4\nC3 20 2 : 3\nC4 14 6 : 5\nC5 8 5 : 4\nC6 12 9 : 8\nTotal 80 tickets are sold in each theatre.",
+   "explanation": "Total revenue earns by C4 theatre\n6 5\n= 14×150+(80 –14)× ×200+(80 –14)× ×250\n11 11\n6 5\n= 2100+66× ×200+66× ×250\n11 11\n= 2100 + 7200 + 7500\n= 16800"
+  },
+  {
+   "id": "2017-q59",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the average number of male who bought tickets fro",
+   "options": {
+    "A": "30",
+    "B": "28",
+    "C": "32",
+    "D": "34",
+    "E": "36"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (11-15): Table given below shows number of ticket\nof tickets sold to children and remaining ticket sold to adul\ncarefully and answer the following questions.\nTicket sold to Ticket sold to Adults\nTheatre\nchildren (Male : Female)\nC1 15 6 : 7\nC2 10 3 : 4\nC3 20 2 : 3\nC4 14 6 : 5\nC5 8 5 : 4\nC6 12 9 : 8\nTotal 80 tickets are sold in each theatre.",
+   "explanation": "Number of male who bought ticket from C1, C2 and C3 togeth\n6 3 2\n= (80 –15)× +(80 –10)× +(80 –20)×\n13 7 5\n= 30 + 30 + 24\n= 84\n84\nRequired average = = 28\n3\n4 Add\nWebsite:stor\ntogether\nher\nda247 | No. 1 APP for Banking & SSC Preparation"
+  },
+  {
+   "id": "2017-q60",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Number of males who bought ticket from C4, C5 and\nnumber of females who bought ticket from same theatres.",
+   "options": {
+    "A": "18",
+    "B": "20",
+    "C": "21",
+    "D": "24",
+    "E": "26"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (11-15): Table given below shows number of ticket\nof tickets sold to children and remaining ticket sold to adul\ncarefully and answer the following questions.\nTicket sold to Ticket sold to Adults\nTheatre\nchildren (Male : Female)\nC1 15 6 : 7\nC2 10 3 : 4\nC3 20 2 : 3\nC4 14 6 : 5\nC5 8 5 : 4\nC6 12 9 : 8\nTotal 80 tickets are sold in each theatre.",
+   "explanation": "Number of males who bought ticket from C4, C5 and C6 together\n6 5 9\n= (80 –14)× +(80 –8)× +(80 –12)×\n11 9 17\n= 36 + 40 + 36\n= 112\nNumber of females who bought ticket from C4, C5 and C6 together\n5 4 8\n= (80 –14)× +(80 –8)× +(80 –12)×\n11 9 17\n= 30 + 32 + 32\n= 94\nRequired difference = 112 – 94 = 18"
+  },
+  {
+   "id": "2017-q61",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Quadratic Equations",
+   "question": "(i) 2x² – 5x + 3 = 0\n(ii) 3y² – 4y + 1 = 0",
+   "options": {
+    "A": "if x>y",
+    "B": "if x≥y",
+    "C": "if x<y",
+    "D": "if x ≤y",
+    "E": "if x = y or no relation can be established between x and y."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (16-20): In each of these questions, two equation\nsolve both the equations and give answer",
+   "explanation": "(i) 2x² – 5x + 3 = 0\n2x² – 2x – 3x + 3 = 0\n2x (x – 1) – 3(x – 1) = 0\n(x – 1) (2x – 3) = 0\n3\nx = 1,\n2\n(ii) 3y² – 4y + 1 = 0\n3y² – 3y – y + 1 = 0\n3y(y – 1) –1 (y – 1) = 0\n(3y – 1) (y – 1) = 0\n1\n𝑦 = ,1\n3\nx≥y"
+  },
+  {
+   "id": "2017-q62",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Quadratic Equations",
+   "question": "(i) x² – 17x + 72 = 0\n(ii) y² – 27y + 180 = 0",
+   "options": {
+    "A": "if x>y",
+    "B": "if x≥y",
+    "C": "if x<y",
+    "D": "if x ≤y",
+    "E": "if x = y or no relation can be established between x and y."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (16-20): In each of these questions, two equation\nsolve both the equations and give answer",
+   "explanation": "(i) x² – 17x + 72 = 0\nx² - 9x – 8x + 72 = 0\nx(x – 9) – 8 (x – 9) = 0\n(x – 8) (x – 9) = 0\nx = 8, 9\n(ii) y² – 27y + 180 = 0\ny² – 12y – 15y + 180 = 0\ny(y – 12) – 15 (y – 12) = 0\n(y – 15) (y – 12) = 0\ny = 15, 12\ny > x\n\nWebsite:store.adda\nNo. 1 APP for Banking & SSC Preparation"
+  },
+  {
+   "id": "2017-q63",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Quadratic Equations",
+   "question": "(i) (x – 12)² = 0\n(ii) y² – 21y + 108 = 0",
+   "options": {
+    "A": "if x>y",
+    "B": "if x≥y",
+    "C": "if x<y",
+    "D": "if x ≤y",
+    "E": "if x = y or no relation can be established between x and y."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (16-20): In each of these questions, two equation\nsolve both the equations and give answer",
+   "explanation": "(i) (x – 12)² = 0\nx – 12 = 0\nx = 12\n(ii) y² – 21y + 108 = 0\ny² – 12y – 9y + 108 = 0\ny (y – 12) – 9 (y – 12) = 0\n(y – 9) (y – 12) = 0\ny = 9, 12\nx ≥ y"
+  },
+  {
+   "id": "2017-q64",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Quadratic Equations",
+   "question": "(i) 2x² + 7x + 5 = 0\n(ii) 3y² + 12y + 9 = 0",
+   "options": {
+    "A": "if x>y",
+    "B": "if x≥y",
+    "C": "if x<y",
+    "D": "if x ≤y",
+    "E": "if x = y or no relation can be established between x and y."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (16-20): In each of these questions, two equation\nsolve both the equations and give answer",
+   "explanation": "(i) 2x² + 7x + 5 = 0\n2x² + 2x + 5x + 5 = 0\n2x (x + 1) + 5 (x + 1) = 0\n(2x + 5) (x + 1) = 0\n–5\n𝑥 = ,–1\n2\n(ii) 3y² + 12y + 9 = 0\n3y² + 9y + 3y + 9 = 0\n3y (y + 3) +3 (y + 3) = 0\n(3y + 3) (y + 3) = 0\ny = –1, – 3\nNo relation can be established."
+  },
+  {
+   "id": "2017-q65",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Quadratic Equations",
+   "question": "(i) x² + 2x – 35 = 0\n(ii) y² + 15y + 56 = 0\n5 Adda2\nWebsite:store\nom C1, C2 and C3 theatre together.\nC6 together is how much more than\nns (i) and (ii) are given. You have to\n247 | No. 1 APP for Banking & SSC Preparation",
+   "options": {
+    "A": "if x>y",
+    "B": "if x≥y",
+    "C": "if x<y",
+    "D": "if x ≤y",
+    "E": "if x = y or no relation can be established between x and y."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (16-20): In each of these questions, two equation\nsolve both the equations and give answer",
+   "explanation": "(i) x² + 2x – 35 = 0\nx² + 7x – 5x – 35 = 0\nx (x + 7) – 5 (x + 7) = 0\n(x – 5) (x + 7) = 0\nx = 5, –7\n(ii) y² + 15y + 56 = 0\ny² + 7y + 8y + 56 = 0\ny (y + 7) + 6 (y + 7) = 0\n(y + 8) (y + 7) = 0\ny = – 8, – 7\nx ≥ y\n6\nW"
+  },
+  {
+   "id": "2017-q71",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Is ‘Z’ a positive integer?\n(A) Z⁷ > Z\n(B) Z⁸ > Z\n𝟏 𝟏",
+   "options": {
+    "A": "if the Statement ‘A’ alone is sufficient to answer the question but the Statement ‘B’ alone is not\nsufficient",
+    "B": "if the Statement ‘B’ alone is sufficient to answer the question but the Statement ‘A’ alone is not\nsufficient",
+    "C": "if both Statement ‘A’ and ‘B’ together are needed to answer the question",
+    "D": "if either the Statement ‘A’ alone or Statement ‘B’ alone is sufficient to answer the question",
+    "E": "if you cannot get the answer from both the Statements together"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (26-30): The following questions are accompanied by two statements (A) and (B). You\nhave to determine which statement(s) is/are sufficient /necessary to answer the questions",
+   "explanation": "From only (A) we can say whether Z is a positive integer or not\nExplanation: - If we look at Statement A, the condition of Z being a positive integer is being satisfied\nas putting a negative value will give Z⁷ < Z. Whereas, in the Statement B, putting both negative as\nwell as positive values of Z will satisfy \"Z⁸ > Z\". So, we conjecture that option ‘a’is the correct option."
+  },
+  {
+   "id": "2017-q72",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the value of 𝟒𝐚 +𝟒𝐛 ?\n6\n(A) Sum of inverse of a and b is equals to\n5\n(B) Multiplication ‘a’ and ‘b’ is equals to 5",
+   "options": {
+    "A": "if the Statement ‘A’ alone is sufficient to answer the question but the Statement ‘B’ alone is not\nsufficient",
+    "B": "if the Statement ‘B’ alone is sufficient to answer the question but the Statement ‘A’ alone is not\nsufficient",
+    "C": "if both Statement ‘A’ and ‘B’ together are needed to answer the question",
+    "D": "if either the Statement ‘A’ alone or Statement ‘B’ alone is sufficient to answer the question",
+    "E": "if you cannot get the answer from both the Statements together"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (26-30): The following questions are accompanied by two statements (A) and (B). You\nhave to determine which statement(s) is/are sufficient /necessary to answer the questions",
+   "explanation": "1 1\nFrom (A) and (B) together value of 4a +4b can be find out.\nExplanation: -\n1 1 6\nFrom (A) + =\n𝑎 𝑏 5\nFrom (B) 𝑎𝑏 = 5\n1 1\nSo, value of 4a +4b can be find out."
+  },
+  {
+   "id": "2017-q73",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "In how many days 14 men can complete a piece of work?\n(A) If 18 women can complete the same piece of work in 24 days.\n(B) If 28 children can complete the same piece of work in 56 days.",
+   "options": {
+    "A": "if the Statement ‘A’ alone is sufficient to answer the question but the Statement ‘B’ alone is not\nsufficient",
+    "B": "if the Statement ‘B’ alone is sufficient to answer the question but the Statement ‘A’ alone is not\nsufficient",
+    "C": "if both Statement ‘A’ and ‘B’ together are needed to answer the question",
+    "D": "if either the Statement ‘A’ alone or Statement ‘B’ alone is sufficient to answer the question",
+    "E": "if you cannot get the answer from both the Statements together"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (26-30): The following questions are accompanied by two statements (A) and (B). You\nhave to determine which statement(s) is/are sufficient /necessary to answer the questions",
+   "explanation": "We can’t find the answer as we don’t know the capacity of men. In statement ‘A’ and ‘B’, we are\ngiven about the capacity of women and children not about men."
+  },
+  {
+   "id": "2017-q74",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "When one ball is drawn at random from an urn contain\nis red?\n(A). The urn contains 10 yellow and 8 green balls.\n(B). The urn contains all colored balls.",
+   "options": {
+    "A": "if the Statement ‘A’ alone is sufficient to answer the question but the Statement ‘B’ alone is not\nsufficient",
+    "B": "if the Statement ‘B’ alone is sufficient to answer the question but the Statement ‘A’ alone is not\nsufficient",
+    "C": "if both Statement ‘A’ and ‘B’ together are needed to answer the question",
+    "D": "if either the Statement ‘A’ alone or Statement ‘B’ alone is sufficient to answer the question",
+    "E": "if you cannot get the answer from both the Statements together"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (26-30): The following questions are accompanied by two statements (A) and (B). You\nhave to determine which statement(s) is/are sufficient /necessary to answer the questions",
+   "explanation": "We can’t find the chance of getting a red ball because we don’t know the number of red balls."
+  },
+  {
+   "id": "2017-q75",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Is ‘w’ an integer?\n(A). 3w is an odd number.\n(B). 2w is an even number.",
+   "options": {
+    "A": "if the Statement ‘A’ alone is sufficient to answer the question but the Statement ‘B’ alone is not\nsufficient",
+    "B": "if the Statement ‘B’ alone is sufficient to answer the question but the Statement ‘A’ alone is not\nsufficient",
+    "C": "if both Statement ‘A’ and ‘B’ together are needed to answer the question",
+    "D": "if either the Statement ‘A’ alone or Statement ‘B’ alone is sufficient to answer the question",
+    "E": "if you cannot get the answer from both the Statements together"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (26-30): The following questions are accompanied by two statements (A) and (B). You\nhave to determine which statement(s) is/are sufficient /necessary to answer the questions",
+   "explanation": "When taking both statements together 3w = odd\nA and B is possible only when w is an integer\nSo, both the statements required to answer the questi\nSolutions (31-35)\nTotal number of girls in St. Xavier college and Vijaya\nLet, Number of boys in St. Xavier college = x\nAnd, Number of boys in Vijaya college = y\nATQ,\nx + y = 810 …(i)\n2 2\nx+ y = 420…(ii)\n3 5\nOn solving (i) & (ii)\nx = 360, y = 450\nNumber of girls in St. Xavier college\n2\n= ×360\n3\n= 240\nNumber of girls in Vijaya college\n2\n= ×450\n5\n= 180\nSt. Xavier Vijaya\nBoys 360 450\nGirls 240 180"
+  },
+  {
+   "id": "2017-q76",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Number of girls in Vijay college is what percent of the",
+   "options": {
+    "A": "50%",
+    "B": "62.5%",
+    "C": "75%\n2",
+    "D": "66 %\n3",
+    "E": "87.5%"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (31-35): Data regarding number of boys & girls in\nAverage no. of Girls in St. Xavier college and Vijaya Colle\nthe college is 810. Number of Girls is 2/3 of boys & number\nXavier college and in Vijaya College respectively.",
+   "explanation": "180\nRequired% = ×100\n240\n= 75%"
+  },
+  {
+   "id": "2017-q77",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Average number of girls in St. Xavier college\nand ‘X’ college is 320. If total number of students in\n‘X’ college is 25% more than total number of\nstudents in St. Xavier college then find the number\nof boys in ‘X’ college.",
+   "options": {
+    "A": "450",
+    "B": "400",
+    "C": "375",
+    "D": "350",
+    "E": "300"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (31-35): Data regarding number of boys & girls in\nAverage no. of Girls in St. Xavier college and Vijaya Colle\nthe college is 810. Number of Girls is 2/3 of boys & number\nXavier college and in Vijaya College respectively.",
+   "explanation": "Girls in ‘X’ college = 2 × 320 – 240 = 400\nTotal no. of students in ‘X’ colleges\n125\n= ×[360+240]\n100\n= 750\nNumber of boys in ‘X’ college = 750 – 400 = 350\n9\nWe\nnumber and 2w = Even number\nion.\ncollege = 210 × 2 = 420"
+  },
+  {
+   "id": "2017-q78",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the difference between the total number\nof students in Vijaya college to the total number of\nstudents in St. Xavier college.",
+   "options": {
+    "A": "15",
+    "B": "20",
+    "C": "25",
+    "D": "30",
+    "E": "35\n8 Adda\nWebsite:stor\nning 25 balls, what is the chance that it\nn both the colleges is as follows: -\nege is 210 & total number of boys in both\nof Girls is 2/5 of number of Boys in St.\nnumber of girls in St. Xavier College.\na247 | No. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (31-35): Data regarding number of boys & girls in\nAverage no. of Girls in St. Xavier college and Vijaya Colle\nthe college is 810. Number of Girls is 2/3 of boys & number\nXavier college and in Vijaya College respectively.",
+   "explanation": "Required difference\n= 450 + 180 – 360 – 240\n= 630 – 600\n= 30"
+  },
+  {
+   "id": "2017-q79",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Ratio between number of boys in Vijaya college to numb\nnumber of girls in ‘Y’ college is 20% less than that in Vijay\nstudents in ‘Y’ college?",
+   "options": {
+    "A": "784",
+    "B": "794",
+    "C": "789",
+    "D": "798",
+    "E": "778"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (31-35): Data regarding number of boys & girls in\nAverage no. of Girls in St. Xavier college and Vijaya Colle\nthe college is 810. Number of Girls is 2/3 of boys & number\nXavier college and in Vijaya College respectively.",
+   "explanation": "Number of boys in ‘Y’ college\n450\n= ×13 = 650\n9\nNumber of girls in ‘Y’ college\n80\n= ×180\n100\n= 144\nTotal number of students in ‘Y’ college\n= 650 + 144\n= 794"
+  },
+  {
+   "id": "2017-q80",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Number of boys in Vijaya college is what percent more\ncollege?",
+   "options": {
+    "A": "32.5%",
+    "B": "20%",
+    "C": "50%",
+    "D": "37.5%",
+    "E": "25%"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (31-35): Data regarding number of boys & girls in\nAverage no. of Girls in St. Xavier college and Vijaya Colle\nthe college is 810. Number of Girls is 2/3 of boys & number\nXavier college and in Vijaya College respectively.",
+   "explanation": "450 –360\nRequired% = ×100\n360\n= 25%\n10\nW"
+  },
+  {
+   "id": "2017-q81",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "15 men can do a piece of work in ‘X’ days. 21 women can\nmen can do a piece of work in ‘Y’ days and 63 women can do\nthe value of ‘X’ ?",
+   "options": {
+    "A": "14",
+    "B": "18",
+    "C": "28",
+    "D": "24",
+    "E": "32"
+   },
+   "correctAnswer": "C",
+   "explanation": "15 men can complete the work in ‘X’ days\n1 men can complete the work in ‘15X’ days …(i)\n21 women can complete the work in (X – 4) days\n1 women can complete the work in 21(X – 4) days …(ii)\nAnd also,\n35 men can complete the work in ‘Y’ days\n1 men can complete the work in ‘35Y’ days …(iii)\n63 women can complete the work in ‘Y – 4’ days\n1 women can complete the work in 63 (Y – 4) days …(iv)\nEquate (i) & (iii) and (ii) & (iv)\nX 7 3\n15X = 35Y ⇒ = ⇒ Y = X …..(v)\nY 3 7\n21(X – 4) = 63 (Y – 4) ⇒ X – 4 = 3Y – 12\n⇒ 3Y – X = 8 …(vi)\nUsing (v) and (vi)\n3\n3( X)–X = 8\n7\n9X–7X\n= 8\n7\n8×7\n⇒ X = = 28\n2"
+  },
+  {
+   "id": "2017-q82",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Cost price of article A is double then that of article B\narticle 20% more than the cost price. If at the time of sale shop\n17% profit on total. Find the cost price of article A?",
+   "options": {
+    "A": "100",
+    "B": "200",
+    "C": "150",
+    "D": "250",
+    "E": "50"
+   },
+   "correctAnswer": "B",
+   "explanation": "Let C.P. of A = 2x\nC.P. of B = x\nTotal cost price = 3x\n12\nMark up price = 3x×\n10\n= 3.6x\nATQ,\n3.6x – 9 = 3x × 1.17\n⇒ 3.6x – 3.51x = 9\n⇒ 0.09x = 9\n⇒ x = 100\nC.P. of article A = 200\n11\nWebsit"
+  },
+  {
+   "id": "2017-q83",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "A committee of 5 people is to be formed among 4 girls\nthat the committee will have less number of boys than girls?",
+   "options": {
+    "A": "3/14",
+    "B": "7/13",
+    "C": "3/5",
+    "D": "5/14",
+    "E": "None of these\n9 Adda24\nWebsite:store.a\nber of boys in ‘Y’ college is 9 : 13 and\nya college. Find the total number of\ne than number of boys in St. Xavier\ndo a piece of work in ‘X – 4’ days. 35\na piece of work in ‘Y – 4’ days. Find\nand shopkeeper mark up both the\npkeeper gave Rs. 9 discount and earn\nand 5 boys. What is the probability\n47 | No. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "D",
+   "explanation": "There are two cases\n1st case:\n1 boy and 4 girls\n5C × 4C 5\n1 4\nprobability = = …(i)\n9C 126\n5\n2nd case:\n2 boys & 3 girls\n5C × 4C 40\n2 3\nProbability = = …(ii)\n9C 126\n5\nAdding equation (i) and (ii)\n5 40 45\nRequired probability = + =\n126 126 126\n5\n=\n14"
+  },
+  {
+   "id": "2017-q84",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "A train running at 25 km/hr takes 18 seconds to pass a platform and it takes 12 seconds to\npass a men walking at 5 km/hr in the opposite direction. Length of train in how much more than\nlength of the platform (in m)",
+   "options": {
+    "A": "50",
+    "B": "75",
+    "C": "100",
+    "D": "125",
+    "E": "150"
+   },
+   "correctAnswer": "B",
+   "explanation": "Let, length of train = x m\nAnd, length, of platform = y m\nATQ,\n5 x+y\n25× =\n18 18\n⇒ x + y = 125 ...(i)\nAnd,\n5 𝑥\n(25+5)× =\n18 12\n⇒ x = 100 ...(ii)\nOn solving (i) & (ii)\ny = 25\nRequired difference = 100 – 25 = 75\n12\nW"
+  },
+  {
+   "id": "2017-q85",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Satish and Bhavya entered into a partnership with Rs 15000 and Rs 18000 respectively.\nAbhishek joined them after ‘x’ months and contributes Rs 24000 and Bhavya left ‘x’ month before\nthe end of year. If they share profit at the end of the year. If they share profit in the ratio 10 : 9 : 12.\nFind the value of ‘x’.",
+   "options": {
+    "A": "4 month",
+    "B": "6 month",
+    "C": "9 month",
+    "D": "3 month",
+    "E": "8 month"
+   },
+   "correctAnswer": "D",
+   "explanation": "15×12 10\n⇒ =\n18×(12−x) 9\n⇒ 12 – x = 9\n⇒ x = 3 month"
+  },
+  {
+   "id": "2017-q86",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Sakshi married 6 years ago. Today her age is 5/4 times her age at the time of her marriage and\nher son is 1/5 of her age. Find the ratio of Sakshi age to her son’s age after 10 years ?",
+   "options": {
+    "A": "3 : 1",
+    "B": "5 : 2",
+    "C": "5 : 3",
+    "D": "3 : 2",
+    "E": "4 : 1"
+   },
+   "correctAnswer": "B",
+   "explanation": "Let present age of Sakshi = x\nATQ,\n5\n𝑥 = (𝑥−6)\n4\n⇒ 4x = 5x – 30\n⇒ x= 30\n30\nPresent age of her son = = 6 years\n5\n30+10 40 5\nRequired ratio = = =\n6+10 16 2"
+  },
+  {
+   "id": "2017-q87",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Ravi invested Rs 18000 in scheme ‘A’ which offers 15% p.a. at\nsimple interest and Rs 15000 in scheme ‘B’ which offers 18% p.a at\ncompound interest. Find the difference between the interest earn\nfrom these two schemes after two years?",
+   "options": {
+    "A": "468",
+    "B": "396",
+    "C": "456",
+    "D": "486",
+    "E": "482"
+   },
+   "correctAnswer": "D",
+   "explanation": "18000×15×2\nInterest earn from scheme ‘A’ = = 5400\n100\n18 2\nInterest earn from Scheme ‘B’ = 15000[(1+ ) −1]\n100\n3924\n= 15000[ ]\n10000\n= 5886\nRequired difference = 5886 – 5400\n= 486\n13\nWebs\nS\n1\na\n5\n1\nt i\n\n0\ns\n1\nh\n2\n:\n:\n:\n1 8\nB\n\nh\n(\na\n1\n9\nv\n2\ny\n\na\nx )\n:\n:\n:\nA\n2 4\nb\n(\nh\n1\n1\ni s\n2\n2\nh\n\ne\nx\nk\n)"
+  },
+  {
+   "id": "2017-q88",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "An alloy of copper and aluminum has 40% c\nCopper and Zinc in the ratio 2: 7. These two alloys a\nwhat percent more/less than the quantity of copper\n1",
+   "options": {
+    "A": "11 %\n9\n1",
+    "B": "11 %\n3",
+    "C": "12%",
+    "D": "13%",
+    "E": "12.5%"
+   },
+   "correctAnswer": "E",
+   "explanation": "1st Alloy ratio Copper : Aluminium\n2 : 3\n2nd Alloy ratio Copper : Zinc\n2 : 7\nIn final alloy ratio is 5 : 3\nLet quantity → 5x and 3x\nQuantity of copper in final alloy\n2 2 8x\n= ×5x+ ×3x =\n5 9 3\nQuantity of Aluminium\n3\n= ×5x = 3x\n5\nRequired percentage\n8x\n3x –\n= 3 ×100 = 12.5%\n8x\n3"
+  },
+  {
+   "id": "2017-q89",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Two boats, travelling at 5 Km/h and 10 Km/h\nThey are now at a distance of 20 km from each othe\nbefore they collide?\n1",
+   "options": {
+    "A": "12\n1",
+    "B": "6\n1",
+    "C": "4\n1",
+    "D": "3",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "explanation": "20 4\nTime to collide = = hr\n10+5 3\n79 79\n1 minute before collision,distance = 20−( ×5+\n60 60\n237\n= 20−\n12\n1\n= km\n4\nAlternate method\nRelative speed of boats= 5+10 = 15 km/hr\nIn m/sec\n5 25\n15× = m/sec\n18 6\n25 1\nDistance covered in one minute = ×60 = 250 m =\n6 4\n14\nWeb\n×10)\nkm"
+  },
+  {
+   "id": "2017-q90",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If the volume and curved surface area of a cyli\ntotal surface area of the cylinder (in 𝐦𝟐)?",
+   "options": {
+    "A": "429",
+    "B": "419",
+    "C": "435",
+    "D": "421",
+    "E": "417"
+   },
+   "correctAnswer": "A",
+   "explanation": "πr2h 616\n=\n2πrh 352\n𝑟 = 3.5 m\n𝜋𝑟2ℎ = 616\n616\nh = = 16 m\n11×3.5\nTotal S.A.= 2𝜋𝑟ℎ+2𝜋𝑟2\n= 2πr(h+r)\n22\n= 2× ×3.5(3.5+16)\n7\n= 429 m2"
+  },
+  {
+   "id": "2017-q91",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "In an alloy, zinc and copper are in the ratio 1 :\nthe ratio 2 : 3. In what ratio should these two alloys\nelements are in ratio 5 : 8?",
+   "options": {
+    "A": "7 : 11",
+    "B": "3:10",
+    "C": "5 : 11",
+    "D": "9:11",
+    "E": "None of these\n11\nWe\ncopper. Another alloy of Copper and Zinc has\nare mixed in ratio 5:3. Quantity of aluminum is\nin final alloy.\nrespectively, head directly towards each other.\ner. How far apart are they (in Kms) one minute\ninder 616 𝐦𝟑 and 352m2 respectively, what is the\n2. In the second alloy the same elements are in\nbe mixed to form a new alloy in which the two"
+   },
+   "correctAnswer": "B",
+   "explanation": "1\n3\nRequired ratio = 65 =\n2 10\n39"
+  },
+  {
+   "id": "2017-q92",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "40 men, working 8 hours a day can do a piece of work in 15 days. Find the number of days in\nwhich second group of 60 men working 4 hrs a day can do twice the work. Assume that 3 men of\nthe first group do as much work in 2 hour as 4 men of the second group do in 3 hrs.",
+   "options": {
+    "A": "60 days",
+    "B": "40 days",
+    "C": "80 days",
+    "D": "70 days",
+    "E": "75 days"
+   },
+   "correctAnswer": "C",
+   "explanation": "Let efficiency of men of first group is M and second\n1\n3M ×2 = 4M ×3\n1 2\nM = 2M\n1 2\nwork = 40M ×8×15\n1\nAccording to question\n40M ×8×15×2 = 60M ×4×d\n1 2\nd = 80 days\n15\nW\ngroup is M"
+  },
+  {
+   "id": "2017-q93",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "A boat travel 75 km downstream and take same time as it travels 60 km in upstream. Speed of\nboat in downstream is what percent of the speed of boat in still water.\n1",
+   "options": {
+    "A": "111 %\n9\n1",
+    "B": "112 %\n2",
+    "C": "113%",
+    "D": "140%",
+    "E": "110%"
+   },
+   "correctAnswer": "A",
+   "explanation": "Let speed of boat in still water and speed of stream is x km/hr\nATQ,\n75 60\n=\n𝑥+𝑦 𝑥 –𝑦\n75x – 75y = 60x + 60y\n15x = 135y\nx = 9y\n10y\nRequired percentage = ×100\n9y\n1\n= 111 %\n9"
+  },
+  {
+   "id": "2017-q94",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "A train crosses a pole in 24 sec. A second train of same length crosses a platform in 30 sec\nwith a speed 20% more than the first train. Find out the ratio of length of train and length of\nplatform.",
+   "options": {
+    "A": "2 : 1",
+    "B": "3 : 1",
+    "C": "2 : 3",
+    "D": "3 : 2",
+    "E": "1 : 2"
+   },
+   "correctAnswer": "A",
+   "explanation": "Let length of train and platform be ‘L and ‘P’ respectively\n1st train cross the pole = 24 s\n24\n2nd train (20% faster than first train) Cross the pole = ×5 = 2\n6\nTime taken to cross platform = 30 s\nATQ,\nL+P L\n=\n30 20\n2P = L\nL 2\n=\nP 1"
+  },
+  {
+   "id": "2017-q95",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "A tank can be filled with water by two pipes A and B together in 36 minutes. If the pipe B\nwas closed after 30 minutes, the tank is filled in 40 minutes.\nThe pipe B can alone fill the tank in?",
+   "options": {
+    "A": "45 minutes",
+    "B": "60 minutes",
+    "C": "75 minutes",
+    "D": "90 minutes",
+    "E": "85 minutes\nW"
+   },
+   "correctAnswer": "D",
+   "explanation": "30 5\nIn 30 min the part of the tank will be filled by both tap = =\n36 6\n5 1\nRequired tap = 1− =\n6 6\n1\npart of the tank will be filled by tank A in 10 min.\n6\n∴ tap A will take 60 min.\n∴ tap B will take time to fill the tank\n1 1\n= −\n36 60\n1\n=\n90\n∴ Required time = 90 min.\n16 Adda2\nWebsite:store\nand y km/hr respectively.\n20 s (same length)\n247 | No. 1 APP for Banking & SSC Preparation\nW"
+  },
+  {
+   "id": "2017-q96",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most suitable title for the passage.",
+   "options": {
+    "A": "Cognition and Psychometrics.",
+    "B": "Judgment under Uncertainty.",
+    "C": "Psychological Science.",
+    "D": "Rationality and Intelligence.",
+    "E": "Sensibility versus Intelligence."
+   },
+   "correctAnswer": "D",
+   "explanation": "The passage describes the research by Daniel Kehneman and Amos Tversky’s into the\nmeasurement of judgement and decision-making. The passage states that Intelligence quotient (IQ) is\nnot enough to explain how “people make choices and assess probabilities, the (the) basic errors that\nare typical in decision-making,” and that “rational thinking skills are totally dissociated from\nintelligence.” Hence option (d) best describes the passage."
+  },
+  {
+   "id": "2017-q97",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the passage, intelligence tests at their best...\nA. are measures of cognitive functioning.\nB. ignore important cognitive capacities.\nC. are incomplete measures of one's intelligence.\nD. ignore one's suitability for academic and professional careers.\nE. are poor indicators of the capacity for right action.",
+   "options": {
+    "A": "A, B, and E",
+    "B": "A, C, and D",
+    "C": "B, D, and E",
+    "D": "B and E",
+    "E": "A and C"
+   },
+   "correctAnswer": "D",
+   "explanation": "B and E. A is incorrect because they (IQ tests) do not measure rational thinking skills, hence is\nnot a measure of cognitive functioning. B is correct in this respect. C is incorrect because they do\nmeasure intelligence, and the passage states that intelligence does not include rational thinking skills.\nD is incorrect because IQ tests are used to determine this suitability almost everywhere. They may be\ninadequate tools but they do not \"ignore\" as the option suggests. E is correct right action arises from\nrational thinking—IQ tests cannot measure these skills."
+  },
+  {
+   "id": "2017-q98",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "The passage supports which of the following inferences?\nA. People are less satisfied with their lives than they need to be.\nB. IQ tests do not provide an accurate measure of one's intelligence.\nC. It is not possible to design a test that would accurately measure one's decision making skills.\nD. For activities such as research and management high IQ scores are not very relevant.\nE. A person with more than adequate IQ is likely to be overconfident in knowledge judgments.",
+   "options": {
+    "A": "A only",
+    "B": "A and C",
+    "C": "C only",
+    "D": "B, C, and D",
+    "E": "None of the above"
+   },
+   "correctAnswer": "E",
+   "explanation": "None of the above. The passage supports none of the inferences. A—People with rational\nthinking/decision-making skills may not be dissatisfied with their lives at all. B—IQ tests do measure\none’s intelligence; the writer's complaint is that decision-making abilities are not assessed by IQ tests.\nC—The writer states that such tests can be designed, but finance may be the only constraint. D—The\npassage does not clearly support this inference; passage suggests that a combination of IQ and RQ\nmay be necessary. D—The passage does not support this inference; it is the lack of rational thinking\nskills that (may) give/s rise to over-confidence and higher IQ."
+  },
+  {
+   "id": "2017-q99",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The thesis put forward by the author in defence of Daniel Kahneman would be less\nsupportable if which of the following was true?",
+   "options": {
+    "A": "Success of rational judgments is imperfectly correlated with intelligence.",
+    "B": "A reliable test to measure rational decision making skills cannot be constructed.",
+    "C": "If institutions and government devoted more funds and attention to the development of\nintelligence.",
+    "D": "Failure of rational judgments is imperfectly correlated with intelligence.",
+    "E": "None of these."
+   },
+   "correctAnswer": "E",
+   "explanation": "None of the options help make the thesis less supportable.\nOptions (a) and (b) may confuse. But the thesis of the passage is\nrational judgments are unrelated to intelligence. Hence when the\noptions say success or failure of rational judgements has no\nrelation (imperfectly correlated) to intelligence, this is exactly\nwhat the passage states. Hence these (a) and (d) would further\nstrengthen the thesis. Option (b) does not weaken the lack of\ncorrelation between intelligence and rational decision-making\nskills. Option (c) is irrelevant to the thesis. Hence the answer is\noption (e)."
+  },
+  {
+   "id": "2017-q100",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the passage, which of the following is an example of thinking errors uncovered\nby psychologists?",
+   "options": {
+    "A": "Big mistakes committed in a parlour game.",
+    "B": "Consistent probability assessments.",
+    "C": "Confidence in one's knowledge.",
+    "D": "Evaluation of alternative hypothesis.",
+    "E": "None of these."
+   },
+   "correctAnswer": "E",
+   "explanation": "Big or small mistakes made in a parlour game are not the area of study mentioned in the\npassage. Hence it is not an example of thinking error. Options (b) to (d) are all correct ways of\nthinking. Overconfidence is a thinking error option (c) and the passage does not say that confidence\nis thinking error. Hence option (c) is not the answer. Evaluation of alternatives and short term and\nlong term perspectives option (d) and (e) are rational thinking skills not thinking errors."
+  },
+  {
+   "id": "2017-q101",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following maxims will most suitably introduce the above passage?",
+   "options": {
+    "A": "“The higher you rise, the lower you fall.”",
+    "B": "“This is how the world ends, not with a bang but a whimper.”",
+    "C": "“Those who do not remember the past are condemned to repeat if.”",
+    "D": "“An ounce of prevention is worth a pound of cure.”",
+    "E": "“A chain is only as strong as its weakest link.”"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (6-10): Read the following passage carefully and answer the questions given below it.\nCertain words are given bold to help you to locate them while answering some of the questions.\nOver the past 150 years dramatic failures have occurred, at surprisingly regular intervals, in the field\nof bridge building.\nIn 1847, the first major structural failure on Britain's expanding railway network occurred at Chester,\nEngland. The Dee Bridge, whose cast-and wrought-iron design followed common practice for the\nperiod, collapsed under a passing train, killing everyone aboard. Subsequent investigation revealed\nthat the structure, the longest of its kind, simply pushed the limits of railroad-bridge engineering too\nfar.\nIn 1879, the longest bridge in the world spanned the River Tay at Dundee, Scotland. Composed of\nmany modest spans, the structure involved no radically new design concepts and seemed to be a\nmere application of proven technology. However, the force of the wind was grossly underestimated\nand workmanship was inferior. As a result, the Tay Bridge, vulnerable in a gale, was blown off its\nsupports.\nIn 1907, the longest span in the world was being constructed over the St. Lawrence River near\nQuebec, Canada. The bridge was of a relatively new type, known as a cantilever, which had become\nquite fashionable. Although it was only slightly longer than the highly successful cantilever bridge\nover the Forth River near Edinburgh, Scotland, the Quebec Bridge was so inadequately designed that\nit collapsed before it was completed.\nIn 1940, the third longest suspension bridge in the world was opened in Washington State. The\nTacoma Narrows Bridge was designed as state of the art, which included a strong aesthetic\npreference for slender structures. Within four months of its opening, the bridge was destroyed by\nwinds in a manner totally unanticipated by its engineers.\nIn 1970, steel box-girder bridges in Milford Haven, Wales, and in Melbourne, Australia, failed\nspontaneously while under construction. Both were among the longest structures of their kind and\nwere thought to be just natural applications of existing technology.\nIn 2000, the much-anticipated opening of London's Millennium Bridge over the River Thames was\nfollowed only three days later by its closure. The sleek footbridge swayed unexpectedly and\nexcessively under the feet of pedestrians, and it was deemed too dangerous to use. What should have\nbeen a mere extension of the millennia-old art of building pedestrian bridges, proved to be a modern\nengineering embarrassment?\nThe thirty-year interval between historic bridge failures was first highlighted by the work of Paul\nSibly, who wrote a thesis on the subject, and his University of London advisor, A.C. Walker. They\nnoted the cyclical regularity of such occurrences and speculated that it represented a gap in\ncommunications between generations of engineers.\nAlthough each of the notable failures involved a different type of bridge, in no case was the structure\nradically new. Each used technology that engineers had been confidently employing for bridges, and\nfor which the assumed loads and methods of analysis were well established. In every case, engineers\nbelieved that they were just building incrementally on successful practice.\nIn fact, designing in a climate of success can be dangerous for an engineer. Successful experience\nteaches us only that what has been accomplished in the past has worked. But things that work on a\nsmall scale do not necessarily work when slightly larger.\nThis was known to Vitruvius, who wrote about Greek and Roman engineering more than 2,000 years\nago. It was also known to Galileo, who noted that Renaissance engineers who followed successful\nmethods of building ships and moving obelisks were often surprised by the spontaneous failures\nwhen tried with larger ships and obelisks.\nFailures always reveal weaknesses and provide incontrovertible evidence of our incomplete\nunderstanding of how things work. When the failures described above occurred, engineers were\nsensitized to their own limitations and so approached subsequent designs—no matter of what kind of\nbridge—with renewed respect for the laws and forces of nature. Unfortunately, human memory fades\nwith time, and new generations of engineers with no vivid experience of past failures can proceed\nwith hubris to design again beyond wise limits.\nThe history of engineering is no mere adjunct to technical know-how. A historical perspective on\nbridge building or any other engineering specialty provides a caveat about how our humanity affects\nour thinking. Building a new bridge following a familiar model can lead to complacency. Building a\nnovel bridge, especially in the wake of a spectacular failure, forces engineers to think from scratch\nand also to think more deeply and critically. Hence, the paradox that success leads to failure, and\nfailure leads to success.\nThe cable-stayed bridge is a form that is currently being pushed to limits and beyond those originally\nimagined to apply to it. Widespread successes with cable-stayed structures have made the type\nalmost commonplace. As such, its development into ever longer spans is following the historic\npattern that in the past has led to failures. Whether there will be a major cable-stayed bridge failure\nsoon - or around the year 2030 - will most likely depend not so much on computer analyses as on\nhow well engineers know their history and are determined not to repeat it.",
+   "explanation": "The passage is about how engineers have been stretching a particular technology or design\nalmost until it fails. The writer says that works at a small level—in the beginning—does not\nnecessarily work at greater level. A design that works should not be stretched to its limits—which\nresults in failure of that design. IN the case of bridges this has been happening with almost regular\nintervals. The last sentence of the passage will fully justify option (c)."
+  },
+  {
+   "id": "2017-q102",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "The writer is most likely to consider which of the following as the real reason for the cyclical\nregularity of bridge collapses?",
+   "options": {
+    "A": "The radical change that engineering principles undergo at periodic intervals.",
+    "B": "The bridge building technologies being useful for a limited period of approximately 30 years.",
+    "C": "The communication gap between two generations of engineers.",
+    "D": "Engineers do not realise that things may not work at larger scales.",
+    "E": "The techniques that sustain small bridges are applied to large ones."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (6-10): Read the following passage carefully and answer the questions given below it.\nCertain words are given bold to help you to locate them while answering some of the questions.\nOver the past 150 years dramatic failures have occurred, at surprisingly regular intervals, in the field\nof bridge building.\nIn 1847, the first major structural failure on Britain's expanding railway network occurred at Chester,\nEngland. The Dee Bridge, whose cast-and wrought-iron design followed common practice for the\nperiod, collapsed under a passing train, killing everyone aboard. Subsequent investigation revealed\nthat the structure, the longest of its kind, simply pushed the limits of railroad-bridge engineering too\nfar.\nIn 1879, the longest bridge in the world spanned the River Tay at Dundee, Scotland. Composed of\nmany modest spans, the structure involved no radically new design concepts and seemed to be a\nmere application of proven technology. However, the force of the wind was grossly underestimated\nand workmanship was inferior. As a result, the Tay Bridge, vulnerable in a gale, was blown off its\nsupports.\nIn 1907, the longest span in the world was being constructed over the St. Lawrence River near\nQuebec, Canada. The bridge was of a relatively new type, known as a cantilever, which had become\nquite fashionable. Although it was only slightly longer than the highly successful cantilever bridge\nover the Forth River near Edinburgh, Scotland, the Quebec Bridge was so inadequately designed that\nit collapsed before it was completed.\nIn 1940, the third longest suspension bridge in the world was opened in Washington State. The\nTacoma Narrows Bridge was designed as state of the art, which included a strong aesthetic\npreference for slender structures. Within four months of its opening, the bridge was destroyed by\nwinds in a manner totally unanticipated by its engineers.\nIn 1970, steel box-girder bridges in Milford Haven, Wales, and in Melbourne, Australia, failed\nspontaneously while under construction. Both were among the longest structures of their kind and\nwere thought to be just natural applications of existing technology.\nIn 2000, the much-anticipated opening of London's Millennium Bridge over the River Thames was\nfollowed only three days later by its closure. The sleek footbridge swayed unexpectedly and\nexcessively under the feet of pedestrians, and it was deemed too dangerous to use. What should have\nbeen a mere extension of the millennia-old art of building pedestrian bridges, proved to be a modern\nengineering embarrassment?\nThe thirty-year interval between historic bridge failures was first highlighted by the work of Paul\nSibly, who wrote a thesis on the subject, and his University of London advisor, A.C. Walker. They\nnoted the cyclical regularity of such occurrences and speculated that it represented a gap in\ncommunications between generations of engineers.\nAlthough each of the notable failures involved a different type of bridge, in no case was the structure\nradically new. Each used technology that engineers had been confidently employing for bridges, and\nfor which the assumed loads and methods of analysis were well established. In every case, engineers\nbelieved that they were just building incrementally on successful practice.\nIn fact, designing in a climate of success can be dangerous for an engineer. Successful experience\nteaches us only that what has been accomplished in the past has worked. But things that work on a\nsmall scale do not necessarily work when slightly larger.\nThis was known to Vitruvius, who wrote about Greek and Roman engineering more than 2,000 years\nago. It was also known to Galileo, who noted that Renaissance engineers who followed successful\nmethods of building ships and moving obelisks were often surprised by the spontaneous failures\nwhen tried with larger ships and obelisks.\nFailures always reveal weaknesses and provide incontrovertible evidence of our incomplete\nunderstanding of how things work. When the failures described above occurred, engineers were\nsensitized to their own limitations and so approached subsequent designs—no matter of what kind of\nbridge—with renewed respect for the laws and forces of nature. Unfortunately, human memory fades\nwith time, and new generations of engineers with no vivid experience of past failures can proceed\nwith hubris to design again beyond wise limits.\nThe history of engineering is no mere adjunct to technical know-how. A historical perspective on\nbridge building or any other engineering specialty provides a caveat about how our humanity affects\nour thinking. Building a new bridge following a familiar model can lead to complacency. Building a\nnovel bridge, especially in the wake of a spectacular failure, forces engineers to think from scratch\nand also to think more deeply and critically. Hence, the paradox that success leads to failure, and\nfailure leads to success.\nThe cable-stayed bridge is a form that is currently being pushed to limits and beyond those originally\nimagined to apply to it. Widespread successes with cable-stayed structures have made the type\nalmost commonplace. As such, its development into ever longer spans is following the historic\npattern that in the past has led to failures. Whether there will be a major cable-stayed bridge failure\nsoon - or around the year 2030 - will most likely depend not so much on computer analyses as on\nhow well engineers know their history and are determined not to repeat it.",
+   "explanation": "Though all the answer options are partially true, the question asks you to find out the “real”\nreason behind the regularity of bridge failures. We need to then rank these choices with the help of\nthe details available in the passage. The passage after analysing the possible reasons almost concludes\nthat “... things that work on a small scale do not necessarily work when slightly larger.” The writer\nthen cites the example of ship building, too. Hence this can be the most likely reason for the bridge\ncollapses. Hence the answer is option (e)."
+  },
+  {
+   "id": "2017-q103",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the passage, which of the following bridge techniques may lead to a collapse (if\nat all) in the near future?",
+   "options": {
+    "A": "The beam type bridge which is built on two or more supports which hold up a beam.",
+    "B": "The arch type of bridge on which the weight is carried outward along two paths, curving toward\nthe ground.",
+    "C": "A suspension bridge hung by cables which hang from towers. The cables transfer the weight to the\ntowers, which transfer the weight to the ground.",
+    "D": "The cantilever type of bridge, in which two beams support another beam where the deck or traffic\nway is. The two beams must be anchored well.",
+    "E": "None of these."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (6-10): Read the following passage carefully and answer the questions given below it.\nCertain words are given bold to help you to locate them while answering some of the questions.\nOver the past 150 years dramatic failures have occurred, at surprisingly regular intervals, in the field\nof bridge building.\nIn 1847, the first major structural failure on Britain's expanding railway network occurred at Chester,\nEngland. The Dee Bridge, whose cast-and wrought-iron design followed common practice for the\nperiod, collapsed under a passing train, killing everyone aboard. Subsequent investigation revealed\nthat the structure, the longest of its kind, simply pushed the limits of railroad-bridge engineering too\nfar.\nIn 1879, the longest bridge in the world spanned the River Tay at Dundee, Scotland. Composed of\nmany modest spans, the structure involved no radically new design concepts and seemed to be a\nmere application of proven technology. However, the force of the wind was grossly underestimated\nand workmanship was inferior. As a result, the Tay Bridge, vulnerable in a gale, was blown off its\nsupports.\nIn 1907, the longest span in the world was being constructed over the St. Lawrence River near\nQuebec, Canada. The bridge was of a relatively new type, known as a cantilever, which had become\nquite fashionable. Although it was only slightly longer than the highly successful cantilever bridge\nover the Forth River near Edinburgh, Scotland, the Quebec Bridge was so inadequately designed that\nit collapsed before it was completed.\nIn 1940, the third longest suspension bridge in the world was opened in Washington State. The\nTacoma Narrows Bridge was designed as state of the art, which included a strong aesthetic\npreference for slender structures. Within four months of its opening, the bridge was destroyed by\nwinds in a manner totally unanticipated by its engineers.\nIn 1970, steel box-girder bridges in Milford Haven, Wales, and in Melbourne, Australia, failed\nspontaneously while under construction. Both were among the longest structures of their kind and\nwere thought to be just natural applications of existing technology.\nIn 2000, the much-anticipated opening of London's Millennium Bridge over the River Thames was\nfollowed only three days later by its closure. The sleek footbridge swayed unexpectedly and\nexcessively under the feet of pedestrians, and it was deemed too dangerous to use. What should have\nbeen a mere extension of the millennia-old art of building pedestrian bridges, proved to be a modern\nengineering embarrassment?\nThe thirty-year interval between historic bridge failures was first highlighted by the work of Paul\nSibly, who wrote a thesis on the subject, and his University of London advisor, A.C. Walker. They\nnoted the cyclical regularity of such occurrences and speculated that it represented a gap in\ncommunications between generations of engineers.\nAlthough each of the notable failures involved a different type of bridge, in no case was the structure\nradically new. Each used technology that engineers had been confidently employing for bridges, and\nfor which the assumed loads and methods of analysis were well established. In every case, engineers\nbelieved that they were just building incrementally on successful practice.\nIn fact, designing in a climate of success can be dangerous for an engineer. Successful experience\nteaches us only that what has been accomplished in the past has worked. But things that work on a\nsmall scale do not necessarily work when slightly larger.\nThis was known to Vitruvius, who wrote about Greek and Roman engineering more than 2,000 years\nago. It was also known to Galileo, who noted that Renaissance engineers who followed successful\nmethods of building ships and moving obelisks were often surprised by the spontaneous failures\nwhen tried with larger ships and obelisks.\nFailures always reveal weaknesses and provide incontrovertible evidence of our incomplete\nunderstanding of how things work. When the failures described above occurred, engineers were\nsensitized to their own limitations and so approached subsequent designs—no matter of what kind of\nbridge—with renewed respect for the laws and forces of nature. Unfortunately, human memory fades\nwith time, and new generations of engineers with no vivid experience of past failures can proceed\nwith hubris to design again beyond wise limits.\nThe history of engineering is no mere adjunct to technical know-how. A historical perspective on\nbridge building or any other engineering specialty provides a caveat about how our humanity affects\nour thinking. Building a new bridge following a familiar model can lead to complacency. Building a\nnovel bridge, especially in the wake of a spectacular failure, forces engineers to think from scratch\nand also to think more deeply and critically. Hence, the paradox that success leads to failure, and\nfailure leads to success.\nThe cable-stayed bridge is a form that is currently being pushed to limits and beyond those originally\nimagined to apply to it. Widespread successes with cable-stayed structures have made the type\nalmost commonplace. As such, its development into ever longer spans is following the historic\npattern that in the past has led to failures. Whether there will be a major cable-stayed bridge failure\nsoon - or around the year 2030 - will most likely depend not so much on computer analyses as on\nhow well engineers know their history and are determined not to repeat it.",
+   "explanation": "The last two paragraphs of the passage discuss the type of technique that is widely used for\nbridges currently — which is the suspension or cable-stayed bridges. The writer states that this\ntechnique may be in danger of being stretched and if the engineers do not learn from their mistakes\nmade earlier, the collapse of next bridge may be expected around 2030 if the cycle holds true and may\nhappen to a cable-stayed or suspension bridge. Hence option (c). This is a very straightforward\napplication question."
+  },
+  {
+   "id": "2017-q104",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the writer, what is the importance of engineering failures?",
+   "options": {
+    "A": "They reveal mankind's weaknesses.",
+    "B": "They are proof for man's incomplete understanding of phenomena.",
+    "C": "They sensitize the engineers to the limitations of phenomena.",
+    "D": "They force engineers to review their knowledge.",
+    "E": "All of the above."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-10): Read the following passage carefully and answer the questions given below it.\nCertain words are given bold to help you to locate them while answering some of the questions.\nOver the past 150 years dramatic failures have occurred, at surprisingly regular intervals, in the field\nof bridge building.\nIn 1847, the first major structural failure on Britain's expanding railway network occurred at Chester,\nEngland. The Dee Bridge, whose cast-and wrought-iron design followed common practice for the\nperiod, collapsed under a passing train, killing everyone aboard. Subsequent investigation revealed\nthat the structure, the longest of its kind, simply pushed the limits of railroad-bridge engineering too\nfar.\nIn 1879, the longest bridge in the world spanned the River Tay at Dundee, Scotland. Composed of\nmany modest spans, the structure involved no radically new design concepts and seemed to be a\nmere application of proven technology. However, the force of the wind was grossly underestimated\nand workmanship was inferior. As a result, the Tay Bridge, vulnerable in a gale, was blown off its\nsupports.\nIn 1907, the longest span in the world was being constructed over the St. Lawrence River near\nQuebec, Canada. The bridge was of a relatively new type, known as a cantilever, which had become\nquite fashionable. Although it was only slightly longer than the highly successful cantilever bridge\nover the Forth River near Edinburgh, Scotland, the Quebec Bridge was so inadequately designed that\nit collapsed before it was completed.\nIn 1940, the third longest suspension bridge in the world was opened in Washington State. The\nTacoma Narrows Bridge was designed as state of the art, which included a strong aesthetic\npreference for slender structures. Within four months of its opening, the bridge was destroyed by\nwinds in a manner totally unanticipated by its engineers.\nIn 1970, steel box-girder bridges in Milford Haven, Wales, and in Melbourne, Australia, failed\nspontaneously while under construction. Both were among the longest structures of their kind and\nwere thought to be just natural applications of existing technology.\nIn 2000, the much-anticipated opening of London's Millennium Bridge over the River Thames was\nfollowed only three days later by its closure. The sleek footbridge swayed unexpectedly and\nexcessively under the feet of pedestrians, and it was deemed too dangerous to use. What should have\nbeen a mere extension of the millennia-old art of building pedestrian bridges, proved to be a modern\nengineering embarrassment?\nThe thirty-year interval between historic bridge failures was first highlighted by the work of Paul\nSibly, who wrote a thesis on the subject, and his University of London advisor, A.C. Walker. They\nnoted the cyclical regularity of such occurrences and speculated that it represented a gap in\ncommunications between generations of engineers.\nAlthough each of the notable failures involved a different type of bridge, in no case was the structure\nradically new. Each used technology that engineers had been confidently employing for bridges, and\nfor which the assumed loads and methods of analysis were well established. In every case, engineers\nbelieved that they were just building incrementally on successful practice.\nIn fact, designing in a climate of success can be dangerous for an engineer. Successful experience\nteaches us only that what has been accomplished in the past has worked. But things that work on a\nsmall scale do not necessarily work when slightly larger.\nThis was known to Vitruvius, who wrote about Greek and Roman engineering more than 2,000 years\nago. It was also known to Galileo, who noted that Renaissance engineers who followed successful\nmethods of building ships and moving obelisks were often surprised by the spontaneous failures\nwhen tried with larger ships and obelisks.\nFailures always reveal weaknesses and provide incontrovertible evidence of our incomplete\nunderstanding of how things work. When the failures described above occurred, engineers were\nsensitized to their own limitations and so approached subsequent designs—no matter of what kind of\nbridge—with renewed respect for the laws and forces of nature. Unfortunately, human memory fades\nwith time, and new generations of engineers with no vivid experience of past failures can proceed\nwith hubris to design again beyond wise limits.\nThe history of engineering is no mere adjunct to technical know-how. A historical perspective on\nbridge building or any other engineering specialty provides a caveat about how our humanity affects\nour thinking. Building a new bridge following a familiar model can lead to complacency. Building a\nnovel bridge, especially in the wake of a spectacular failure, forces engineers to think from scratch\nand also to think more deeply and critically. Hence, the paradox that success leads to failure, and\nfailure leads to success.\nThe cable-stayed bridge is a form that is currently being pushed to limits and beyond those originally\nimagined to apply to it. Widespread successes with cable-stayed structures have made the type\nalmost commonplace. As such, its development into ever longer spans is following the historic\npattern that in the past has led to failures. Whether there will be a major cable-stayed bridge failure\nsoon - or around the year 2030 - will most likely depend not so much on computer analyses as on\nhow well engineers know their history and are determined not to repeat it.",
+   "explanation": "The answer to this question comes from the paragraph beginning, “Failures always reveal ……”\nOptions (a and b) are too broad and the writer does not imply that engineering failures can reveal\n“mankind’s” weaknesses or its incomplete understanding of the world as a whole. The writer is not\nphilosophical about the engineering failures. Options (c) is wrong because it talks about the\n‘limitations of phenomena”—whereas it is engineers’ limitations they are sensitized to. The\nparagraph states that “... engineers were sensitized to\ntheir own limitations and so approached subsequent designs with renewed respect for the laws and\nforces of nature. This is what option (d) states, and hence the answer. All of the above is\nautomatically eliminated as there are wrong options."
+  },
+  {
+   "id": "2017-q105",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following explains the contextual\npassage?\n“Building a novel bridge, especially in the wake of a\nfrom scratch and also to think more deeply and critically",
+   "options": {
+    "A": "Beginning as the resumption or repetition of a previo",
+    "B": "Not resembling something formerly known or used.",
+    "C": "Having recently come into existence or use.",
+    "D": "What is freshly made and unused.",
+    "E": "Striking especially in conception or style."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (6-10): Read the following passage carefully and answer the questions given below it.\nCertain words are given bold to help you to locate them while answering some of the questions.\nOver the past 150 years dramatic failures have occurred, at surprisingly regular intervals, in the field\nof bridge building.\nIn 1847, the first major structural failure on Britain's expanding railway network occurred at Chester,\nEngland. The Dee Bridge, whose cast-and wrought-iron design followed common practice for the\nperiod, collapsed under a passing train, killing everyone aboard. Subsequent investigation revealed\nthat the structure, the longest of its kind, simply pushed the limits of railroad-bridge engineering too\nfar.\nIn 1879, the longest bridge in the world spanned the River Tay at Dundee, Scotland. Composed of\nmany modest spans, the structure involved no radically new design concepts and seemed to be a\nmere application of proven technology. However, the force of the wind was grossly underestimated\nand workmanship was inferior. As a result, the Tay Bridge, vulnerable in a gale, was blown off its\nsupports.\nIn 1907, the longest span in the world was being constructed over the St. Lawrence River near\nQuebec, Canada. The bridge was of a relatively new type, known as a cantilever, which had become\nquite fashionable. Although it was only slightly longer than the highly successful cantilever bridge\nover the Forth River near Edinburgh, Scotland, the Quebec Bridge was so inadequately designed that\nit collapsed before it was completed.\nIn 1940, the third longest suspension bridge in the world was opened in Washington State. The\nTacoma Narrows Bridge was designed as state of the art, which included a strong aesthetic\npreference for slender structures. Within four months of its opening, the bridge was destroyed by\nwinds in a manner totally unanticipated by its engineers.\nIn 1970, steel box-girder bridges in Milford Haven, Wales, and in Melbourne, Australia, failed\nspontaneously while under construction. Both were among the longest structures of their kind and\nwere thought to be just natural applications of existing technology.\nIn 2000, the much-anticipated opening of London's Millennium Bridge over the River Thames was\nfollowed only three days later by its closure. The sleek footbridge swayed unexpectedly and\nexcessively under the feet of pedestrians, and it was deemed too dangerous to use. What should have\nbeen a mere extension of the millennia-old art of building pedestrian bridges, proved to be a modern\nengineering embarrassment?\nThe thirty-year interval between historic bridge failures was first highlighted by the work of Paul\nSibly, who wrote a thesis on the subject, and his University of London advisor, A.C. Walker. They\nnoted the cyclical regularity of such occurrences and speculated that it represented a gap in\ncommunications between generations of engineers.\nAlthough each of the notable failures involved a different type of bridge, in no case was the structure\nradically new. Each used technology that engineers had been confidently employing for bridges, and\nfor which the assumed loads and methods of analysis were well established. In every case, engineers\nbelieved that they were just building incrementally on successful practice.\nIn fact, designing in a climate of success can be dangerous for an engineer. Successful experience\nteaches us only that what has been accomplished in the past has worked. But things that work on a\nsmall scale do not necessarily work when slightly larger.\nThis was known to Vitruvius, who wrote about Greek and Roman engineering more than 2,000 years\nago. It was also known to Galileo, who noted that Renaissance engineers who followed successful\nmethods of building ships and moving obelisks were often surprised by the spontaneous failures\nwhen tried with larger ships and obelisks.\nFailures always reveal weaknesses and provide incontrovertible evidence of our incomplete\nunderstanding of how things work. When the failures described above occurred, engineers were\nsensitized to their own limitations and so approached subsequent designs—no matter of what kind of\nbridge—with renewed respect for the laws and forces of nature. Unfortunately, human memory fades\nwith time, and new generations of engineers with no vivid experience of past failures can proceed\nwith hubris to design again beyond wise limits.\nThe history of engineering is no mere adjunct to technical know-how. A historical perspective on\nbridge building or any other engineering specialty provides a caveat about how our humanity affects\nour thinking. Building a new bridge following a familiar model can lead to complacency. Building a\nnovel bridge, especially in the wake of a spectacular failure, forces engineers to think from scratch\nand also to think more deeply and critically. Hence, the paradox that success leads to failure, and\nfailure leads to success.\nThe cable-stayed bridge is a form that is currently being pushed to limits and beyond those originally\nimagined to apply to it. Widespread successes with cable-stayed structures have made the type\nalmost commonplace. As such, its development into ever longer spans is following the historic\npattern that in the past has led to failures. Whether there will be a major cable-stayed bridge failure\nsoon - or around the year 2030 - will most likely depend not so much on computer analyses as on\nhow well engineers know their history and are determined not to repeat it.",
+   "explanation": "In the earlier sentence the writer talks about building “new bridges” implying these may be new\nbut based on the same designs as of the earlier ones. Then he states the quoted sentence, implying\nthese designs not only new but original (unprecedented) as well. This makes option (b) close to the\nintended meaning."
+  },
+  {
+   "id": "2017-q106",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Endearment",
+   "options": {
+    "A": "damage",
+    "B": "endurance",
+    "C": "clear",
+    "D": "tenderness",
+    "E": "development"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (11-12): In the following questions, Out of\nexpresses the meaning of the given word.",
+   "explanation": "Endearment- a word or phrase expressing love or affection, love or affection. Tenderness best\nexpresses the meaning."
+  },
+  {
+   "id": "2017-q107",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Verve",
+   "options": {
+    "A": "vote",
+    "B": "vessel",
+    "C": "buoyancy",
+    "D": "erroneous",
+    "E": "Voracity"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (11-12): In the following questions, Out of\nexpresses the meaning of the given word.",
+   "explanation": "Verve-vigour and spirit or enthusiasm.\nsynonyms- enthusiasm, vigour, energy, pep, dynamism, vitality, vivacity, buoyancy."
+  },
+  {
+   "id": "2017-q108",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Fulmination",
+   "options": {
+    "A": "obloquy",
+    "B": "denunciation",
+    "C": "compliment",
+    "D": "diatribe",
+    "E": "gaze"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (13-14): In the following questions, Out o\nopposite in the meaning of the given word.",
+   "explanation": "Fulmination-an expression of vehement protest, an explosion or a flash like lightning. The word\nmost opposite in meaning is compliment."
+  },
+  {
+   "id": "2017-q109",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Saboteur",
+   "options": {
+    "A": "absorb",
+    "B": "communication",
+    "C": "ally",
+    "D": "similar",
+    "E": "adversary\n7\nWebsi\nmeaning of the word novel as used in the\nspectacular failure, forces engineers to think\ny.”\nous act or thing.\nfive alternatives, choose the one which best\nof five alternatives, choose the one which is"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (13-14): In the following questions, Out o\nopposite in the meaning of the given word.",
+   "explanation": "Saboteur-destruction of an employer's property (such as tools or materials) or the hindering of\nmanufacturing by discontented workers. The word most opposite in meaning is ally."
+  },
+  {
+   "id": "2017-q110",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct option for (110) — see the directions above.",
+   "options": {
+    "A": "Canonical/Fitting",
+    "B": "Customary/ Bonafide",
+    "C": "Firm/Stout",
+    "D": "Authoritative/Official",
+    "E": "Crucial/Paramount"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (15-20): In the passage given below there are blanks which are to be filled with the\noptions given below. Find out the appropriate pair of words in each case which can most suitably\ncomplete the sentence without altering the meaning of the statement.\nWhile the Padmavati issue rages on, it is instructive to observe how little by way of a/an\n_______________(15) reaction by the government has been forthcoming. In the face of public\n______________(16) made in the full glare of national media, by those protesting against the film as\nwell leaders of its own party, the government has offered no substantive comment.\nInstead, several states have acted by banning the film, without having seen it. At a time when a\ncomment on social media can get young people into jail, the people making the very gruesome\nthreats against some well-liked public figures have faced no ________________(17) whatsoever. This\nhas already invited much criticism on social media, but what is_________________(18) is how easy it\nis for the state to ignore the critics and go about its business unaffected.\nDemocracy works by creating several _____________(19) of oversight, each acting in a specific way.\nThe opposition, the legislative, the judiciary, the bureaucracy, the media including social media and\nfinally, the electorate are some of the mechanisms by which a regime becomes _____________(20).\nTogether, these institutions work to guide, shape, challenge, amplify, audit and limit any regime’s\nactions.",
+   "explanation": "Option D is the correct choice."
+  },
+  {
+   "id": "2017-q111",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct option for (111) — see the directions above.",
+   "options": {
+    "A": "Demands/Appeal",
+    "B": "Presages/Threats",
+    "C": "Rampart/Staves",
+    "D": "Abutment/Backing",
+    "E": "Controversy/Affairs"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (15-20): In the passage given below there are blanks which are to be filled with the\noptions given below. Find out the appropriate pair of words in each case which can most suitably\ncomplete the sentence without altering the meaning of the statement.\nWhile the Padmavati issue rages on, it is instructive to observe how little by way of a/an\n_______________(15) reaction by the government has been forthcoming. In the face of public\n______________(16) made in the full glare of national media, by those protesting against the film as\nwell leaders of its own party, the government has offered no substantive comment.\nInstead, several states have acted by banning the film, without having seen it. At a time when a\ncomment on social media can get young people into jail, the people making the very gruesome\nthreats against some well-liked public figures have faced no ________________(17) whatsoever. This\nhas already invited much criticism on social media, but what is_________________(18) is how easy it\nis for the state to ignore the critics and go about its business unaffected.\nDemocracy works by creating several _____________(19) of oversight, each acting in a specific way.\nThe opposition, the legislative, the judiciary, the bureaucracy, the media including social media and\nfinally, the electorate are some of the mechanisms by which a regime becomes _____________(20).\nTogether, these institutions work to guide, shape, challenge, amplify, audit and limit any regime’s\nactions.",
+   "explanation": "Option B is the correct choice."
+  },
+  {
+   "id": "2017-q112",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct option for (112) — see the directions above.",
+   "options": {
+    "A": "Backlash/Reverberation",
+    "B": "Repercussion/Support",
+    "C": "Alacrity/Hoopla",
+    "D": "Lining/Stanchion",
+    "E": "Negation/Action"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (15-20): In the passage given below there are blanks which are to be filled with the\noptions given below. Find out the appropriate pair of words in each case which can most suitably\ncomplete the sentence without altering the meaning of the statement.\nWhile the Padmavati issue rages on, it is instructive to observe how little by way of a/an\n_______________(15) reaction by the government has been forthcoming. In the face of public\n______________(16) made in the full glare of national media, by those protesting against the film as\nwell leaders of its own party, the government has offered no substantive comment.\nInstead, several states have acted by banning the film, without having seen it. At a time when a\ncomment on social media can get young people into jail, the people making the very gruesome\nthreats against some well-liked public figures have faced no ________________(17) whatsoever. This\nhas already invited much criticism on social media, but what is_________________(18) is how easy it\nis for the state to ignore the critics and go about its business unaffected.\nDemocracy works by creating several _____________(19) of oversight, each acting in a specific way.\nThe opposition, the legislative, the judiciary, the bureaucracy, the media including social media and\nfinally, the electorate are some of the mechanisms by which a regime becomes _____________(20).\nTogether, these institutions work to guide, shape, challenge, amplify, audit and limit any regime’s\nactions.",
+   "explanation": "Option E is the correct choice."
+  },
+  {
+   "id": "2017-q113",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct option for (113) — see the directions above.",
+   "options": {
+    "A": "Striking/Startling",
+    "B": "Noticeable/Evident",
+    "C": "Chronic/Inveterate",
+    "D": "Moot/Dubious",
+    "E": "Contrasting/Unusual"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (15-20): In the passage given below there are blanks which are to be filled with the\noptions given below. Find out the appropriate pair of words in each case which can most suitably\ncomplete the sentence without altering the meaning of the statement.\nWhile the Padmavati issue rages on, it is instructive to observe how little by way of a/an\n_______________(15) reaction by the government has been forthcoming. In the face of public\n______________(16) made in the full glare of national media, by those protesting against the film as\nwell leaders of its own party, the government has offered no substantive comment.\nInstead, several states have acted by banning the film, without having seen it. At a time when a\ncomment on social media can get young people into jail, the people making the very gruesome\nthreats against some well-liked public figures have faced no ________________(17) whatsoever. This\nhas already invited much criticism on social media, but what is_________________(18) is how easy it\nis for the state to ignore the critics and go about its business unaffected.\nDemocracy works by creating several _____________(19) of oversight, each acting in a specific way.\nThe opposition, the legislative, the judiciary, the bureaucracy, the media including social media and\nfinally, the electorate are some of the mechanisms by which a regime becomes _____________(20).\nTogether, these institutions work to guide, shape, challenge, amplify, audit and limit any regime’s\nactions.",
+   "explanation": "Option A is the correct choice."
+  },
+  {
+   "id": "2017-q114",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct option for (114) — see the directions above.",
+   "options": {
+    "A": "Platoons/Cartels",
+    "B": "Assemblages/Groups",
+    "C": "Stages/Notches",
+    "D": "Strata/Layers",
+    "E": "Phases/Division"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (15-20): In the passage given below there are blanks which are to be filled with the\noptions given below. Find out the appropriate pair of words in each case which can most suitably\ncomplete the sentence without altering the meaning of the statement.\nWhile the Padmavati issue rages on, it is instructive to observe how little by way of a/an\n_______________(15) reaction by the government has been forthcoming. In the face of public\n______________(16) made in the full glare of national media, by those protesting against the film as\nwell leaders of its own party, the government has offered no substantive comment.\nInstead, several states have acted by banning the film, without having seen it. At a time when a\ncomment on social media can get young people into jail, the people making the very gruesome\nthreats against some well-liked public figures have faced no ________________(17) whatsoever. This\nhas already invited much criticism on social media, but what is_________________(18) is how easy it\nis for the state to ignore the critics and go about its business unaffected.\nDemocracy works by creating several _____________(19) of oversight, each acting in a specific way.\nThe opposition, the legislative, the judiciary, the bureaucracy, the media including social media and\nfinally, the electorate are some of the mechanisms by which a regime becomes _____________(20).\nTogether, these institutions work to guide, shape, challenge, amplify, audit and limit any regime’s\nactions.",
+   "explanation": "Option D is the correct choice."
+  },
+  {
+   "id": "2017-q115",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct option for (115) — see the directions above.",
+   "options": {
+    "A": "Efficient/Competent",
+    "B": "Accountable/Liable",
+    "C": "Systematic/Virtuous",
+    "D": "Gratifying/Prolific",
+    "E": "Resilient/Tractable"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (15-20): In the passage given below there are blanks which are to be filled with the\noptions given below. Find out the appropriate pair of words in each case which can most suitably\ncomplete the sentence without altering the meaning of the statement.\nWhile the Padmavati issue rages on, it is instructive to observe how little by way of a/an\n_______________(15) reaction by the government has been forthcoming. In the face of public\n______________(16) made in the full glare of national media, by those protesting against the film as\nwell leaders of its own party, the government has offered no substantive comment.\nInstead, several states have acted by banning the film, without having seen it. At a time when a\ncomment on social media can get young people into jail, the people making the very gruesome\nthreats against some well-liked public figures have faced no ________________(17) whatsoever. This\nhas already invited much criticism on social media, but what is_________________(18) is how easy it\nis for the state to ignore the critics and go about its business unaffected.\nDemocracy works by creating several _____________(19) of oversight, each acting in a specific way.\nThe opposition, the legislative, the judiciary, the bureaucracy, the media including social media and\nfinally, the electorate are some of the mechanisms by which a regime becomes _____________(20).\nTogether, these institutions work to guide, shape, challenge, amplify, audit and limit any regime’s\nactions.",
+   "explanation": "Option B is the correct choice."
+  },
+  {
+   "id": "2017-q116",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "While there is no quibble about the need to deny unscrupulous and wilful defaulters who has\nput banks and other creditors in substantial financial hardship the opportunity to regain control of\ncorporate assets that have been put under resolution, the category of people barred is too broad and\nrisks the very objectives of the original code.",
+   "options": {
+    "A": "While there is no quibble about the need",
+    "B": "who has put banks and other creditors in",
+    "C": "of corporate assets that have been put under resolution",
+    "D": "the category of people barred is too broad and risks the very objectives of the original code.",
+    "E": "No Error"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (21-24): In the question given below some of the part has been highlighted. You have to\nfind the part which is not highlighted and is both grammatically and contextually correct. Ensure\nthat the meaning of the statement remains unchanged.",
+   "explanation": "Replace “has” with “have”.\nS22. (e)\nSol. No error"
+  },
+  {
+   "id": "2017-q118",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Any interruption, by indulging in a conflict with nations small or big, would not only damage\nbut derail the levels of progress that is essential to achieve this objective.",
+   "options": {
+    "A": "by indulging in a conflict with nations small or big",
+    "B": "would not only damage but",
+    "C": "progress that is essential",
+    "D": "to achieve this objective",
+    "E": "No Error"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (21-24): In the question given below some of the part has been highlighted. You have to\nfind the part which is not highlighted and is both grammatically and contextually correct. Ensure\nthat the meaning of the statement remains unchanged.",
+   "explanation": "There is an error in C option. Replace “is” with “are”. Plural verb should be used here …that\n‘are’ essential to achieve this objective.\nAlso do not get confused with “not only” case, there is no error in this.\nCase of ‘not only’ ‘but also’- When but is included you can either add ‘also’ (or its alternatives) or not;\nboth forms are common and standard. Hence the parentheses in but (also), which could also be\nwritten as (but) also, since but sometimes doesn’t appear either.\nFor example-\n‘’Rowers not only face backward, they race backward.’’\nThis sentence is effective because of its succinctness and punchy rhythm. Adding but would impair\nit, while adding also would do little or nothing to improve it. Doing without ‘but’ or ‘also’ tends to\nreduce formality, or to reduce stiffness in formal prose, and can benefit short and straightforward\nconstructions.\nFor example -\n“The street door of the rooming-house was not only unlocked but wide open”\n‘But (also)’ can appear by itself, without being preceded by ‘not only’."
+  },
+  {
+   "id": "2017-q119",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "According to the Amendment Bill, when a State government approaches the Centre with a\ndispute, the later shall set up a Disputes Resolution Committee consisting of expert members from\nrelevant field at resolve the dispute amicably.",
+   "options": {
+    "A": "According to the Amendment Bill, when a State government",
+    "B": "dispute, the later shall set up a",
+    "C": "consisting of expert members from",
+    "D": "relevant field at resolve the dispute amicably",
+    "E": "No Error"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (21-24): In the question given below some of the part has been highlighted. You have to\nfind the part which is not highlighted and is both grammatically and contextually correct. Ensure\nthat the meaning of the statement remains unchanged.",
+   "explanation": "There is an error in Part B. Replace “later” with “latter”. Use later when referring to time. Use\nlatter when referring to the second of two persons or things mentioned previously. Hence ‘Latter’\nshould be used here."
+  },
+  {
+   "id": "2017-q120",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "But\n(A) With platform companies sponging off advertising revenue and ISP providers getting the power\nto convert cyberspace into a controlled premium space, it looks like the Internet is set to lose its status\nas rebel angel.\n(B) In case of Net Neutrality debate, the associated statistics and analysis despite available in\nhumongous amounts clearly show no signs of favoritism making the numbers irrelevant.\n(C) Internet facilitated easy communication, broke the monopoly of the one-to-many format to create\na many-to-many structure, and democratised the communication universe.\n(D) When a tragedy of immense proportion is unfolding, it is literature that provides clues and means\nto deal with it.",
+   "options": {
+    "A": "Only C-A",
+    "B": "Only D-B",
+    "C": "Both A-C & D-B",
+    "D": "Both D-B & C-A",
+    "E": "No connection possible"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (25-28): In the question given below few sentences are given which grammatically\ncorrect and meaningful. Connect them by the word given above the statements in the best possible\nway without changing the intended meaning. Choose your answer accordingly from the options to\nform a correct, coherent sentence.",
+   "explanation": "Correct choice is option D."
+  },
+  {
+   "id": "2017-q121",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Moreover\nA. such as wind-driven dust and unpaved roads, will be watered at least twice a day.\nB. implementation of concrete mitigating measures to tackle environmental issues that arise due to\nthe construction work on various projects\nC. Any increases in the noise level that stems from the construction activity should not go higher\nsince the project area is already a noisy environment.\nD. a noise control plan should be prepared. This will ensure that equipment noise is reduced at\nsource through proper designs and maintenance and by repairing construction machinery and\nequipment with the promise to ensure as far as possible that construction activity near schools would\nbe conducted during their vacation period.",
+   "options": {
+    "A": "Only D-A",
+    "B": "Only B-A",
+    "C": "Only A-C",
+    "D": "Only C-D",
+    "E": "No connection possible"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (25-28): In the question given below few sentences are given which grammatically\ncorrect and meaningful. Connect them by the word given above the statements in the best possible\nway without changing the intended meaning. Choose your answer accordingly from the options to\nform a correct, coherent sentence.",
+   "explanation": "Option D is the correct choice. C and D is the correct combination. The paragraph suggests that\nincrease in noise level should not go higher and a noise control plan should be prepared."
+  },
+  {
+   "id": "2017-q122",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Along with\nA. In the long-run, our biggest challenge is global climate change. As rivers dry up and chronic\ndrought becomes the norm, the country needs policies in place to ensure the equitable distribution of\nwater. Conservation policies will have to be put in place and the use of water prioritised.\nB. Water is inefficiently diverted for agricultural use, where allocation is done on the basis of the size\nof landholdings rather than need.\nC. water, steps to check our burgeoning population will also be needed. In the political realm, the\nIndus Waters Treaty may need to be renegotiated and updated to better reflect the reality of climate\nchange.\nD. Even within the same communities, women are often dependent on men for access to safe\ndrinking water",
+   "options": {
+    "A": "Only C-D",
+    "B": "Both D-C & A-B",
+    "C": "Only D-A",
+    "D": "Only A-C",
+    "E": "No connection possible"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (25-28): In the question given below few sentences are given which grammatically\ncorrect and meaningful. Connect them by the word given above the statements in the best possible\nway without changing the intended meaning. Choose your answer accordingly from the options to\nform a correct, coherent sentence.",
+   "explanation": "In this question, Option B and D can be easily ruled out when we connect them with\n“ALONGWITH”. Hence the logical answer after eliminating B and D is of A-C, i.e.; option D."
+  },
+  {
+   "id": "2017-q123",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "In the question given below, parts of sentences are\njumbled up. Arrange them sequentially to form a correct,\ncoherent sentence.\nRussia, wary of NATO expansion plans, was being pilloried by\nthe West for the conduct of its war in Chechnya since 1994.It was\ndefended by China, in return for which Moscow stopped\ncriticising China’s human rights record and reiterated its support\nfor China’s policies on Taiwan and Tibet.",
+   "options": {
+    "A": "While Russia, wary of NATO expansion plans, was being pilloried by the West for the conduct of\nits war in Chechnya since 1994, it was defended by China, in return for which Moscow stopped\ncriticising China’s human rights record and reiterated its support for China’s policies on Taiwan and\nTibet.",
+    "B": "In spite of the fact that Russia, wary of NATO expansion plans, was being pilloried by the West\nfor the conduct of its war in Chechnya since 1994, it was still supported by China in return for which\nMoscow stopped criticising China’s human rights record and reiterated their support for China’s\npolicies on Taiwan and Tibet.",
+    "C": "Russia being wary of NATO expansion plans is pilloried by the West for the conduct of its war in\nChechnya since 1994, it was defended by China, in return for which Moscow stopped criticising\nChina’s human rights record and reiterated its support for China’s policies on Taiwan and Tibet.",
+    "D": "Notwithstanding of the fact that Russia, wary of NATO expansion plans, was being pilloried by\nthe West for the conduct of its war in Chechnya since 1994, it was still supported by China in return\nfor which Moscow stopped criticising China’s human rights record and reiterated its support for\nChina’s policies on Taiwan and Tibet.",
+    "E": "None of these."
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (25-28): In the question given below few sentences are given which grammatically\ncorrect and meaningful. Connect them by the word given above the statements in the best possible\nway without changing the intended meaning. Choose your answer accordingly from the options to\nform a correct, coherent sentence.",
+   "explanation": "Correct choice is Option A."
+  },
+  {
+   "id": "2017-q124",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "One of the recurring issues is the disruptive role of technology and its debilitating\n__________ on the sustainability of good journalism. Some people tend to view these deliberations\nas a _______ attempt to reverse the trend. But those who are able to see beyond the usual binaries\nof new media and old media, and digital and analog, are worried about the growing power of\ncarriers at the cost of content-producing organisations.\n(I) conduct\n(II) influence\n(III) provoking\n(IV) risky\n(V) futile",
+   "options": {
+    "A": "I-III",
+    "B": "II-I",
+    "C": "V-III",
+    "D": "II-V",
+    "E": "No combination fits"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (29-31): The following statements has two blanks which are to be filled with the\noptions given below. Each blank can be filled with more than one option. Find the combination/s\nwhich can most suitably complete the sentence without altering the meaning of the statement.",
+   "explanation": "Influence and futile gives the paragraph a coherent meaning."
+  },
+  {
+   "id": "2017-q125",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "Human traffickers play with the lives of people from South Asia, and North African human\ntraffickers send tens of thousands of migrants every year via the Mediterranean to Europe. Scores\nof boats sink because they are usually of very low quality or are filled to _________ ; as a result,\nthousands die every year. According to some reports, more than 2,400 migrants drowned in the\nfirst half of 2017. In view of the _________ number of casualties, Amnesty International feared that\n2017 could become “the deadliest year for the deadliest migration route in the world”.\n(I) maximum\n(II) brim\n(III) overcapacity\n(IV) unprecedented\n(V) II-I",
+   "options": {
+    "A": "I-IV",
+    "B": "IV-II",
+    "C": "III-IV",
+    "D": "II-III",
+    "E": "No combination fits"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (29-31): The following statements has two blanks which are to be filled with the\noptions given below. Each blank can be filled with more than one option. Find the combination/s\nwhich can most suitably complete the sentence without altering the meaning of the statement.",
+   "explanation": "III-IV is the most appropriate combination of words here.\nSeveral boats sink because they are filled more than the limit they\ncan carry."
+  },
+  {
+   "id": "2017-q126",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "Specifically, in cases where companies have ended up struggling to service debt as a\n_______________of unpredictable external factors that adversely impacted their operations and\nfinancials, barring the promoters of such firms from a chance to restructure and turnaround the\nbusiness, merely because the loans have turned _________________, is unfair to both the\nentrepreneur and the enterprise itself.\n(I) Consequence\n(II) Sour\n(III) Reverberation\n(IV) Result\n(V) Fractious",
+   "options": {
+    "A": "A-B",
+    "B": "D-E",
+    "C": "C-B",
+    "D": "D-B",
+    "E": "No combination fits\nDirections 32-34: Given below is a set of statements viz, (I), (II), (III), (IV) & (V). Read them to\nanswer the question that follow without changing the tone of the paragraph.\n(I) Although there is a thick alphabet soup of new organisations meant to fight terrorism, most are\nchronically under-resourced.\n(II) India’s intelligence services remain desperately short of resources, running some 30 per cent\nbelow officially-sanctioned staffing levels that were decided on before 26/11.\n(III) There are chronic shortages of everything, from language and area specialists, to personnel with\nspecialist technology skills.\n(IV) India has been unable to fulfil its commitment to modernise basic policing and emergency\nservices — the first responders at the time of a crisis.\n(V) Forensics, investigation and intelligence capabilities are abysmal"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (29-31): The following statements has two blanks which are to be filled with the\noptions given below. Each blank can be filled with more than one option. Find the combination/s\nwhich can most suitably complete the sentence without altering the meaning of the statement.",
+   "explanation": "Correct combination is D-B. i.e; IV and II."
+  },
+  {
+   "id": "2017-q127",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Which among the following sentences can REPLACE Statement (II) IN CONTEXT completely?",
+   "options": {
+    "A": "Time enough, perhaps, to ask if India, as a state and civil society, has learned anything from it\nother than to mourn.",
+    "B": "For all the fighting words 26/11 gave rise to, though, neither of these issues can be said to have\nbeen addressed in any meaningful way.",
+    "C": "It led to a distillation of public frustration with police and intelligence services, which seemed\nunable to protect India’s citizens.",
+    "D": "The arrival of various fronts with their anti terrosim agenda can never undermine the fact that the\ngovernment agencies responsible for the security of the nation are well below requirement,\nquantitatively and qualitatively.",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "explanation": "Option D is the correct which replaces statement II in best way."
+  },
+  {
+   "id": "2017-q128",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Which one of the following statements can be a suitable choice that FOLLOWS statement\n(V)?",
+   "options": {
+    "A": "In March, Minister of State for Home R.P.N. Singh told Parliament that the IB had 18,795\npersonnel on its rolls, against a sanctioned strength of 26,867",
+    "B": "The organisation is short of some 130 management-level staff, the sources said, particularly\ncutting-edge under-secretaries and deputy secretaries.",
+    "C": "Put simply, the systematic nuts-and-bolts work needed to defend India has not been done.",
+    "D": "Long years of neglect, intelligence officials said, had contributed to the staffing crisis at the RAW\nand the IB.",
+    "E": "None of the above"
+   },
+   "correctAnswer": "C",
+   "explanation": "Option C is the most appropriate choice that follows statement V. It concludes the discussion in\nbest way providing a coherent meaning to it."
+  },
+  {
+   "id": "2017-q129",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Which one of the following sentences can be placed in between Statement (III) and\nStatement (IV) without altering the context of the paragraph?",
+   "options": {
+    "A": "The Research and Analysis Wing (RAW), officials said, faces endemic shortages of personnel both\nwith specialist language and area skills, and technology experts critical to modern espionage.",
+    "B": "Figures show staff deficits are endemic across the intelligence services. IB had 18,795 personnel on\nits rolls, a shortfall of over 30 per cent.",
+    "C": "The most critical deficiencies, however, are in critical technology positions — the core of modern\nespionage.",
+    "D": "The Intelligence Bureau (IB), in turn, has been unable to expand its counter-terrorism efforts,\ndespite mounting threats.",
+    "E": "None of the above"
+   },
+   "correctAnswer": "B",
+   "explanation": "Statement B complements III in best way. III highlights “chronic shortage of area specialists…”\nwhich B explains further."
+  },
+  {
+   "id": "2017-q130",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "In the question given below, parts of sentences are jumbled up. Arrange them sequentially\nin order to form a correct, coherent sentence.",
+   "options": {
+    "A": "The way children are reprimanded if their attention wanders as they learn how to focus, the same\ncan be explained when training to e-read off while reading on paper",
+    "B": "off while reading on paper can be explained when training to e-read as they learn how to focus,\nthe same if their attention wanders the way children are reprimanded",
+    "C": "if their attention wanders can be explained when training to e-read as they learn how to focus, the\nsame the way children are reprimanded off while reading on paper",
+    "D": "as they learn how to focus, the same the way children are\nreprimanded off while reading on paper can be explained when\ntraining to e-read if their attention wanders",
+    "E": "The way children are reprimanded if their attention wanders off\nwhile reading on paper as they learn how to focus, the same can be\nexplained when training to e-read.\nW"
+   },
+   "correctAnswer": "E",
+   "explanation": "Correct choice is option E. Option B, C and D can be easily ruled out as they have incorrect\nsentence structure. Between A and option E, we can eliminate A as “when to re-read off while\nreading on paper…” here use of read off is incorrect and in comparison choice E has more coherent\nmeaning.\nW"
+  }
+ ]
+}

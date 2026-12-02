@@ -1,0 +1,1493 @@
+{
+ "id": "sbipo-2023-mains",
+ "questions": [
+  {
+   "id": "2023-q1",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Who among the following is wife of K?",
+   "options": {
+    "A": "The one who sits just right of M",
+    "B": "The one who faces E",
+    "C": "The one who likes cherry",
+    "D": "The one who faces the one who likes Orchid",
+    "E": "The one who faces M’s husband"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "The one who likes cherry is the wife of K."
+  },
+  {
+   "id": "2023-q2",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "U’s wife likes which of the following fruit?",
+   "options": {
+    "A": "Apple",
+    "B": "Mango",
+    "C": "Papaya",
+    "D": "Orange",
+    "E": "Cherry"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "U’s wife likes orange"
+  },
+  {
+   "id": "2023-q3",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "What is the position of T with respect to the one who likes\nLily?",
+   "options": {
+    "A": "Immediate right",
+    "B": "Second to the left",
+    "C": "Third to the left",
+    "D": "Second to the right",
+    "E": "Fourth to the left"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "T sits second to the left of the one who likes Lily."
+  },
+  {
+   "id": "2023-q4",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "The person who faces S’s wife likes which of the following flower?",
+   "options": {
+    "A": "Tulip",
+    "B": "Orchid",
+    "C": "Daisy",
+    "D": "Lily",
+    "E": "Rose"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "The person who faces S’s wife likes Tulip."
+  },
+  {
+   "id": "2023-q5",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Who among the following sits at exactly middle of row 1?",
+   "options": {
+    "A": "The one who likes mango",
+    "B": "The one who faces R’s husband",
+    "C": "The one who sits second to the left of E’s wife",
+    "D": "The one who faces T",
+    "E": "The one who sits adjacent to B"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "The one who faces R’s husband sits at exactly middle of row 1."
+  },
+  {
+   "id": "2023-q6",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Eight different letters are arranged to form a meaningful word. Only two letters are arranged\nbetween P and E. R is arranged adjacent to E. Only two letters are arranged between R and L which\nis not adjacent to P. Only one letter is arranged between E and O. W is arranged adjacent to O. F and\nU are the two letters of the meaningful word. If only one meaningful word can be formed from the\nfourth, fifth, seventh and eighth letters (using each letter once only) from the left end of the word\nthen which among the following is the second letter from the right end of the word. If no meaningful\nword is formed mark X as your answer if more than one such word is formed mark Y as your answer.",
+   "options": {
+    "A": "L",
+    "B": "U",
+    "C": "Y",
+    "D": "X",
+    "E": "R"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "Word form after arrangement: POWERFUL\nMeaningful words formed by E, R, U and L are RULE, LURE"
+  },
+  {
+   "id": "2023-q7",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Statement: 200 workers are hired in the newly opened factory. Some of them are caught stealing\nproducts from the factory.\nCourse of action:\nI. The owner of the company should immediately fire those workers who are caught stealing products.\nII. Warning should be issued to those employees who are caught stealing products.\nGive answer:",
+   "options": {
+    "A": "if only I follows.",
+    "B": "if only II follows.",
+    "C": "if either I or II follows.",
+    "D": "if neither I nor II follows.",
+    "E": "if both I and II follow."
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q8",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Statements: On 1st May 2020 the central government has decided to declare “Covid-19” as a\nnotifiable disease under the Epidemics act, 1987. Government will take legal action if patient or\nfamily members of patients do not isolate and inform concerned authorities.\nI. Efforts should be made to effectively implement the act.\nII. The cases of punishment should be propagated through mass media so that more people become aware\nof the stern action.\nWhich of the following course of action does logically follow?",
+   "options": {
+    "A": "If only I follows",
+    "B": "None follows except II",
+    "C": "If either I or II follows",
+    "D": "If neither I nor II follows",
+    "E": "If both I and II follow"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "utions (9-13): Final arrangement:\nMonths Days Dates Persons\nMonday 24 N\nTuesday 25 Q\nWednesday 26 J\nJune Thursday 27 R\nFriday 28 Vacant\nSaturday 29 P\nSunday 30 Vacant\nMonday 1 M\nTuesday 2 I\nWednesday 3 Vacant\nJuly Thursday 4 L\nFriday 5 K\nSaturday 6 Vacant\nSunday 7 O"
+  },
+  {
+   "id": "2023-q9",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "How many persons attend the seminar between N and I?",
+   "options": {
+    "A": "Four",
+    "B": "Six",
+    "C": "Three",
+    "D": "Five",
+    "E": "Seven"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q10",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Which among the following pair of persons attend the seminar on same day?",
+   "options": {
+    "A": "N, O",
+    "B": "I, K",
+    "C": "L, R",
+    "D": "J, L",
+    "E": "K, Q"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q11",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Four of the following five are alike in a certain way and form a group. Who among the following\nperson does not belong to the group?",
+   "options": {
+    "A": "O",
+    "B": "N",
+    "C": "K",
+    "D": "M",
+    "E": "I"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q12",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "On which among the following date and month N attends the seminar?",
+   "options": {
+    "A": "24th June",
+    "B": "5th July",
+    "C": "30th June",
+    "D": "1st July",
+    "E": "3rd July"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q13",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Which among the following statement(s) is/are true?\nI. No one attends the seminar on 6th July\nII. More than six persons attend the seminar between after R\nIII. O attends the seminar on Sunday",
+   "options": {
+    "A": "Both I and II",
+    "B": "Both II and III",
+    "C": "Only I",
+    "D": "Both I and III",
+    "E": "Only III"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "utions (14-17): Logic- One word and one number are arranged in each step.\nWords – Words are arranged in dictionary order at right end. If the last 4 letter make meaningful word\nthen previous word is replaced with the meaningful word in each step. If the last 4 letter doesn’t make any\nmeaningful word then replace the place with blank.\nNumbers – Numbers are arranged at left end in descending order. Prime number multiply by 3 and non-\nprime number multiply by 2.\nInput: 41 countries 19 humanity 28 breached 46 fuels 51 36 collectively particular\nStep I: 102 41 countries 19 humanity 28 46 fuels 36 collectively particular ‘-----’\nStep II: 92 102 41 countries 19 humanity 28 fuels 36 particular ‘-----’ ‘-----’\nStep III: 123 92 102 19 humanity 28 fuels 36 particular ‘-----’ ‘-----’ rise\nStep IV: 72 123 92 102 19 humanity 28 particular ‘-----’ ‘-----’ rise slue\nStep V: 56 72 123 92 102 19 particular ‘-----’ ‘-----’ rise slue tiny\nStep VI: 57 56 72 123 92 102 ‘-----’ ‘-----’ rise slue tiny ‘-----’"
+  },
+  {
+   "id": "2023-q14",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "How many even numbers in the right of humanity in step III?",
+   "options": {
+    "A": "Three",
+    "B": "Two",
+    "C": "Four",
+    "D": "One",
+    "E": "None"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q15",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Which of the following pair of new words are formed?",
+   "options": {
+    "A": "Stay, Tune",
+    "B": "Grow, Rise",
+    "C": "Tiny, Slue",
+    "D": "Pure, Hear",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q16",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "In which of the following step “humanity 28 particular” is found in the same order of the given\ninput?",
+   "options": {
+    "A": "Step I",
+    "B": "Step II",
+    "C": "Step III",
+    "D": "Step IV",
+    "E": "Step V"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q17",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Which of the following is the penultimate step?",
+   "options": {
+    "A": "56 72 32 92 102 19 particular ‘-----’ ‘-----’ rise slue tiny",
+    "B": "56 72 123 92 102 19 particular ‘-----’ rise slue‘-----’ tiny",
+    "C": "56 72 123 102 92 19 particular ‘-----’ ‘-----’ rise slue tiny",
+    "D": "56 72 123 92 102 19 particular ‘-----’ ‘-----’ rise slue tiny",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "utions (18-22):\nItaly Spain\nValencia Granada Verona Genoa\nD – Pink F – Teal G – Olive K – Red\nL – Maroon A – black H – Green C – White\nI – Grey B – yellow E – Cyan\nJ – Blue"
+  },
+  {
+   "id": "2023-q18",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "What is the ratio of the persons from Italy and Spain respectively?",
+   "options": {
+    "A": "5:7",
+    "B": "7:5",
+    "C": "1:1",
+    "D": "1:2",
+    "E": "2:1"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "Ratio of Italy: Spain= 1:1"
+  },
+  {
+   "id": "2023-q19",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "I belongs to which city and likes which color?",
+   "options": {
+    "A": "Valencia, Cyan",
+    "B": "Granada, white",
+    "C": "Granada, Teal",
+    "D": "Valencia, Grey",
+    "E": "Genoa, Blue"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "I belongs to Valencia and likes Grey."
+  },
+  {
+   "id": "2023-q20",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "The one who likes cyan belongs to which city and lives with which person?",
+   "options": {
+    "A": "Valencia, C",
+    "B": "Genoa, J",
+    "C": "Granada, F",
+    "D": "Genoa, L",
+    "E": "Valencia, B"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "The one cyan belong to Genoa and lives with J."
+  },
+  {
+   "id": "2023-q21",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Which person likes yellow and he is from which country?",
+   "options": {
+    "A": "F, Italy",
+    "B": "E, Spain",
+    "C": "J, Spain",
+    "D": "I, Italy",
+    "E": "B, Italy"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "B likes yellow and he is from Italy."
+  },
+  {
+   "id": "2023-q22",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "How many persons belong from that country from where the person who likes teal\nbelongs?",
+   "options": {
+    "A": "Seven",
+    "B": "Six",
+    "C": "Eight",
+    "D": "Five",
+    "E": "Four"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "Six persons belong from that country from where the person who likes teal belongs."
+  },
+  {
+   "id": "2023-q23",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "What course of action may be taken by Maharashtra government after supreme court held the\nlaw.\n(I) Maharashtra government will urge to centre to consider Maratha as socially and economically backward\nclass.\n(II) Maharashtra government will support the central government by putting condition to consider this\nlaw.\n(III) Maharashtra CM will meet with President of India to make Maratha as socially and economically\nbackward class.",
+   "options": {
+    "A": "Only II",
+    "B": "Only I and III",
+    "C": "Only III",
+    "D": "All of three",
+    "E": "Only II and III"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q24",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Which of the following are not in line with the given statement?\n(I) After the court judgement, Maratha community sit on dharna outside the CM house.\n(II) Centre has decided to review the request made by Maharashtra government for Maratha community.\n(III) Amid rise in covid cases, Maharashtra government has announced a 14 days lockdown in state.",
+   "options": {
+    "A": "Only I and II",
+    "B": "Only III",
+    "C": "Only I",
+    "D": "Only II and III",
+    "E": "None of them"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q25",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "I. Mumbai Police arrested 15 people from all over the state and announced section 144 for 7\ndays.\nII. Many violent activities taken place after dharna by Maratha community outside the CM and\nGovernor house.\nGive answer",
+   "options": {
+    "A": "If Statement I is the cause and Statement II is its effect.",
+    "B": "If Statement II is the cause and Statement, I is its effect.",
+    "C": "If both the Statements I and II are independent causes.",
+    "D": "If both the Statements I and II are effects of independent causes.",
+    "E": "If both the Statement I and II are effects of some common causes."
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "utions (26-28):\nYear Age Person\n2002 21 N\n2006 17 R\n2009 14 O\n2012 11 M\n2014 9 Q\n2017 6 S"
+  },
+  {
+   "id": "2023-q26",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "What is the age of the oldest person in the family?",
+   "options": {
+    "A": "21 years",
+    "B": "18 years",
+    "C": "20 years",
+    "D": "19 years",
+    "E": "17 years"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q27",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Who is Q's spouse?",
+   "options": {
+    "A": "O",
+    "B": "N",
+    "C": "M",
+    "D": "R",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q28",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Which of the following is not true?",
+   "options": {
+    "A": "O’s grandson was born in odd numbered year",
+    "B": "Sum of the ages of O and Q is 2 less than the oldest one",
+    "C": "R is older to O’s daughter-in-law",
+    "D": "M and Q are younger to O",
+    "E": "N is the mother of the one who is 11 years old"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q29",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Which of the following can be hypothesized from the given statement?\nI. It’s an effect of social media and electronic media, PM has given order of audit.\nII. Some ventilators will be found unutilized and not in operation in some states.\nIII. Small containment zones in the districts will help to control the positivity rates.",
+   "options": {
+    "A": "Only I and II",
+    "B": "Only I",
+    "C": "Only I and III",
+    "D": "Only II and III",
+    "E": "All of three"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q30",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "What course of action should be taken by central government if ventilators are found\nunutilized and not in operation?\nI. All the officers and authorities should be sentenced to life imprisonment who all are found guilty.\nII. Proper investigation should be done and if there is lack of operational knowledge, a guided training\nshould be given.\nIII. All the ventilators which had given to states but are utilized should be taken back.",
+   "options": {
+    "A": "Only II and III",
+    "B": "Only II",
+    "C": "Only III",
+    "D": "Only I and III",
+    "E": "None of them"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "utions (31-35): Final arrangement:\nDesignations Persons\nChairman A,E,I\nPresident Vacant\nCEO B,H,M\nED Vacant\nMD C,G,N,P\nCOO Vacant\nCFO D,F,R,T\nVice president Vacant\nGM J,K,O\nDirector Vacant\nBranch\nL,Q,S\nmanager\nClerk Vacant"
+  },
+  {
+   "id": "2023-q31",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "At which designation A is designated?",
+   "options": {
+    "A": "COO",
+    "B": "MD",
+    "C": "CEO",
+    "D": "President",
+    "E": "Chairman"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q32",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Which among the following group of persons designated at the same designation?",
+   "options": {
+    "A": "T, D, O, K",
+    "B": "A, H, D, F",
+    "C": "S, D, G",
+    "D": "S, L, Q",
+    "E": "H, E, I"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q33",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Four of the following five are alike in a certain way and form a group. Who among the following\nperson does not belong to the group?",
+   "options": {
+    "A": "C",
+    "B": "N",
+    "C": "B",
+    "D": "P",
+    "E": "G"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q34",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "How many persons are designated as junior to F?",
+   "options": {
+    "A": "Eight",
+    "B": "Six",
+    "C": "Three",
+    "D": "Either three or six",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q35",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Which among the following statement(s) is/are true?\nI. L is designated as branch manager\nII. Even number of persons are designated between M and T\nIII. More than six designations are vacant",
+   "options": {
+    "A": "Both I and II",
+    "B": "Both II and III",
+    "C": "Only I",
+    "D": "Both I and III",
+    "E": "Only III"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "utions (36-40):"
+  },
+  {
+   "id": "2023-q36",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "After the card play, who sits just opposite to th",
+   "options": {
+    "A": "R",
+    "B": "Q",
+    "C": "The one who likes mango",
+    "D": "T",
+    "E": "W"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q37",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Word Swap",
+   "question": "If the person who likes Mango gets a 2 in\nneighbour after the interchange?",
+   "options": {
+    "A": "The one who likes yellow",
+    "B": "R",
+    "C": "V",
+    "D": "The one who likes Kiwi",
+    "E": "P"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q38",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "How many persons sit between R and the one\nR, after the card play?",
+   "options": {
+    "A": "Two",
+    "B": "More than four",
+    "C": "Three",
+    "D": "One",
+    "E": "None"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q39",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Data Interpretation",
+   "question": "How many persons sit in the outer circular tab",
+   "options": {
+    "A": "Five",
+    "B": "More than Five",
+    "C": "Three",
+    "D": "One",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%"
+  },
+  {
+   "id": "2023-q40",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Word Swap",
+   "question": "After the interchange, who is sitting 2nd to the",
+   "options": {
+    "A": "The one who likes green",
+    "B": "The one who likes banana",
+    "C": "The one who likes white",
+    "D": "The one who likes apple",
+    "E": "The one who likes purple\nbers given below in the given serial order.\nhe one who likes Purple?\nthe dice roll, who will be his new immediate\nwho likes yellow when counted from the left of\nble after interchange?\nleft of the person who likes Yellow?"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "utions (41-42): As, we know, a is the two-digit number whose\ndigit\nSo, the tens digit can be either 1 or 2\nIf tens digit is 1 then a = 11\nIf tens digit is 2 then a = 28\nIf, a = 11\nTotal number of cookies baked by A = 110\nTotal number of cookies baked by B = 121\nTotal number of cookies baked by C = 99\n60\nTotal number of cookies sold by A = 110× = 66\n100\n1\nTotal number of cookies sold by B = 121 × = 60.5 (Not possible)\n2\nHence a can’t be 11\nSo, a = 28\nTotal number of cookies baked by A = 280\nTotal number of cookies baked by B = 308\nTotal number of cookies baked by C = 252\n60\nTotal number of cookies sold by A = 280× = 168\n100\n50\nTotal number of cookies sold by B = 308 × = 154\n100\n75\nTotal number of cookies sold by C = 252× = 189\n100\nTotal number of cookies unsold by A = 280−168 = 112\nTotal number of cookies unsold by B = 308 -154 = 154\nTotal number of cookies unsold by C = 252 – 189 = 63"
+  },
+  {
+   "id": "2023-q41",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If number of oatmeal sold by A is (2a – 6) and the number of butter cookies sold by A is less\nthan oatmeal which is less than sugar cookies, then find the sum of maximum number of sugar\ncookies and minimum number of sugar cookies sold by A. (Note: Number of Butter cookies sold by\nA must be a perfect square)",
+   "options": {
+    "A": "186",
+    "B": "188",
+    "C": "185",
+    "D": "196",
+    "E": "176"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "Total number of oatmeal sold by A = 2×28 – 6 = 50\nTotal number of butter cookies sold by A can be 1, 4, 9, 16, 25 and 4\nFor maximum number of Sugar cookies\nButter cookies must be minimum i.e., = 1\nSo, Maximum number of Sugar cookies = 168 – 50 – 1 = 168 – 51 =\nFor minimum number of Sugar cookies\nButter cookies must be maximum\nSo,\nMinimum number of Sugar cookies = 168 – 50-49 = 69\nRequired Sum = 117 + 69 = 186"
+  },
+  {
+   "id": "2023-q42",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If the sum of oatmeal cookies and Butter baked by C is a perfect cube of the one-digit number\nand the number of Sugar cookies baked by A, B and C are square of two-digit consecutive natural\nnumber. A baked least number of Sugar cookies and C baked largest number of cookies, then find\nthe number of oatmeal cookies baked all the bakers, if the ratio of oatmeal to butter cookies baked\nby A, B and C is in the ratio of 2: 1, 1: 3 and 1: 2 respectively.",
+   "options": {
+    "A": "111",
+    "B": "102",
+    "C": "118",
+    "D": "123",
+    "E": "125"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "Number of sugar cookies baked by A, B and C can be (102, 112,\nand (132, 142, 152);\nBut as we move further\nTotal number of Sugar cookies baked by C becomes more than tota\npossible\nunit digit is the perfect cube of the tens\n49\n117\n122); (112, 122, 132); (122, 132, 142);\nal number of cookies baked which is not\nNow,\nFor (102, 112, 122);\nNumber of sugar cookies baked by C = 144\nsum of oatmeal cookies and Butter baked by C = 252 – 144 = 108 (Not possible)\nAs sum of oatmeal cookies and Butter baked by C is a perfect cube of the one-digit number\nFor (112, 122, 132);\nNumber of sugar cookies baked by C = 169\nsum of oatmeal cookies and Butter baked by C = 252 – 169 = 83 (Not possible)\nAs sum of oatmeal cookies and Butter baked by C is a perfect cube of the one-digit number\nFor (122, 132, 142);\nNumber of sugar cookies baked by C = 196\nsum of oatmeal cookies and Butter baked by C = 252 – 196 = 56 (Not possible)\nAs sum of oatmeal cookies and Butter baked by C is a perfect cube of the one-digit number\nFor (132, 142, 152)\nNumber of sugar cookies baked by C = 225\nsum of oatmeal cookies and Butter baked by C= 252 – 225 = 27\nNumber of sugar cookies baked by A = 169\nsum of oatmeal cookies and Butter b"
+  },
+  {
+   "id": "2023-q43",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Q purchased article A from the store and after availing he received reward points, he paid Rs\n12500 to the store. T purchased article B from the store and after availing he received reward\npoints, he paid Rs 4700 to the store. Find the difference between original price of articles A and B.",
+   "options": {
+    "A": "10000 Rs",
+    "B": "11000 Rs",
+    "C": "13000 Rs",
+    "D": "9000 Rs",
+    "E": "7000 Rs"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "Total reward points received by Q= 100\nSo, total selling price of the article A = 12500 + 100 = 12600 Rs\n100\nMarked price of article A = 12600 × = 18000 Rs\n70\nTotal reward points received by T= 200\nSo, total selling price of the article B = 4700 + 200 = 4900 Rs\n100\nMarked price of article B = 4900 × = 7000 Rs\n70\nRequired difference = 18000 – 7000 = 11000 Rs"
+  },
+  {
+   "id": "2023-q44",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find which of the following statement/s is or are can be true.\nI. Rs 7200 could be the original price of an article for S.\nII. Reward amount received by P is equal to average reward amount received by Q and R.",
+   "options": {
+    "A": "None of these",
+    "B": "Only II",
+    "C": "Only I",
+    "D": "Both I and II",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (43–44): The table given below shows the information about five customers visited a\nstore. All customers are awarded with reward points according to purchase they made. Read the\ntable given below carefully and answer the questions given below.\nCustomers Reward points Discount offered\nP x (𝑥−10)%",
+   "explanation": "For I. original price – 2300 < 5000\n(7200 -50) – 2300 < 5000\n4850 < 5000 (true)\nFor II. reward amount received by P = 50 Rs\nReward amount received by Q and R = 200 Rs\n200\n≠ 50 (not true)\n2"
+  },
+  {
+   "id": "2023-q45",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Which of the combination of column (I) is correct for obtaining both statement in column (II)\nis correct.\nColumn I Column II\n1. Profit of A and B are equal and profit of C is greater than profit I) Both A and B either invested for\nof D. investment period of A and C are equal. 6 months or 9 months.\n2. Investment of C is double the investment of A and 10/9 of the II) Investment of B is Rs.5000.\ninvestment of D\n3. Profit of B is 6000\n4. Total profit is less or equal to Rs 15000\nNote: (i) Maximum time period of investment is 12 months.\n(ii) Profit share of D is 4500 and he invested for 12 months.\n(iii) The time period/investment done by all four is integer.",
+   "options": {
+    "A": "1, 2",
+    "B": "1, 2, 3",
+    "C": "1,2,4",
+    "D": "3, 4",
+    "E": "1,3\nDirection (46–49). There are two series I and II given belo\nboth the series follow different patterns. Solve the series\nbelow.\nSeries I: a, b+5, c+8, 87, 412, 2185, 13326\nSeries II: b+4, c + 8, 36, a + 50, 79, 111, 152\nNote – (i) 10𝑏𝑥2 −(21−𝑎)𝑥+3 = 0, roots of the equation\n(ii) any multiple of y give a number with unit digit zero.\n(iii) c – z = 9 and LCM of z and 5 is 15."
+   },
+   "correctAnswer": "E",
+   "explanation": "From option (a)\nInvestment of C = 200𝑥\nInvestment of A = 100x\nInvestment of D = 180x\n180𝑥×12 > 200𝑥×6 0𝑟 200𝑥×9\nOption (a) is incorrect because profit of C is less than that of D.\nCombination of 1 and 2 is wrong.\nFrom option (d)\nWe cannot find anything.\nFrom option (e)\nProfit of A/B = 6000\nInvestment of B/A= 5000 (time period of B/A is same i.e., t)\nOn comparing A and D, investment of D should be an integer\nLet investment of D be Rs d\n𝑃𝑟𝑜𝑓𝑖𝑡(𝐴) 6000 5000×𝑡\n= =\n𝑃𝑟𝑜𝑓𝑖𝑡(𝐷) 4500 𝑑×12\n625𝑡\nd=\n2\nSo, ‘t’ will be 6 because if we put t = 9, d will not be an integer.\nHence, 1, 3 satisfy the given conditions.\nered\n40%\n30%\n20%\n30%\nSolutions (46 – 49): LCM of z and 5 is 15\nSo, z = either 3 or 15.\nIf z = 3\n12 = c\n3 𝑦 3\n× =\n10 20 10𝑏\n𝑏𝑦 = 20\nPossible value of b and y\n10 = y, b = 2\nRoot of equation = 0.3, 0.5\nPut in the equation given question\nWe get a = 5\nIf z = 15\n24 = c\n15 𝑦 3\n× =\n10 20 10𝑏\n𝑏𝑦 = 4 (any multiple of y cannot give a number\nSeries I. a, b+5, c+8, 87,412, 2185,13326\n5, 7, 20, 87,412, 2185,13326\nCorrect series =\n5×1+1 = 6\n6×2+8 = 20\n20×3+27 = 87\n87×4+64 = 412\n412×5+125 = 2185\n2185×6+216 =13326\nWrong term = 7\n7 – 5 = b\n2= b\nSeries II. b+4, c + 8,36,a + 50, 79,111, 152\n6 20 36 55 79 11"
+  },
+  {
+   "id": "2023-q46",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the LCM of y, z and c.",
+   "options": {
+    "A": "60",
+    "B": "10",
+    "C": "15",
+    "D": "25",
+    "E": "20"
+   },
+   "correctAnswer": "A",
+   "explanation": "LCM of y= 10, z = 3, and c = 12.\nAnswer = 60\nwith unit digit zero)\na = 5 and wrong term is 7."
+  },
+  {
+   "id": "2023-q47",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the difference between wrong term of series\nwrong term.",
+   "options": {
+    "A": "Odd number",
+    "B": "Prime number",
+    "C": "Composite number",
+    "D": "Even number",
+    "E": "Both (d) and (c)"
+   },
+   "correctAnswer": "E",
+   "explanation": "Wrong term of series II = 152\nCorrect term of series I = 6\nRequired difference = 146"
+  },
+  {
+   "id": "2023-q48",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If wrong term of series I is subtracted from 25, then",
+   "options": {
+    "A": "60",
+    "B": "10",
+    "C": "15",
+    "D": "25",
+    "E": "18"
+   },
+   "correctAnswer": "E",
+   "explanation": "Resultant term = 25 – 7 = 18"
+  },
+  {
+   "id": "2023-q49",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If a new series starting from z follows same logic as\nthen find the third term.",
+   "options": {
+    "A": "6",
+    "B": "16",
+    "C": "15",
+    "D": "25",
+    "E": "20\now. Both series containing wrong term and\ns and answer the following questions given\nz/10 and y/20 (where z/10>y/20).\nII and correct term of series I in place of\nn find the resultant term.\nseries I,"
+   },
+   "correctAnswer": "B",
+   "explanation": "As we know z = 3\n3×1+1 = 4\n4×2+8 = 𝟏𝟔\nSolutions (50 – 54):\n15×20\nRed balls in A = = 3\n100\n3×30\nRed balls in C = = 9\n10\n25×36\nGreen balls in B = = 9\n100\n2×25\nGreen balls in D= = 5\n10"
+  },
+  {
+   "id": "2023-q55",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "The age of four sister is in a series of consecutive composite number. The age of the oldest\nsister is multiple of 25 & less than 100 while the age of second youngest sister eight years ago is 2x\nwhere x is a positive integer. Find the age (in years) of youngest sister after seven years.",
+   "options": {
+    "A": "77",
+    "B": "79",
+    "C": "80",
+    "D": "53",
+    "E": "28"
+   },
+   "correctAnswer": "A",
+   "explanation": "Composite number – number has more than two factors.\n2x + 8 = present age of second youngest sister.\n2x can be 2, 4, 8, 16, 32, 64\nSo, present age of second youngest = 10, 12, 16, 24, 40, 72\nWe know that age of oldest sister is multiple of 25\nAge of oldest sister = 25, 50, 75\nAge of sister (from youngest to oldest) – (i) 21,22,24,25\n(ii) 46,48,49,50\n(iii) 70,72,74,75"
+  },
+  {
+   "id": "2023-q61",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If y = 1.4 in equation III, then which of the f",
+   "options": {
+    "A": "7,11",
+    "B": "-21, 11",
+    "C": "8,9",
+    "D": "None of these",
+    "E": "11,21"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (61–62): There are three equations I,\nand answer the questions given below.\nEquation I. 3𝑥2𝑦−( 5 )𝑥−( 1 )𝑦+ 2𝑛 +1 = 0\n2 3\nEquation II. −2𝑥2𝑦+( 1 )𝑥+( 4 )𝑦−10 = 0\n𝐴 3\nEquation III. 𝑥2𝑦−𝐴𝑥+𝑦−𝑃 = 0\nNote – (i) Equation I + Equation II = Equation III\n(ii) ‘n’ is the smallest whole number, while A and P",
+   "explanation": "𝑥2𝑦−𝐴𝑥 +𝑦−𝑃 = 0 (put y = 1.4, P = 8, A =2)\n1.4𝑥2 −2𝑥+1.4−8 = 0\n1.4𝑥2 −2𝑥−6.6 = 0\n7𝑥2 −10𝑥−33 = 0\n11\n𝑥 = 3,−\n7"
+  },
+  {
+   "id": "2023-q62",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Which of the statement/s is/are true?\n1. A is a prime number\n2. A is one of the factors of P\n3. Product of A and 15 = 32",
+   "options": {
+    "A": "Only 1 and 3",
+    "B": "Only 2",
+    "C": "Only 2 and 3",
+    "D": "Only 1 and 2",
+    "E": "None of these\nUma and Pallavi (in Rs).\nnt, 20% on shopping. Find the amount payable by\nII and III given below. Solve these three equations\nare the integer.\nfollowing is the root of the equation?"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (61–62): There are three equations I,\nand answer the questions given below.\nEquation I. 3𝑥2𝑦−( 5 )𝑥−( 1 )𝑦+ 2𝑛 +1 = 0\n2 3\nEquation II. −2𝑥2𝑦+( 1 )𝑥+( 4 )𝑦−10 = 0\n𝐴 3\nEquation III. 𝑥2𝑦−𝐴𝑥+𝑦−𝑃 = 0\nNote – (i) Equation I + Equation II = Equation III\n(ii) ‘n’ is the smallest whole number, while A and P",
+   "explanation": "A = 2"
+  },
+  {
+   "id": "2023-q63",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "A cube is cut into 8 pieces equal pieces and nine identical circles of maximum radius drawn on\none face of each piece of cube. The sum of diameter of two circles is 8 unit. Find one third of\nmaximum volume of cylinder that can be fit in the initial cube.",
+   "options": {
+    "A": "none of these",
+    "B": "120 𝜋",
+    "C": "320 𝜋",
+    "D": "1152 𝜋",
+    "E": "1145 𝜋"
+   },
+   "correctAnswer": "D",
+   "explanation": "Let the side be 2x unit of largest cube.\nEach side of smaller cube = x\nNine circles on each face\nLet the diameter of each circle be ‘d’ unit.\nSo, x = 3d\nAnd 2d = 8\n4 = d, x = 12\n15900\n15900\n1= 𝑅𝑠 4611\nHeight of the cylinder =24 units\nRadius of the cylinder = 12 units\nVolume = 𝜋×122 ×24 = 3456𝜋\nRequired answer = 1152𝜋 unit"
+  },
+  {
+   "id": "2023-q64",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Boat A covers z km upstream distance in nine hours. Boat B’s upstream speed is equal to\ndownstream speed of boat A and covers m km downstream in one hour. The speed of B in still water\nis (m – 4) km/hr and speed of boat A in still water is 8 km/hr. find the relation between z and m.\n(i) z:m = 9:5\n(ii) m+ z = even number\n(iii) z < m",
+   "options": {
+    "A": "Both (i) and (iii)",
+    "B": "Only (i)",
+    "C": "Only (ii) and (i)",
+    "D": "All incorrect",
+    "E": "All are correct"
+   },
+   "correctAnswer": "C",
+   "explanation": "Let the speed of boat B be b km/hr.\nSpeed of stream = y km/hr\nATQ,\n𝑧\n= 9…(i)\n8−𝑦\n𝑏−𝑦 = 8+𝑦\n𝑏−8 = 2𝑦 …(ii)\n𝑚\n= 1\n𝑏+𝑦\n𝑚 = 𝑏+𝑦 …(iii)\n𝑏 = 𝑚−4\n𝑚 = 𝑏+4 …(iv)\nSolving (iii) & (iv)\n4 = y …(v)\nFrom (v) and (ii)\n16 = b, m = 20, z = 36\nSolutions (65 – 68):\nLet Girls in A be a.\nGirls Boys\nA a x+a\nB x x+20\nC 1.2(x) 1.2(x+20)\nBoys in P = girls in P – 13\n3\nCase I- Girls in P (A+B) = 60% of (a + x) = (𝑎+𝑥)\n5\nBoys in P (A+C) = 50% of (2.2x+a+24)\n4\nGirls in Q = (𝑎+𝑥)\n5\nATQ,\n3 4\n𝑎+𝑥+1.2𝑥 −( (𝑎+𝑥)) = (𝑎+𝑥)\n5 5\n7\n𝑎+𝑥+1.2𝑥 = (𝑎+𝑥)\n5\n5𝑎+11𝑥 = 7𝑎+7𝑥\n𝑎 = 2𝑥\n3\n50% of (2.2x+a+20) = (𝑎+𝑥)−13\n5\n21𝑥 9𝑥\n+12 = −13 (comes negative value)\n10 5\nCase II- Boys in P (B+C) = 50% of (2.2x+44)\n3\n50% of (2.2x+44) = (𝑎+𝑥)−13\n5\n11𝑥 9𝑥\n+22 = −13\n10 5\n𝑥 = 50 so, a = 100\n\nClasses Girls Boys\nA 100 150\nB 50 70\nC 60 84\nTotal 210 304\nTeam Girls Boys\nP 90 77\nQ 120 227\nTotal 210 304"
+  },
+  {
+   "id": "2023-q65",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "20% girls in class C got injured and 25% of them are in team P, then find the girls who are not\ninjured in team Q.",
+   "options": {
+    "A": "111",
+    "B": "112",
+    "C": "110",
+    "D": "113",
+    "E": "115"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (65 – 68): Read the information and answer the following questions.\nThere are three classes A, B and C consisting girls and boys. Two teams P and Q are formed. Team P consist\nof students who plays hockey and team Q who plays football. Each student participated only in one game.\nThe boys in A are x more than the girls. Total girls in B are x and boys are 20 than that of girls.\nThe boys and girls in C are 20% more than that of boys and girls in B respectively.\nBoys in P is 13 less than that of girls, which is 60% of the combination of girls in two classes (except A and\nC). Ratio of girls in team P to team Q is 3:4.\nBoys in P is 50% of the combination of boys of two classes (except A and B).",
+   "explanation": "Total girls injured = 20% of 60 = 12\nTeam P injured girls = 25% of 12 = 3\nTeam Q injured girls = 12 – 3 = 9\nGirls not injured in Q = 120 – 9 = 111"
+  },
+  {
+   "id": "2023-q66",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the average number of girls in both the teams.",
+   "options": {
+    "A": "111",
+    "B": "112",
+    "C": "110",
+    "D": "105",
+    "E": "115"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (65 – 68): Read the information and answer the following questions.\nThere are three classes A, B and C consisting girls and boys. Two teams P and Q are formed. Team P consist\nof students who plays hockey and team Q who plays football. Each student participated only in one game.\nThe boys in A are x more than the girls. Total girls in B are x and boys are 20 than that of girls.\nThe boys and girls in C are 20% more than that of boys and girls in B respectively.\nBoys in P is 13 less than that of girls, which is 60% of the combination of girls in two classes (except A and\nC). Ratio of girls in team P to team Q is 3:4.\nBoys in P is 50% of the combination of boys of two classes (except A and B).",
+   "explanation": "Required average = = 105\n2"
+  },
+  {
+   "id": "2023-q67",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the difference between girls and boys in both the teams.",
+   "options": {
+    "A": "91",
+    "B": "92",
+    "C": "94",
+    "D": "93",
+    "E": "95"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (65 – 68): Read the information and answer the following questions.\nThere are three classes A, B and C consisting girls and boys. Two teams P and Q are formed. Team P consist\nof students who plays hockey and team Q who plays football. Each student participated only in one game.\nThe boys in A are x more than the girls. Total girls in B are x and boys are 20 than that of girls.\nThe boys and girls in C are 20% more than that of boys and girls in B respectively.\nBoys in P is 13 less than that of girls, which is 60% of the combination of girls in two classes (except A and\nC). Ratio of girls in team P to team Q is 3:4.\nBoys in P is 50% of the combination of boys of two classes (except A and B).",
+   "explanation": "Required difference = 304 – 210 = 94"
+  },
+  {
+   "id": "2023-q68",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "In team P 30% of girls joined team Q and from team Q 10% of the girls joined team P. Girls in\nteam Q is what percentage of girls in team P.",
+   "options": {
+    "A": "180%",
+    "B": "130%",
+    "C": "110%",
+    "D": "125%",
+    "E": "115%"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (65 – 68): Read the information and answer the following questions.\nThere are three classes A, B and C consisting girls and boys. Two teams P and Q are formed. Team P consist\nof students who plays hockey and team Q who plays football. Each student participated only in one game.\nThe boys in A are x more than the girls. Total girls in B are x and boys are 20 than that of girls.\nThe boys and girls in C are 20% more than that of boys and girls in B respectively.\nBoys in P is 13 less than that of girls, which is 60% of the combination of girls in two classes (except A and\nC). Ratio of girls in team P to team Q is 3:4.\nBoys in P is 50% of the combination of boys of two classes (except A and B).",
+   "explanation": "Team Q = ×90+120− ×120 = 27+120−12\n100 100\n30 10\nTeam P = 90− ×90+ ×120 = 90−27+12 = 75\n100 100\n135\nRequired percentage = ×100 = 180%\n75"
+  },
+  {
+   "id": "2023-q69",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If abba (cd + dc) = cddc (ab + ba), then which of the following statement is /are correct (a/b/c/d\n≠ 𝟎).\n1 1 1 1\n1. + = +\n𝑏𝑎 𝑎𝑏 𝑐𝑑 𝑑𝑐\n2. If ab – dc = 0, then cd must be equal to ba, for all real values of a, b, c & d.\n3. Given c =0, then ab + ba = 1, given d is a non-zero number.",
+   "options": {
+    "A": "Only 1",
+    "B": "Only 2",
+    "C": "Only 1 & 3",
+    "D": "Only 3",
+    "E": "None of above"
+   },
+   "correctAnswer": "E",
+   "explanation": "𝑎𝑏+𝑏𝑎 𝑐𝑑+𝑑𝑐\n1. =\n𝑎𝑏𝑏𝑎 𝑐𝑑𝑑𝑐\n1 1 1 1\n+ = + (true)\n𝑎𝑏 𝑏𝑎 𝑐𝑑 𝑑𝑐\n2. if ab – dc = 0, then ab = dc\n1 1 1 1\n+ = +\n𝑎𝑏 𝑏𝑎 𝑐𝑑 𝑑𝑐\n1 1 1 1\n+ = +\n𝑎𝑏 𝑏𝑎 𝑐𝑑 𝑎𝑏\n1 1\n=\n𝑏𝑎 𝑐𝑑\n𝑏𝑎 = 𝑐𝑑 (true)\n3. 0 to the power of anything else is 0.\n1 1\n= = 𝑖𝑛𝑓𝑖𝑛𝑖𝑡𝑦\n𝑐𝑑 0\nInfinity + anything = infinity\nSo, statement is wrong.\n= 135"
+  },
+  {
+   "id": "2023-q70",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Ankur whose speed is < 4 m/s travels along a rectangular path. The diagonal length of the park\nis 5√𝟏𝟑 𝒎𝒆𝒕𝒆𝒓. He reaches from one point of diagonal to another in 5 seconds. Find the bigger\ndimension of the rectangle.",
+   "options": {
+    "A": "18 meters",
+    "B": "10 meters",
+    "C": "20 meters",
+    "D": "22 meters",
+    "E": "24 meters"
+   },
+   "correctAnswer": "A",
+   "explanation": "Let the length of the rectangle be l m.\nBreadth = √25×13−𝑙2\nATQ,\nHe is travelling from rectangular path.\n𝑙+√25×13− 𝑙2\n< 4\n5\nBy hit and trail, only option (a) is correct option"
+  },
+  {
+   "id": "2023-q121",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the passage which of the following pair of words is the synonym of each other?\nColumn (A)\n(i) rigid\n(ii) perpetuated\n(iii) resonate\nColumn (B)\n(iv) restrictive\n(v) marginalized\n(vi) inclusivity",
+   "options": {
+    "A": "i-iv",
+    "B": "ii-v",
+    "C": "iii-vi",
+    "D": "i-vi",
+    "E": "ii-iv"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (121-132): Read the following passage and answer the given questions. Certain words\nare highlighted to answer some of the questions.\nThe fashion industry, a dynamic rigid (A) that constantly reinvents itself, has undergone a remarkable(B)\ntransformation over the years. From the realm (C) standards of the past to the inclusive and diverse\nlandscape we witness today, the evolution of fashion reflects broader societal changes.\nIn the early days, fashion was synonymous with exclusivity (D). Trends were dictated by a select few, and\ndiversity was often overlooked (F). However, in the contemporary era, the fashion landscape has quite\n(G) shifted. Gone are the days of rigid conformity; today's fashion celebrates diversity in all its forms.\nOne notable advancement (H) is the dismantling of racial barriers. The industry has moved towards\nrepresenting a spectrum of ethnicities, promoting inclusivity on the runway and in advertising campaigns.\nThis shift has not only given a platform to previously marginalized (I) voices but has also enriched fashion\nwith a kaleidoscope of cultural influences.\nBody positivity is another stride forward. Earlier, restrictive (J) beauty standards perpetuated (K) body\nshaming, leaving many feeling excluded. Today, the fashion industry champions inclusivity by featuring\nmodels of all shapes and sizes. This change not only promotes self-love but also resonates with a broader\naudience, fostering a sense of belonging.\nThe scope of the fashion industry has expanded exponentially as it embraces diversity and inclusivity(L).\nBrands that champion these values resonate (M) more deeply with consumers who seek authenticity and\nrepresentation. As societal norms evolve, the fashion industry stands at the forefront, reflecting and\ninfluencing the narrative of acceptance, ultimately making fashion a powerful tool for social change.",
+   "explanation": "The word \"rigid\" (i) in column (A) is synonymous with \"restrictive\" (iv) in column (B).\nColumn (A):\n(i) Rigid: Stiff, unyielding, not flexible. In the context of the passage, it refers to the inflexible or strict nature\nof the fashion industry in the past.\n(ii) Perpetuated: Continued or prolonged. In the passage, it is used in connection with beauty standards\nthat have been continued or sustained, specifically those contributing to body shaming.\n(iii) Realm: A particular field of activity or experience. In the passage, it refers to the standards within the\nfashion industry in the past.\nColumn (B):\n(iv) Restrictive: Imposing limitations or restrictions. In the context of the passage, it is used in relation to\nbeauty standards that limited or restricted certain body types.\n(v) Marginalized: Pushed to the edges or sidelines, treated as insignificant or less important. In the passage,\nit refers to voices that were previously overlooked or not given much importance.\n(vi) Inclusivity: Embracing diversity and ensuring that everyone feels valued and included. In the passage,\nit signifies the shift towards a more inclusive fashion industry.\nNow, let's match the synonyms:\nThe word \"rigid\" (i"
+  },
+  {
+   "id": "2023-q122",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following word should replace the highlighted word “quite” (G) given in the\npassage?",
+   "options": {
+    "A": "unnoticeably",
+    "B": "rather",
+    "C": "awfully",
+    "D": "selectively",
+    "E": "superficially"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (121-132): Read the following passage and answer the given questions. Certain words\nare highlighted to answer some of the questions.\nThe fashion industry, a dynamic rigid (A) that constantly reinvents itself, has undergone a remarkable(B)\ntransformation over the years. From the realm (C) standards of the past to the inclusive and diverse\nlandscape we witness today, the evolution of fashion reflects broader societal changes.\nIn the early days, fashion was synonymous with exclusivity (D). Trends were dictated by a select few, and\ndiversity was often overlooked (F). However, in the contemporary era, the fashion landscape has quite\n(G) shifted. Gone are the days of rigid conformity; today's fashion celebrates diversity in all its forms.\nOne notable advancement (H) is the dismantling of racial barriers. The industry has moved towards\nrepresenting a spectrum of ethnicities, promoting inclusivity on the runway and in advertising campaigns.\nThis shift has not only given a platform to previously marginalized (I) voices but has also enriched fashion\nwith a kaleidoscope of cultural influences.\nBody positivity is another stride forward. Earlier, restrictive (J) beauty standards perpetuated (K) body\nshaming, leaving many feeling excluded. Today, the fashion industry champions inclusivity by featuring\nmodels of all shapes and sizes. This change not only promotes self-love but also resonates with a broader\naudience, fostering a sense of belonging.\nThe scope of the fashion industry has expanded exponentially as it embraces diversity and inclusivity(L).\nBrands that champion these values resonate (M) more deeply with consumers who seek authenticity and\nrepresentation. As societal norms evolve, the fashion industry stands at the forefront, reflecting and\ninfluencing the narrative of acceptance, ultimately making fashion a powerful tool for social change.",
+   "explanation": "The word that should replace the highlighted word \"quite\" (G) in the passage is:\n(b) rather\nHere are the meanings of the provided words:\n(a) unnoticeably: In a way that is not easily observed or perceived; without attracting attention.\n(b) rather: To a certain extent or degree; used to indicate preference or choice; in this context, it implies a\nmore significant shift in the fashion landscape.\n(c) awfully: In a manner that causes discomfort or distress; very; often used informally to express a high\ndegree of something negative.\n(d) selectively: In a manner characterized by careful choice or discrimination; choosing or picking certain\nthings over others.\n(e) superficially: In a way that is concerned only with surface aspects or without depth; on the surface but\nlacking in depth or thoroughness."
+  },
+  {
+   "id": "2023-q123",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Rearrange the word (A) (B) (C) as highlighted in the passage in the right sequence.",
+   "options": {
+    "A": "BAC",
+    "B": "ACB",
+    "C": "CAB",
+    "D": "CBA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (121-132): Read the following passage and answer the given questions. Certain words\nare highlighted to answer some of the questions.\nThe fashion industry, a dynamic rigid (A) that constantly reinvents itself, has undergone a remarkable(B)\ntransformation over the years. From the realm (C) standards of the past to the inclusive and diverse\nlandscape we witness today, the evolution of fashion reflects broader societal changes.\nIn the early days, fashion was synonymous with exclusivity (D). Trends were dictated by a select few, and\ndiversity was often overlooked (F). However, in the contemporary era, the fashion landscape has quite\n(G) shifted. Gone are the days of rigid conformity; today's fashion celebrates diversity in all its forms.\nOne notable advancement (H) is the dismantling of racial barriers. The industry has moved towards\nrepresenting a spectrum of ethnicities, promoting inclusivity on the runway and in advertising campaigns.\nThis shift has not only given a platform to previously marginalized (I) voices but has also enriched fashion\nwith a kaleidoscope of cultural influences.\nBody positivity is another stride forward. Earlier, restrictive (J) beauty standards perpetuated (K) body\nshaming, leaving many feeling excluded. Today, the fashion industry champions inclusivity by featuring\nmodels of all shapes and sizes. This change not only promotes self-love but also resonates with a broader\naudience, fostering a sense of belonging.\nThe scope of the fashion industry has expanded exponentially as it embraces diversity and inclusivity(L).\nBrands that champion these values resonate (M) more deeply with consumers who seek authenticity and\nrepresentation. As societal norms evolve, the fashion industry stands at the forefront, reflecting and\ninfluencing the narrative of acceptance, ultimately making fashion a powerful tool for social change.",
+   "explanation": "The correct rearrangement of the highlighted words (A) (B) (C) in the passage is:\n(d) CBA"
+  },
+  {
+   "id": "2023-q124",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Among the following, which of the following pair of words is the antonym of each other?\nColumn (A)\n(i) realm\n(ii) remarkable\n(iii) rigid\nColumn (B)\n(iv) perpetuate\n(v) resonate\n(vi) marginalized",
+   "options": {
+    "A": "i-iv",
+    "B": "ii-vi",
+    "C": "iii-vi",
+    "D": "i-v",
+    "E": "ii-iv"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (121-132): Read the following passage and answer the given questions. Certain words\nare highlighted to answer some of the questions.\nThe fashion industry, a dynamic rigid (A) that constantly reinvents itself, has undergone a remarkable(B)\ntransformation over the years. From the realm (C) standards of the past to the inclusive and diverse\nlandscape we witness today, the evolution of fashion reflects broader societal changes.\nIn the early days, fashion was synonymous with exclusivity (D). Trends were dictated by a select few, and\ndiversity was often overlooked (F). However, in the contemporary era, the fashion landscape has quite\n(G) shifted. Gone are the days of rigid conformity; today's fashion celebrates diversity in all its forms.\nOne notable advancement (H) is the dismantling of racial barriers. The industry has moved towards\nrepresenting a spectrum of ethnicities, promoting inclusivity on the runway and in advertising campaigns.\nThis shift has not only given a platform to previously marginalized (I) voices but has also enriched fashion\nwith a kaleidoscope of cultural influences.\nBody positivity is another stride forward. Earlier, restrictive (J) beauty standards perpetuated (K) body\nshaming, leaving many feeling excluded. Today, the fashion industry champions inclusivity by featuring\nmodels of all shapes and sizes. This change not only promotes self-love but also resonates with a broader\naudience, fostering a sense of belonging.\nThe scope of the fashion industry has expanded exponentially as it embraces diversity and inclusivity(L).\nBrands that champion these values resonate (M) more deeply with consumers who seek authenticity and\nrepresentation. As societal norms evolve, the fashion industry stands at the forefront, reflecting and\ninfluencing the narrative of acceptance, ultimately making fashion a powerful tool for social change.",
+   "explanation": "The word \"marginalized\" (vi) in column (B) is antonymous with \"remarkable\" (ii) in column (A).\nlet's go through the pairs of words and their meanings:\nColumn (A):\n(i) Realm: A particular field of activity or experience. In the context of the passage, it refers to the standards\nwithin the fashion industry in the past.\n(ii) Remarkable: Worthy of attention or extraordinary. In the context of the passage, it is used to describe\nthe transformation undergone by the fashion industry.\n(iii) Rigid: Stiff, unyielding, not flexible. In the context of the passage, it refers to the inflexible or strict\nnature of the fashion industry in the past.\nColumn (B):\n(iv) Perpetuate: To continue or prolong. In the passage, it is used in connection with beauty standards that\nhave been continued or sustained, specifically those contributing to body shaming.\n(v) Resonate: To evoke a strong feeling or response; to be significant or meaningful. In the passage, it\nsignifies a deep connection with consumers who seek authenticity and representation in the fashion\nindustry.\n(vi) Marginalized: Pushed to the edges or sidelines, treated as insignificant or less important. In the\npassage, it refers to voices that wer"
+  },
+  {
+   "id": "2023-q125",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "In what ways has the fashion industry facilitated the connection between brands and their\ncustomers?",
+   "options": {
+    "A": "Brands offer fashionable products, fostering trust and confidence among customers.",
+    "B": "Brand loyalty is established when customers remain devoted to a brand, irrespective of the\nintroduction of new fashionable products.",
+    "C": "Brands contribute to promoting the idea of self-acceptance among customers, encouraging them to stay\ntrue to themselves without succumbing to brand influence.",
+    "D": "Brands utilize fashion as a means of connecting with their customers by embodying the principles of\nauthenticity and representation.",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (121-132): Read the following passage and answer the given questions. Certain words\nare highlighted to answer some of the questions.\nThe fashion industry, a dynamic rigid (A) that constantly reinvents itself, has undergone a remarkable(B)\ntransformation over the years. From the realm (C) standards of the past to the inclusive and diverse\nlandscape we witness today, the evolution of fashion reflects broader societal changes.\nIn the early days, fashion was synonymous with exclusivity (D). Trends were dictated by a select few, and\ndiversity was often overlooked (F). However, in the contemporary era, the fashion landscape has quite\n(G) shifted. Gone are the days of rigid conformity; today's fashion celebrates diversity in all its forms.\nOne notable advancement (H) is the dismantling of racial barriers. The industry has moved towards\nrepresenting a spectrum of ethnicities, promoting inclusivity on the runway and in advertising campaigns.\nThis shift has not only given a platform to previously marginalized (I) voices but has also enriched fashion\nwith a kaleidoscope of cultural influences.\nBody positivity is another stride forward. Earlier, restrictive (J) beauty standards perpetuated (K) body\nshaming, leaving many feeling excluded. Today, the fashion industry champions inclusivity by featuring\nmodels of all shapes and sizes. This change not only promotes self-love but also resonates with a broader\naudience, fostering a sense of belonging.\nThe scope of the fashion industry has expanded exponentially as it embraces diversity and inclusivity(L).\nBrands that champion these values resonate (M) more deeply with consumers who seek authenticity and\nrepresentation. As societal norms evolve, the fashion industry stands at the forefront, reflecting and\ninfluencing the narrative of acceptance, ultimately making fashion a powerful tool for social change.",
+   "explanation": "Refer to the lines, “Brands that champion these values resonate (M) more deeply with consumers\nwho seek authenticity and representation”\nThe option (d) \"Brands utilize fashion as a means of connecting with their customers by embodying\nthe principles of authenticity and representation\" is explaining how the fashion industry facilitates a\nconnection between brands and customers."
+  },
+  {
+   "id": "2023-q126",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How might the embrace of diversity and inclusivity by fashion brands contribute to a broader\nsocietal shift in values?\n(I) Fashion brands can influence societal attitudes toward acceptance of differences.\n(II) Fashion brands challenge traditional norms and reinforce a broader definition of beauty and\nacceptance.\n(III) Fashion brands contribute to societal change by promoting exclusive beauty standards.\n(IV) Consumers may feel empowered when they see themselves represented in fashion industry.",
+   "options": {
+    "A": "Only (I)",
+    "B": "Both (I) and (II)",
+    "C": "Only (III)",
+    "D": "Only (I),(II) and (IV)",
+    "E": "All (I), (II), (III) and (IV)"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (121-132): Read the following passage and answer the given questions. Certain words\nare highlighted to answer some of the questions.\nThe fashion industry, a dynamic rigid (A) that constantly reinvents itself, has undergone a remarkable(B)\ntransformation over the years. From the realm (C) standards of the past to the inclusive and diverse\nlandscape we witness today, the evolution of fashion reflects broader societal changes.\nIn the early days, fashion was synonymous with exclusivity (D). Trends were dictated by a select few, and\ndiversity was often overlooked (F). However, in the contemporary era, the fashion landscape has quite\n(G) shifted. Gone are the days of rigid conformity; today's fashion celebrates diversity in all its forms.\nOne notable advancement (H) is the dismantling of racial barriers. The industry has moved towards\nrepresenting a spectrum of ethnicities, promoting inclusivity on the runway and in advertising campaigns.\nThis shift has not only given a platform to previously marginalized (I) voices but has also enriched fashion\nwith a kaleidoscope of cultural influences.\nBody positivity is another stride forward. Earlier, restrictive (J) beauty standards perpetuated (K) body\nshaming, leaving many feeling excluded. Today, the fashion industry champions inclusivity by featuring\nmodels of all shapes and sizes. This change not only promotes self-love but also resonates with a broader\naudience, fostering a sense of belonging.\nThe scope of the fashion industry has expanded exponentially as it embraces diversity and inclusivity(L).\nBrands that champion these values resonate (M) more deeply with consumers who seek authenticity and\nrepresentation. As societal norms evolve, the fashion industry stands at the forefront, reflecting and\ninfluencing the narrative of acceptance, ultimately making fashion a powerful tool for social change.",
+   "explanation": "Explanation:\n(I) Fashion brands can influence societal attitudes toward acceptance of differences: This statement\naligns with the idea that the embrace of diversity and inclusivity by fashion brands can impact societal\nattitudes, fostering acceptance of differences.\n(II) Fashion brands challenge traditional norms and reinforce a broader definition of beauty and\nacceptance: This statement highlights how the fashion industry, by embracing diversity, challenges\ntraditional norms and contributes to a broader definition of beauty and acceptance.\n(III) Fashion brands contribute to societal change by promoting exclusive beauty standards: This\nstatement is incorrect as it contradicts the passage, which emphasizes the move away from exclusive\nbeauty standards.\n(IV) Consumers may feel empowered when they see themselves represented in the fashion\nindustry: This statement is consistent with the passage's notion that representation in the fashion industry\ncan empower individuals."
+  },
+  {
+   "id": "2023-q127",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is the tone of the passage?",
+   "options": {
+    "A": "analytical",
+    "B": "regressive",
+    "C": "satire",
+    "D": "didactic",
+    "E": "empowering"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (121-132): Read the following passage and answer the given questions. Certain words\nare highlighted to answer some of the questions.\nThe fashion industry, a dynamic rigid (A) that constantly reinvents itself, has undergone a remarkable(B)\ntransformation over the years. From the realm (C) standards of the past to the inclusive and diverse\nlandscape we witness today, the evolution of fashion reflects broader societal changes.\nIn the early days, fashion was synonymous with exclusivity (D). Trends were dictated by a select few, and\ndiversity was often overlooked (F). However, in the contemporary era, the fashion landscape has quite\n(G) shifted. Gone are the days of rigid conformity; today's fashion celebrates diversity in all its forms.\nOne notable advancement (H) is the dismantling of racial barriers. The industry has moved towards\nrepresenting a spectrum of ethnicities, promoting inclusivity on the runway and in advertising campaigns.\nThis shift has not only given a platform to previously marginalized (I) voices but has also enriched fashion\nwith a kaleidoscope of cultural influences.\nBody positivity is another stride forward. Earlier, restrictive (J) beauty standards perpetuated (K) body\nshaming, leaving many feeling excluded. Today, the fashion industry champions inclusivity by featuring\nmodels of all shapes and sizes. This change not only promotes self-love but also resonates with a broader\naudience, fostering a sense of belonging.\nThe scope of the fashion industry has expanded exponentially as it embraces diversity and inclusivity(L).\nBrands that champion these values resonate (M) more deeply with consumers who seek authenticity and\nrepresentation. As societal norms evolve, the fashion industry stands at the forefront, reflecting and\ninfluencing the narrative of acceptance, ultimately making fashion a powerful tool for social change.",
+   "explanation": "The tone of the passage is:\n(e) empowering\nExplanation:\nThe passage carries a positive and empowering tone as it discusses the positive transformations in the\nfashion industry, such as embracing diversity, dismantling racial barriers, promoting body positivity, and\nbecoming a powerful tool for social change. The overall message is one of progress, inclusivity, and\nempowerment."
+  },
+  {
+   "id": "2023-q128",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "COLUMN (I)\n(A) The sun dipped below the horizon,\n(B) The ineffable intricacies of quantum mechanics challenge\n(C) His erudite discourse on esoteric philosophical\nCOLUMN (II)\n(D) casting a warm sunlight\n(E) even the most astute physicists\n(F) beneath the azure sky,\nCOLUMN (III)\n(G) cutting-edge features and a sleek design\n(H) with the labyrinthine complexities of abstract thought.\n(I) pushing the boundaries of comprehension",
+   "options": {
+    "A": "A-D-G",
+    "B": "B-E-I",
+    "C": "C-E-H",
+    "D": "A-F-G",
+    "E": "C-D-I"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (121-132): Read the following passage and answer the given questions. Certain words\nare highlighted to answer some of the questions.\nThe fashion industry, a dynamic rigid (A) that constantly reinvents itself, has undergone a remarkable(B)\ntransformation over the years. From the realm (C) standards of the past to the inclusive and diverse\nlandscape we witness today, the evolution of fashion reflects broader societal changes.\nIn the early days, fashion was synonymous with exclusivity (D). Trends were dictated by a select few, and\ndiversity was often overlooked (F). However, in the contemporary era, the fashion landscape has quite\n(G) shifted. Gone are the days of rigid conformity; today's fashion celebrates diversity in all its forms.\nOne notable advancement (H) is the dismantling of racial barriers. The industry has moved towards\nrepresenting a spectrum of ethnicities, promoting inclusivity on the runway and in advertising campaigns.\nThis shift has not only given a platform to previously marginalized (I) voices but has also enriched fashion\nwith a kaleidoscope of cultural influences.\nBody positivity is another stride forward. Earlier, restrictive (J) beauty standards perpetuated (K) body\nshaming, leaving many feeling excluded. Today, the fashion industry champions inclusivity by featuring\nmodels of all shapes and sizes. This change not only promotes self-love but also resonates with a broader\naudience, fostering a sense of belonging.\nThe scope of the fashion industry has expanded exponentially as it embraces diversity and inclusivity(L).\nBrands that champion these values resonate (M) more deeply with consumers who seek authenticity and\nrepresentation. As societal norms evolve, the fashion industry stands at the forefront, reflecting and\ninfluencing the narrative of acceptance, ultimately making fashion a powerful tool for social change.",
+   "explanation": "The correct combination is B-E-I.\nThe ineffable intricacies of quantum mechanics challenge even the most astute physicists, pushing\nthe boundaries of comprehension.\nThis sentence effectively communicates the idea that quantum mechanics is highly complex and presents\na significant challenge to even the most knowledgeable physicists."
+  },
+  {
+   "id": "2023-q129",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "COLUMN (I)\n(A) The protagonist, adorned in an eclectic ensemble,\n(B) Vendors hawked their wares\n(C) The aromatic fragrance of blooming jasmine\nCOLUMN (II)\n(D) navigated the bustling city streets\n(E) the suspense in the room heightened\n(F) expounded upon the intricacies\nCOLUMN (III)\n(G) with an air of nonchalant sophistication.\n(H) of quantum entanglement\n(I) with each passing moment.",
+   "options": {
+    "A": "A-D-G",
+    "B": "B-F-I",
+    "C": "C-E-H",
+    "D": "A-F-G",
+    "E": "C-D-I"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (121-132): Read the following passage and answer the given questions. Certain words\nare highlighted to answer some of the questions.\nThe fashion industry, a dynamic rigid (A) that constantly reinvents itself, has undergone a remarkable(B)\ntransformation over the years. From the realm (C) standards of the past to the inclusive and diverse\nlandscape we witness today, the evolution of fashion reflects broader societal changes.\nIn the early days, fashion was synonymous with exclusivity (D). Trends were dictated by a select few, and\ndiversity was often overlooked (F). However, in the contemporary era, the fashion landscape has quite\n(G) shifted. Gone are the days of rigid conformity; today's fashion celebrates diversity in all its forms.\nOne notable advancement (H) is the dismantling of racial barriers. The industry has moved towards\nrepresenting a spectrum of ethnicities, promoting inclusivity on the runway and in advertising campaigns.\nThis shift has not only given a platform to previously marginalized (I) voices but has also enriched fashion\nwith a kaleidoscope of cultural influences.\nBody positivity is another stride forward. Earlier, restrictive (J) beauty standards perpetuated (K) body\nshaming, leaving many feeling excluded. Today, the fashion industry champions inclusivity by featuring\nmodels of all shapes and sizes. This change not only promotes self-love but also resonates with a broader\naudience, fostering a sense of belonging.\nThe scope of the fashion industry has expanded exponentially as it embraces diversity and inclusivity(L).\nBrands that champion these values resonate (M) more deeply with consumers who seek authenticity and\nrepresentation. As societal norms evolve, the fashion industry stands at the forefront, reflecting and\ninfluencing the narrative of acceptance, ultimately making fashion a powerful tool for social change.",
+   "explanation": "The correct combination is: A-D-G\nThe protagonist, adorned in an eclectic ensemble, navigated the bustling city streets with an air of\nnonchalant sophistication."
+  },
+  {
+   "id": "2023-q130",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "COLUMN (I)\n(A) Time, an elusive concept,\n(B) The venerable professor,\n(C) Amidst the tumultuous storm,\nCOLUMN (II)\n(D) the resolute captain steered the ship through\n(E) its luminous beam cutting through the velvety darkness.\n(F) with its arcane symbols and cryptic language,\nare three columns, and each column\nolumn to create a sentence that is both\nCOLUMN (III)\n(G) a profound connection to the artist's soul.\n(H) to even the most seasoned codebreakers.\n(I) turbulent waters with unwavering determination.",
+   "options": {
+    "A": "A-D-G",
+    "B": "B-F-I",
+    "C": "C-E-H",
+    "D": "A-F-G",
+    "E": "C-D-I"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (121-132): Read the following passage and answer the given questions. Certain words\nare highlighted to answer some of the questions.\nThe fashion industry, a dynamic rigid (A) that constantly reinvents itself, has undergone a remarkable(B)\ntransformation over the years. From the realm (C) standards of the past to the inclusive and diverse\nlandscape we witness today, the evolution of fashion reflects broader societal changes.\nIn the early days, fashion was synonymous with exclusivity (D). Trends were dictated by a select few, and\ndiversity was often overlooked (F). However, in the contemporary era, the fashion landscape has quite\n(G) shifted. Gone are the days of rigid conformity; today's fashion celebrates diversity in all its forms.\nOne notable advancement (H) is the dismantling of racial barriers. The industry has moved towards\nrepresenting a spectrum of ethnicities, promoting inclusivity on the runway and in advertising campaigns.\nThis shift has not only given a platform to previously marginalized (I) voices but has also enriched fashion\nwith a kaleidoscope of cultural influences.\nBody positivity is another stride forward. Earlier, restrictive (J) beauty standards perpetuated (K) body\nshaming, leaving many feeling excluded. Today, the fashion industry champions inclusivity by featuring\nmodels of all shapes and sizes. This change not only promotes self-love but also resonates with a broader\naudience, fostering a sense of belonging.\nThe scope of the fashion industry has expanded exponentially as it embraces diversity and inclusivity(L).\nBrands that champion these values resonate (M) more deeply with consumers who seek authenticity and\nrepresentation. As societal norms evolve, the fashion industry stands at the forefront, reflecting and\ninfluencing the narrative of acceptance, ultimately making fashion a powerful tool for social change.",
+   "explanation": "The correct combination is: C-D-I.\nAmidst the tumultuous storm, the resolute captain steered the ship through turbulent waters with\nunwavering determination."
+  },
+  {
+   "id": "2023-q131",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "COLUMN (I)\n(A) The clandestine meeting unfolded in the dimly lit alley,\n(B) The intrepid explorer navigated treacherous terrain,\n(C) The celestial bodies, suspended in the vast cosmos,\nCOLUMN (II)\n(D) seemed to narrate an ancient tale\n(E) the scent of aged leather and parchment\n(F) conquering obstacles that tested the limits of\nCOLUMN (III)\n(G) adorned the ground like nature's confetti\n(H) immersed in complex calculations\n(I) human endurance and resilience.",
+   "options": {
+    "A": "A-D-G",
+    "B": "B-F-I",
+    "C": "C-E-H",
+    "D": "A-F-G",
+    "E": "C-D-I"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (121-132): Read the following passage and answer the given questions. Certain words\nare highlighted to answer some of the questions.\nThe fashion industry, a dynamic rigid (A) that constantly reinvents itself, has undergone a remarkable(B)\ntransformation over the years. From the realm (C) standards of the past to the inclusive and diverse\nlandscape we witness today, the evolution of fashion reflects broader societal changes.\nIn the early days, fashion was synonymous with exclusivity (D). Trends were dictated by a select few, and\ndiversity was often overlooked (F). However, in the contemporary era, the fashion landscape has quite\n(G) shifted. Gone are the days of rigid conformity; today's fashion celebrates diversity in all its forms.\nOne notable advancement (H) is the dismantling of racial barriers. The industry has moved towards\nrepresenting a spectrum of ethnicities, promoting inclusivity on the runway and in advertising campaigns.\nThis shift has not only given a platform to previously marginalized (I) voices but has also enriched fashion\nwith a kaleidoscope of cultural influences.\nBody positivity is another stride forward. Earlier, restrictive (J) beauty standards perpetuated (K) body\nshaming, leaving many feeling excluded. Today, the fashion industry champions inclusivity by featuring\nmodels of all shapes and sizes. This change not only promotes self-love but also resonates with a broader\naudience, fostering a sense of belonging.\nThe scope of the fashion industry has expanded exponentially as it embraces diversity and inclusivity(L).\nBrands that champion these values resonate (M) more deeply with consumers who seek authenticity and\nrepresentation. As societal norms evolve, the fashion industry stands at the forefront, reflecting and\ninfluencing the narrative of acceptance, ultimately making fashion a powerful tool for social change.",
+   "explanation": "The correct combination is: B-F-I.\nThe intrepid explorer navigated treacherous terrain, conquering obstacles that tested the limits of human\nendurance and resilience."
+  },
+  {
+   "id": "2023-q132",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "COLUMN (I)\n(A) In the laboratory, the scientist conducted experiments\n(B) The avian migration painted the sky\n(C) The poet's verses, like a lyrical cascade on the\nCOLUMN (II)\n(D) echoed through the moonlit courtyard,\n(E) a rain-soaked street sparked a\n(F) that unraveled the mysteries of the microscopic world,\nCOLUMN (III)\n(G) pushing the boundaries of human understanding.\n(H) point where mysticism and astronomy intertwined.\n(I) that resonated with the human experience",
+   "options": {
+    "A": "A-D-G",
+    "B": "B-F-I",
+    "C": "C-E-H",
+    "D": "A-F-G",
+    "E": "C-D-I"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (121-132): Read the following passage and answer the given questions. Certain words\nare highlighted to answer some of the questions.\nThe fashion industry, a dynamic rigid (A) that constantly reinvents itself, has undergone a remarkable(B)\ntransformation over the years. From the realm (C) standards of the past to the inclusive and diverse\nlandscape we witness today, the evolution of fashion reflects broader societal changes.\nIn the early days, fashion was synonymous with exclusivity (D). Trends were dictated by a select few, and\ndiversity was often overlooked (F). However, in the contemporary era, the fashion landscape has quite\n(G) shifted. Gone are the days of rigid conformity; today's fashion celebrates diversity in all its forms.\nOne notable advancement (H) is the dismantling of racial barriers. The industry has moved towards\nrepresenting a spectrum of ethnicities, promoting inclusivity on the runway and in advertising campaigns.\nThis shift has not only given a platform to previously marginalized (I) voices but has also enriched fashion\nwith a kaleidoscope of cultural influences.\nBody positivity is another stride forward. Earlier, restrictive (J) beauty standards perpetuated (K) body\nshaming, leaving many feeling excluded. Today, the fashion industry champions inclusivity by featuring\nmodels of all shapes and sizes. This change not only promotes self-love but also resonates with a broader\naudience, fostering a sense of belonging.\nThe scope of the fashion industry has expanded exponentially as it embraces diversity and inclusivity(L).\nBrands that champion these values resonate (M) more deeply with consumers who seek authenticity and\nrepresentation. As societal norms evolve, the fashion industry stands at the forefront, reflecting and\ninfluencing the narrative of acceptance, ultimately making fashion a powerful tool for social change.",
+   "explanation": "The correct combination is: A-F-G\nIn the laboratory, the scientist conducted experiments that unraveled the mysteries of the microscopic\nworld, pushing the boundaries of human understanding."
+  },
+  {
+   "id": "2023-q133",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "(I) As she delved into the ___________________ details of the ancient manuscript, she remained\n___________________ to the passage of time, enraptured by the mysteries unfolding before her.\n(II) Lost in the ___________________ labyrinth of his thoughts, he remained ___________________ to the bustling city\naround him, contemplating the enigma of his own existence.",
+   "options": {
+    "A": "inundated, constructive",
+    "B": "intricate, oblivious",
+    "C": "serendipitous, resilient",
+    "D": "deliberate, hesitant",
+    "E": "astute, prolific"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (133-136): In the following questions, each set presents two sentences with two blanks.\nSelect the most appropriate pair from the options provided to complete both the sentences and\nensure coherence.",
+   "explanation": "The most suitable pair is “intricate, oblivious”.\nBrief meanings:\nIntricate: Complicated or detailed.\nOblivious: Unaware or unconscious of what is happening.\nEnraptured: Filled with great pleasure or delight.\nLabyrinth: A complex and confusing arrangement or course of affairs.\nContemplating: Thinking deeply or carefully about something."
+  },
+  {
+   "id": "2023-q134",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "(I) The mountaineers, well aware of the ___________________ conditions awaiting them, ___________________\nplanned each step and took every precaution to navigate the treacherous ascent.\n(II) The ___________________ waste disposal team ___________________ executed their plan, emphasizing every\nprecaution to prevent environmental contamination.",
+   "options": {
+    "A": "hazardous, meticulously",
+    "B": "adventure, carefully",
+    "C": "toxic, tragically",
+    "D": "conservative, reluctantly",
+    "E": "palpable, ubiquitously"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (133-136): In the following questions, each set presents two sentences with two blanks.\nSelect the most appropriate pair from the options provided to complete both the sentences and\nensure coherence.",
+   "explanation": "The most suitable pair is “hazardous, meticulously”\nHazardous: Involving risk or danger; potentially harmful or unsafe.\nMeticulously: In a way that shows great attention to detail; very carefully and precisely."
+  },
+  {
+   "id": "2023-q135",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "(I) As the crisis unfolded, emergency responders ___________________ the chaotic scene with a\n___________________ effort, swiftly deploying resources to provide aid and restore order.\n(II) During the complex surgery, the medical team meticulously ___________________ through the delicate\nprocedure, each member playing a crucial role in a well-___________________ ballet of expertise.",
+   "options": {
+    "A": "constructed, fortified",
+    "B": "captivated, malicious",
+    "C": "navigated, coordinated",
+    "D": "salient, collaborated",
+    "E": "disparaged, placid"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (133-136): In the following questions, each set presents two sentences with two blanks.\nSelect the most appropriate pair from the options provided to complete both the sentences and\nensure coherence.",
+   "explanation": "The most suitable pair is “navigated, coordinated”.\nNavigated: To move through or manage a situation, especially one that is complex or challenging.\nCoordinated: Well-organized and planned; working together harmoniously."
+  },
+  {
+   "id": "2023-q136",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "(I) In the negotiation, specific clauses were meticulously ___________________ to ensure that no party\ninvolved would be ___________________ from their agreed-upon responsibilities.\n(II) The law clearly ___________________ the conditions under which businesses could be ___________________ from\ncertain tax obligations, providing a framework for compliance.",
+   "options": {
+    "A": "detailed, accepted",
+    "B": "perplexed, evolved",
+    "C": "hinged, obfuscated",
+    "D": "connected, cogitated",
+    "E": "articulated, exempted"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (133-136): In the following questions, each set presents two sentences with two blanks.\nSelect the most appropriate pair from the options provided to complete both the sentences and\nensure coherence.",
+   "explanation": "The most suitable pair is “articulated, exempted”\nArticulate: To express an idea or feeling clearly in words.\nExempted: Freed or excused from a certain duty or requirement."
+  },
+  {
+   "id": "2023-q137",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following sentence is the FIRST sentence after the rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "E",
+    "E": "F"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (137-143): Rearrange the following sentences and answer the questions below.\nStatement (D) is the sixth sentence of the coherent sequence.\n(A) However, its popularity comes at a cost to health. The allure of quick and accessible meals often masks\nthe nutritional drawbacks that are associated with excessive consumption of fast food.\n(B) Fast food, a ubiquitous element of modern life, has become a convenient option for those with busy\nschedules.\n(C) Loaded with high levels of saturated fats, sugars, and sodium, these meals contribute to the rising rates\nof obesity and various lifestyle-related diseases.\n(D) Striking a balance between convenience and nutrition remains a challenge in the face of the\npervasive influence of fast food on contemporary diets.\n(E) Additionally, the environmental impact of fast food production, characterized by excessive packaging\nand waste, adds to the broader concerns associated with this dietary choice.\n(F) Thus, the convenience that fast food offers may save time, but it often _______________ the long-term health\nof individuals.",
+   "explanation": "The correct sequence is BACFED.\nThe sentence \"B\" introduces the topic by stating that fast food has become a convenient option for\nindividuals with busy schedules. It sets the stage for the discussion on the drawbacks and consequences of\nthe popularity of fast food."
+  },
+  {
+   "id": "2023-q138",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following sentence is the THIRD sentence after the rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "E",
+    "E": "F"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (137-143): Rearrange the following sentences and answer the questions below.\nStatement (D) is the sixth sentence of the coherent sequence.\n(A) However, its popularity comes at a cost to health. The allure of quick and accessible meals often masks\nthe nutritional drawbacks that are associated with excessive consumption of fast food.\n(B) Fast food, a ubiquitous element of modern life, has become a convenient option for those with busy\nschedules.\n(C) Loaded with high levels of saturated fats, sugars, and sodium, these meals contribute to the rising rates\nof obesity and various lifestyle-related diseases.\n(D) Striking a balance between convenience and nutrition remains a challenge in the face of the\npervasive influence of fast food on contemporary diets.\n(E) Additionally, the environmental impact of fast food production, characterized by excessive packaging\nand waste, adds to the broader concerns associated with this dietary choice.\n(F) Thus, the convenience that fast food offers may save time, but it often _______________ the long-term health\nof individuals.",
+   "explanation": "The correct sequence is BACFED.\nThe third sentence after the rearrangement is:(C)\nThis sentence expands on the discussion about fast food by highlighting its nutritional drawbacks and the\nnegative impact it has on health."
+  },
+  {
+   "id": "2023-q139",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following sentence is the SECOND sentence after the rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "E",
+    "E": "F"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (137-143): Rearrange the following sentences and answer the questions below.\nStatement (D) is the sixth sentence of the coherent sequence.\n(A) However, its popularity comes at a cost to health. The allure of quick and accessible meals often masks\nthe nutritional drawbacks that are associated with excessive consumption of fast food.\n(B) Fast food, a ubiquitous element of modern life, has become a convenient option for those with busy\nschedules.\n(C) Loaded with high levels of saturated fats, sugars, and sodium, these meals contribute to the rising rates\nof obesity and various lifestyle-related diseases.\n(D) Striking a balance between convenience and nutrition remains a challenge in the face of the\npervasive influence of fast food on contemporary diets.\n(E) Additionally, the environmental impact of fast food production, characterized by excessive packaging\nand waste, adds to the broader concerns associated with this dietary choice.\n(F) Thus, the convenience that fast food offers may save time, but it often _______________ the long-term health\nof individuals.",
+   "explanation": "The correct sequence is BACFED.\nThe second sentence after the rearrangement is: (a) A\nThis sentence follows the introduction in sentence (B) and presents the downside of the popularity of fast\nfood, emphasizing the hidden nutritional drawbacks associated with its excessive consumption."
+  },
+  {
+   "id": "2023-q140",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following word should correctly replace the highlighted word given in sentence\n(A)?",
+   "options": {
+    "A": "which",
+    "B": "who",
+    "C": "whose",
+    "D": "them",
+    "E": "whom"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (137-143): Rearrange the following sentences and answer the questions below.\nStatement (D) is the sixth sentence of the coherent sequence.\n(A) However, its popularity comes at a cost to health. The allure of quick and accessible meals often masks\nthe nutritional drawbacks that are associated with excessive consumption of fast food.\n(B) Fast food, a ubiquitous element of modern life, has become a convenient option for those with busy\nschedules.\n(C) Loaded with high levels of saturated fats, sugars, and sodium, these meals contribute to the rising rates\nof obesity and various lifestyle-related diseases.\n(D) Striking a balance between convenience and nutrition remains a challenge in the face of the\npervasive influence of fast food on contemporary diets.\n(E) Additionally, the environmental impact of fast food production, characterized by excessive packaging\nand waste, adds to the broader concerns associated with this dietary choice.\n(F) Thus, the convenience that fast food offers may save time, but it often _______________ the long-term health\nof individuals.",
+   "explanation": "The most suitable to replace “that” is “which”.\nExplanation\n(b) who - Incorrect. \"Who\" is used when referring to people, and in this context, we are discussing the\nallure of meals for individuals.\n(c) whose - Incorrect. \"Whose\" is a possessive pronoun and is used to show possession, which is not the\nintended meaning in this sentence.\n(d) them - Incorrect. \"Them\" is a pronoun for people, but it does not serve the same grammatical function\nas \"which\" in the context of the sentence.\n(e) whom - Incorrect. \"Whom\" is an object pronoun used in formal English, typically as an object of a verb\nor preposition, and it doesn't fit well in this context."
+  },
+  {
+   "id": "2023-q141",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following sentence is the FIFTH sentence after the rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "E",
+    "E": "F"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (137-143): Rearrange the following sentences and answer the questions below.\nStatement (D) is the sixth sentence of the coherent sequence.\n(A) However, its popularity comes at a cost to health. The allure of quick and accessible meals often masks\nthe nutritional drawbacks that are associated with excessive consumption of fast food.\n(B) Fast food, a ubiquitous element of modern life, has become a convenient option for those with busy\nschedules.\n(C) Loaded with high levels of saturated fats, sugars, and sodium, these meals contribute to the rising rates\nof obesity and various lifestyle-related diseases.\n(D) Striking a balance between convenience and nutrition remains a challenge in the face of the\npervasive influence of fast food on contemporary diets.\n(E) Additionally, the environmental impact of fast food production, characterized by excessive packaging\nand waste, adds to the broader concerns associated with this dietary choice.\n(F) Thus, the convenience that fast food offers may save time, but it often _______________ the long-term health\nof individuals.",
+   "explanation": "The correct sequence is BACFED.\nThe fifth sentence in this arrangement is sentence (E). This sentence discusses the environmental impact\nof fast food production, highlighting concerns related to excessive packaging and waste. It adds an\nadditional layer to the negative aspects associated with the consumption of fast food, emphasizing broader\nenvironmental concerns."
+  },
+  {
+   "id": "2023-q142",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following sentence is the FOURTH sentence after the rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "E",
+    "E": "F"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (137-143): Rearrange the following sentences and answer the questions below.\nStatement (D) is the sixth sentence of the coherent sequence.\n(A) However, its popularity comes at a cost to health. The allure of quick and accessible meals often masks\nthe nutritional drawbacks that are associated with excessive consumption of fast food.\n(B) Fast food, a ubiquitous element of modern life, has become a convenient option for those with busy\nschedules.\n(C) Loaded with high levels of saturated fats, sugars, and sodium, these meals contribute to the rising rates\nof obesity and various lifestyle-related diseases.\n(D) Striking a balance between convenience and nutrition remains a challenge in the face of the\npervasive influence of fast food on contemporary diets.\n(E) Additionally, the environmental impact of fast food production, characterized by excessive packaging\nand waste, adds to the broader concerns associated with this dietary choice.\n(F) Thus, the convenience that fast food offers may save time, but it often _______________ the long-term health\nof individuals.",
+   "explanation": "The correct sequence is BACFED.\nThe fourth sentence in this arrangement is sentence (F). This sentence emphasizes that while fast food\noffers convenience and time savings, it often poses a risk to the long-term health of individuals. It serves to\nunderscore the negative health implications associated with the convenience of fast food."
+  },
+  {
+   "id": "2023-q143",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following word should fill the blank given in sentence (F)?",
+   "options": {
+    "A": "propagates",
+    "B": "sacrifices",
+    "C": "objectifies",
+    "D": "surpass",
+    "E": "capitulates"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (137-143): Rearrange the following sentences and answer the questions below.\nStatement (D) is the sixth sentence of the coherent sequence.\n(A) However, its popularity comes at a cost to health. The allure of quick and accessible meals often masks\nthe nutritional drawbacks that are associated with excessive consumption of fast food.\n(B) Fast food, a ubiquitous element of modern life, has become a convenient option for those with busy\nschedules.\n(C) Loaded with high levels of saturated fats, sugars, and sodium, these meals contribute to the rising rates\nof obesity and various lifestyle-related diseases.\n(D) Striking a balance between convenience and nutrition remains a challenge in the face of the\npervasive influence of fast food on contemporary diets.\n(E) Additionally, the environmental impact of fast food production, characterized by excessive packaging\nand waste, adds to the broader concerns associated with this dietary choice.\n(F) Thus, the convenience that fast food offers may save time, but it often _______________ the long-term health\nof individuals.",
+   "explanation": "In sentence (F), the word that should fill the blank is: (b) sacrifices\nSo, the completed sentence would be: \"Thus, the convenience that fast food offers may save time, but it\noften jeopardizes the long-term health of individuals.\""
+  },
+  {
+   "id": "2023-q144",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why does Maria Silva's methodical approach face challenges in the contemporary economic\nlandscape, according to the passage?",
+   "options": {
+    "A": "Owing to its unparalleled capacity to navigate the intricacies of the contemporary economic\nenvironment.",
+    "B": "As it achieved success in the 1980s, Maria Silva was overly confident about its effectiveness.",
+    "C": "Because it lacks the agility to quickly adjust to the dynamic changes and interconnected nature of\ntoday's global economy",
+    "D": "Since João Rodrigues was adopting a Keynesian approach, it impeded the success of Maria Silva's\napproach.",
+    "E": "Due to Maria Silva's failure to analyze the intricacies of this approach."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (144-149): Read the following passage and answer the given questions.\nIn the intricate tapestry of the Middle East's economic landscape, countries face enduring challenges, and\nPortugal's ministerial predicament sheds light on the shortcomings of past economic philosophies. Two\nministers, Maria Silva and João Rodrigues, grapple with distinct and now seemingly inadequate\napproaches, reflecting a negative tone in the quest to revive the economy.\nMaria Silva, advocating a meticulous, methodical approach, once celebrated for its practicality, finds her\nstrategies faltering in the face of evolving challenges. Studying the highs and lows of the economy and\naddressing root causes was once considered a robust strategy.\nOn the opposing front, João Rodrigues champions an immediate solution – the infusion of cash and\nmonetary resources into the economy. This Keynesian approach, effective in the past, now reveals its flaws\nin the contemporary economic landscape. Rapid cash injections, while providing a quick fix, risk\ncontributing to inflation and fail to address the deep-seated, structural issues at the heart of the economic\nchallenges.\nThese once-successful policies from the 1980s are now proving inadequate in the current scenario. The\nfailure of Silva's methodical approach lies in its inability to swiftly adapt to the rapid changes and\ninterconnectedness characterizing today's global economy. Conversely, Rodrigues' cash infusion strategy,\nwhile providing short-term relief, lacks the foresight needed to address the intricate challenges that have\nevolved over time.\nThe inadequacy of these policies in today's scenario underscores the necessity for innovative, adaptive\nstrategies that account for the complexities of modern economies. Globalization, technological\nadvancements, and shifting geopolitical landscapes demand a departure from historical approaches. The\ndifficulty in reviving the Middle East's economy serves as a cautionary tale, emphasizing the imperative for\nforward-thinking policies that can navigate the intricacies of the contemporary economic environment.",
+   "explanation": "Refer, to the lines, “The failure of Silva's methodical approach lies in its inability to swiftly adapt\nto the rapid changes and interconnectedness characterizing today's global economy.”\nThe correct answer is:\n(c) Because it lacks the agility to quickly adjust to the dynamic changes and interconnected nature of\ntoday's global economy.\nExplanation:\nThe passage highlights that Maria Silva's methodical approach faces challenges in the contemporary\neconomic landscape because of its inability to swiftly adapt to the rapid changes and interconnectedness\ncharacterizing today's global economy. The methodical approach, once celebrated for its practicality, is\nnow deemed inadequate in addressing the evolving challenges and complexities of the modern economic\nenvironment. Option (c) accurately reflects this explanation from the passage."
+  },
+  {
+   "id": "2023-q145",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is the essential necessity in contemporary economies for formulating financial\npolicies?\n(I) A reliance on archaic and unyielding approaches is key to successfully navigating the complexities of\nmodern economies.\n(II) It is necessary to understand the dynamic global economy and technological advancements and shifting\ngeopolitical landscapes.\n(III) The capability to create innovative and flexible strategies that consider the intricacies of present-day\neconomies.",
+   "options": {
+    "A": "only (I)",
+    "B": "Both (I) and (II)",
+    "C": "Both (II) and (III)",
+    "D": "Only (III)",
+    "E": "All (I), (II) and (III)"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (144-149): Read the following passage and answer the given questions.\nIn the intricate tapestry of the Middle East's economic landscape, countries face enduring challenges, and\nPortugal's ministerial predicament sheds light on the shortcomings of past economic philosophies. Two\nministers, Maria Silva and João Rodrigues, grapple with distinct and now seemingly inadequate\napproaches, reflecting a negative tone in the quest to revive the economy.\nMaria Silva, advocating a meticulous, methodical approach, once celebrated for its practicality, finds her\nstrategies faltering in the face of evolving challenges. Studying the highs and lows of the economy and\naddressing root causes was once considered a robust strategy.\nOn the opposing front, João Rodrigues champions an immediate solution – the infusion of cash and\nmonetary resources into the economy. This Keynesian approach, effective in the past, now reveals its flaws\nin the contemporary economic landscape. Rapid cash injections, while providing a quick fix, risk\ncontributing to inflation and fail to address the deep-seated, structural issues at the heart of the economic\nchallenges.\nThese once-successful policies from the 1980s are now proving inadequate in the current scenario. The\nfailure of Silva's methodical approach lies in its inability to swiftly adapt to the rapid changes and\ninterconnectedness characterizing today's global economy. Conversely, Rodrigues' cash infusion strategy,\nwhile providing short-term relief, lacks the foresight needed to address the intricate challenges that have\nevolved over time.\nThe inadequacy of these policies in today's scenario underscores the necessity for innovative, adaptive\nstrategies that account for the complexities of modern economies. Globalization, technological\nadvancements, and shifting geopolitical landscapes demand a departure from historical approaches. The\ndifficulty in reviving the Middle East's economy serves as a cautionary tale, emphasizing the imperative for\nforward-thinking policies that can navigate the intricacies of the contemporary economic environment.",
+   "explanation": "Both the statements (II) and (III) are correct.\nRefer to the lines, “The inadequacy of these policies in today's scenario underscores the necessity for\ninnovative, adaptive strategies that account for the complexities of modern economies.\nGlobalization, technological advancements, and shifting geopolitical landscapes demand a\ndeparture from historical approaches”\nOption (II) correctly reflects the necessity mentioned in the passage – understanding the dynamic global\neconomy, technological advancements, and shifting geopolitical landscapes. Option (III) accurately\nrepresents the idea of creating innovative and flexible strategies that consider the intricacies of present-\nday economies, as stated in the passage."
+  },
+  {
+   "id": "2023-q146",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "In Rodrigues' approach, how can a trade-off be achieved between providing immediate relief\nand ensuring long-term effectiveness?",
+   "options": {
+    "A": "Rodrigues' strategy should focus exclusively on offering short-term relief and not be employed for long-\nterm resolution.",
+    "B": "Injecting cash into the system to revitalize it on an international scale.",
+    "C": "Anticipating forthcoming changes and revolutions in the global economy.",
+    "D": "By prioritizing short-term gains, Rodrigues’ approach supported long term goals",
+    "E": "The information given in the passage is not enough to answer the question."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (144-149): Read the following passage and answer the given questions.\nIn the intricate tapestry of the Middle East's economic landscape, countries face enduring challenges, and\nPortugal's ministerial predicament sheds light on the shortcomings of past economic philosophies. Two\nministers, Maria Silva and João Rodrigues, grapple with distinct and now seemingly inadequate\napproaches, reflecting a negative tone in the quest to revive the economy.\nMaria Silva, advocating a meticulous, methodical approach, once celebrated for its practicality, finds her\nstrategies faltering in the face of evolving challenges. Studying the highs and lows of the economy and\naddressing root causes was once considered a robust strategy.\nOn the opposing front, João Rodrigues champions an immediate solution – the infusion of cash and\nmonetary resources into the economy. This Keynesian approach, effective in the past, now reveals its flaws\nin the contemporary economic landscape. Rapid cash injections, while providing a quick fix, risk\ncontributing to inflation and fail to address the deep-seated, structural issues at the heart of the economic\nchallenges.\nThese once-successful policies from the 1980s are now proving inadequate in the current scenario. The\nfailure of Silva's methodical approach lies in its inability to swiftly adapt to the rapid changes and\ninterconnectedness characterizing today's global economy. Conversely, Rodrigues' cash infusion strategy,\nwhile providing short-term relief, lacks the foresight needed to address the intricate challenges that have\nevolved over time.\nThe inadequacy of these policies in today's scenario underscores the necessity for innovative, adaptive\nstrategies that account for the complexities of modern economies. Globalization, technological\nadvancements, and shifting geopolitical landscapes demand a departure from historical approaches. The\ndifficulty in reviving the Middle East's economy serves as a cautionary tale, emphasizing the imperative for\nforward-thinking policies that can navigate the intricacies of the contemporary economic environment.",
+   "explanation": "The passage doesn't explicitly state how Rodrigues' approach achieves a trade-off between providing\nimmediate relief and ensuring long-term effectiveness. Therefore, the information given in the passage is\nnot sufficient to definitively answer the question."
+  },
+  {
+   "id": "2023-q147",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following statements is INCORRECT concerning João Rodrigues' approach?\n(I) Rapid cash injections attempt to resolve the fundamental, structural issues at the core of the economic\nchallenges.\n(II) While this Keynesian approach demonstrated effectiveness in earlier times, it exposes its shortcomings\nin the present economic context.\n(III) João Rodrigues provided only temporary relief to the economy.",
+   "options": {
+    "A": "Only (I)",
+    "B": "Both (II) and (III)",
+    "C": "Only (II)",
+    "D": "Only (III)",
+    "E": "All (I), (II) and (III)"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (144-149): Read the following passage and answer the given questions.\nIn the intricate tapestry of the Middle East's economic landscape, countries face enduring challenges, and\nPortugal's ministerial predicament sheds light on the shortcomings of past economic philosophies. Two\nministers, Maria Silva and João Rodrigues, grapple with distinct and now seemingly inadequate\napproaches, reflecting a negative tone in the quest to revive the economy.\nMaria Silva, advocating a meticulous, methodical approach, once celebrated for its practicality, finds her\nstrategies faltering in the face of evolving challenges. Studying the highs and lows of the economy and\naddressing root causes was once considered a robust strategy.\nOn the opposing front, João Rodrigues champions an immediate solution – the infusion of cash and\nmonetary resources into the economy. This Keynesian approach, effective in the past, now reveals its flaws\nin the contemporary economic landscape. Rapid cash injections, while providing a quick fix, risk\ncontributing to inflation and fail to address the deep-seated, structural issues at the heart of the economic\nchallenges.\nThese once-successful policies from the 1980s are now proving inadequate in the current scenario. The\nfailure of Silva's methodical approach lies in its inability to swiftly adapt to the rapid changes and\ninterconnectedness characterizing today's global economy. Conversely, Rodrigues' cash infusion strategy,\nwhile providing short-term relief, lacks the foresight needed to address the intricate challenges that have\nevolved over time.\nThe inadequacy of these policies in today's scenario underscores the necessity for innovative, adaptive\nstrategies that account for the complexities of modern economies. Globalization, technological\nadvancements, and shifting geopolitical landscapes demand a departure from historical approaches. The\ndifficulty in reviving the Middle East's economy serves as a cautionary tale, emphasizing the imperative for\nforward-thinking policies that can navigate the intricacies of the contemporary economic environment.",
+   "explanation": "The statement that is INCORRECT concerning João Rodrigues' approach is:\n(I) Rapid cash injections attempt to resolve the fundamental, structural issues at the core of the economic\nchallenges.\nThe correct statement should reflect that rapid cash injections, according to the passage, provide short-\nterm relief but may not effectively address the deep-seated, structural issues at the heart of the economic\nchallenges. Therefore, option (a) \"Only (I)\" is incorrect."
+  },
+  {
+   "id": "2023-q148",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How would you characterize the resemblance between the approaches of Maria Silva and\nJoão Rodrigues?",
+   "options": {
+    "A": "Both strategies were devised in rejuvenating the economy in the 1980s.",
+    "B": "Both approaches failed to account for the intricacies of the modern economy.",
+    "C": "Both methods leverage the financial resources of the nation.",
+    "D": "Both (a) and (b)",
+    "E": "All (a) (b) and (c)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (144-149): Read the following passage and answer the given questions.\nIn the intricate tapestry of the Middle East's economic landscape, countries face enduring challenges, and\nPortugal's ministerial predicament sheds light on the shortcomings of past economic philosophies. Two\nministers, Maria Silva and João Rodrigues, grapple with distinct and now seemingly inadequate\napproaches, reflecting a negative tone in the quest to revive the economy.\nMaria Silva, advocating a meticulous, methodical approach, once celebrated for its practicality, finds her\nstrategies faltering in the face of evolving challenges. Studying the highs and lows of the economy and\naddressing root causes was once considered a robust strategy.\nOn the opposing front, João Rodrigues champions an immediate solution – the infusion of cash and\nmonetary resources into the economy. This Keynesian approach, effective in the past, now reveals its flaws\nin the contemporary economic landscape. Rapid cash injections, while providing a quick fix, risk\ncontributing to inflation and fail to address the deep-seated, structural issues at the heart of the economic\nchallenges.\nThese once-successful policies from the 1980s are now proving inadequate in the current scenario. The\nfailure of Silva's methodical approach lies in its inability to swiftly adapt to the rapid changes and\ninterconnectedness characterizing today's global economy. Conversely, Rodrigues' cash infusion strategy,\nwhile providing short-term relief, lacks the foresight needed to address the intricate challenges that have\nevolved over time.\nThe inadequacy of these policies in today's scenario underscores the necessity for innovative, adaptive\nstrategies that account for the complexities of modern economies. Globalization, technological\nadvancements, and shifting geopolitical landscapes demand a departure from historical approaches. The\ndifficulty in reviving the Middle East's economy serves as a cautionary tale, emphasizing the imperative for\nforward-thinking policies that can navigate the intricacies of the contemporary economic environment.",
+   "explanation": "Refer to the lines, “The failure of Silva's methodical approach lies in its inability to swiftly adapt\nto the rapid changes and interconnectedness characterizing today's global economy.”\nhis line suggests that Maria Silva's approach, which was once practical and celebrated, is now considered\nunsuccessful. The failure is attributed to the inability of her methodical approach to quickly adapt to the\nfast-paced changes and the interconnected nature of the present-day global economy.\n“The inadequacy of these policies in today's scenario underscores the necessity for innovative,\nadaptive strategies that account for the complexities of modern economies.”\nThis line reinforces the idea that the policies, including both Maria Silva's methodical approach and João\nRodrigues' cash infusion strategy, are inadequate for the current economic conditions. It stresses the need\nfor innovative and adaptive strategies that can address the complexities of modern economies.\nThe passage mentions that these once-successful policies from the 1980s (referring to both Silva's and\nRodrigues' approaches) are now proving inadequate in the current scenario, highlighting the failure of\nthese approaches to adapt to"
+  },
+  {
+   "id": "2023-q149",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "As per the passage, which of the following statements is accurate?\n(I) The inadequacy of historical policies accentuates the imperative for avant-garde strategies adept at\nnavigating the intricacies of modern economies.\n(II) Rodrigues' cash infusion strategy adeptly confronts the intricate challenges that have evolved over\ntime.\n(III) Both the methodologies of Maria Silva and João Rodrigues efficaciously revitalized the economy during\nthe 1980s.",
+   "options": {
+    "A": "Only (I)",
+    "B": "Both (II) and (III)",
+    "C": "Only (II)",
+    "D": "Only (III)",
+    "E": "All (I), (II) and (III)"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (144-149): Read the following passage and answer the given questions.\nIn the intricate tapestry of the Middle East's economic landscape, countries face enduring challenges, and\nPortugal's ministerial predicament sheds light on the shortcomings of past economic philosophies. Two\nministers, Maria Silva and João Rodrigues, grapple with distinct and now seemingly inadequate\napproaches, reflecting a negative tone in the quest to revive the economy.\nMaria Silva, advocating a meticulous, methodical approach, once celebrated for its practicality, finds her\nstrategies faltering in the face of evolving challenges. Studying the highs and lows of the economy and\naddressing root causes was once considered a robust strategy.\nOn the opposing front, João Rodrigues champions an immediate solution – the infusion of cash and\nmonetary resources into the economy. This Keynesian approach, effective in the past, now reveals its flaws\nin the contemporary economic landscape. Rapid cash injections, while providing a quick fix, risk\ncontributing to inflation and fail to address the deep-seated, structural issues at the heart of the economic\nchallenges.\nThese once-successful policies from the 1980s are now proving inadequate in the current scenario. The\nfailure of Silva's methodical approach lies in its inability to swiftly adapt to the rapid changes and\ninterconnectedness characterizing today's global economy. Conversely, Rodrigues' cash infusion strategy,\nwhile providing short-term relief, lacks the foresight needed to address the intricate challenges that have\nevolved over time.\nThe inadequacy of these policies in today's scenario underscores the necessity for innovative, adaptive\nstrategies that account for the complexities of modern economies. Globalization, technological\nadvancements, and shifting geopolitical landscapes demand a departure from historical approaches. The\ndifficulty in reviving the Middle East's economy serves as a cautionary tale, emphasizing the imperative for\nforward-thinking policies that can navigate the intricacies of the contemporary economic environment.",
+   "explanation": "The accurate statement as per the passage is: (a) Only (I)\n(I) The inadequacy of historical policies accentuates the imperative for avant-garde strategies adept at\nnavigating the intricacies of modern economies.\nThe passage suggests that historical policies (referring to both Silva's and Rodrigues' approaches from the\n1980s) are now inadequate in the current economic scenario. This supports the idea that there is a need\nfor innovative and adaptive strategies to navigate modern complexities.\n(II) Rodrigues' cash infusion strategy adeptly confronts the intricate challenges that have evolved over\ntime.\nThis statement is not accurate. The passage highlights the drawbacks of Rodrigues' cash infusion strategy,\nnoting that while it provides short-term relief, it may lack the foresight to address the deep-seated,\nstructural issues at the heart of economic challenges.\n(III) Both the methodologies of Maria Silva and João Rodrigues efficaciously revitalized the economy during\nthe 1980s.\nThe passage does not suggest that both methodologies efficaciously revitalized the economy during the\n1980s. Instead, it states that the once-successful policies from the 1980s are now proving inadequate in\nth"
+  },
+  {
+   "id": "2023-q150",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "(A) the pervasive degradation of the environment,\n(B) global cooperation in fostering sustainable practices\n(C) poses an existential threat that necessitates\n(D) exacerbated by industrial pollutants and deforestation,",
+   "options": {
+    "A": "BACD",
+    "B": "ACBD",
+    "C": "CBAD",
+    "D": "ADCB",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (150-151): Given below the sentences each of which has been divided into four parts\nEach of the questions is then followed by the five options which give the sequence of the rearranged\nparts. You must choose the option which gives the correct sequence of the parts. If the sentence is\nalready arranged in the correct sequence or the correct sequence doesn't match with any of the\ngiven sequence, mark option \" No arrangement required \" as your answer.",
+   "explanation": "The correct sequence is ADCB.\nThe pervasive degradation of the environment, exacerbated by industrial pollutants and deforestation,\nposes an existential threat that necessitates global cooperation in fostering sustainable practices."
+  },
+  {
+   "id": "2023-q151",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "(A) underscoring the importance of designing communities that\n(B) the intricate interplay between urban planning and public health\n(C) becomes evident in the prevalence of \"food deserts,\"\n(D) facilitate access to nutritious options for all residents",
+   "options": {
+    "A": "BACD",
+    "B": "ACBD",
+    "C": "BCAD",
+    "D": "ADCB",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (150-151): Given below the sentences each of which has been divided into four parts\nEach of the questions is then followed by the five options which give the sequence of the rearranged\nparts. You must choose the option which gives the correct sequence of the parts. If the sentence is\nalready arranged in the correct sequence or the correct sequence doesn't match with any of the\ngiven sequence, mark option \" No arrangement required \" as your answer.",
+   "explanation": "The correct sequence is BCAD.\nThe intricate interplay between urban planning and public health becomes evident in the prevalence of\n\"food deserts,\" underscoring the importance of designing communities that facilitate access to nutritious\noptions for all residents."
+  },
+  {
+   "id": "2023-q152",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(A) Despite of facing challenges, she persevered and achieved success in her chosen field.\n(B) The scientific community continues to explore innovative solutions to address environmental issues.\n(C) Learning a new language can be both challenging or rewarding, requiring consistent practice and\ndedication.\n(D) The novel's intricate plot kept readers engaged from beginning to end.",
+   "options": {
+    "A": "Only (A)",
+    "B": "Both (B) and (C)",
+    "C": "Only (A) and (C)",
+    "D": "Only (A), (B) and (D)",
+    "E": "All (A), (B), (C) and (D)"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (152-153): The following questions consist of four sentences. Some of these may or may\nnot contain grammatical error. Choose the option which denotes the sentence(s) that has/have\ngrammatical error(s). If all the given sentences are correct, choose “All are correct” as your answer.",
+   "explanation": "Sentences (A) and (C) have grammatical errors.\n(A) \"Despite of facing challenges, she persevered and achieved success in her chosen field.\"\nThe correct phrase is \"Despite facing challenges\" instead of \"Despite of facing challenges.\" The preposition\n\"of\" is unnecessary after \"Despite.\"\n(C) \"Learning a new language can be both challenging or rewarding, requiring consistent practice\nand dedication.\"\nThe correct conjunction to use when presenting two contrasting ideas is \"and\" instead of \"or.\" Therefore,\nit should be \"both challenging and rewarding\" instead of \"both challenging or rewarding.\"\nThe corrected sentences are:\n(A) \"Despite facing challenges, she persevered and achieved success in her chosen field.\"\n(C) \"Learning a new language can be both challenging and rewarding, requiring consistent practice and\ndedication.\""
+  },
+  {
+   "id": "2023-q153",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(A) The team collaborated seamlessly to develop a comprehensive strategy for the upcoming\nproject.\n(B) In today's fast-paced world, effective time management is crucial for maintaining a healthy work-life\nbalance.\n(C) Several factors, including climate, geography, and culture, play a significant role in shaping a region's\nidentity.\n(D) The collection of rare stamps, along with a few vintage coins, were displayed in a glass case.",
+   "options": {
+    "A": "Only (A)",
+    "B": "Only (D)",
+    "C": "Only (A) and (D)",
+    "D": "Only (A), (B) and (D)",
+    "E": "All (A), (B), (C) and (D)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (152-153): The following questions consist of four sentences. Some of these may or may\nnot contain grammatical error. Choose the option which denotes the sentence(s) that has/have\ngrammatical error(s). If all the given sentences are correct, choose “All are correct” as your answer.",
+   "explanation": "Only sentence (D) has grammatical error.\nIn sentence (D), The subject \"collection\" is singular, so it should be \"was\" instead of \"were.\" The corrected\nsentence is, \"The collection of rare stamps, along with a few vintage coins, was displayed in a glass case.\""
+  },
+  {
+   "id": "2023-q154",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "The unprecedented (A) of technology in education, while offering integration (B) opportunities\nfor learning, demands a nuanced (C) approach to address concerns such as exacerbation (D) issues and\nthe potential privacy (E) of educational inequalities.",
+   "options": {
+    "A": "BCEDA",
+    "B": "CBAED",
+    "C": "BACED",
+    "D": "DCAEB",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (154-155): In each of the questions given below five words are given in bold. These\nwords may or may not be in their correct position. Following each sentence four sequences are\nprovided. Select the sequence of the words which will make the given sentence contextually\nmeaningful. If the words are correct at their current position then choose ‘no rearrangement\nrequired’ as your answer.",
+   "explanation": "The correct sequence is BACED.\nThe integration (B) of technology in education, while offering unprecedented (A) opportunities for\nlearning, demands a nuanced (C) approach to address concerns such as privacy (E) issues and the\npotential exacerbation (D) of educational inequalities."
+  },
+  {
+   "id": "2023-q155",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "The underscores (A) nature of the economy, marked (B)\nrates, and consumer spending, influence (C) the cyclical (D) web of\nwell-being of nations.",
+   "options": {
+    "A": "DBAEC",
+    "B": "EDCBA",
+    "C": "BAECD",
+    "D": "CDEAB",
+    "E": "No rearrangement required\nSolutions\nSolutions (1-5):\nS1. Ans.(c)\nSol. The one who likes cherry is the wife of K.\nS2. Ans.(d)\nSol. U’s wife likes orange\nS3. Ans.(b)\nSol. T sits second to the left of the one who likes Lily.\nS4. Ans.(a)\nSol. The person who faces S’s wife likes Tulip.\nS5. Ans.(b)\nSol. The one who faces R’s husband sits at exactly middle of row 1.\nS6. Ans.(c)\nSol. Word form after arrangement: POWERFUL\nMeaningful words formed by E, R, U and L are RULE, LURE\nS7. Ans.(b) Action I is not appropriate because it is too harsh as a co\nin order to maintain discipline.\nby fluctuations in GDP, employment\nfactors that intricate (E) the financial\nourse of action. Action II is appropriate\nS8. Ans.(e) When the government takes such action it is necessary that people are made aware of the\nconsequences they would face if they do not obey the directives. Hence II follows. I is obvious.\nSolutions (9-13): Final arrangement:\nMonths Days Dates Persons\nMonday 24 N\nTuesday 25 Q\nWednesday 26 J\nJune Thursday 27 R\nFriday 28 Vacant\nSaturday 29 P\nSunday 30 Vacant\nMonday 1 M\nTuesday 2 I\nWednesday 3 Vacant\nJuly Thursday 4 L\nFriday 5 K\nSaturday 6 Vacant\nSunday 7 O\nS9. Ans.(d)\nS10. Ans.(c)\nS11. Ans.(b)\nS12. Ans.(a)\nS13. Ans.(d)\nSolutions (14-17): Logic- One word and one number are arranged in each step.\nWords – Words are arranged in dictionary order at right end. If the last 4 letter make meaningful word\nthen previous word is replaced with the meaningful word in each step. If the last 4 letter doesn’t make any\nmeaningful word then replace the place with blank.\nNumbers – Numbers are arranged at left end in descending order. Prime number multiply by 3 and non-\nprime number multiply by 2.\nInput: 41 countries 19 humanity 28 breached 46 fuels 51 36 collectively particular\nStep I: 102 41 countries 19 humanity 28 46 fuels 36 collectively particular ‘-----’\nStep II: 92 102 41 countries 19 humanity 28 fuels 36 particular ‘-----’ ‘-----’\nStep III: 123 92 102 19 humanity 28 fuels 36 particular ‘-----’ ‘-----’ rise\nStep IV: 72 123 92 102 19 humanity 28 particular ‘-----’ ‘-----’ rise slue\nStep V: 56 72 123 92 102 19 particular ‘-----’ ‘-----’ rise slue tiny\nStep VI: 57 56 72 123 92 102 ‘-----’ ‘-----’ rise slue tiny ‘-----’\nS14. Ans.(b)\nS15. Ans.(c)\nS16. Ans.(d)\nS17. Ans.(e)\nSolutions (18-22):\nItaly Spain\nValencia Granada Verona Genoa\nD – Pink F – Teal G – Olive K – Red\nL – Maroon A – black H – Green C – White\nI – Grey B – yellow E – Cyan\nJ – Blue\nS18. Ans.(c)\nSol. Ratio of Italy: Spain= 1:1\nS19. Ans.(d)\nSol. I belongs to Valencia and likes Grey.\nS20. Ans.(b)\nSol. The one cyan belong to Genoa and lives with J.\nS21. Ans.(e)\nSol. B likes yellow and he is from Italy.\nS22. Ans.(b)\nSol. Six persons belong from that country from where the person who likes teal belongs.\nS23. Ans.(b) There are two possible ways to make Maratha as socially and economically backward class.\nFirst is to urge centre and request President of India. So, both course of action can be taken by Maharashtra\ngovernment. But supporting centre or not, this condition are not discussed in statement or whether Centre\nor state is of same party or different, these things are not clear in statement.\nS24. Ans.(b) Only III are not in line with the issue in given statement and both statement I and II are in line\nas statement I is effect after judgement and statement II is about request made by state government.\nS25. Ans.(b) Statement II is the cause and Statement, I is its effect. After violent activities, Police has\narrested and taken decision for section 144 all over the state.\nSolutions (26-28):\nYear Age Person\n2002 21 N\n2006 17 R\n2009 14 O\n2012 11 M\n2014 9 Q\n2017 6 S\nS26. Ans.(a)\nS27. Ans.(c)\nS28. Ans.(b)\nS29. Ans.(e) It has been mentioned in the statement t\nabout ventilators. If Audit has to be carried out after\nthen it can be assumed that some will be found not in\nthat local containment zone is the need of hour.\nS30. Ans.(b) Life Imprisonment is an extreme cours\nAnd taking ventilator back is not the right solution of\nSolutions (31-35): Final arrangement:\nDesignations Persons\nChairman A,E,I\nPresident Vacant\nCEO B,H,M\nED Vacant\nMD C,G,N,P\nCOO Vacant\nCFO D,F,R,T\nVice president Vacant\nGM J,K,O\nDirector Vacant\nBranch\nL,Q,S\nmanager\nClerk Vacant\nS31. Ans.(e)\nS32. Ans.(d)\nS33. Ans.(c)\nS34. Ans.(b)\nS35. Ans.(a)\nthat Prime Minister took serious note of some reports\nreport has been shown about unutilized ventilators,\nn use and unutilized. And it has been also mentioned\nse of action but proper investigation should be done.\nthe problem.\nSolutions (36-40):\nS36. Ans.(c)\nS37. Ans.(d)\nS38. Ans.(a)\nS39. Ans.(e)\nS40. Ans.(c)\n\nSolutions (41-42): As, we know, a is the two-digit number whose\ndigit\nSo, the tens digit can be either 1 or 2\nIf tens digit is 1 then a = 11\nIf tens digit is 2 then a = 28\nIf, a = 11\nTotal number of cookies baked by A = 110\nTotal number of cookies baked by B = 121\nTotal number of cookies baked by C = 99\n60\nTotal number of cookies sold by A = 110× = 66\n100\n1\nTotal number of cookies sold by B = 121 × = 60.5 (Not possible)\n2\nHence a can’t be 11\nSo, a = 28\nTotal number of cookies baked by A = 280\nTotal number of cookies baked by B = 308\nTotal number of cookies baked by C = 252\n60\nTotal number of cookies sold by A = 280× = 168\n100\n50\nTotal number of cookies sold by B = 308 × = 154\n100\n75\nTotal number of cookies sold by C = 252× = 189\n100\nTotal number of cookies unsold by A = 280−168 = 112\nTotal number of cookies unsold by B = 308 -154 = 154\nTotal number of cookies unsold by C = 252 – 189 = 63\nS41. Ans.(a)\nSol. Total number of oatmeal sold by A = 2×28 – 6 = 50\nTotal number of butter cookies sold by A can be 1, 4, 9, 16, 25 and 4\nFor maximum number of Sugar cookies\nButter cookies must be minimum i.e., = 1\nSo, Maximum number of Sugar cookies = 168 – 50 – 1 = 168 – 51 =\nFor minimum number of Sugar cookies\nButter cookies must be maximum\nSo,\nMinimum number of Sugar cookies = 168 – 50-49 = 69\nRequired Sum = 117 + 69 = 186\nS42. Ans.(a)\nSol. Number of sugar cookies baked by A, B and C can be (102, 112,\nand (132, 142, 152);\nBut as we move further\nTotal number of Sugar cookies baked by C becomes more than tota\npossible\nunit digit is the perfect cube of the tens\n49\n117\n122); (112, 122, 132); (122, 132, 142);\nal number of cookies baked which is not\nNow,\nFor (102, 112, 122);\nNumber of sugar cookies baked by C = 144\nsum of oatmeal cookies and Butter baked by C = 252 – 144 = 108 (Not possible)\nAs sum of oatmeal cookies and Butter baked by C is a perfect cube of the one-digit number\nFor (112, 122, 132);\nNumber of sugar cookies baked by C = 169\nsum of oatmeal cookies and Butter baked by C = 252 – 169 = 83 (Not possible)\nAs sum of oatmeal cookies and Butter baked by C is a perfect cube of the one-digit number\nFor (122, 132, 142);\nNumber of sugar cookies baked by C = 196\nsum of oatmeal cookies and Butter baked by C = 252 – 196 = 56 (Not possible)\nAs sum of oatmeal cookies and Butter baked by C is a perfect cube of the one-digit number\nFor (132, 142, 152)\nNumber of sugar cookies baked by C = 225\nsum of oatmeal cookies and Butter baked by C= 252 – 225 = 27\nNumber of sugar cookies baked by A = 169\nsum of oatmeal cookies and Butter baked by A= 280 – 169 = 111\nNumber of sugar cookies baked by B = 196\nsum of oatmeal cookies and Butter baked by B= 308 – 196 = 112\n2 1 1\nRequired Sum = 111× +112× +27× = 74 + 28 + 9 = 111\n3 4 3\nSolutions (43-44): Given, Reward points received by R is 50% of the total rewards points received by T\nATQ- 2(4x – 5y) = (2x + 5y)\n8x – 10y = 2x + 5y\n6x = 15y\nx = 2.5y\nSo, reward points of R = 4 ×2.5𝑦−5𝑦 = 5y\nAnd, reward points of T = 2×2.5𝑦+5𝑦 = 10y\nGiven, reward point can be 50, 100 and 200\nWhen we take 5y = 200\ny = 40\nAnd 10y = 400 which can’t possible so\ny can’t be 40\nWhen we take 5y = 100\ny = 20\nand 10y = 200 which is possible\nx = 2.5 ×20 = 50\nWhen we take 5y = 50\ny = 10 (can’t possible because possible reward points 50, 100, 200)\nBut when we take y = 10, then total reward point of S will be 25 which is not possible\nand 10y = 100\nx = 2.5 ×10 = 25 not possible (because total reward point of P will be 25 which is not possible)\nSo, y = 20\nAnd x = 50\nCustomers Reward points Discount offe\nP 50 (50−10)%=\nQ (0.8×50+3×20) = 100 (20+10)% =\nR 4×50−5×20 = 100 (0.4×50)% =\nS 2.5×20 = 50 2300 Rs\nT 2×50 + 5×20 = 200 1.5×20% = 3\nS43. Ans.(b)\nSol. Total reward points received by Q= 100\nSo, total selling price of the article A = 12500 + 100 = 12600 Rs\n100\nMarked price of article A = 12600 × = 18000 Rs\n70\nTotal reward points received by T= 200\nSo, total selling price of the article B = 4700 + 200 = 4900 Rs\n100\nMarked price of article B = 4900 × = 7000 Rs\n70\nRequired difference = 18000 – 7000 = 11000 Rs\nS44. Ans.(c)\nSol. For I. original price – 2300 < 5000\n(7200 -50) – 2300 < 5000\n4850 < 5000 (true)\nFor II. reward amount received by P = 50 Rs\nReward amount received by Q and R = 200 Rs\n200\n≠ 50 (not true)\n2\nS45. Ans.(e)\nSol. From option (a)\nInvestment of C = 200𝑥\nInvestment of A = 100x\nInvestment of D = 180x\n180𝑥×12 > 200𝑥×6 0𝑟 200𝑥×9\nOption (a) is incorrect because profit of C is less than that of D.\nCombination of 1 and 2 is wrong.\nFrom option (d)\nWe cannot find anything.\nFrom option (e)\nProfit of A/B = 6000\nInvestment of B/A= 5000 (time period of B/A is same i.e., t)\nOn comparing A and D, investment of D should be an integer\nLet investment of D be Rs d\n𝑃𝑟𝑜𝑓𝑖𝑡(𝐴) 6000 5000×𝑡\n= =\n𝑃𝑟𝑜𝑓𝑖𝑡(𝐷) 4500 𝑑×12\n625𝑡\nd=\n2\nSo, ‘t’ will be 6 because if we put t = 9, d will not be an integer.\nHence, 1, 3 satisfy the given conditions.\nered\n40%\n30%\n20%\n30%\nSolutions (46 – 49): LCM of z and 5 is 15\nSo, z = either 3 or 15.\nIf z = 3\n12 = c\n3 𝑦 3\n× =\n10 20 10𝑏\n𝑏𝑦 = 20\nPossible value of b and y\n10 = y, b = 2\nRoot of equation = 0.3, 0.5\nPut in the equation given question\nWe get a = 5\nIf z = 15\n24 = c\n15 𝑦 3\n× =\n10 20 10𝑏\n𝑏𝑦 = 4 (any multiple of y cannot give a number\nSeries I. a, b+5, c+8, 87,412, 2185,13326\n5, 7, 20, 87,412, 2185,13326\nCorrect series =\n5×1+1 = 6\n6×2+8 = 20\n20×3+27 = 87\n87×4+64 = 412\n412×5+125 = 2185\n2185×6+216 =13326\nWrong term = 7\n7 – 5 = b\n2= b\nSeries II. b+4, c + 8,36,a + 50, 79,111, 152\n6 20 36 55 79 111 155\n14 16 19 24 32 44\n2 3 5 8 12\n1 2 3 4\n20 = y, b = 1\nRoot of equation = 0.3, 1\nPut in the equation given question\nWe get a = 8.\nFrom above we know the correct series, value of\nSo, we do not have to check this case.\nS46. Ans.(a)\nSol. LCM of y= 10, z = 3, and c = 12.\nAnswer = 60\nwith unit digit zero)\na = 5 and wrong term is 7.\nS47. Ans.(e)\nSol. Wrong term of series II = 152\nCorrect term of series I = 6\nRequired difference = 146\nS48. Ans.(e)\nSol. Resultant term = 25 – 7 = 18\nS49. Ans.(b)\nSol. As we know z = 3\n3×1+1 = 4\n4×2+8 = 𝟏𝟔\nSolutions (50 – 54):\n15×20\nRed balls in A = = 3\n100\n3×30\nRed balls in C = = 9\n10\n25×36\nGreen balls in B = = 9\n100\n2×25\nGreen balls in D= = 5\n10\nS50. Ans.(d)\nSol. Blue balls in A = 2 + 9 = 11\nGreen balls = 20 – 11 – 3 = 6\n6×5 3\nRequired probability = =\n20×19 38\nS51. Ans.(b)\nSol. Blue balls in C = 120% of 5 = 6\nGreen balls in C = 30 – 9 – 6 = 15\n15 9 1 1\nRequired probability = + = + = 0.75\n30 36 2 4\nS52. Ans.(d)\nSol. Let blue balls in D be b.\nATQ,\n3 𝑏\n3× =\n20 𝑏+9+2\n𝑏 = 9\nS53. Ans.(e)\nSol. Total balls in A = 20\nRed balls in A = 3\nBlue + green = 17\nCubes which are less than 17 = 1, 8\nBlue = 1, then green = 16\n\nS54. Ans.(a)\nSol. Green balls in A be x\nx + x+ 4+ 9+ 5 = 30\n2x = 12\n6 = x\nBlue balls in A = 20 – 3 – 6 = 11\nBlue balls in C = 30 – 9 – 10 = 11\nRequired answer = 22\nS55. Ans.(a)\nSol. Composite number – number has more than two factors.\n2x + 8 = present age of second youngest sister.\n2x can be 2, 4, 8, 16, 32, 64\nSo, present age of second youngest = 10, 12, 16, 24, 40, 72\nWe know that age of oldest sister is multiple of 25\nAge of oldest sister = 25, 50, 75\nAge of sister (from youngest to oldest) – (i) 21,22,24,25\n(ii) 46,48,49,50\n(iii) 70,72,74,75\nS56. Ans.(b)\nSol. Saving of Sonia = 50% of 40000 = 20000 (silver card)\n1 5\nCredit limit = 40000× + ×20000 = 20000+1000= 21000\n2 100\n3\nAmount spend by her on cycle = ×21000= 9000\n7\n5\nCashback get by Sonia = 9000× = 450\n100\n5\nPenalty paid by Sonia = (9000−450)× = 427.5\n100\nRequired answer = 9000 – 450 + 427.5 = Rs 8977.5\nS57. Ans.(a)\nSol. Saving of Uma = 40% of 56000 = 22400\n3 25\nCredit limit = 56000× + ×22400 = 42000+5600= 47600\n4 100\n25 95\nAmount payable to bank = 8000 + ×47600× = 8000+113\n100 100\nRequired answer = 22400 – 19305 = Rs 3095\nS58. Ans.(c)\nSol. Salary of Aayush = 120% of 30,000 = 36,000\nSaving of Aayush = 70% of 36,000 = 25200 (platinum card)\n3 25\nCredit limit = 36000× + ×25200 = 27000+6300= 33300\n4 100\n5\nCash back he gets = ×33300 = 𝑅𝑠 1665\n305= 𝑅𝑠.19305\nS59. Ans.(e)\nSol. Saving of Uma = 40% of 56000 = 22400\n3 25\nCredit limit = 56000× + ×22400 = 42000+5600= 47600\n4 100\nSaving of Pallavi = 60% of 30000 = 18000\n1 5\nCredit limit of Pallavi = 30000× + ×18000 = 15000+900 =\n2 100\nRequired difference = Rs 31700\nS60. Ans.(c)\nSol. Saving of Pallavi = 60% of 30000 = 18000\n1 5\nCredit limit of Pallavi = 30000× + ×18000 = 15000+900 =\n2 100\n10 20 95\nAmount payable = 15900× +15900× × = 1590+3021\n100 100 100\nSolutions (61 – 62):\nAdding (I) & (II) = (III)\nWe get\n1 5\n( − )𝑥+𝑦+1+1−10 = −𝐴𝑥+𝑦−𝑃 (n is 0 so 2n = 1)\n𝐴 2\nComparing the coefficient\n1 5\n( − ) = −𝐴\n𝐴 2\n1 1\n( +𝐴) = 2+\n𝐴 2\nSo, A = 2\n-8 = - P\nP = 8\nS61. Ans.(d)\nSol. 𝑥2𝑦−𝐴𝑥 +𝑦−𝑃 = 0 (put y = 1.4, P = 8, A =2)\n1.4𝑥2 −2𝑥+1.4−8 = 0\n1.4𝑥2 −2𝑥−6.6 = 0\n7𝑥2 −10𝑥−33 = 0\n11\n𝑥 = 3,−\n7\nS62. Ans.(d)\nSol. A = 2\nS63. Ans.(d)\nSol. Let the side be 2x unit of largest cube.\nEach side of smaller cube = x\nNine circles on each face\nLet the diameter of each circle be ‘d’ unit.\nSo, x = 3d\nAnd 2d = 8\n4 = d, x = 12\n15900\n15900\n1= 𝑅𝑠 4611\nHeight of the cylinder =24 units\nRadius of the cylinder = 12 units\nVolume = 𝜋×122 ×24 = 3456𝜋\nRequired answer = 1152𝜋 unit\nS64. Ans.(c)\nSol. Let the speed of boat B be b km/hr.\nSpeed of stream = y km/hr\nATQ,\n𝑧\n= 9…(i)\n8−𝑦\n𝑏−𝑦 = 8+𝑦\n𝑏−8 = 2𝑦 …(ii)\n𝑚\n= 1\n𝑏+𝑦\n𝑚 = 𝑏+𝑦 …(iii)\n𝑏 = 𝑚−4\n𝑚 = 𝑏+4 …(iv)\nSolving (iii) & (iv)\n4 = y …(v)\nFrom (v) and (ii)\n16 = b, m = 20, z = 36\nSolutions (65 – 68):\nLet Girls in A be a.\nGirls Boys\nA a x+a\nB x x+20\nC 1.2(x) 1.2(x+20)\nBoys in P = girls in P – 13\n3\nCase I- Girls in P (A+B) = 60% of (a + x) = (𝑎+𝑥)\n5\nBoys in P (A+C) = 50% of (2.2x+a+24)\n4\nGirls in Q = (𝑎+𝑥)\n5\nATQ,\n3 4\n𝑎+𝑥+1.2𝑥 −( (𝑎+𝑥)) = (𝑎+𝑥)\n5 5\n7\n𝑎+𝑥+1.2𝑥 = (𝑎+𝑥)\n5\n5𝑎+11𝑥 = 7𝑎+7𝑥\n𝑎 = 2𝑥\n3\n50% of (2.2x+a+20) = (𝑎+𝑥)−13\n5\n21𝑥 9𝑥\n+12 = −13 (comes negative value)\n10 5\nCase II- Boys in P (B+C) = 50% of (2.2x+44)\n3\n50% of (2.2x+44) = (𝑎+𝑥)−13\n5\n11𝑥 9𝑥\n+22 = −13\n10 5\n𝑥 = 50 so, a = 100\n\nClasses Girls Boys\nA 100 150\nB 50 70\nC 60 84\nTotal 210 304\nTeam Girls Boys\nP 90 77"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (154-155): In each of the questions given below five words are given in bold. These\nwords may or may not be in their correct position. Following each sentence four sequences are\nprovided. Select the sequence of the words which will make the given sentence contextually\nmeaningful. If the words are correct at their current position then choose ‘no rearrangement\nrequired’ as your answer.",
+   "explanation": "The correct sequence is DBAEC.\nThe cyclical (D) nature of the economy, marked (B) by fluctuations\nin GDP, employment rates, and consumer spending, underscores (A)\nthe intricate (E) web of factors that influence (C) the financial well-\nbeing of nations."
+  }
+ ]
+}

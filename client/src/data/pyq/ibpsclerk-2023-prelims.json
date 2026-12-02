@@ -1,0 +1,1299 @@
+{
+ "id": "ibpsclerk-2023-prelims",
+ "questions": [
+  {
+   "id": "2023-q1",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "The numbers of persons were born between G and H is\nbefore _____.",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "F",
+    "D": "D",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2023-q2",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In which month was E born?",
+   "options": {
+    "A": "April",
+    "B": "May",
+    "C": "July",
+    "D": "September",
+    "E": "Cannot be determined"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q3",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons were born after A?",
+   "options": {
+    "A": "One",
+    "B": "Three",
+    "C": "Two",
+    "D": "Four",
+    "E": "Cannot be determined"
+   },
+   "correctAnswer": "B",
+   "explanation": "(B)/ a premonition about (C)/ the market\nwill (B)/ break out between the two (C)/"
+  },
+  {
+   "id": "2023-q4",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who was born in the month of May?",
+   "options": {
+    "A": "A",
+    "B": "C",
+    "C": "D",
+    "D": "G",
+    "E": "H\near Paper- 2023\nand answer the questions given below:\nme order) on two different dates i.e., 5 or 20\nd days. The numbers of persons were born\nE was born just after G who was born two\nsame as the numbers of persons were"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2023-q5",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following statement is true?",
+   "options": {
+    "A": "A was born on the 20th.",
+    "B": "D was born after B.",
+    "C": "G was born in July.",
+    "D": "H was born after D.",
+    "E": "E was born on an odd date."
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2023-q6",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nAll animal are birds\nOnly a few birds are mammal\nNo mammal is carnival\nConclusions:\nI. All birds can never be mammal\nII. Some birds are not carnival",
+   "options": {
+    "A": "If only conclusion I follows",
+    "B": "If only conclusion II follows",
+    "C": "If either conclusion I or II follows",
+    "D": "If neither conclusion I nor II follows",
+    "E": "If both conclusions I and II follow"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (6-7): In each question below some\nnumbered I and II. You have to take the given\nvariance with commonly known facts. Read all t\nconclusions logically follows from the given stat\nanswer-"
+  },
+  {
+   "id": "2023-q7",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nOnly a few numbers are letter\nAll symbols are letter\nNo letter is ruin\nConclusions:\nI. All symbols being ruin is a possibility\nII. Some numbers are not ruin",
+   "options": {
+    "A": "If only conclusion I follows",
+    "B": "If only conclusion II follows",
+    "C": "If either conclusion I or II follows",
+    "D": "If neither conclusion I nor II follows",
+    "E": "If both conclusions I and II follow\nstatements are given followed by two conclusions\nstatements to be true even if they seem to be at\nthe conclusions and then decide which of the given\ntements, disregarding commonly known facts. Give"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (6-7): In each question below some\nnumbered I and II. You have to take the given\nvariance with commonly known facts. Read all t\nconclusions logically follows from the given stat\nanswer-"
+  },
+  {
+   "id": "2023-q8",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "How many persons sit between H and G when counts from the left of H?",
+   "options": {
+    "A": "Four",
+    "B": "Two",
+    "C": "One",
+    "D": "Three",
+    "E": "Five"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (8-12): Study the following information carefully and answer the questions given below:\nEight persons – A, B, C, D, E, F, G and H sit around a circular table and all of them face towards the centre of\nthe table but not necessarily in the same order. E sits second to the right of F. Only two persons sit between\nA and E. B faces G and sits second to the right of C. H doesn’t sit adjacent to A.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q9",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Which among the following statement is true?",
+   "options": {
+    "A": "H faces the one who sits immediate left of A",
+    "B": "C sits adjacent to D",
+    "C": "Three persons sit between B and G",
+    "D": "H sits two persons away from A",
+    "E": "None is true"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (8-12): Study the following information carefully and answer the questions given below:\nEight persons – A, B, C, D, E, F, G and H sit around a circular table and all of them face towards the centre of\nthe table but not necessarily in the same order. E sits second to the right of F. Only two persons sit between\nA and E. B faces G and sits second to the right of C. H doesn’t sit adjacent to A.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q10",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "If all the persons sit in alphabetical order starts from A in clockwise direction, then the\nposition of how many persons remains unchanged (excluding A)?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "None",
+    "D": "Three",
+    "E": "More than three"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (8-12): Study the following information carefully and answer the questions given below:\nEight persons – A, B, C, D, E, F, G and H sit around a circular table and all of them face towards the centre of\nthe table but not necessarily in the same order. E sits second to the right of F. Only two persons sit between\nA and E. B faces G and sits second to the right of C. H doesn’t sit adjacent to A.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q11",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "What is the position of D with respect to F?",
+   "options": {
+    "A": "Fifth to the right",
+    "B": "Sixth to the left",
+    "C": "Third to the right",
+    "D": "Second to the left",
+    "E": "Immediate left"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (8-12): Study the following information carefully and answer the questions given below:\nEight persons – A, B, C, D, E, F, G and H sit around a circular table and all of them face towards the centre of\nthe table but not necessarily in the same order. E sits second to the right of F. Only two persons sit between\nA and E. B faces G and sits second to the right of C. H doesn’t sit adjacent to A.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q12",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Four of the following five are alike in certain way and thus forms a group, then who among\nthe following doesn’t belong to that group?",
+   "options": {
+    "A": "A-C",
+    "B": "B-G",
+    "C": "D-E",
+    "D": "H-F",
+    "E": "B-A"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (8-12): Study the following information carefully and answer the questions given below:\nEight persons – A, B, C, D, E, F, G and H sit around a circular table and all of them face towards the centre of\nthe table but not necessarily in the same order. E sits second to the right of F. Only two persons sit between\nA and E. B faces G and sits second to the right of C. H doesn’t sit adjacent to A.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q13",
+   "section": "Reasoning Ability",
+   "topic": "Blood Relation",
+   "question": "Who is the grandfather of K?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "H",
+    "D": "M",
+    "E": "D"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (13-15): Study the following information carefully\nbelow:\nA is the mother of D and B. G’s daughter is married with D. F is the bro\nsiblings. M is the sister-in-law of B and vice versa. F is the only brother"
+  },
+  {
+   "id": "2023-q14",
+   "section": "Reasoning Ability",
+   "topic": "Blood Relation",
+   "question": "How is F related to M?",
+   "options": {
+    "A": "Father",
+    "B": "Uncle",
+    "C": "Grandfather",
+    "D": "Brother-in-law",
+    "E": "None of the above"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (13-15): Study the following information carefully\nbelow:\nA is the mother of D and B. G’s daughter is married with D. F is the bro\nsiblings. M is the sister-in-law of B and vice versa. F is the only brother"
+  },
+  {
+   "id": "2023-q15",
+   "section": "Reasoning Ability",
+   "topic": "Blood Relation",
+   "question": "If C is the wife of K, then how D is related to C?",
+   "options": {
+    "A": "Father-in-law",
+    "B": "Uncle",
+    "C": "Grandfather",
+    "D": "Brother-in-law",
+    "E": "None of the above"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (13-15): Study the following information carefully\nbelow:\nA is the mother of D and B. G’s daughter is married with D. F is the bro\nsiblings. M is the sister-in-law of B and vice versa. F is the only brother"
+  },
+  {
+   "id": "2023-q16",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following element is 6th to the right of the\nof the given series?",
+   "options": {
+    "A": "D",
+    "B": "F",
+    "C": "ϕ",
+    "D": "L",
+    "E": "α"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (16-20): Study the following alphabet and symbol\nquestions given below:"
+  },
+  {
+   "id": "2023-q17",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If all the symbols are eliminated from the given series, then\n8th letter from the left end?",
+   "options": {
+    "A": "U",
+    "B": "T",
+    "C": "O",
+    "D": "I",
+    "E": "P\nand answer the questions given\nother-in-law of H. H and M are not\nr of G who is grandmother of K.\nseries carefully and answer the\n11th element from the right end\nwhich among the following is the"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (16-20): Study the following alphabet and symbol\nquestions given below:"
+  },
+  {
+   "id": "2023-q18",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many vowels are immediately preceded by a letter and immediately followed by a\nsymbol in the given series?",
+   "options": {
+    "A": "Four",
+    "B": "Two",
+    "C": "One",
+    "D": "Three",
+    "E": "Five"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (16-20): Study the following alphabet and symbol\nquestions given below:"
+  },
+  {
+   "id": "2023-q19",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in certain way in the given series and thus forms a group,\nthen which among the following doesn’t belong to that group?",
+   "options": {
+    "A": "WE!",
+    "B": "%&R",
+    "C": "H βO",
+    "D": "∞®L",
+    "E": "ASF"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (16-20): Study the following alphabet and symbol\nquestions given below:"
+  },
+  {
+   "id": "2023-q20",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many symbols are to the right of 8th letter from the right end in the given series?",
+   "options": {
+    "A": "Five",
+    "B": "Four",
+    "C": "Three",
+    "D": "Six",
+    "E": "Seven"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (16-20): Study the following alphabet and symbol\nquestions given below:"
+  },
+  {
+   "id": "2023-q21",
+   "section": "Reasoning Ability",
+   "topic": "Number Series",
+   "question": "How many such pairs of digits are there in the number ‘38172946’, each of which has as many\ndigits between them in the number as they have in the number series (both forward and backward\ndirection)?",
+   "options": {
+    "A": "One",
+    "B": "Three",
+    "C": "More than four",
+    "D": "Two",
+    "E": "Four"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2023-q22",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following person goes to watch movie on Thursday?",
+   "options": {
+    "A": "E",
+    "B": "A",
+    "C": "C",
+    "D": "F",
+    "E": "D"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (22-26): Study the following information carefully and answer the questions given\nbelow:\nSeven persons go to watch movie on different days from Monday to Sunday of the same week.\nAt most one person goes before C. As many persons go before C as after E. Only two persons go between E\nand D. G goes two persons after A. More than two persons go between F and B. A doesn’t go after B."
+  },
+  {
+   "id": "2023-q23",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons go to watch movie between C and B?",
+   "options": {
+    "A": "Two",
+    "B": "Five",
+    "C": "Three",
+    "D": "Four",
+    "E": "Six"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (22-26): Study the following information carefully and answer the questions given\nbelow:\nSeven persons go to watch movie on different days from Monday to Sunday of the same week.\nAt most one person goes before C. As many persons go before C as after E. Only two persons go between E\nand D. G goes two persons after A. More than two persons go between F and B. A doesn’t go after B."
+  },
+  {
+   "id": "2023-q24",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "On which among the following days does B go to watch movie?",
+   "options": {
+    "A": "Sunday",
+    "B": "Tuesday",
+    "C": "Saturday",
+    "D": "Wednesday",
+    "E": "Monday"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (22-26): Study the following information carefully and answer the questions given\nbelow:\nSeven persons go to watch movie on different days from Monday to Sunday of the same week.\nAt most one person goes before C. As many persons go before C as after E. Only two persons go between E\nand D. G goes two persons after A. More than two persons go between F and B. A doesn’t go after B."
+  },
+  {
+   "id": "2023-q25",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following statement is not true?",
+   "options": {
+    "A": "C goes to watch movie at least before three persons",
+    "B": "Even number of persons go to watch movie between A and B",
+    "C": "B goes to watch movie after F",
+    "D": "F goes to watch movie on Monday",
+    "E": "All are true"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (22-26): Study the following information carefully and answer the questions given\nbelow:\nSeven persons go to watch movie on different days from Monday to Sunday of the same week.\nAt most one person goes before C. As many persons go before C as after E. Only two persons go between E\nand D. G goes two persons after A. More than two persons go between F and B. A doesn’t go after B."
+  },
+  {
+   "id": "2023-q26",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If all the persons go to watch movie in alphabetical order from Monday to Sunday, then the\nposition of how many persons changed?",
+   "options": {
+    "A": "One",
+    "B": "Six",
+    "C": "Three",
+    "D": "Four",
+    "E": "Five"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (22-26): Study the following information carefully and answer the questions given\nbelow:\nSeven persons go to watch movie on different days from Monday to Sunday of the same week.\nAt most one person goes before C. As many persons go before C as after E. Only two persons go between E\nand D. G goes two persons after A. More than two persons go between F and B. A doesn’t go after B."
+  },
+  {
+   "id": "2023-q27",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If we form a four-letter meaningful word by using the first, second, fourth and sixth letter from\nthe left end of the word ‘FRANCHISE’, then which of the following will be the fourth letter of the\nmeaningful word thus formed. If more than one meaningful word is formed mark Z as your answer.\nIf no meaningful word is formed, mark X as your answer?",
+   "options": {
+    "A": "F",
+    "B": "R",
+    "C": "H",
+    "D": "X",
+    "E": "Z"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q28",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is the second shortest person?",
+   "options": {
+    "A": "Q",
+    "B": "P",
+    "C": "T",
+    "D": "U",
+    "E": "R"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (28-30): Study the following information carefully\nbelow:\nSix persons are arranged according to their height in descending orde\nperson is shorter than T. R is taller than U but shorter than Q. Heigh\nheight of R and P is 8cm. As many persons taller than P as shorter tha"
+  },
+  {
+   "id": "2023-q29",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons are taller than U?",
+   "options": {
+    "A": "Three",
+    "B": "Two",
+    "C": "One",
+    "D": "Four",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (28-30): Study the following information carefully\nbelow:\nSix persons are arranged according to their height in descending orde\nperson is shorter than T. R is taller than U but shorter than Q. Heigh\nheight of R and P is 8cm. As many persons taller than P as shorter tha"
+  },
+  {
+   "id": "2023-q30",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What may be the height of Q?",
+   "options": {
+    "A": "146cm",
+    "B": "158cm",
+    "C": "150cm",
+    "D": "152cm",
+    "E": "151cm"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (28-30): Study the following information carefully\nbelow:\nSix persons are arranged according to their height in descending orde\nperson is shorter than T. R is taller than U but shorter than Q. Heigh\nheight of R and P is 8cm. As many persons taller than P as shorter tha"
+  },
+  {
+   "id": "2023-q31",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "What is the code of “Wish”?",
+   "options": {
+    "A": "mr",
+    "B": "sg",
+    "C": "wc",
+    "D": "kt",
+    "E": "Either kt or wc\nand answer the questions given\ner. Q and P are taller than U. Only one\nht of R is 154cm. Difference between\nan U. S is shorter than U.\nand answer the questions given"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (31-35): Study the following information carefully\nbelow:\nIn a certain code language:\n“Dream your special wish” is coded as “mr kt wc sg”\n“Your willing is dream” is coded as “lg ut wc kt”\n“Special dream is aim” is coded as “wc qk mr lg”\n“Think wise special willing” is coded as “yl ut mr pt”"
+  },
+  {
+   "id": "2023-q32",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "The code “pt” is coded for?",
+   "options": {
+    "A": "Wise",
+    "B": "Think",
+    "C": "Special",
+    "D": "Either think or wise",
+    "E": "Either Wise or Special"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (31-35): Study the following information carefully\nbelow:\nIn a certain code language:\n“Dream your special wish” is coded as “mr kt wc sg”\n“Your willing is dream” is coded as “lg ut wc kt”\n“Special dream is aim” is coded as “wc qk mr lg”\n“Think wise special willing” is coded as “yl ut mr pt”"
+  },
+  {
+   "id": "2023-q33",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "If “think twice” is coded as “dw yl” then how",
+   "options": {
+    "A": "pt lg",
+    "B": "qk pt",
+    "C": "pt vx",
+    "D": "lg ut",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (31-35): Study the following information carefully\nbelow:\nIn a certain code language:\n“Dream your special wish” is coded as “mr kt wc sg”\n“Your willing is dream” is coded as “lg ut wc kt”\n“Special dream is aim” is coded as “wc qk mr lg”\n“Think wise special willing” is coded as “yl ut mr pt”"
+  },
+  {
+   "id": "2023-q34",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "What is the code of “Dream wise”?",
+   "options": {
+    "A": "wc sg",
+    "B": "pt wc",
+    "C": "wc yl",
+    "D": "Either pt wc or wc yl",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (31-35): Study the following information carefully\nbelow:\nIn a certain code language:\n“Dream your special wish” is coded as “mr kt wc sg”\n“Your willing is dream” is coded as “lg ut wc kt”\n“Special dream is aim” is coded as “wc qk mr lg”\n“Think wise special willing” is coded as “yl ut mr pt”"
+  },
+  {
+   "id": "2023-q35",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "The code “mr qk” is coded for?",
+   "options": {
+    "A": "aim wise",
+    "B": "think dream",
+    "C": "willing is",
+    "D": "wish dream",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (31-35): Study the following information carefully\nbelow:\nIn a certain code language:\n“Dream your special wish” is coded as “mr kt wc sg”\n“Your willing is dream” is coded as “lg ut wc kt”\n“Special dream is aim” is coded as “wc qk mr lg”\n“Think wise special willing” is coded as “yl ut mr pt”"
+  },
+  {
+   "id": "2023-q36",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "91, 164, 134, 207, 177, 245, 220",
+   "options": {
+    "A": "164",
+    "B": "245",
+    "C": "207",
+    "D": "91",
+    "E": "220"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (36 - 40): In each of these questions a\nnumber is wrong. Find out the wrong number."
+  },
+  {
+   "id": "2023-q37",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "1.5, 9, 51, 205, 616, 1233, 1234",
+   "options": {
+    "A": "616",
+    "B": "51",
+    "C": "1.5",
+    "D": "1233",
+    "E": "9\nis “wise towards” coded?\na number series is given. In each series only one"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (36 - 40): In each of these questions a\nnumber is wrong. Find out the wrong number."
+  },
+  {
+   "id": "2023-q38",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "1180, 600, 316, 172, 100, 64, 46",
+   "options": {
+    "A": "316",
+    "B": "64",
+    "C": "172",
+    "D": "600",
+    "E": "46"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (36 - 40): In each of these questions a\nnumber is wrong. Find out the wrong number."
+  },
+  {
+   "id": "2023-q39",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "15.5, 19, 23.5, 29, 35.5, 40, 51.5",
+   "options": {
+    "A": "40",
+    "B": "15.5",
+    "C": "19",
+    "D": "23.5",
+    "E": "51.5"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (36 - 40): In each of these questions a\nnumber is wrong. Find out the wrong number."
+  },
+  {
+   "id": "2023-q40",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "23, 347, 603, 799, 940, 1043, 1107",
+   "options": {
+    "A": "23",
+    "B": "940",
+    "C": "347",
+    "D": "603",
+    "E": "1043"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (36 - 40): In each of these questions a\nnumber is wrong. Find out the wrong number."
+  },
+  {
+   "id": "2023-q41",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Find the ratio of total bikes manufactured b\ntogether in 2022.",
+   "options": {
+    "A": "5 : 21",
+    "B": "6 : 31",
+    "C": "6 : 29",
+    "D": "6 : 41",
+    "E": "6 ; 35"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (41-45): The table given below shows\nC and D) different companies in two different (2\nanswer the questions."
+  },
+  {
+   "id": "2023-q42",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "If 30% of total bikes manufactured by D in\nbikes, then find the difference between brand X",
+   "options": {
+    "A": "52",
+    "B": "65",
+    "C": "130",
+    "D": "78",
+    "E": "104\ns total number of bikes manufactured by four (A, B,\n2021 and 2022) years. Read the table carefully and\nby A in 2021 to total bikes manufactured by B and C\n2021 are brand X bikes and remaining are brand Y\nand brand Y bikes manufactured by D in 2021."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (41-45): The table given below shows\nC and D) different companies in two different (2\nanswer the questions."
+  },
+  {
+   "id": "2023-q43",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "If C sold each bike at Rs. 8000 in 2021 and at Rs. 9000 in 2022, then find total revenue (in Rs.)\ngenerated by C in both the given years.",
+   "options": {
+    "A": "3990000 Rs.",
+    "B": "2160000 Rs.",
+    "C": "4620000 Rs.",
+    "D": "2210000 Rs.",
+    "E": "3290000 Rs."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (41-45): The table given below shows\nC and D) different companies in two different (2\nanswer the questions."
+  },
+  {
+   "id": "2023-q44",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Total bike manufactured by C in 2021 and D in 2022 together is what percent of total bike\nmanufactured by A and B together in 2021.",
+   "options": {
+    "A": "200%",
+    "B": "260%",
+    "C": "140%",
+    "D": "160%",
+    "E": "120%"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (41-45): The table given below shows\nC and D) different companies in two different (2\nanswer the questions."
+  },
+  {
+   "id": "2023-q45",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "If average number of bikes manufactured by C, D and E in 2021 is 290, then find total number\nof bikes manufactured by E in 2021.",
+   "options": {
+    "A": "370",
+    "B": "270",
+    "C": "470",
+    "D": "310",
+    "E": "350"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (41-45): The table given below shows\nC and D) different companies in two different (2\nanswer the questions."
+  },
+  {
+   "id": "2023-q46",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The length of a rectangle is 12 cm and the side of a square is 14 cm less than the sum of the\nlength and breadth of the rectangle. If the perimeter of the rectangle is 16 cm more than the\nperimeter of the square, then find the breadth of the rectangle.",
+   "options": {
+    "A": "6 cm",
+    "B": "10 cm",
+    "C": "8 cm",
+    "D": "4 cm",
+    "E": "5 cm"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2023-q47",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The average weight of a group of five people is 85 kg. If a new person joined the group and the\naverage weight decreased by 5 kg, then find the weight of the new person.",
+   "options": {
+    "A": "45 kg",
+    "B": "58 kg",
+    "C": "61 kg",
+    "D": "42 kg",
+    "E": "55 kg"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2023-q48",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A alone can complete a work in 40 days. A and B together can complete one-fourth of the work\nin 3 days. If A started the work alone and, after 8 days, B joined, then find the number of days taken\nby A and B together to complete the remaining work.",
+   "options": {
+    "A": "5.4 days",
+    "B": "4.8 days",
+    "C": "9.6 days",
+    "D": "8.1 days",
+    "E": "7.2 days"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2023-q49",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "‘A’ started a business with an investment of Rs.8000 and after six months, ‘B’ joined with an\ninvestment of Rs. X. If at the end of the year, the profit share of ‘B’ is Rs.21000 out of a total profit of\nRs.49000, then find the value of X.",
+   "options": {
+    "A": "12000",
+    "B": "10000",
+    "C": "14000",
+    "D": "8000",
+    "E": "16000"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2023-q50",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A shopkeeper marked an article 40% above its cost price and allowed a discount of 20%. Had\nhe marked the article 50% above its cost price and allowed a discount of 12%, the selling price\nwould have been Rs. 90 more than the earlier selling price. Find 130% of the cost price.",
+   "options": {
+    "A": "495",
+    "B": "585",
+    "C": "675",
+    "D": "885",
+    "E": "395"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2023-q51",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A boat covers 54 km distance in upstream in nine hours and the same boat covers 60 km\ndistance in downstream in five hours. Find the ratio of speed of boat in still water to speed of stream.",
+   "options": {
+    "A": "4 : 1",
+    "B": "3 : 2",
+    "C": "3 : 1",
+    "D": "1 : 3",
+    "E": "5 : 1"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2023-q52",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "‘x’ years hence, the ratio of age of A to that of B will be 7 : 5. ‘x+4’ years hence the ratio of age\nof A to that of B will be 4 : 3. If present age of A is 26 years, then find the present age of B.",
+   "options": {
+    "A": "21 years",
+    "B": "12 years",
+    "C": "15 years",
+    "D": "18 years",
+    "E": "19 years"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q53",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A man invested Rs. 4000 at rate of R% p.a. for three years on simple interest and he received\nRs. 1800 as interest. If the man invested Rs. 5000 at rate of (R-5) % p.a. on compound interest for\ntwo years, then find the interest received by the man.",
+   "options": {
+    "A": "750 Rs.",
+    "B": "2200 Rs.",
+    "C": "1612.5 Rs.",
+    "D": "1050 Rs.",
+    "E": "512.5 Rs."
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q54",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The ratio of the speeds of a train and a man is 6 : 1 respectively. The length of the train is 780\nm and crosses a pole in 1 minute 5 seconds. In how much time will the man cross the 240 m long\nplatform?",
+   "options": {
+    "A": "120 seconds",
+    "B": "60 seconds",
+    "C": "90 seconds",
+    "D": "180 seconds",
+    "E": "150 seconds"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2023-q55",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "In a vessel water is 40% of the milk. When 28 litres of mixture are taken out from the vessel\nand 10 litres of water is added in the remaining mixture, then quantity of water becomes 60% of\nthe milk. Find the initial quantity of milk?",
+   "options": {
+    "A": "70 litres",
+    "B": "21 litres",
+    "C": "14 litres",
+    "D": "35 litres",
+    "E": "49 litres"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2023-q71",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What was the main problem faced by the village in the mountains?",
+   "options": {
+    "A": "Lack of water for irrigation, which led to poor crop yields and food scarcity.",
+    "B": "Soil with excessive nutrients, causing imbalances in plant growth and quality.",
+    "C": "Ancient salt deficiency that had plagued the village for generations, affecting both crops and health.",
+    "D": "Overpopulation, putting a strain on available resources and causing malnutrition.",
+    "E": "Excessive rainfall, leading to soil erosion and difficulty in cultivation."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (71-79): Read the given passage and answer the following questions. Some parts have\nbeen highlighted to aid in answering the questions.\nAto was a young man who lived in a small village in the mountains. The village had been suffering from an\nancient salt deficiency for generations. The soil was so poor that it couldn't produce crops, and the people\nwere forced to eat tasteless food. They were also weak and sickly, and many of them died young.\nThe man was determined to find a way to help his people. He travelled far and wide, seeking out knowledge\nabout salt and how to produce it. He met with wise men and scholars, and he studied ancient texts. He even\ntravelled to distant lands, where he learned about the salt mines of other cultures.\nAfter many years, Ato finally returned to his village with the knowledge he had sought. He told the people\nof his village about salt and how it could help them. He also told them about the salt mines he had seen in\nother lands.\nThe people were sceptical at first. They had never heard of salt before, and they didn't believe that it could\nhelp them. But the man was patient and persistent. He taught the people how to grow crops that required\nsalt, and he showed them how to build a salt mine.\nIt took many years, but eventually the people of the village were able to overcome their salt deficiency.\nThey were able to grow healthy crops, and they were no longer weak and sickly. Ato was hailed as a hero,\nand he is still remembered today as the man who saved his village.",
+   "explanation": "The correct answer is (c) “Ancient salt deficiency that had plagued the village for generations,\naffecting both crops and health.”. The passage mentions that the village had been suffering from an\nancient salt deficiency for generations, leading to poor soil and tasteless food. This deficiency affected both\ncrop growth and the health of the villagers.\nNo other option answers the question as appropriately and completely."
+  },
+  {
+   "id": "2023-q72",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How did Ato attempt to solve the village's problem?",
+   "options": {
+    "A": "By building a dam for water supply to enhance agricultural productivity.",
+    "B": "By importing crops from other villages to address food shortages.",
+    "C": "By teaching the villagers to mine for gold as an alternative source of wealth.",
+    "D": "By seeking knowledge about salt and its production to combat the salt deficiency issue.",
+    "E": "By introducing advanced medical treatments to improve the villagers' health."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-79): Read the given passage and answer the following questions. Some parts have\nbeen highlighted to aid in answering the questions.\nAto was a young man who lived in a small village in the mountains. The village had been suffering from an\nancient salt deficiency for generations. The soil was so poor that it couldn't produce crops, and the people\nwere forced to eat tasteless food. They were also weak and sickly, and many of them died young.\nThe man was determined to find a way to help his people. He travelled far and wide, seeking out knowledge\nabout salt and how to produce it. He met with wise men and scholars, and he studied ancient texts. He even\ntravelled to distant lands, where he learned about the salt mines of other cultures.\nAfter many years, Ato finally returned to his village with the knowledge he had sought. He told the people\nof his village about salt and how it could help them. He also told them about the salt mines he had seen in\nother lands.\nThe people were sceptical at first. They had never heard of salt before, and they didn't believe that it could\nhelp them. But the man was patient and persistent. He taught the people how to grow crops that required\nsalt, and he showed them how to build a salt mine.\nIt took many years, but eventually the people of the village were able to overcome their salt deficiency.\nThey were able to grow healthy crops, and they were no longer weak and sickly. Ato was hailed as a hero,\nand he is still remembered today as the man who saved his village.",
+   "explanation": "The correct answer is (d) “By seeking knowledge about salt and its production to combat the salt\ndeficiency issue”. The passage states that Ato travelled far and wide seeking knowledge about salt and its\nproduction to help his people overcome the salt deficiency issue that had plagued them for generations.\nNo other option answers the question as appropriately and completely."
+  },
+  {
+   "id": "2023-q73",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How did the villagers initially react to Ato's knowledge about salt?",
+   "options": {
+    "A": "They were excited and immediately started implementing his ideas to alleviate their struggles.",
+    "B": "They were sceptical and didn't believe salt could be a solution to their long-standing problem.",
+    "C": "They welcomed him as a hero without any doubts, grateful for his efforts.",
+    "D": "They ignored his advice and continued with their traditional practices, resistant to change.",
+    "E": "They thought he was a magician and feared the potential consequences of his knowledge."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-79): Read the given passage and answer the following questions. Some parts have\nbeen highlighted to aid in answering the questions.\nAto was a young man who lived in a small village in the mountains. The village had been suffering from an\nancient salt deficiency for generations. The soil was so poor that it couldn't produce crops, and the people\nwere forced to eat tasteless food. They were also weak and sickly, and many of them died young.\nThe man was determined to find a way to help his people. He travelled far and wide, seeking out knowledge\nabout salt and how to produce it. He met with wise men and scholars, and he studied ancient texts. He even\ntravelled to distant lands, where he learned about the salt mines of other cultures.\nAfter many years, Ato finally returned to his village with the knowledge he had sought. He told the people\nof his village about salt and how it could help them. He also told them about the salt mines he had seen in\nother lands.\nThe people were sceptical at first. They had never heard of salt before, and they didn't believe that it could\nhelp them. But the man was patient and persistent. He taught the people how to grow crops that required\nsalt, and he showed them how to build a salt mine.\nIt took many years, but eventually the people of the village were able to overcome their salt deficiency.\nThey were able to grow healthy crops, and they were no longer weak and sickly. Ato was hailed as a hero,\nand he is still remembered today as the man who saved his village.",
+   "explanation": "The correct answer is (b) “They were sceptical and didn't believe salt could be a solution to their\nlong-standing problem”. The passage mentions that the villagers were sceptical at first and didn't believe\nthat salt could help them overcome their longstanding problems.\nNo other option answers the question as appropriately and completely."
+  },
+  {
+   "id": "2023-q74",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What did Ato teach the villagers to do in order to improve their situation?",
+   "options": {
+    "A": "How to build better houses using local materials and techniques.",
+    "B": "How to mine for precious stones to bring in additional income for the village.",
+    "C": "How to grow crops that required salt, thus addressing the salt deficiency issue.",
+    "D": "How to perform ancient rituals for good luck and improved agricultural outcomes.",
+    "E": "How to raise livestock in the mountains to diversify their food sources."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (71-79): Read the given passage and answer the following questions. Some parts have\nbeen highlighted to aid in answering the questions.\nAto was a young man who lived in a small village in the mountains. The village had been suffering from an\nancient salt deficiency for generations. The soil was so poor that it couldn't produce crops, and the people\nwere forced to eat tasteless food. They were also weak and sickly, and many of them died young.\nThe man was determined to find a way to help his people. He travelled far and wide, seeking out knowledge\nabout salt and how to produce it. He met with wise men and scholars, and he studied ancient texts. He even\ntravelled to distant lands, where he learned about the salt mines of other cultures.\nAfter many years, Ato finally returned to his village with the knowledge he had sought. He told the people\nof his village about salt and how it could help them. He also told them about the salt mines he had seen in\nother lands.\nThe people were sceptical at first. They had never heard of salt before, and they didn't believe that it could\nhelp them. But the man was patient and persistent. He taught the people how to grow crops that required\nsalt, and he showed them how to build a salt mine.\nIt took many years, but eventually the people of the village were able to overcome their salt deficiency.\nThey were able to grow healthy crops, and they were no longer weak and sickly. Ato was hailed as a hero,\nand he is still remembered today as the man who saved his village.",
+   "explanation": "The correct answer is (c) “How to grow crops that required salt, thus addressing the salt\ndeficiency issue”. The passage states that Ato taught the villagers how to grow crops that required salt\nand how to build a salt mine, which were instrumental in improving their situation.\nNo other option answers the question as appropriately and completely."
+  },
+  {
+   "id": "2023-q75",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How did the village change after implementing Ato's knowledge?",
+   "options": {
+    "A": "The people became weaker and sicker due to the increased salt consumption.",
+    "B": "The villagers started fighting over the salt resources, causing conflicts.",
+    "C": "The village experienced a shortage of water, hampering agricultural activities.",
+    "D": "The soil became more fertile, and crops grew well, leading to better health and food security.",
+    "E": "The villagers decided to move to a different location to escape their salt-related issues."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-79): Read the given passage and answer the following questions. Some parts have\nbeen highlighted to aid in answering the questions.\nAto was a young man who lived in a small village in the mountains. The village had been suffering from an\nancient salt deficiency for generations. The soil was so poor that it couldn't produce crops, and the people\nwere forced to eat tasteless food. They were also weak and sickly, and many of them died young.\nThe man was determined to find a way to help his people. He travelled far and wide, seeking out knowledge\nabout salt and how to produce it. He met with wise men and scholars, and he studied ancient texts. He even\ntravelled to distant lands, where he learned about the salt mines of other cultures.\nAfter many years, Ato finally returned to his village with the knowledge he had sought. He told the people\nof his village about salt and how it could help them. He also told them about the salt mines he had seen in\nother lands.\nThe people were sceptical at first. They had never heard of salt before, and they didn't believe that it could\nhelp them. But the man was patient and persistent. He taught the people how to grow crops that required\nsalt, and he showed them how to build a salt mine.\nIt took many years, but eventually the people of the village were able to overcome their salt deficiency.\nThey were able to grow healthy crops, and they were no longer weak and sickly. Ato was hailed as a hero,\nand he is still remembered today as the man who saved his village.",
+   "explanation": "The correct answer is (d) “The soil became more fertile, and crops grew well, leading to better\nhealth and food security”. The passage mentions that the people were able to overcome their salt\ndeficiency, grow healthy crops, and were no longer weak and sickly. This positive change resulted from\nimplementing Ato's knowledge.\nNo other option answers the question as appropriately and completely."
+  },
+  {
+   "id": "2023-q76",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why is Ato remembered in his village?",
+   "options": {
+    "A": "For introducing new religious practices that brought unity to the villagers.",
+    "B": "For discovering a hidden treasure that greatly enriched the village.",
+    "C": "For teaching them advanced medical treatments that improved their well-being.",
+    "D": "For finding a way to address their salt deficiency, leading to improved living conditions.",
+    "E": "For leading the village's defence against invaders and ensuring their safety."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-79): Read the given passage and answer the following questions. Some parts have\nbeen highlighted to aid in answering the questions.\nAto was a young man who lived in a small village in the mountains. The village had been suffering from an\nancient salt deficiency for generations. The soil was so poor that it couldn't produce crops, and the people\nwere forced to eat tasteless food. They were also weak and sickly, and many of them died young.\nThe man was determined to find a way to help his people. He travelled far and wide, seeking out knowledge\nabout salt and how to produce it. He met with wise men and scholars, and he studied ancient texts. He even\ntravelled to distant lands, where he learned about the salt mines of other cultures.\nAfter many years, Ato finally returned to his village with the knowledge he had sought. He told the people\nof his village about salt and how it could help them. He also told them about the salt mines he had seen in\nother lands.\nThe people were sceptical at first. They had never heard of salt before, and they didn't believe that it could\nhelp them. But the man was patient and persistent. He taught the people how to grow crops that required\nsalt, and he showed them how to build a salt mine.\nIt took many years, but eventually the people of the village were able to overcome their salt deficiency.\nThey were able to grow healthy crops, and they were no longer weak and sickly. Ato was hailed as a hero,\nand he is still remembered today as the man who saved his village.",
+   "explanation": "The correct answer is (d) “For finding a way to address their salt deficiency, leading to improved\nliving conditions”. The passage concludes by stating that Ato was hailed as a hero and is still remembered\nas the man who saved his village by addressing the salt deficiency issue. His contribution had a lasting\npositive impact on the village's well-being.\nNo other option answers the question as appropriately and completely."
+  },
+  {
+   "id": "2023-q77",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate synonym for the word “persistent” as is highlighted in the\npassage.",
+   "options": {
+    "A": "Temporary",
+    "B": "Fleeting",
+    "C": "Resolute",
+    "D": "Uncertain",
+    "E": "Random"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (71-79): Read the given passage and answer the following questions. Some parts have\nbeen highlighted to aid in answering the questions.\nAto was a young man who lived in a small village in the mountains. The village had been suffering from an\nancient salt deficiency for generations. The soil was so poor that it couldn't produce crops, and the people\nwere forced to eat tasteless food. They were also weak and sickly, and many of them died young.\nThe man was determined to find a way to help his people. He travelled far and wide, seeking out knowledge\nabout salt and how to produce it. He met with wise men and scholars, and he studied ancient texts. He even\ntravelled to distant lands, where he learned about the salt mines of other cultures.\nAfter many years, Ato finally returned to his village with the knowledge he had sought. He told the people\nof his village about salt and how it could help them. He also told them about the salt mines he had seen in\nother lands.\nThe people were sceptical at first. They had never heard of salt before, and they didn't believe that it could\nhelp them. But the man was patient and persistent. He taught the people how to grow crops that required\nsalt, and he showed them how to build a salt mine.\nIt took many years, but eventually the people of the village were able to overcome their salt deficiency.\nThey were able to grow healthy crops, and they were no longer weak and sickly. Ato was hailed as a hero,\nand he is still remembered today as the man who saved his village.",
+   "explanation": "The correct answer is (c) “Resolute”. The word \"persistent\" in the passage describes Ato's\ndetermination to find a solution to his village's problem. He dedicated himself to this goal over a long period\nof time. \"Resolute\" captures this sense of unwavering determination and commitment.\nRelevance of incorrect answers:\nOption a (\"Temporary\") refers to something short-lived and does not convey the idea of determination.\nOption b (\"Fleeting\") suggests something passing quickly, which is contrary to the concept of persistence.\nOption d (\"Uncertain\") is not a synonym for \"persistent\"; it relates to doubt or lack of confidence.\nOption e (\"Random\") is unrelated to the concept of determination and doesn't provide a synonym for\n\"persistent.\""
+  },
+  {
+   "id": "2023-q78",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words is most similar to the word “overcome” as it is used in the\npassage?",
+   "options": {
+    "A": "Surrender",
+    "B": "Complicate",
+    "C": "Maintain",
+    "D": "Retreat",
+    "E": "Conquer"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (71-79): Read the given passage and answer the following questions. Some parts have\nbeen highlighted to aid in answering the questions.\nAto was a young man who lived in a small village in the mountains. The village had been suffering from an\nancient salt deficiency for generations. The soil was so poor that it couldn't produce crops, and the people\nwere forced to eat tasteless food. They were also weak and sickly, and many of them died young.\nThe man was determined to find a way to help his people. He travelled far and wide, seeking out knowledge\nabout salt and how to produce it. He met with wise men and scholars, and he studied ancient texts. He even\ntravelled to distant lands, where he learned about the salt mines of other cultures.\nAfter many years, Ato finally returned to his village with the knowledge he had sought. He told the people\nof his village about salt and how it could help them. He also told them about the salt mines he had seen in\nother lands.\nThe people were sceptical at first. They had never heard of salt before, and they didn't believe that it could\nhelp them. But the man was patient and persistent. He taught the people how to grow crops that required\nsalt, and he showed them how to build a salt mine.\nIt took many years, but eventually the people of the village were able to overcome their salt deficiency.\nThey were able to grow healthy crops, and they were no longer weak and sickly. Ato was hailed as a hero,\nand he is still remembered today as the man who saved his village.",
+   "explanation": "The correct answer is (e) “Conquer”. The word \"overcome\" in the passage refers to the villagers'\nsuccessful resolution of their salt deficiency problem. \"Conquer\" is the most similar word because it also\nimplies successfully defeating or mastering a challenge, similar to overcoming an obstacle.\nRelevance of incorrect answers:\nOption a (\"Surrender\") is the opposite of \"overcome\"; it signifies giving up rather than succeeding.\nOption b (\"Complicate\") means to make more complex, which is not synonymous with successfully\novercoming something.\nOption c (\"Maintain\") is not synonymous with \"overcome\"; it means to keep or preserve, not to conquer.\nOption d (\"Retreat\") is the opposite of overcoming; it implies withdrawing or giving in."
+  },
+  {
+   "id": "2023-q79",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate antonym for the word “sceptical” as is highlighted in the passage.",
+   "options": {
+    "A": "Cautious",
+    "B": "Trusting",
+    "C": "Doubtful",
+    "D": "Hesitant",
+    "E": "Apprehensive"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-79): Read the given passage and answer the following questions. Some parts have\nbeen highlighted to aid in answering the questions.\nAto was a young man who lived in a small village in the mountains. The village had been suffering from an\nancient salt deficiency for generations. The soil was so poor that it couldn't produce crops, and the people\nwere forced to eat tasteless food. They were also weak and sickly, and many of them died young.\nThe man was determined to find a way to help his people. He travelled far and wide, seeking out knowledge\nabout salt and how to produce it. He met with wise men and scholars, and he studied ancient texts. He even\ntravelled to distant lands, where he learned about the salt mines of other cultures.\nAfter many years, Ato finally returned to his village with the knowledge he had sought. He told the people\nof his village about salt and how it could help them. He also told them about the salt mines he had seen in\nother lands.\nThe people were sceptical at first. They had never heard of salt before, and they didn't believe that it could\nhelp them. But the man was patient and persistent. He taught the people how to grow crops that required\nsalt, and he showed them how to build a salt mine.\nIt took many years, but eventually the people of the village were able to overcome their salt deficiency.\nThey were able to grow healthy crops, and they were no longer weak and sickly. Ato was hailed as a hero,\nand he is still remembered today as the man who saved his village.",
+   "explanation": "The correct answer is (b) “Trusting”. The word \"sceptical\" in the passage describes the initial attitude\nof the villagers towards Ato's claims about salt. They were hesitant to believe him. \"Trusting\" is the most\nsuitable antonym, as it indicates a positive willingness to believe without doubt or suspicion.\nRelevance of incorrect answers:\nOption a (\"Cautious\") is not an antonym of \"sceptical\"; it suggests carefulness rather than doubt.\nOption c (\"Doubtful\") is synonymous with \"sceptical\" rather than its antonym.\nOption d (\"Hesitant\") is related to uncertainty and doesn't convey the opposite of scepticism.\nOption e (\"Apprehensive\") is not directly opposite in meaning to \"sceptical\"; it refers to anxious anticipation\nrather than doubt."
+  },
+  {
+   "id": "2023-q80",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the third sentence after rearrangement?",
+   "options": {
+    "A": "D",
+    "B": "A",
+    "C": "B",
+    "D": "E",
+    "E": "C"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (80-84): Rearrange the following sentences in the proper sequence to form a meaningful\nparagraph; then answer the questions given below them.\n(A) Embracing these goals is essential to build a more equitable, resilient, and harmonious world for\ncurrent and future generations.\n(B) These goals, established by the United Nations, encompass a range of interconnected targets, from\nending hunger and promoting health and education to fostering gender equality and clean energy access.\n(C) The 17 Sustainable Development Goals (SDGs) serve as a comprehensive blueprint for global\nprosperity, focusing on eradicating poverty, protecting the planet, and ensuring a better future for all.\n(D) The SDGs strive to tackle pressing challenges such as climate change, inequality, and social injustice,\naiming to create inclusive and sustainable societies by 2030.\n(E) By uniting nations, organizations, and individuals in a collective effort, the SDGs envision a world where\neconomic growth is balanced with environmental conservation, social equity, and responsible\nconsumption.",
+   "explanation": "Going through the given sentences it can be clearly seen that statement (C) will be the first sentence in\nthe arrangement because it is independent and it tells us about the 17 Sustainable Development Goals\n(SDGs) that serve as a comprehensive blueprint to ensure a better a future for all. Next, in the arrangement\nwill be statement (B) which gives us information about the purpose of these 17 sustainable development\ngoals. This will be then followed by statement (D) which tells that SDGs strive to tackle pressing challenges\nand aiming to create inclusive and sustainable societies by 2030. Statement (D) will be then followed by\nstatement (E) which further mentions that by uniting nations, organizations, and individuals in a collective\neffort, the SDGs envision a world where economic growth is balanced. Finally, the paragraph will be\nconcluded by statement (A) which states that embracing these goals is essential to build a more equitable,\nresilient, and harmonious world for current and future generations. So, the final arrangement would be\nCBDEA."
+  },
+  {
+   "id": "2023-q81",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the fourth sentence after rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "D",
+    "C": "B",
+    "D": "E",
+    "E": "C"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (80-84): Rearrange the following sentences in the proper sequence to form a meaningful\nparagraph; then answer the questions given below them.\n(A) Embracing these goals is essential to build a more equitable, resilient, and harmonious world for\ncurrent and future generations.\n(B) These goals, established by the United Nations, encompass a range of interconnected targets, from\nending hunger and promoting health and education to fostering gender equality and clean energy access.\n(C) The 17 Sustainable Development Goals (SDGs) serve as a comprehensive blueprint for global\nprosperity, focusing on eradicating poverty, protecting the planet, and ensuring a better future for all.\n(D) The SDGs strive to tackle pressing challenges such as climate change, inequality, and social injustice,\naiming to create inclusive and sustainable societies by 2030.\n(E) By uniting nations, organizations, and individuals in a collective effort, the SDGs envision a world where\neconomic growth is balanced with environmental conservation, social equity, and responsible\nconsumption.",
+   "explanation": "Going through the given sentences it can be clearly seen that statement (C) will be the first sentence in\nthe arrangement because it is independent and it tells us about the 17 Sustainable Development Goals\n(SDGs) that serve as a comprehensive blueprint to ensure a better a future for all. Next, in the arrangement\nwill be statement (B) which gives us information about the purpose of these 17 sustainable development\ngoals. This will be then followed by statement (D) which tells that SDGs strive to tackle pressing challenges\nand aiming to create inclusive and sustainable societies by 2030. Statement (D) will be then followed by\nstatement (E) which further mentions that by uniting nations, organizations, and individuals in a collective\neffort, the SDGs envision a world where economic growth is balanced. Finally, the paragraph will be\nconcluded by statement (A) which states that embracing these goals is essential to build a more equitable,\nresilient, and harmonious world for current and future generations. So, the final arrangement would be\nCBDEA."
+  },
+  {
+   "id": "2023-q82",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the second sentence after rearrangement?",
+   "options": {
+    "A": "C",
+    "B": "E",
+    "C": "D",
+    "D": "A",
+    "E": "B"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (80-84): Rearrange the following sentences in the proper sequence to form a meaningful\nparagraph; then answer the questions given below them.\n(A) Embracing these goals is essential to build a more equitable, resilient, and harmonious world for\ncurrent and future generations.\n(B) These goals, established by the United Nations, encompass a range of interconnected targets, from\nending hunger and promoting health and education to fostering gender equality and clean energy access.\n(C) The 17 Sustainable Development Goals (SDGs) serve as a comprehensive blueprint for global\nprosperity, focusing on eradicating poverty, protecting the planet, and ensuring a better future for all.\n(D) The SDGs strive to tackle pressing challenges such as climate change, inequality, and social injustice,\naiming to create inclusive and sustainable societies by 2030.\n(E) By uniting nations, organizations, and individuals in a collective effort, the SDGs envision a world where\neconomic growth is balanced with environmental conservation, social equity, and responsible\nconsumption.",
+   "explanation": "Going through the given sentences it can be clearly seen that statement (C) will be the first sentence in\nthe arrangement because it is independent and it tells us about the 17 Sustainable Development Goals\n(SDGs) that serve as a comprehensive blueprint to ensure a better a future for all. Next, in the arrangement\nwill be statement (B) which gives us information about the purpose of these 17 sustainable development\ngoals. This will be then followed by statement (D) which tells that SDGs strive to tackle pressing challenges\nand aiming to create inclusive and sustainable societies by 2030. Statement (D) will be then followed by\nstatement (E) which further mentions that by uniting nations, organizations, and individuals in a collective\neffort, the SDGs envision a world where economic growth is balanced. Finally, the paragraph will be\nconcluded by statement (A) which states that embracing these goals is essential to build a more equitable,\nresilient, and harmonious world for current and future generations. So, the final arrangement would be\nCBDEA."
+  },
+  {
+   "id": "2023-q83",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the fifth sentence after rearrangement?",
+   "options": {
+    "A": "B",
+    "B": "E",
+    "C": "D",
+    "D": "C",
+    "E": "A"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (80-84): Rearrange the following sentences in the proper sequence to form a meaningful\nparagraph; then answer the questions given below them.\n(A) Embracing these goals is essential to build a more equitable, resilient, and harmonious world for\ncurrent and future generations.\n(B) These goals, established by the United Nations, encompass a range of interconnected targets, from\nending hunger and promoting health and education to fostering gender equality and clean energy access.\n(C) The 17 Sustainable Development Goals (SDGs) serve as a comprehensive blueprint for global\nprosperity, focusing on eradicating poverty, protecting the planet, and ensuring a better future for all.\n(D) The SDGs strive to tackle pressing challenges such as climate change, inequality, and social injustice,\naiming to create inclusive and sustainable societies by 2030.\n(E) By uniting nations, organizations, and individuals in a collective effort, the SDGs envision a world where\neconomic growth is balanced with environmental conservation, social equity, and responsible\nconsumption.",
+   "explanation": "Going through the given sentences it can be clearly seen that statement (C) will be the first sentence in\nthe arrangement because it is independent and it tells us about the 17 Sustainable Development Goals\n(SDGs) that serve as a comprehensive blueprint to ensure a better a future for all. Next, in the arrangement\nwill be statement (B) which gives us information about the purpose of these 17 sustainable development\ngoals. This will be then followed by statement (D) which tells that SDGs strive to tackle pressing challenges\nand aiming to create inclusive and sustainable societies by 2030. Statement (D) will be then followed by\nstatement (E) which further mentions that by uniting nations, organizations, and individuals in a collective\neffort, the SDGs envision a world where economic growth is balanced. Finally, the paragraph will be\nconcluded by statement (A) which states that embracing these goals is essential to build a more equitable,\nresilient, and harmonious world for current and future generations. So, the final arrangement would be\nCBDEA."
+  },
+  {
+   "id": "2023-q84",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the first sentence after rearrangement?",
+   "options": {
+    "A": "C",
+    "B": "A",
+    "C": "E",
+    "D": "B",
+    "E": "D"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (80-84): Rearrange the following sentences in the proper sequence to form a meaningful\nparagraph; then answer the questions given below them.\n(A) Embracing these goals is essential to build a more equitable, resilient, and harmonious world for\ncurrent and future generations.\n(B) These goals, established by the United Nations, encompass a range of interconnected targets, from\nending hunger and promoting health and education to fostering gender equality and clean energy access.\n(C) The 17 Sustainable Development Goals (SDGs) serve as a comprehensive blueprint for global\nprosperity, focusing on eradicating poverty, protecting the planet, and ensuring a better future for all.\n(D) The SDGs strive to tackle pressing challenges such as climate change, inequality, and social injustice,\naiming to create inclusive and sustainable societies by 2030.\n(E) By uniting nations, organizations, and individuals in a collective effort, the SDGs envision a world where\neconomic growth is balanced with environmental conservation, social equity, and responsible\nconsumption.",
+   "explanation": "Going through the given sentences it can be clearly seen that statement (C) will be the first sentence in\nthe arrangement because it is independent and it tells us about the 17 Sustainable Development Goals\n(SDGs) that serve as a comprehensive blueprint to ensure a better a future for all. Next, in the arrangement\nwill be statement (B) which gives us information about the purpose of these 17 sustainable development\ngoals. This will be then followed by statement (D) which tells that SDGs strive to tackle pressing challenges\nand aiming to create inclusive and sustainable societies by 2030. Statement (D) will be then followed by\nstatement (E) which further mentions that by uniting nations, organizations, and individuals in a collective\neffort, the SDGs envision a world where economic growth is balanced. Finally, the paragraph will be\nconcluded by statement (A) which states that embracing these goals is essential to build a more equitable,\nresilient, and harmonious world for current and future generations. So, the final arrangement would be\nCBDEA."
+  },
+  {
+   "id": "2023-q85",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "A large house (A) of wire will be needed to run (B) the cable (C) line from one end of the spool (D)\nto the other.",
+   "options": {
+    "A": "A-D",
+    "B": "A-D & B-C",
+    "C": "B-C",
+    "D": "A-C & B-D",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (85-89): In each of the questions given below four words are given in bold. These four\nwords may or may not be in their correct position. The sentence is then followed by options with\nthe correct combination of words that should replace each other in order to make the sentence\ngrammatically and contextually correct. Find the correct combination of the words that replace\neach other. If the sentence is correct as it is then select option (e) as your choice.",
+   "explanation": "Among the highlighted words, “house” and “spool” are incorrectly placed. The correct combination of\nwords that should replace each other in order to make the sentence grammatically and contextually correct\nis A-D. The word “house” should be replaced with “spool” as the given sentence is saying that a large spool\nof wire will be needed to run the cable line from one end of the house to the other.\nSo, the correct sentence after rearrangement of words would be, “A large spool of wire will be needed to\nrun the cable line from one end of the house to the other.”"
+  },
+  {
+   "id": "2023-q86",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "The GST Council needs (A) to meet (B) more often (C) and turn (D) its to-do list into a must-do list\nexpeditiously.",
+   "options": {
+    "A": "A-C",
+    "B": "C-D",
+    "C": "A-D",
+    "D": "B-D",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (85-89): In each of the questions given below four words are given in bold. These four\nwords may or may not be in their correct position. The sentence is then followed by options with\nthe correct combination of words that should replace each other in order to make the sentence\ngrammatically and contextually correct. Find the correct combination of the words that replace\neach other. If the sentence is correct as it is then select option (e) as your choice.",
+   "explanation": "The sentence is contextually complete and grammatically correct. All the highlighted words are in their\ncorrect position, according to the context. Hence, no interchange required."
+  },
+  {
+   "id": "2023-q87",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "A grand (A) procession streets (B) through the rolled (C) of the festive (D) city.",
+   "options": {
+    "A": "A-C & B-D",
+    "B": "B-C",
+    "C": "A-D & B-C",
+    "D": "A-D",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (85-89): In each of the questions given below four words are given in bold. These four\nwords may or may not be in their correct position. The sentence is then followed by options with\nthe correct combination of words that should replace each other in order to make the sentence\ngrammatically and contextually correct. Find the correct combination of the words that replace\neach other. If the sentence is correct as it is then select option (e) as your choice.",
+   "explanation": "Among the highlighted words, “streets” & “rolled” are incorrectly placed. The correct combination of\nwords that should replace each other in order to make the sentence grammatically and contextually correct\nis B-C. The word “streets” should be replaced with “rolled” as the given sentence is saying that a grand\nprocession rolled through the streets of the festive city.\nSo, the correct sentence after rearrangement of words would be, “A grand procession rolled through the\nstreets of the festive city.”"
+  },
+  {
+   "id": "2023-q88",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "As the boy walked (A) into his favorite teacher’s classroom, he realized (B) that it was a class (C) to\nhave his best friend in the same perk (D) with him.",
+   "options": {
+    "A": "A-C & B-D",
+    "B": "B-C",
+    "C": "A-B & C-D",
+    "D": "C-D",
+    "E": "no replacement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (85-89): In each of the questions given below four words are given in bold. These four\nwords may or may not be in their correct position. The sentence is then followed by options with\nthe correct combination of words that should replace each other in order to make the sentence\ngrammatically and contextually correct. Find the correct combination of the words that replace\neach other. If the sentence is correct as it is then select option (e) as your choice.",
+   "explanation": "Among the highlighted words, “class” and “perk” are incorrectly placed. The correct combination of\nwords that should replace each other in order to make the sentence grammatically and contextually correct\nis C-D. The word “class” should be replaced with “perk” as the given statement is saying that as the boy\nwalked into his favorite teacher’s classroom, he realized that it was a perk to have his best friend in the\nsame class with him.\nSo, the correct sentence after rearrangement of words would be, “As the boy walked into his favorite\nteacher’s classroom, he realized that it was a perk to have his best friend in the same class with him.”"
+  },
+  {
+   "id": "2023-q89",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "Unravelling (A) the fishing (B) line wrapped (C) tightly around the spool, the fisherman prepared\n(D) to cast his pole.",
+   "options": {
+    "A": "A-D",
+    "B": "C-B",
+    "C": "B-D",
+    "D": "A-B",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (85-89): In each of the questions given below four words are given in bold. These four\nwords may or may not be in their correct position. The sentence is then followed by options with\nthe correct combination of words that should replace each other in order to make the sentence\ngrammatically and contextually correct. Find the correct combination of the words that replace\neach other. If the sentence is correct as it is then select option (e) as your choice.",
+   "explanation": "The sentence is contextually complete and grammatically correct. All the highlighted words are in their\ncorrect position, according to the context. Hence, no interchange required."
+  },
+  {
+   "id": "2023-q90",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "the leaves, plants release the (A)/ moved from the roots to (B)/ once water is (C)/ excess liquid\nin the form of vapor (D).",
+   "options": {
+    "A": "ADCB",
+    "B": "CBAD",
+    "C": "DBCA",
+    "D": "BADC",
+    "E": "No arrangement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (90-90): Each of the following questions give a sentence which has been divided into four\nparts which might not be in their correct order of narrative. The sentence is then followed by five\noptions, one of which gives the sequence of the rearranged parts to make the sentence meaningful.\nYou must choose the option which gives the correct sequence of the parts. If the sentence is already\narranged in the correct sequence or the correct sequence doesn't match with any of the given\nsequence, mark option (e). i.e., \" No rearrangement required \" as your answer.",
+   "explanation": "The right answer choice is CBAD. The sentence thus arranged is,\n“Once water is moved from the roots to the leaves, plants release the excess liquid in the form of vapor.”\nNo other rearrangement sequence results in a meaningful sentence."
+  },
+  {
+   "id": "2023-q91",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "I was going out when the telephone__________________.",
+   "options": {
+    "A": "was ringing",
+    "B": "rang",
+    "C": "ringing",
+    "D": "rings",
+    "E": "had rang"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (91-95): In each question a part is omitted which is then replaced by a blank. Choose the\nword from the given options that will fit into the blank most appropriately.",
+   "explanation": "(a) was ringing: This option uses the past continuous tense (\"was ringing\"). It doesn't match the\nsequence of events described in the sentence. The sentence implies that the telephone rang while the\nspeaker was in the process of going out, which makes the simple past tense a better fit.\n(b) rang: This option uses the simple past tense (\"rang\"). The simple past tense is suitable in this context\nbecause it indicates a completed action in the past. The sentence suggests that the telephone ringing\nhappened at a specific moment while the speaker was in the process of going out. When we use the two\ntenses (past continuous + simple past) together, it shows us that the simple past action happened in the\nmiddle of the past continuous action, while it was in progress.\nEx- While I was studying, I suddenly felt sleepy.\n(c) ringing: This option uses the present participle (\"ringing\"). Using the present participle in this context\ncreates a tense mismatch. The event being described happened in the past, so the simple past tense is more\nappropriate.\n(d) rings: This option uses the simple present tense (\"rings\"). The use of the simple present tense would\nindicate a habitual or general action, which"
+  },
+  {
+   "id": "2023-q92",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "She used to _________________ after him wherever he went.",
+   "options": {
+    "A": "following",
+    "B": "follow through",
+    "C": "follow up",
+    "D": "follow",
+    "E": "followed"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (91-95): In each question a part is omitted which is then replaced by a blank. Choose the\nword from the given options that will fit into the blank most appropriately.",
+   "explanation": "(a) following: This option uses the present participle (\"following\"). It doesn't match the past tense\nused in the sentence. The sentence describes a habitual action in the past, so the simple past tense is more\nappropriate but also with the infinitive(to) we need to use the base form of the verb.\n(b) follow through: This phrase means to complete or continue a task or action to its conclusion. However,\nit doesn't fit the context of someone physically trailing behind another person, which is what the sentence\nis describing.\n(c) follow up: This phrase means to pursue something further, often by taking additional actions or steps.\nAgain, this doesn't fit the context of physically following someone wherever they go.\n(d) follow: This option uses the base form of the verb, which is the simple present tense (\"follow\"). While\nthe context is in the past, the sentence describes a repeated or habitual action that happened in the past,\nthe usage of ‘to’ requires the base form of the verb. Thus, it is the correct choice.\n(e) followed: This option uses the past tense (\"followed\"). Since the sentence talks about a past habitual\naction, \"followed\" should be the correct choice to indicate that she u"
+  },
+  {
+   "id": "2023-q93",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The artist's unique style and creative vision _________________ a sense of wonder and awe among\nviewers.",
+   "options": {
+    "A": "evoked",
+    "B": "suppressed",
+    "C": "restricted",
+    "D": "defied",
+    "E": "weakened"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (91-95): In each question a part is omitted which is then replaced by a blank. Choose the\nword from the given options that will fit into the blank most appropriately.",
+   "explanation": "(a)evoked: It means to bring about or elicit a particular response or reaction. This word is the most\nappropriate choice for completing the sentence. It indicates that the artist's unique style and creative vision\nelicited or brought about a sense of wonder and awe among viewers.\n(b) suppressed: It means to prevent or restrain the expression or development of something. This word\ndoesn't fit well in the given context. The sentence suggests that the artist's unique style and creative vision\nhad a positive impact on viewers, rather than being suppressed or restrained.\n(c) restricted: It means to limit or confine within certain boundaries or limitations. This word doesn't\naccurately capture the intended meaning of the sentence. The sentence implies that the artist's unique style\nand creative vision had a positive and expansive effect on viewers, rather than being restricted.\n(d) defied: It means to resist or challenge the limits or expectations of something. This word doesn't fit\nwell in the given context. The sentence suggests that the artist's unique style and creative vision instilled a\nsense of wonder and awe among viewers, rather than challenging or defying them.\n(e) weakened: It"
+  },
+  {
+   "id": "2023-q94",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The musician's soulful performance and heartfelt lyrics _________________ a deep emotional\nconnection with the audience.",
+   "options": {
+    "A": "severed",
+    "B": "forged",
+    "C": "ramify",
+    "D": "disrupted",
+    "E": "disenchanted"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (91-95): In each question a part is omitted which is then replaced by a blank. Choose the\nword from the given options that will fit into the blank most appropriately.",
+   "explanation": "(a)severed: It means to cut off or separate something. This word doesn't fit well in the given context.\nThe sentence implies that the musician's performance and lyrics created a deep emotional connection with\nthe audience, rather than cutting it off or separating it.\n(b) forged: It means to create or develop something strong and enduring. This word is the most\nappropriate choice for completing the sentence. It suggests that the musician's soulful performance and\nheartfelt lyrics created a deep emotional connection with the audience, implying that they formed a strong\nand lasting bond.\n(c) ramify: It means to split up into branches or constituent parts. This word doesn't accurately convey the\nintended meaning of the sentence. The sentence suggests that the musician's performance and lyrics had a\npositive impact, creating a deep emotional connection, rather than separating it.\n(d) disrupted: It means to interrupt or interfere with something, causing it to be disturbed or thrown into\ndisorder. This word doesn't fit well in the given context. The sentence implies that the musician's\nperformance and lyrics created a deep emotional connection with the audience, rather than causing\ndisrup"
+  },
+  {
+   "id": "2023-q95",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The sudden economic downturn _________________ a wave of uncertainty among investors and\nbusiness owners.",
+   "options": {
+    "A": "ignited",
+    "B": "alleviated",
+    "C": "fortified",
+    "D": "depleted",
+    "E": "fostered"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (91-95): In each question a part is omitted which is then replaced by a blank. Choose the\nword from the given options that will fit into the blank most appropriately.",
+   "explanation": "(a) ignited: This option means to spark or trigger something, often referring to starting a fire or\ninitiating a process. In this context, the economic downturn is metaphorically being compared to a fire that\ntriggers uncertainty.\n(b) alleviated: This option means to make something less severe or to provide relief. However, in this\nsentence, the economic downturn is causing uncertainty, so \"alleviated\" does not fit the context.\n(c) fortified: This option means to strengthen or reinforce. While the economic downturn might indeed\nhave an impact on various aspects of the economy, \"fortified\" doesn't accurately describe the wave of\nuncertainty mentioned in the sentence.\n(d) depleted: This option means to reduce or use up the supply or resources of something. \"Depleted\"\ndoesn't match the context of uncertainty; instead, it suggests a decrease in resources.\n(e) fostered: This option means to promote the development or growth of something. While economic\ndownturns can have long-term effects on various aspects of the economy, \"fostered\" doesn't accurately\nconvey the sudden and negative impact of uncertainty that is being described in the sentence.\nIn conclusion, the correct answer is (a) \""
+  },
+  {
+   "id": "2023-q96",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "In the pond, the (A)/ small guppy flapped (B)/ his tailfin back and forth (C)/ to swim next to\nthe bigger fish.(D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (96-100): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The number of that part is the answer.\nIf there is ‘No error’, the answer is (e). (Ignore errors of punctuation, if any).",
+   "explanation": "Part (C) has a grammatical error. The correct form is \"its tailfin\" instead of \"his tailfin.\"\nIn this context, \"guppy\" is a singular noun of indeterminate gender, and it is more appropriate to use the\npronoun \"its\" to refer to the guppy's tailfin. The pronoun \"his\" is used to refer to a male subject.\nTherefore, the correct form should be \"its tailfin\" instead of \"his tailfin.\" To make the sentence\ngrammatically correct, the word “his” should be replaced with “its”.\nThe other parts of the sentence are grammatically correct.\nTherefore, the correct sentence would be: “In the pond, the small guppy flapped its tailfin back and forth\nto swim next to the bigger fish.”"
+  },
+  {
+   "id": "2023-q97",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Since the police has not (A)/ given a statement yet, the (B)/ reporter can only make a (C)/\nconjecture about the crisis (D).",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (96-100): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The number of that part is the answer.\nIf there is ‘No error’, the answer is (e). (Ignore errors of punctuation, if any).",
+   "explanation": "The error in Part (A) is the use of \"has\" instead of \"have\" to agree with the subject \"police.\"\n\"Police\" is a plural noun, and therefore requires the plural form of the verb \"have\" instead of the singular\nform \"has.\" To make the sentence grammatically correct, the word “has” should be replaced with “have”.\nThe other parts of the sentence are grammatically correct.\nTherefore, the correct sentence would be: “Since the police have not given a statement yet, the reporter can\nonly make a conjecture about the crisis.”"
+  },
+  {
+   "id": "2023-q98",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "An oculist is a (A)/ medical professional who (B)/ specializes in diseases associated (C)/ for\nthe eyes (D).",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (96-100): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The number of that part is the answer.\nIf there is ‘No error’, the answer is (e). (Ignore errors of punctuation, if any).",
+   "explanation": "Part (D) has a grammatical error. The correct form is \"associated with the eyes\" instead of \"associated\nfor the eyes.\" The preposition \"with\" is used to indicate association or connection. To make the sentence\ngrammatically correct, the word “for” should be replaced with “with”.\nThe other parts of the sentence are grammatically correct.\nTherefore, the correct sentence would be: “An oculist is a medical professional who specializes in diseases\nassociated with the eyes.”"
+  },
+  {
+   "id": "2023-q99",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "The investor sold all (A)/ of his stocks after having\ncrashes (D).",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (96-100): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The number of that part is the answer.\nIf there is ‘No error’, the answer is (e). (Ignore errors of punctuation, if any).",
+   "explanation": "Part (D) has a grammatical error. The correct form is \"the market crashing\" instead of \"the market\ncrashes.\" The phrase \"the market crashing\" is used to indicate an ongoing or continuous action, whereas\n\"the market crashes\" would imply a specific event. To make the sentence grammatically correct, the word\n“crashes” should be replaced with “crashing”.\nThe other parts of the sentence are grammatically correct.\nTherefore, the correct sentence would be: “The investor sold all of his stocks after having a premonition\nabout the market crashing.”"
+  },
+  {
+   "id": "2023-q100",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "If logical minds do not (A)/ prevail, a major war\nlargest gangs in the city (D).",
+   "options": {
+    "A": ", \"evoked.\"\nS94. Ans.(b)\nSol. (a)severed: It means to cut off or separate something. This word doesn't fit well in the given context.\nThe sentence implies that the musician's performance and lyrics created a deep emotional connection with\nthe audience, rather than cutting it off or separating it.",
+    "B": "alleviated: This option means to make something less severe or to provide relief. However, in this\nsentence, the economic downturn is causing uncertainty, so \"alleviated\" does not fit the context.",
+    "C": "fortified: This option means to strengthen or reinforce. While the economic downturn might indeed\nhave an impact on various aspects of the economy, \"fortified\" doesn't accurately describe the wave of\nuncertainty mentioned in the sentence.",
+    "D": "depleted: This option means to reduce or use up the supply or resources of something. \"Depleted\"\ndoesn't match the context of uncertainty; instead, it suggests a decrease in resources.",
+    "E": "fostered: This option means to promote the development or growth of something. While economic\ndownturns can have long-term effects on various aspects of the economy, \"fostered\" doesn't accurately\nconvey the sudden and negative impact of uncertainty that is being described in the sentence.\nIn conclusion, the correct answer is (a) \"ignited,\" as it accurately describes the sudden and impactful\nnature of the economic downturn triggering a wave of uncertainty among investors and business owners.\nS96. Ans.(c)\nSol. Part (C) has a grammatical error. The correct form is \"its tailfin\" instead of \"his tailfin.\"\nIn this context, \"guppy\" is a singular noun of indeterminate gender, and it is more appropriate to use the\npronoun \"its\" to refer to the guppy's tailfin. The pronoun \"his\" is used to refer to a male subject.\nTherefore, the correct form should be \"its tailfin\" instead of \"his tailfin.\" To make the sentence\ngrammatically correct, the word “his” should be replaced with “its”.\nThe other parts of the sentence are grammatically correct.\nTherefore, the correct sentence would be: “In the pond, the small guppy flapped its tailfin back and forth\nto swim next to the bigger fish.”\nS97. Ans.(a)\nSol. The error in Part (A) is the use of \"has\" instead of \"have\" to agree with the subject \"police.\"\n\"Police\" is a plural noun, and therefore requires the plural form of the verb \"have\" instead of the singular\nform \"has.\" To make the sentence grammatically correct, the word “has” should be replaced with “have”.\nThe other parts of the sentence are grammatically correct.\nTherefore, the correct sentence would be: “Since the police have not given a statement yet, the reporter can\nonly make a conjecture about the crisis.”\nS98. Ans.(d)\nSol. Part (D) has a grammatical error. The correct form is \"associated with the eyes\" instead of \"associated\nfor the eyes.\" The preposition \"with\" is used to indicate association or connection. To make the sentence\ngrammatically correct, the word “for” should be replaced with “with”.\nThe other parts of the sentence are grammatically correct.\nTherefore, the correct sentence would be: “An oculist is a medical professional who specializes in diseases\nassociated with the eyes.”\nS99. Ans.(d)\nSol. Part (D) has a grammatical error. The correct form is \"the market crashing\" instead of \"the market\ncrashes.\" The phrase \"the market crashing\" is used to indicate an ongoing or continuous action, whereas\n\"the market crashes\" would imply a specific event. To make the sentence grammatically correct, the word\n“crashes” should be replaced with “crashing”.\nThe other parts of the sentence are grammatically correct.\nTherefore, the correct sentence would be: “The investor sold all of his stocks after having a premonition\nabout the market crashing.”\nS100. Ans.(e)\nSol. The sentence is grammatically and contextually correct as it stands. Hence, there are no errors in it."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (96-100): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The number of that part is the answer.\nIf there is ‘No error’, the answer is (e). (Ignore errors of punctuation, if any).",
+   "explanation": "The sentence is grammatically and contextually correct as it stands. Hence, there are no errors in it."
+  }
+ ]
+}

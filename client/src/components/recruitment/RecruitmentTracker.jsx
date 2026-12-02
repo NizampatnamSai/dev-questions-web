@@ -11,6 +11,7 @@ import RecruitmentDetail from "./RecruitmentDetail.jsx";
 import { Collapsible, ProvenanceLegend, Pill, Count } from "./ui.jsx";
 import OnlineCheckPanel from "./OnlineCheckPanel.jsx";
 import { useOnlineCheck } from "./useOnlineCheck.js";
+import RecruitmentChat from "./RecruitmentChat.jsx";
 
 // Government & Banking Jobs Tracker — one page, three tabs.
 //
@@ -65,6 +66,11 @@ export default function RecruitmentTracker({ onOpenMockTest }) {
   const [filters, setFilters] = useState(DEFAULT_FILTERS);
   const [sort, setSort] = useState({ key: "rank", dir: "asc" });
   const [openKey, setOpenKey] = useState(null);
+  // AI chat: messages live here so closing the panel keeps the conversation.
+  const [chat, setChat] = useState({ open: false, focusExamId: null });
+  const [chatMessages, setChatMessages] = useState([]);
+  const openChat = useCallback((exam) => setChat({ open: true, focusExamId: exam?.id || null }), []);
+  const closeChat = useCallback(() => setChat((c) => ({ ...c, open: false })), []);
   const tabRefs = useRef({});
 
   // Pull the server copy (base data + verified online updates).
@@ -161,13 +167,20 @@ export default function RecruitmentTracker({ onOpenMockTest }) {
             <h2 id="rt-title" className="text-xl md:text-2xl font-bold text-slate-800 dark:text-slate-100">Government &amp; Banking Jobs Tracker</h2>
             <p className="text-sm text-slate-500 dark:text-slate-400">Explore eligible government, banking and PSU recruitment opportunities.</p>
           </div>
-          <div className="flex items-center gap-2 flex-shrink-0">
+          <div className="flex flex-wrap items-center gap-2">
             <Pill
               cls={source === "live" ? "bg-emerald-100 text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-300" : "bg-slate-200 text-slate-600 dark:bg-slate-700 dark:text-slate-300"}
               title={source === "live" ? "Fetched from the server" : "Using the copy bundled with the app"}
             >
               {source === "live" ? "Live data" : "Bundled data"} · updated {fmtDate(data.updated)}
             </Pill>
+            <button
+              type="button"
+              onClick={() => openChat(null)}
+              className="text-xs font-semibold px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white inline-flex items-center gap-1.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+            >
+              ✨ Ask AI
+            </button>
             <button
               type="button"
               onClick={() => online.start(false)}
@@ -277,6 +290,13 @@ export default function RecruitmentTracker({ onOpenMockTest }) {
               />
               <span aria-hidden="true" className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 text-sm">⌕</span>
             </label>
+            <button
+              type="button"
+              onClick={() => openChat(null)}
+              className="flex-shrink-0 text-[13px] font-semibold px-4 py-2.5 rounded-xl border border-indigo-200 dark:border-indigo-800 bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/40 focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+            >
+              ✨ Ask AI about syllabus, vacancies…
+            </button>
           </div>
           <RecruitmentFilters key={tab} rows={tabRows} filters={filters} setFilters={setFilters} />
           <ProvenanceLegend />
@@ -418,8 +438,20 @@ export default function RecruitmentTracker({ onOpenMockTest }) {
           onSelect={(r) => setOpenKey(r.key)}
           onClose={closeDetail}
           onOpenMockTest={onOpenMockTest}
+          onAskAI={openChat}
         />
       )}
+
+      <RecruitmentChat
+        open={chat.open}
+        onClose={closeChat}
+        rows={allRows}
+        dataset={data}
+        dob={dob || null}
+        focusExam={chat.focusExamId ? allRows.find((r) => r.exam.id === chat.focusExamId)?.exam || null : null}
+        messages={chatMessages}
+        setMessages={setChatMessages}
+      />
     </div>
   );
 }

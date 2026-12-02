@@ -1,0 +1,1654 @@
+{
+ "id": "rrbpo-2023-mains",
+ "questions": [
+  {
+   "id": "2023-q1",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit to the left of T?",
+   "options": {
+    "A": "Six",
+    "B": "Four",
+    "C": "One",
+    "D": "Three",
+    "E": "Five"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2023-q2",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What are the total number of counties visited by the persons who sit between P and N?",
+   "options": {
+    "A": "151",
+    "B": "143",
+    "C": "149",
+    "D": "153",
+    "E": "None of the above"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2023-q3",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the position of the one who visits 35 countries with respect to the one who visits 24 countries?",
+   "options": {
+    "A": "Immediate left",
+    "B": "Fourth to the right",
+    "C": "Third to the left",
+    "D": "Immediate right",
+    "E": "Second to the right"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2023-q4",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following visits third highest number of\ncountries?",
+   "options": {
+    "A": "The one who sits just right of M",
+    "B": "The one who sits second to the left of S",
+    "C": "R",
+    "D": "The one who sits just left of K",
+    "E": "P"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2023-q5",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many countries are visited by the one who sits",
+   "options": {
+    "A": "36",
+    "B": "24",
+    "C": "53",
+    "D": "27",
+    "E": "None of the above"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q6",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nAll face is song.\nSome song is list.\nOnly a few list is super.\nOnly a few face is album.\nConclusions:\nI. Some song can never be super.\nII. All list can be face.\nIII. All song being album is a possibility.",
+   "options": {
+    "A": "Only II follows",
+    "B": "Only II and III follow",
+    "C": "Only I follows",
+    "D": "All I, II and III follows",
+    "E": "Only I and II follows"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (6-8): In each of the questions below, some\nYou have to take the given statements to be true even If\nfacts. Read all the conclusions and then decide which\ngiven statements. Give answer:",
+   "explanation": "Solutions"
+  },
+  {
+   "id": "2023-q7",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nSome site is not security.\nOnly a few security is supply.\nOnly a few site is content.\nAll security is mobile.\nOnly content is load.\nConclusions:\nI. Some content can never be mobile.\nII. Some supply is not site.\nIII. All content can be security.\nIV. No supply is load.",
+   "options": {
+    "A": "Only I and II follow",
+    "B": "Only II, III and IV follow",
+    "C": "Only I follows",
+    "D": "Only I and IV follow",
+    "E": "Only II and IV follow"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-8): In each of the questions below, some\nYou have to take the given statements to be true even If\nfacts. Read all the conclusions and then decide which\ngiven statements. Give answer:"
+  },
+  {
+   "id": "2023-q8",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nOnly break is group.\nOnly a few above is heaven.\nSome heaven is toast.\nAll heaven is break.\nConclusions:\nI. Some heaven are group.\nII. Some group is not above.\nIII. No above being toast is a possibility.\nthird from right end of the row?\nstatements are given followed by some conclusions.\nf they seem to be at variance with commonly known\nof the given conclusions logically follows from the\nIV. All break can never be toast.",
+   "options": {
+    "A": "Only II and IV follow",
+    "B": "Only I and III follow",
+    "C": "Only II, III and IV follow",
+    "D": "Only II and III follow",
+    "E": "Only I, II and III follow"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (6-8): In each of the questions below, some\nYou have to take the given statements to be true even If\nfacts. Read all the conclusions and then decide which\ngiven statements. Give answer:"
+  },
+  {
+   "id": "2023-q9",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "In which month does G take his subject?",
+   "options": {
+    "A": "January",
+    "B": "February",
+    "C": "March",
+    "D": "April",
+    "E": "Cannot be determined"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (9-13): Study the information carefully and answer the questions given below.\nEight persons A, B, C, D, E, F, G and H take different subjects (but not necessarily in the same order) either on 7 or\n28 of four different months viz. January, February, March and April in the same year.\nE takes Science in the month having less than 31 days but not on odd date. G takes subject two persons before E.\nThree persons between G and the one who takes Psychology. D takes subject just after the one who takes Sociology\nbut not in the same month. There are as many persons take subject before A as after the one who takes Music. A\ntakes his subject just after the one who takes Business studies in the month having 30 days. H takes his subject just\nbefore the one who takes English. C takes subject just after B. The one who takes Mathematics does not take his\nsubject before the one who takes Radiology."
+  },
+  {
+   "id": "2023-q10",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Who takes Psychology?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (9-13): Study the information carefully and answer the questions given below.\nEight persons A, B, C, D, E, F, G and H take different subjects (but not necessarily in the same order) either on 7 or\n28 of four different months viz. January, February, March and April in the same year.\nE takes Science in the month having less than 31 days but not on odd date. G takes subject two persons before E.\nThree persons between G and the one who takes Psychology. D takes subject just after the one who takes Sociology\nbut not in the same month. There are as many persons take subject before A as after the one who takes Music. A\ntakes his subject just after the one who takes Business studies in the month having 30 days. H takes his subject just\nbefore the one who takes English. C takes subject just after B. The one who takes Mathematics does not take his\nsubject before the one who takes Radiology."
+  },
+  {
+   "id": "2023-q11",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "What subject does D take?",
+   "options": {
+    "A": "Business Studies",
+    "B": "Radiology",
+    "C": "Sociology",
+    "D": "Mathematics",
+    "E": "Music"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (9-13): Study the information carefully and answer the questions given below.\nEight persons A, B, C, D, E, F, G and H take different subjects (but not necessarily in the same order) either on 7 or\n28 of four different months viz. January, February, March and April in the same year.\nE takes Science in the month having less than 31 days but not on odd date. G takes subject two persons before E.\nThree persons between G and the one who takes Psychology. D takes subject just after the one who takes Sociology\nbut not in the same month. There are as many persons take subject before A as after the one who takes Music. A\ntakes his subject just after the one who takes Business studies in the month having 30 days. H takes his subject just\nbefore the one who takes English. C takes subject just after B. The one who takes Mathematics does not take his\nsubject before the one who takes Radiology."
+  },
+  {
+   "id": "2023-q12",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Four of the following five are alike in a certain way and hence form a group. Who among the following\ndoes not belong to that group?",
+   "options": {
+    "A": "G",
+    "B": "C",
+    "C": "B",
+    "D": "E",
+    "E": "A"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (9-13): Study the information carefully and answer the questions given below.\nEight persons A, B, C, D, E, F, G and H take different subjects (but not necessarily in the same order) either on 7 or\n28 of four different months viz. January, February, March and April in the same year.\nE takes Science in the month having less than 31 days but not on odd date. G takes subject two persons before E.\nThree persons between G and the one who takes Psychology. D takes subject just after the one who takes Sociology\nbut not in the same month. There are as many persons take subject before A as after the one who takes Music. A\ntakes his subject just after the one who takes Business studies in the month having 30 days. H takes his subject just\nbefore the one who takes English. C takes subject just after B. The one who takes Mathematics does not take his\nsubject before the one who takes Radiology."
+  },
+  {
+   "id": "2023-q13",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "How many persons take subjects between F and the one who takes Business Studies?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "More than four"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (9-13): Study the information carefully and answer the questions given below.\nEight persons A, B, C, D, E, F, G and H take different subjects (but not necessarily in the same order) either on 7 or\n28 of four different months viz. January, February, March and April in the same year.\nE takes Science in the month having less than 31 days but not on odd date. G takes subject two persons before E.\nThree persons between G and the one who takes Psychology. D takes subject just after the one who takes Sociology\nbut not in the same month. There are as many persons take subject before A as after the one who takes Music. A\ntakes his subject just after the one who takes Business studies in the month having 30 days. H takes his subject just\nbefore the one who takes English. C takes subject just after B. The one who takes Mathematics does not take his\nsubject before the one who takes Radiology."
+  },
+  {
+   "id": "2023-q14",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following can be concluded from the issue stated in the above statement?",
+   "options": {
+    "A": "New Home minister will be of congress party and in reward Mr Kapil sibal of congress will fight case for Mr.\nDeshmukh.",
+    "B": "Ex Home Minister of Maharashtra has asked to collect Rs 100 crore from bar and restaurants.",
+    "C": "After judgement of state High Court, accused can approach Supreme Court.",
+    "D": "Both (b) and (c)",
+    "E": "Both (a) and (b)"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (14-14): Maharashtra home minister Anil Deshmukh resigned on Monday, hours after the\nBombay high court ordered a federal probe by CBI into allegations of extortion against him to extort Rs 100\ncrore from bars and restaurants. After resigning, Deshmukh took a flight to Delhi where he met Congress\nleader and prominent lawyer Abhishek Singhvi. He was also likely to meet Kapil Sibal, another top legal\ncounsel, and discuss the merits of approaching the Supreme Court against the HC decision.",
+   "explanation": "Mr. Desmukh has approached to Mr. Kapil Sibal from congress\nMinister will be of Congress Party.\nTill now it’s an allegation against Mr. Desmukh but judgement has not\nYes, it is correct that after judgement of state High Court, accused can\nalso planning to approach Supreme Court after High Court order of CB"
+  },
+  {
+   "id": "2023-q15",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Conclusions:\nI. A @ B\nII. X $ Y",
+   "options": {
+    "A": "Statements: P © R @ A @ Q $ X © B $ C % Y % D @ E",
+    "B": "Statements: X @ P $ Q © R # Y % A @D @ C % B $ E",
+    "C": "Statements: E % R $ Q © X %C$P$ B %Y % D $ A",
+    "D": "Statements: Q % B $ P © X @ R # A % Y $ C @ D © E",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (15-17): In the following questions, the symbols @, #, %, $ and © are used with the following\nmeaning as illustrated below-\n‘P#Q’ means ‘P is neither greater than nor equal to Q’\n‘P©Q’ means ‘P is neither equal to nor smaller than Q’\n‘P%Q’ means ‘P is neither smaller than nor greater than Q’\n‘P$Q’ means ‘P is not smaller than Q’\n‘P@Q’ means ‘P is not greater than Q’\nNow in each of the following questions assuming the given conclusion to be true, find which of the given statements\nin option (a), (b), (c) and (d) given below them is/are definitely true and give your answer accordingly. Else mark\noption (e) as your answer."
+  },
+  {
+   "id": "2023-q16",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Conclusions:\nI. M $ N\nII. P @ Q",
+   "options": {
+    "A": "Statements: R @ V © M $ S % P$N @ T © U $ Q % W",
+    "B": "Statements: R$V © M %S % P$N @ T © U $ Q % W",
+    "C": "Statements: R#V © M $ S % P # N$ T © U $ Q % W",
+    "D": "Statements: V© M $ S%P%N% T % U @Q© W",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (15-17): In the following questions, the symbols @, #, %, $ and © are used with the following\nmeaning as illustrated below-\n‘P#Q’ means ‘P is neither greater than nor equal to Q’\n‘P©Q’ means ‘P is neither equal to nor smaller than Q’\n‘P%Q’ means ‘P is neither smaller than nor greater than Q’\n‘P$Q’ means ‘P is not smaller than Q’\n‘P@Q’ means ‘P is not greater than Q’\nNow in each of the following questions assuming the given conclusion to be true, find which of the given statements\nin option (a), (b), (c) and (d) given below them is/are definitely true and give your answer accordingly. Else mark\noption (e) as your answer."
+  },
+  {
+   "id": "2023-q17",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Conclusions:\nI. D # E\nII. F © G",
+   "options": {
+    "A": "Statements: G @ D @I % E © J $ K % L % F @ H # M",
+    "B": "Statements: F $ E % H $ I © J % K @ D # G @ L # M",
+    "C": "Statements: D % E @ F # G $ H ©I % J $ K # L © M",
+    "D": "Statements: D @ J @ K $ L © E % F # G $ H % I © M",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (15-17): In the following questions, the symbols @, #, %, $ and © are used with the following\nmeaning as illustrated below-\n‘P#Q’ means ‘P is neither greater than nor equal to Q’\n‘P©Q’ means ‘P is neither equal to nor smaller than Q’\n‘P%Q’ means ‘P is neither smaller than nor greater than Q’\n‘P$Q’ means ‘P is not smaller than Q’\n‘P@Q’ means ‘P is not greater than Q’\nNow in each of the following questions assuming the given conclusion to be true, find which of the given statements\nin option (a), (b), (c) and (d) given below them is/are definitely true and give your answer accordingly. Else mark\noption (e) as your answer."
+  },
+  {
+   "id": "2023-q18",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following can be hypothesized from the above statement?\n(I) Population of world need to control to eradicate the issue of hunger.\n(II) India is top producer of wheat and rice in world.\n(III) One of the major reasons for illness of many people in world are due to poor diet.",
+   "options": {
+    "A": "Only II and III",
+    "B": "Only I and II",
+    "C": "Only II",
+    "D": "Only III",
+    "E": "None of them"
+   },
+   "correctAnswer": "D",
+   "explanation": "Statement (I)-False-Reason: Population is not being the issue generalized in above statement.\nStatement (II)-False-Reason: It is mentioned that India generally focus on wheat and rice, but we can’t assume that\nIndia is top producer of wheat and rice in world.\nStatement (III)-True-Reason: It is already mentioned in given statement that Poor diets globally are more\nresponsible for ill health as compared with the combined effect of drugs, tobacco and alcohol."
+  },
+  {
+   "id": "2023-q19",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following abrogates the issue stated in given statement?\n(I) Chief of Food & Agriculture organization of United Nations has given a statement that hunger rate is increasing\nday by day.\n(II) Farming of vegetables & fruits can aid in food production of India.\n(III) In a recent survey by a medical association, it is found that most of the ill people in world are affected by\nconsumption of Alcohol & tobacco.",
+   "options": {
+    "A": "Only II",
+    "B": "Only I and III",
+    "C": "Only III",
+    "D": "Only II and III",
+    "E": "None of them"
+   },
+   "correctAnswer": "C",
+   "explanation": "Statement (I)-False-Reason: In statement, main issue of hunger has been discussed and FAO chief is raising\nsame issue. So, it is supporting the given statement.\nStatement (II)-False-Reason: It is already mentioned in given statement, “India needs focus not only on rice and\nwheat — more diversity is needed, with the addition of vegetables, fruits and dairy farming.”\nStatement (III)-True-Reason: Yes, it is abrogating as in statement, it is clearly mention that more people get ill due\nto Hunger rather than consumption of alcohol and tobacco."
+  },
+  {
+   "id": "2023-q20",
+   "section": "Reasoning Ability",
+   "topic": "Para Jumbles",
+   "question": "Which of the following element is 7th the left of ‘region’ in step V?",
+   "options": {
+    "A": "14",
+    "B": "86",
+    "C": "70",
+    "D": "22",
+    "E": "None of the above"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (20-24): A word and number arrangement machine when given an input line of words and\nnumbers, rearranges them following a particular rule in each step. The following is an illustration of input\nand rearrangement:\nInput: globe 78 request 34 37 version25 56 explode read 31 view\nStep I: 50 globe 78 request 34 37 version 56 read 31viewexplode\nStep II: 62 50 globe 78 request 34 37 version 56 read explode view\nStep III: 17 62 50 globe 78 request 37 56 read explode view version\nStep IV: 74 17 62 50 globe 78 56 read explode view version request\nStep V: 28 74 17 62 50 globe 78 explode view version request read\nStep VI: 39 28 74 17 62 50 explode view version request read globe\nStep VI is the last step of the rearrangement. Based on the above steps, rearrange the following input and give\nanswer.\nInput: detail galaxy 35 browser 11 update 43 60 region 28 game 56",
+   "explanation": "Number: One number is picked and arranged in each step. Numbers are picked from smallest to highest from\nthe input. If the picked number is odd, then twice it and if the picked number is even, then half it. Now the new\nnumber is placed at the left end in every step.\nWords: One word is picked and arranged in every step. Words are picked as per the reverse alphabetical order of\nthe greatest letter present in the word. Each word is arranged at the right end in every step.\nInput: detail galaxy 35 browser 11 update 43 60 region 28 game 56\nStep I: 22 detail 35 browser update 43 60 region 28 game 56 galaxy\nStep II: 14 22 detail 35 update 43 60 region game 56 galaxy browser\nStep III: 70 14 22 detail 43 60 region game 56 galaxy browser update\nStep IV: 86 70 14 22 60 region game 56 galaxy browser update detail\nStep V: 28 86 70 14 22 60 game galaxy browser update detail region\nStep VI: 30 28 86 70 14 22 galaxy browser update detail region game"
+  },
+  {
+   "id": "2023-q21",
+   "section": "Reasoning Ability",
+   "topic": "Para Jumbles",
+   "question": "How many elements are in between ‘43’ and ‘browser’ in step III?",
+   "options": {
+    "A": "One",
+    "B": "Four",
+    "C": "Three",
+    "D": "Five",
+    "E": "None of the above"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (20-24): A word and number arrangement machine when given an input line of words and\nnumbers, rearranges them following a particular rule in each step. The following is an illustration of input\nand rearrangement:\nInput: globe 78 request 34 37 version25 56 explode read 31 view\nStep I: 50 globe 78 request 34 37 version 56 read 31viewexplode\nStep II: 62 50 globe 78 request 34 37 version 56 read explode view\nStep III: 17 62 50 globe 78 request 37 56 read explode view version\nStep IV: 74 17 62 50 globe 78 56 read explode view version request\nStep V: 28 74 17 62 50 globe 78 explode view version request read\nStep VI: 39 28 74 17 62 50 explode view version request read globe\nStep VI is the last step of the rearrangement. Based on the above steps, rearrange the following input and give\nanswer.\nInput: detail galaxy 35 browser 11 update 43 60 region 28 game 56",
+   "explanation": "Number: One number is picked and arranged in each step. Numbers are picked from smallest to highest from\nthe input. If the picked number is odd, then twice it and if the picked number is even, then half it. Now the new\nnumber is placed at the left end in every step.\nWords: One word is picked and arranged in every step. Words are picked as per the reverse alphabetical order of\nthe greatest letter present in the word. Each word is arranged at the right end in every step.\nInput: detail galaxy 35 browser 11 update 43 60 region 28 game 56\nStep I: 22 detail 35 browser update 43 60 region 28 game 56 galaxy\nStep II: 14 22 detail 35 update 43 60 region game 56 galaxy browser\nStep III: 70 14 22 detail 43 60 region game 56 galaxy browser update\nStep IV: 86 70 14 22 60 region game 56 galaxy browser update detail\nStep V: 28 86 70 14 22 60 game galaxy browser update detail region\nStep VI: 30 28 86 70 14 22 galaxy browser update detail region game"
+  },
+  {
+   "id": "2023-q22",
+   "section": "Reasoning Ability",
+   "topic": "Para Jumbles",
+   "question": "What is the position of ‘galaxy’ with respect to ‘28’ in last step?",
+   "options": {
+    "A": "4th to the right",
+    "B": "3rd to the right",
+    "C": "5th to the right",
+    "D": "6th to the right",
+    "E": "2nd to the right"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (20-24): A word and number arrangement machine when given an input line of words and\nnumbers, rearranges them following a particular rule in each step. The following is an illustration of input\nand rearrangement:\nInput: globe 78 request 34 37 version25 56 explode read 31 view\nStep I: 50 globe 78 request 34 37 version 56 read 31viewexplode\nStep II: 62 50 globe 78 request 34 37 version 56 read explode view\nStep III: 17 62 50 globe 78 request 37 56 read explode view version\nStep IV: 74 17 62 50 globe 78 56 read explode view version request\nStep V: 28 74 17 62 50 globe 78 explode view version request read\nStep VI: 39 28 74 17 62 50 explode view version request read globe\nStep VI is the last step of the rearrangement. Based on the above steps, rearrange the following input and give\nanswer.\nInput: detail galaxy 35 browser 11 update 43 60 region 28 game 56",
+   "explanation": "Number: One number is picked and arranged in each step. Numbers are picked from smallest to highest from\nthe input. If the picked number is odd, then twice it and if the picked number is even, then half it. Now the new\nnumber is placed at the left end in every step.\nWords: One word is picked and arranged in every step. Words are picked as per the reverse alphabetical order of\nthe greatest letter present in the word. Each word is arranged at the right end in every step.\nInput: detail galaxy 35 browser 11 update 43 60 region 28 game 56\nStep I: 22 detail 35 browser update 43 60 region 28 game 56 galaxy\nStep II: 14 22 detail 35 update 43 60 region game 56 galaxy browser\nStep III: 70 14 22 detail 43 60 region game 56 galaxy browser update\nStep IV: 86 70 14 22 60 region game 56 galaxy browser update detail\nStep V: 28 86 70 14 22 60 game galaxy browser update detail region\nStep VI: 30 28 86 70 14 22 galaxy browser update detail region game"
+  },
+  {
+   "id": "2023-q23",
+   "section": "Reasoning Ability",
+   "topic": "Para Jumbles",
+   "question": "Which of the following element is 6th to the right of 4th element from the left end in step II?",
+   "options": {
+    "A": "galaxy",
+    "B": "browser",
+    "C": "56",
+    "D": "update",
+    "E": "detail"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (20-24): A word and number arrangement machine when given an input line of words and\nnumbers, rearranges them following a particular rule in each step. The following is an illustration of input\nand rearrangement:\nInput: globe 78 request 34 37 version25 56 explode read 31 view\nStep I: 50 globe 78 request 34 37 version 56 read 31viewexplode\nStep II: 62 50 globe 78 request 34 37 version 56 read explode view\nStep III: 17 62 50 globe 78 request 37 56 read explode view version\nStep IV: 74 17 62 50 globe 78 56 read explode view version request\nStep V: 28 74 17 62 50 globe 78 explode view version request read\nStep VI: 39 28 74 17 62 50 explode view version request read globe\nStep VI is the last step of the rearrangement. Based on the above steps, rearrange the following input and give\nanswer.\nInput: detail galaxy 35 browser 11 update 43 60 region 28 game 56",
+   "explanation": "Number: One number is picked and arranged in each step. Numbers are picked from smallest to highest from\nthe input. If the picked number is odd, then twice it and if the picked number is even, then half it. Now the new\nnumber is placed at the left end in every step.\nWords: One word is picked and arranged in every step. Words are picked as per the reverse alphabetical order of\nthe greatest letter present in the word. Each word is arranged at the right end in every step.\nInput: detail galaxy 35 browser 11 update 43 60 region 28 game 56\nStep I: 22 detail 35 browser update 43 60 region 28 game 56 galaxy\nStep II: 14 22 detail 35 update 43 60 region game 56 galaxy browser\nStep III: 70 14 22 detail 43 60 region game 56 galaxy browser update\nStep IV: 86 70 14 22 60 region game 56 galaxy browser update detail\nStep V: 28 86 70 14 22 60 game galaxy browser update detail region\nStep VI: 30 28 86 70 14 22 galaxy browser update detail region game"
+  },
+  {
+   "id": "2023-q24",
+   "section": "Reasoning Ability",
+   "topic": "Para Jumbles",
+   "question": "Which of the following sequence is correct according to step IV?",
+   "options": {
+    "A": "14 22 galaxy 70 browser update",
+    "B": "22 60 region game 56 galaxy",
+    "C": "56 game galaxy browser43 60",
+    "D": "14 22 galaxy browser update detail",
+    "E": "86 70 14 22 60 game galaxy"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (20-24): A word and number arrangement machine when given an input line of words and\nnumbers, rearranges them following a particular rule in each step. The following is an illustration of input\nand rearrangement:\nInput: globe 78 request 34 37 version25 56 explode read 31 view\nStep I: 50 globe 78 request 34 37 version 56 read 31viewexplode\nStep II: 62 50 globe 78 request 34 37 version 56 read explode view\nStep III: 17 62 50 globe 78 request 37 56 read explode view version\nStep IV: 74 17 62 50 globe 78 56 read explode view version request\nStep V: 28 74 17 62 50 globe 78 explode view version request read\nStep VI: 39 28 74 17 62 50 explode view version request read globe\nStep VI is the last step of the rearrangement. Based on the above steps, rearrange the following input and give\nanswer.\nInput: detail galaxy 35 browser 11 update 43 60 region 28 game 56",
+   "explanation": "Number: One number is picked and arranged in each step. Numbers are picked from smallest to highest from\nthe input. If the picked number is odd, then twice it and if the picked number is even, then half it. Now the new\nnumber is placed at the left end in every step.\nWords: One word is picked and arranged in every step. Words are picked as per the reverse alphabetical order of\nthe greatest letter present in the word. Each word is arranged at the right end in every step.\nInput: detail galaxy 35 browser 11 update 43 60 region 28 game 56\nStep I: 22 detail 35 browser update 43 60 region 28 game 56 galaxy\nStep II: 14 22 detail 35 update 43 60 region game 56 galaxy browser\nStep III: 70 14 22 detail 43 60 region game 56 galaxy browser update\nStep IV: 86 70 14 22 60 region game 56 galaxy browser update detail\nStep V: 28 86 70 14 22 60 game galaxy browser update detail region\nStep VI: 30 28 86 70 14 22 galaxy browser update detail region game"
+  },
+  {
+   "id": "2023-q25",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Who among the following likes Bond paper?",
+   "options": {
+    "A": "D",
+    "B": "F",
+    "C": "The one who sits immediate left of H",
+    "D": "The one who sits opposite to C",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (25-29): Study the following information carefully and answer the given questions.\nEight persons sit around a square table such that four persons sit at the corner and the remaining four persons sit\nat the middle of the side. The persons sit at the corner face towards the center and the persons sit at the middle of\nthe side face away from the center. Each of them likes different types of papers- Cotton, Cardstock, Bond, Glossy,\nTracing, Vellum, Matte and Tissue but not necessarily in the same order.\nB sits immediate left of the one who likes tissue paper. As many persons sit between B and C as between A and the\none who likes cotton paper. A sits second to the left of C. Only two persons sit between A and the one who likes\ntissue paper. E doesn’t sit adjacent to F. The one who likes tracing paper sits immediate right of the one who likes\ncotton paper. D faces the one who likes glossy paper. G sits second to the right of D. The one who likes Vellum paper\nsits two persons away from H. The one who likes matte paper sits opposite to E. H and F face the same direction. B\ndoesn’t like bond paper.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q26",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Four of the following five are alike in a certain way and hence form a group. Who among the following\ndoes not belong to that group?",
+   "options": {
+    "A": "The one who likes cotton paper",
+    "B": "The one who likes matte paper",
+    "C": "The one who likes cardstock paper",
+    "D": "The one who likes glossy paper",
+    "E": "The one who likes bond paper"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (25-29): Study the following information carefully and answer the given questions.\nEight persons sit around a square table such that four persons sit at the corner and the remaining four persons sit\nat the middle of the side. The persons sit at the corner face towards the center and the persons sit at the middle of\nthe side face away from the center. Each of them likes different types of papers- Cotton, Cardstock, Bond, Glossy,\nTracing, Vellum, Matte and Tissue but not necessarily in the same order.\nB sits immediate left of the one who likes tissue paper. As many persons sit between B and C as between A and the\none who likes cotton paper. A sits second to the left of C. Only two persons sit between A and the one who likes\ntissue paper. E doesn’t sit adjacent to F. The one who likes tracing paper sits immediate right of the one who likes\ncotton paper. D faces the one who likes glossy paper. G sits second to the right of D. The one who likes Vellum paper\nsits two persons away from H. The one who likes matte paper sits opposite to E. H and F face the same direction. B\ndoesn’t like bond paper.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q27",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "How many persons sit between F and the one who sits opposite to C when counts from the left of F?",
+   "options": {
+    "A": "Three",
+    "B": "Four",
+    "C": "Five",
+    "D": "Two",
+    "E": "Six"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (25-29): Study the following information carefully and answer the given questions.\nEight persons sit around a square table such that four persons sit at the corner and the remaining four persons sit\nat the middle of the side. The persons sit at the corner face towards the center and the persons sit at the middle of\nthe side face away from the center. Each of them likes different types of papers- Cotton, Cardstock, Bond, Glossy,\nTracing, Vellum, Matte and Tissue but not necessarily in the same order.\nB sits immediate left of the one who likes tissue paper. As many persons sit between B and C as between A and the\none who likes cotton paper. A sits second to the left of C. Only two persons sit between A and the one who likes\ntissue paper. E doesn’t sit adjacent to F. The one who likes tracing paper sits immediate right of the one who likes\ncotton paper. D faces the one who likes glossy paper. G sits second to the right of D. The one who likes Vellum paper\nsits two persons away from H. The one who likes matte paper sits opposite to E. H and F face the same direction. B\ndoesn’t like bond paper.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q28",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "If all the persons sit in alphabetical order starts from A in anticlockwise direction the who among the\nfollowing likes Matte paper?",
+   "options": {
+    "A": "G",
+    "B": "B",
+    "C": "D",
+    "D": "F",
+    "E": "E"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (25-29): Study the following information carefully and answer the given questions.\nEight persons sit around a square table such that four persons sit at the corner and the remaining four persons sit\nat the middle of the side. The persons sit at the corner face towards the center and the persons sit at the middle of\nthe side face away from the center. Each of them likes different types of papers- Cotton, Cardstock, Bond, Glossy,\nTracing, Vellum, Matte and Tissue but not necessarily in the same order.\nB sits immediate left of the one who likes tissue paper. As many persons sit between B and C as between A and the\none who likes cotton paper. A sits second to the left of C. Only two persons sit between A and the one who likes\ntissue paper. E doesn’t sit adjacent to F. The one who likes tracing paper sits immediate right of the one who likes\ncotton paper. D faces the one who likes glossy paper. G sits second to the right of D. The one who likes Vellum paper\nsits two persons away from H. The one who likes matte paper sits opposite to E. H and F face the same direction. B\ndoesn’t like bond paper.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q29",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Which among the following statement(s) is/are true?\nI. B likes cardstock paper\nII. D and H are the neighbours of the one who likes cotton paper\nIII. H faces the one who sits immediate left of B",
+   "options": {
+    "A": "Both I and II",
+    "B": "Both II and III",
+    "C": "Only II",
+    "D": "Only III",
+    "E": "All I, II and III"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (25-29): Study the following information carefully and answer the given questions.\nEight persons sit around a square table such that four persons sit at the corner and the remaining four persons sit\nat the middle of the side. The persons sit at the corner face towards the center and the persons sit at the middle of\nthe side face away from the center. Each of them likes different types of papers- Cotton, Cardstock, Bond, Glossy,\nTracing, Vellum, Matte and Tissue but not necessarily in the same order.\nB sits immediate left of the one who likes tissue paper. As many persons sit between B and C as between A and the\none who likes cotton paper. A sits second to the left of C. Only two persons sit between A and the one who likes\ntissue paper. E doesn’t sit adjacent to F. The one who likes tracing paper sits immediate right of the one who likes\ncotton paper. D faces the one who likes glossy paper. G sits second to the right of D. The one who likes Vellum paper\nsits two persons away from H. The one who likes matte paper sits opposite to E. H and F face the same direction. B\ndoesn’t like bond paper.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q30",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and hence form a group. Which among the\nfollowing does not belong to that group?",
+   "options": {
+    "A": "K- J",
+    "B": "D-F",
+    "C": "E-C",
+    "D": "G-B",
+    "E": "E-G"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (30-32): Study the following information carefully and answer the given questions.\nA person starts walking from point I is the east direction after walking 12m he reaches at point B then he takes a\nleft turn and walks 8m to reach at point E. From point E he takes a left turn and walks 6m to reach at point D. From\npoint D he again takes left turn and walks 15m to reach at point C. Now from point C he takes two consecutive right\nturn and walks 4m and 12m to reach at point F and point H respectively. Now he takes left turn and walks 9m to\nreach at point G. From there he takes left turn and walks 10m to reach at point J. From point J he takes left turn and\nwalks 11m to reach at point L. From there he takes a left turn and reaches at point K which is to the east of point I.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q31",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the shortest distance between point L and point B?",
+   "options": {
+    "A": "√75m",
+    "B": "√89m",
+    "C": "89m",
+    "D": "120m",
+    "E": "164m"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (30-32): Study the following information carefully and answer the given questions.\nA person starts walking from point I is the east direction after walking 12m he reaches at point B then he takes a\nleft turn and walks 8m to reach at point E. From point E he takes a left turn and walks 6m to reach at point D. From\npoint D he again takes left turn and walks 15m to reach at point C. Now from point C he takes two consecutive right\nturn and walks 4m and 12m to reach at point F and point H respectively. Now he takes left turn and walks 9m to\nreach at point G. From there he takes left turn and walks 10m to reach at point J. From point J he takes left turn and\nwalks 11m to reach at point L. From there he takes a left turn and reaches at point K which is to the east of point I.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q32",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many points are in the south west of point D?",
+   "options": {
+    "A": "Six",
+    "B": "Five",
+    "C": "Seven",
+    "D": "Eight",
+    "E": "Four"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (30-32): Study the following information carefully and answer the given questions.\nA person starts walking from point I is the east direction after walking 12m he reaches at point B then he takes a\nleft turn and walks 8m to reach at point E. From point E he takes a left turn and walks 6m to reach at point D. From\npoint D he again takes left turn and walks 15m to reach at point C. Now from point C he takes two consecutive right\nturn and walks 4m and 12m to reach at point F and point H respectively. Now he takes left turn and walks 9m to\nreach at point G. From there he takes left turn and walks 10m to reach at point J. From point J he takes left turn and\nwalks 11m to reach at point L. From there he takes a left turn and reaches at point K which is to the east of point I.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q33",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In a family, D is child of H who is mother-in-law of A. L is parent of A’s wife. G is the nephew of H’s only\nbrother. B is the child of G’s only sibling. B and J are of same gender. Find how is B related to L?",
+   "options": {
+    "A": "Granddaughter",
+    "B": "Brother-in-law",
+    "C": "Grandson",
+    "D": "Niece",
+    "E": "Son-in-law"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2023-q34",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following are not in line with the given statement?",
+   "options": {
+    "A": "Mercedes and Audi are also planning to launch their premium cars after Lamborghini.",
+    "B": "In recent survey it has been found that 65% population of India are youth.",
+    "C": "Automobile sector has fallen 8% as compared to previous years.",
+    "D": "Both (a) and (c)",
+    "E": "Both (b) and (c)"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (34-35): Italian super - luxury sports car manufacturer Lamborghini has spread its wings in\nIndia. And it, has just opened a dealership in Bengaluru, the IT capital of the country. At a price tag of over\nRs. 1 Crore, in addition high import duty barriers. Who will buy a Lamborghini car? Rather, what gives the\nItalian car maker the confidence to not only drive into India but also expand its presence? If super - luxury\nbrand like Lamborghini is sensing an unfolding big opportunity in a New India, other traditional global\nluxury car makers have turned very ambitious with new launches.",
+   "explanation": "Only (a) and (c) are inline to the theme of given statement\noption (c) is about market fallen of automobile sector and ca\ntheme is about launch, expansion and success of Lamborghini c"
+  },
+  {
+   "id": "2023-q35",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Does Lamborghini company will get success in India?\n(I) Yes, top businessmen of country like and demand sports car.\n(II) No, 70% population of country belongs to rural areas and they have to work hard for their bread and butter.\nwhich of the arguments is strong or weak? Give answer as:",
+   "options": {
+    "A": "If only argument I is strong",
+    "B": "If only argument II is strong",
+    "C": "If either I or II is strong",
+    "D": "If neither I nor II is strong",
+    "E": "If both I and II are strong"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (34-35): Italian super - luxury sports car manufacturer Lamborghini has spread its wings in\nIndia. And it, has just opened a dealership in Bengaluru, the IT capital of the country. At a price tag of over\nRs. 1 Crore, in addition high import duty barriers. Who will buy a Lamborghini car? Rather, what gives the\nItalian car maker the confidence to not only drive into India but also expand its presence? If super - luxury\nbrand like Lamborghini is sensing an unfolding big opportunity in a New India, other traditional global\nluxury car makers have turned very ambitious with new launches.",
+   "explanation": "Sale of car to some of the top business can’t make profit. If\nto almost all sections of society then it will be a huge hit.\nOption (II) strengthen the given statement as if there is a hard\nof reach for them."
+  },
+  {
+   "id": "2023-q36",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Who among the following likes Cricket?",
+   "options": {
+    "A": "H",
+    "B": "E",
+    "C": "F",
+    "D": "A",
+    "E": "C"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (36-40): Study the following information carefully and answer the given questions.\nEight persons live in three different cities- X, Y and Z. Each of them likes different sports- Cricket, Golf, Tennis,\nHockey, Chess, Football, Basketball and Archery but not in the same order. At least two but not more than three\npersons live in the same city.\nG doesn’t like football. The one who likes tennis and the one who likes football live in the same city. F lives only with\nthe one who likes chess. The one who likes tennis doesn’t live in city X. Even number of persons lives with B. B and\nthe one who likes football live in different cities. C lives in the same city with the one who likes archery. The one\nwho likes hockey and the one who likes cricket live in the same city. C neither likes chess nor football. B and the one\nwho likes archery live in different cities. The one who likes hockey lives with H and E. The one who likes golf\nneither lives in city X nor lives with E. A lives neither with D nor with G who doesn’t live in city Y. E doesn’t likes\nbasketball.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q37",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Which among the following statement(s) is/are true?\nI. Only two persons live in city Y\nII. Equal number of persons lives in city Z and city X\nIII. C likes football",
+   "options": {
+    "A": "Both I and II",
+    "B": "Both II and III",
+    "C": "Only II",
+    "D": "Only III",
+    "E": "All I, II and III"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (36-40): Study the following information carefully and answer the given questions.\nEight persons live in three different cities- X, Y and Z. Each of them likes different sports- Cricket, Golf, Tennis,\nHockey, Chess, Football, Basketball and Archery but not in the same order. At least two but not more than three\npersons live in the same city.\nG doesn’t like football. The one who likes tennis and the one who likes football live in the same city. F lives only with\nthe one who likes chess. The one who likes tennis doesn’t live in city X. Even number of persons lives with B. B and\nthe one who likes football live in different cities. C lives in the same city with the one who likes archery. The one\nwho likes hockey and the one who likes cricket live in the same city. C neither likes chess nor football. B and the one\nwho likes archery live in different cities. The one who likes hockey lives with H and E. The one who likes golf\nneither lives in city X nor lives with E. A lives neither with D nor with G who doesn’t live in city Y. E doesn’t likes\nbasketball.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q38",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "G likes which among the following sports?",
+   "options": {
+    "A": "Hockey",
+    "B": "Cricket",
+    "C": "Archery",
+    "D": "Chess",
+    "E": "Basketball"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-40): Study the following information carefully and answer the given questions.\nEight persons live in three different cities- X, Y and Z. Each of them likes different sports- Cricket, Golf, Tennis,\nHockey, Chess, Football, Basketball and Archery but not in the same order. At least two but not more than three\npersons live in the same city.\nG doesn’t like football. The one who likes tennis and the one who likes football live in the same city. F lives only with\nthe one who likes chess. The one who likes tennis doesn’t live in city X. Even number of persons lives with B. B and\nthe one who likes football live in different cities. C lives in the same city with the one who likes archery. The one\nwho likes hockey and the one who likes cricket live in the same city. C neither likes chess nor football. B and the one\nwho likes archery live in different cities. The one who likes hockey lives with H and E. The one who likes golf\nneither lives in city X nor lives with E. A lives neither with D nor with G who doesn’t live in city Y. E doesn’t likes\nbasketball.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q39",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Which among the following pair of persons live in the same city?",
+   "options": {
+    "A": "The one who likes cricket, A",
+    "B": "The one who likes chess, the one who likes football",
+    "C": "G, the one who likes basketball",
+    "D": "The one who likes golf, A",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (36-40): Study the following information carefully and answer the given questions.\nEight persons live in three different cities- X, Y and Z. Each of them likes different sports- Cricket, Golf, Tennis,\nHockey, Chess, Football, Basketball and Archery but not in the same order. At least two but not more than three\npersons live in the same city.\nG doesn’t like football. The one who likes tennis and the one who likes football live in the same city. F lives only with\nthe one who likes chess. The one who likes tennis doesn’t live in city X. Even number of persons lives with B. B and\nthe one who likes football live in different cities. C lives in the same city with the one who likes archery. The one\nwho likes hockey and the one who likes cricket live in the same city. C neither likes chess nor football. B and the one\nwho likes archery live in different cities. The one who likes hockey lives with H and E. The one who likes golf\nneither lives in city X nor lives with E. A lives neither with D nor with G who doesn’t live in city Y. E doesn’t likes\nbasketball.",
+   "explanation": "Final arrangement:\nas option (a) are telling about launch of brands and\nar belongs to automobile sector. In given statement\ncar.\nit is reachable to general people and make business\nwork for bread and butter then Lamborghini is out"
+  },
+  {
+   "id": "2023-q40",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "If J and K live in the same city with the one who likes tennis then what is the product of number of\npersons live in city Y and the number of persons live in city Z?",
+   "options": {
+    "A": "12",
+    "B": "15",
+    "C": "6",
+    "D": "Either 10 or15",
+    "E": "10"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (36-40): Study the following information carefully and answer the given questions.\nEight persons live in three different cities- X, Y and Z. Each of them likes different sports- Cricket, Golf, Tennis,\nHockey, Chess, Football, Basketball and Archery but not in the same order. At least two but not more than three\npersons live in the same city.\nG doesn’t like football. The one who likes tennis and the one who likes football live in the same city. F lives only with\nthe one who likes chess. The one who likes tennis doesn’t live in city X. Even number of persons lives with B. B and\nthe one who likes football live in different cities. C lives in the same city with the one who likes archery. The one\nwho likes hockey and the one who likes cricket live in the same city. C neither likes chess nor football. B and the one\nwho likes archery live in different cities. The one who likes hockey lives with H and E. The one who likes golf\nneither lives in city X nor lives with E. A lives neither with D nor with G who doesn’t live in city Y. E doesn’t likes\nbasketball.",
+   "explanation": "Final arrangement:"
+  },
+  {
+   "id": "2023-q41",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What did EMI's market research that led the company to make strategic changes?",
+   "options": {
+    "A": "The company established itself as a leader in the field of electric vehicle technology.",
+    "B": "Employing digital marketing has become a contemporary approach for promoting and establishing a product.",
+    "C": "Discovering an increasing demand from consumers for environmentally friendly vehicles.",
+    "D": "The company's commitment to investing in EV technology aligns with its mission to raise awareness about\nsustainability.",
+    "E": "EMI's marketing strategy should prioritize digital media and a customer-centric approach to effectively\npromote their products."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (41-45): Read the following passage and answer the given questions.\nIn recent years, the innovative marketing strategy of Electric Motors Inc. (EMI), an emerging electric automobile\ncompany, has become a compelling case study in the automotive industry. EMI's strategy revolves around\nsustainability, technological prowess, and customer engagement.\nEMI's market research identified a growing consumer demand for environmentally friendly vehicles. In response,\nthe company positioned itself as a pioneer in electric vehicle (EV) technology. Their product line emphasizes\ncutting-edge electric propulsion systems and sustainable manufacturing practices, aligning with the global shift\ntoward eco-conscious transportation solutions.\nDigital marketing plays a pivotal role in EMI's strategy. The company employs a robust online presence, leveraging\nsocial media platforms to disseminate engaging content about their EVs, sustainability initiatives, and technological\nadvancements. This approach not only enhances brand visibility but also fosters a community of environmentally\nconscious consumers.\nEMI's collaboration with influencers and environmental advocates has further amplified its reach. High-profile\npartnerships have enabled the company to showcase its commitment to sustainability and gain credibility among\ndiverse consumer segments.\nMoreover, EMI's customer-centric approach involves educational campaigns on the benefits of electric vehicles,\naddressing common misconceptions, and providing transparent information about the environmental impact of\ntheir products. Test-drive events and interactive online experiences offer potential customers firsthand exposure to\nthe brand, contributing to increased interest and conversion rates.\nIn conclusion, Electric Motors Inc.'s marketing strategy, centered around sustainability, technology, and customer\nengagement, illustrates how a forward-thinking approach can establish a niche in the competitive automotive\nindustry. By aligning with consumer values and utilizing digital platforms for effective communication, EMI has\nsuccessfully positioned itself as a leading player in the electric automobile market.",
+   "explanation": "Refer to the lines, “EMI's market research identified a growing consumer demand for environmentally\nfriendly vehicles.”\nExplanation:\nEMI's market research identified a growing consumer demand for environmentally friendly vehicles. This finding\nprompted the company to make strategic changes, emphasizing the importance of catering to the increasing\ninterest and preference among consumers for vehicles that are environmentally sustainable. The rephrased option\n(c) accurately captures this key information from the passage."
+  },
+  {
+   "id": "2023-q42",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What benefits might EMI derive from having a robust online presence in the context of their\nsustainability initiatives?\n(I) EMI can expand its market reach, targeting a diverse audience interested in sustainable and eco-friendly\nproducts\n(II) Enhances EMI's brand visibility which can contribute to a positive brand image\n(III) Can create a space for like-minded individuals to engage, share ideas, and support the company's sustainability\ngoals.",
+   "options": {
+    "A": "Only (I)",
+    "B": "Both (I) and (I)",
+    "C": "Only (III)",
+    "D": "Both (II) and (III)",
+    "E": "All (I), (II) and (III)"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (41-45): Read the following passage and answer the given questions.\nIn recent years, the innovative marketing strategy of Electric Motors Inc. (EMI), an emerging electric automobile\ncompany, has become a compelling case study in the automotive industry. EMI's strategy revolves around\nsustainability, technological prowess, and customer engagement.\nEMI's market research identified a growing consumer demand for environmentally friendly vehicles. In response,\nthe company positioned itself as a pioneer in electric vehicle (EV) technology. Their product line emphasizes\ncutting-edge electric propulsion systems and sustainable manufacturing practices, aligning with the global shift\ntoward eco-conscious transportation solutions.\nDigital marketing plays a pivotal role in EMI's strategy. The company employs a robust online presence, leveraging\nsocial media platforms to disseminate engaging content about their EVs, sustainability initiatives, and technological\nadvancements. This approach not only enhances brand visibility but also fosters a community of environmentally\nconscious consumers.\nEMI's collaboration with influencers and environmental advocates has further amplified its reach. High-profile\npartnerships have enabled the company to showcase its commitment to sustainability and gain credibility among\ndiverse consumer segments.\nMoreover, EMI's customer-centric approach involves educational campaigns on the benefits of electric vehicles,\naddressing common misconceptions, and providing transparent information about the environmental impact of\ntheir products. Test-drive events and interactive online experiences offer potential customers firsthand exposure to\nthe brand, contributing to increased interest and conversion rates.\nIn conclusion, Electric Motors Inc.'s marketing strategy, centered around sustainability, technology, and customer\nengagement, illustrates how a forward-thinking approach can establish a niche in the competitive automotive\nindustry. By aligning with consumer values and utilizing digital platforms for effective communication, EMI has\nsuccessfully positioned itself as a leading player in the electric automobile market.",
+   "explanation": "Refer to the lines, “The company employs a robust online presence, leveraging social media platforms to\ndisseminate engaging content about their EVs, sustainability initiatives, and technological advancements.\nThis approach not only enhances brand visibility but also fosters a community of environmentally\nconscious consumers.”\nExplanation:\n(I) EMI can expand its market reach, targeting a diverse audience interested in sustainable and eco-friendly\nproducts:\nA robust online presence allows EMI to reach a broader audience, including individuals actively seeking sustainable\nand eco-friendly products. This helps the company tap into a growing market segment interested in\nenvironmentally conscious choices.\n(II) Enhances EMI's brand visibility, which can contribute to a positive brand image:\nAn active online presence increases the visibility of EMI's brand among the target audience. This heightened\nvisibility, when coupled with a focus on sustainability, contributes to a positive brand image, especially among\nconsumers who value eco-friendly practices.\n(III) Can create a space for like-minded individuals to engage, share ideas, and support the company's sustainability\ngoals:\nThrough digit"
+  },
+  {
+   "id": "2023-q43",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What role do test-drive events and interactive online experiences play in EMI's strategy to engage\npotential customers?",
+   "options": {
+    "A": "Fosters engagement by allowing customers to explore features and benefits of electric vehicles.",
+    "B": "Contributes to increased conversion rates as customers make informed decisions based on their experiences.",
+    "C": "While participants may attend for a specific product, test-drive events provide opportunities to cross-sell other\nproducts.",
+    "D": "Both (a) and (b)",
+    "E": "Both (b) and (c)"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (41-45): Read the following passage and answer the given questions.\nIn recent years, the innovative marketing strategy of Electric Motors Inc. (EMI), an emerging electric automobile\ncompany, has become a compelling case study in the automotive industry. EMI's strategy revolves around\nsustainability, technological prowess, and customer engagement.\nEMI's market research identified a growing consumer demand for environmentally friendly vehicles. In response,\nthe company positioned itself as a pioneer in electric vehicle (EV) technology. Their product line emphasizes\ncutting-edge electric propulsion systems and sustainable manufacturing practices, aligning with the global shift\ntoward eco-conscious transportation solutions.\nDigital marketing plays a pivotal role in EMI's strategy. The company employs a robust online presence, leveraging\nsocial media platforms to disseminate engaging content about their EVs, sustainability initiatives, and technological\nadvancements. This approach not only enhances brand visibility but also fosters a community of environmentally\nconscious consumers.\nEMI's collaboration with influencers and environmental advocates has further amplified its reach. High-profile\npartnerships have enabled the company to showcase its commitment to sustainability and gain credibility among\ndiverse consumer segments.\nMoreover, EMI's customer-centric approach involves educational campaigns on the benefits of electric vehicles,\naddressing common misconceptions, and providing transparent information about the environmental impact of\ntheir products. Test-drive events and interactive online experiences offer potential customers firsthand exposure to\nthe brand, contributing to increased interest and conversion rates.\nIn conclusion, Electric Motors Inc.'s marketing strategy, centered around sustainability, technology, and customer\nengagement, illustrates how a forward-thinking approach can establish a niche in the competitive automotive\nindustry. By aligning with consumer values and utilizing digital platforms for effective communication, EMI has\nsuccessfully positioned itself as a leading player in the electric automobile market.",
+   "explanation": "Refer to the lines, “Test-drive events and interactive online experiences offer potential customers\nfirsthand exposure to the brand, contributing to increased interest and conversion rates.”\n(a) Fosters engagement by allowing customers to explore features and benefits of electric vehicles:\nTest-drive events and interactive online experiences provide customers with hands-on opportunities to explore the\nfeatures and benefits of EMI's electric vehicles. This fosters engagement by allowing potential customers to directly\nexperience the product, which can create a more memorable and impactful impression.\n(b) Contributes to increased conversion rates as customers make informed decisions based on their experiences:\nEngaging potential customers through test-drive events and interactive online experiences allows them to make\ninformed decisions about EMI's electric vehicles. These firsthand experiences contribute to increased conversion\nrates, as individuals are more likely to choose a product they have interacted with and found favorable during these\nevents.\n(c) While participants may attend for a specific product, test-drive events provide opportunities to cross-sell other\nproducts:\nWhile "
+  },
+  {
+   "id": "2023-q44",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to passage, choose which of the following statement is\nFALSE?",
+   "options": {
+    "A": "EMI's marketing strategy revolves around sustainability, technological\nprowess, and customer engagement",
+    "B": "Digital marketing plays a pivotal role in EMI's strategy, enhancing brand\nvisibility and fostering a community of environmentally conscious\nconsumers.",
+    "C": "EMI collaborates with influencers and environmental advocates to\namplify its reach",
+    "D": "Electric Motors Inc. (EMI) focuses on educational campaigns to distract\ndiverse consumer",
+    "E": "All are true"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (41-45): Read the following passage and answer the given questions.\nIn recent years, the innovative marketing strategy of Electric Motors Inc. (EMI), an emerging electric automobile\ncompany, has become a compelling case study in the automotive industry. EMI's strategy revolves around\nsustainability, technological prowess, and customer engagement.\nEMI's market research identified a growing consumer demand for environmentally friendly vehicles. In response,\nthe company positioned itself as a pioneer in electric vehicle (EV) technology. Their product line emphasizes\ncutting-edge electric propulsion systems and sustainable manufacturing practices, aligning with the global shift\ntoward eco-conscious transportation solutions.\nDigital marketing plays a pivotal role in EMI's strategy. The company employs a robust online presence, leveraging\nsocial media platforms to disseminate engaging content about their EVs, sustainability initiatives, and technological\nadvancements. This approach not only enhances brand visibility but also fosters a community of environmentally\nconscious consumers.\nEMI's collaboration with influencers and environmental advocates has further amplified its reach. High-profile\npartnerships have enabled the company to showcase its commitment to sustainability and gain credibility among\ndiverse consumer segments.\nMoreover, EMI's customer-centric approach involves educational campaigns on the benefits of electric vehicles,\naddressing common misconceptions, and providing transparent information about the environmental impact of\ntheir products. Test-drive events and interactive online experiences offer potential customers firsthand exposure to\nthe brand, contributing to increased interest and conversion rates.\nIn conclusion, Electric Motors Inc.'s marketing strategy, centered around sustainability, technology, and customer\nengagement, illustrates how a forward-thinking approach can establish a niche in the competitive automotive\nindustry. By aligning with consumer values and utilizing digital platforms for effective communication, EMI has\nsuccessfully positioned itself as a leading player in the electric automobile market."
+  },
+  {
+   "id": "2023-q45",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate word which has the similar meaning as “Fosters”.",
+   "options": {
+    "A": "challenge",
+    "B": "cultivate",
+    "C": "animate",
+    "D": "instigate",
+    "E": "incite"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (41-45): Read the following passage and answer the given questions.\nIn recent years, the innovative marketing strategy of Electric Motors Inc. (EMI), an emerging electric automobile\ncompany, has become a compelling case study in the automotive industry. EMI's strategy revolves around\nsustainability, technological prowess, and customer engagement.\nEMI's market research identified a growing consumer demand for environmentally friendly vehicles. In response,\nthe company positioned itself as a pioneer in electric vehicle (EV) technology. Their product line emphasizes\ncutting-edge electric propulsion systems and sustainable manufacturing practices, aligning with the global shift\ntoward eco-conscious transportation solutions.\nDigital marketing plays a pivotal role in EMI's strategy. The company employs a robust online presence, leveraging\nsocial media platforms to disseminate engaging content about their EVs, sustainability initiatives, and technological\nadvancements. This approach not only enhances brand visibility but also fosters a community of environmentally\nconscious consumers.\nEMI's collaboration with influencers and environmental advocates has further amplified its reach. High-profile\npartnerships have enabled the company to showcase its commitment to sustainability and gain credibility among\ndiverse consumer segments.\nMoreover, EMI's customer-centric approach involves educational campaigns on the benefits of electric vehicles,\naddressing common misconceptions, and providing transparent information about the environmental impact of\ntheir products. Test-drive events and interactive online experiences offer potential customers firsthand exposure to\nthe brand, contributing to increased interest and conversion rates.\nIn conclusion, Electric Motors Inc.'s marketing strategy, centered around sustainability, technology, and customer\nengagement, illustrates how a forward-thinking approach can establish a niche in the competitive automotive\nindustry. By aligning with consumer values and utilizing digital platforms for effective communication, EMI has\nsuccessfully positioned itself as a leading player in the electric automobile market.",
+   "explanation": "‘Cultivate’ has the same meaning as ‘fosters’.\nHere are the meanings of the words:\n(a) challenge - a call to take part in a contest or competition, often requiring effort or skill.\n(b) cultivate - to foster the growth or development of; to nurture or promote.\n(c) animate - to give life or energy to; to make lively or spirited.\n(d) instigate - to initiate or provoke an action, usually with a negative connotation, such as inciting trouble or\ncausing unrest.\n(e) incite - to encourage, stir up, or provoke, often with the intention of causing negative or violent behavior."
+  },
+  {
+   "id": "2023-q47",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the passage, which of the following statement is TRUE?",
+   "options": {
+    "A": "Small businesses in the United States were unaffected by the disruptions in the supply chain during the Covid-\n19 pandemic.",
+    "B": "The U.S. Census Bureau only tracked the impact of inflation on large businesses.",
+    "C": "The Small Business Pulse Survey (SBPS) was initiated in July 2022 to track supply chain issues.",
+    "D": "The SBPS, published weekly, tracked the impact of inflation on businesses through real-time insights.",
+    "E": "The Business Trends and Outlook Survey (BTOS) showed a decrease in domestic and foreign supplier delays\nfrom the initial phase in July 2022 to the most recent data in July 2023."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (46-50): Read the following passage and answer the following questions.\nDuring the Covid-19 pandemic, businesses faced significant challenges, with two major issues taking the forefront:\ndisruptions in the supply chain and rising inflation, a concern that heightened in the spring of 2021.\nThe pandemic, causing isolation measures, led to unpredictable shifts in demand for goods and services, impacting\nglobal supply chains. Ports clogged up, truck driver shortages worsened, and companies struggled to secure raw\nmaterials, particularly affecting small businesses across the United States.\nAs inflation rose due to increased interest rates, it remained a persistent issue. The U.S. Census Bureau tracked its\nimpact on businesses through two surveys: the Small Business Pulse Survey (SBPS) and the more recent Business\nTrends and Outlook Survey (BTOS). These surveys provided real-time insights into the challenges businesses faced.\nThe SBPS, published weekly, revealed that by May 2021, 29.4% of small businesses experienced domestic supplier\ndelays, rising to 35.8% by May 2021. Foreign supplier delays also increased to 19.2% over the course of the survey.\nThe BTOS, starting in July 2022, continued tracking supply chain issues. In the initial phase, 36.1% of small\nbusinesses reported domestic supplier delays and 13% faced foreign supplier delays. However, the most recent\ndata from July 2023 showed significant improvements. Domestic supplier delays dropped to 14.5%, and foreign\nsupplier delays decreased to 4.3%.\nThese surveys not only _____________ national indicators of supply chain pressures but also provided more timely\ninformation, showcasing the evolving challenges businesses encountered during the pandemic.",
+   "explanation": "The TRUE statement based on the passage is:\n(e) The Business Trends and Outlook Survey (BTOS) showed a decrease in domestic and foreign supplier delays\nfrom the initial phase in July 2022 to the most recent data in July 2023.\nExplanation:\nThe passage mentions that the most recent data from July 2023 in the Business Trends and Outlook Survey (BTOS)\nshowed significant improvements, with domestic supplier delays dropping to 14.5% and foreign supplier delays\ndecreasing to 4.3%. This confirms that there was a decrease in both domestic and foreign supplier delays, making\noption (e) the correct statement."
+  },
+  {
+   "id": "2023-q48",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the passage, which of the following statement is TRUE?",
+   "options": {
+    "A": "The BTOS started tracking supply chain issues in May 2021.",
+    "B": "Inflation impacted the logistical operations during pandemic.",
+    "C": "The SBPS revealed that foreign supplier delays increased to 29.4% by May 2021.",
+    "D": "The disruptions in the supply chain during the pandemic primarily affected large businesses rather than small\nbusinesses.",
+    "E": "All are false"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (46-50): Read the following passage and answer the following questions.\nDuring the Covid-19 pandemic, businesses faced significant challenges, with two major issues taking the forefront:\ndisruptions in the supply chain and rising inflation, a concern that heightened in the spring of 2021.\nThe pandemic, causing isolation measures, led to unpredictable shifts in demand for goods and services, impacting\nglobal supply chains. Ports clogged up, truck driver shortages worsened, and companies struggled to secure raw\nmaterials, particularly affecting small businesses across the United States.\nAs inflation rose due to increased interest rates, it remained a persistent issue. The U.S. Census Bureau tracked its\nimpact on businesses through two surveys: the Small Business Pulse Survey (SBPS) and the more recent Business\nTrends and Outlook Survey (BTOS). These surveys provided real-time insights into the challenges businesses faced.\nThe SBPS, published weekly, revealed that by May 2021, 29.4% of small businesses experienced domestic supplier\ndelays, rising to 35.8% by May 2021. Foreign supplier delays also increased to 19.2% over the course of the survey.\nThe BTOS, starting in July 2022, continued tracking supply chain issues. In the initial phase, 36.1% of small\nbusinesses reported domestic supplier delays and 13% faced foreign supplier delays. However, the most recent\ndata from July 2023 showed significant improvements. Domestic supplier delays dropped to 14.5%, and foreign\nsupplier delays decreased to 4.3%.\nThese surveys not only _____________ national indicators of supply chain pressures but also provided more timely\ninformation, showcasing the evolving challenges businesses encountered during the pandemic.",
+   "explanation": "Let's analyze each statement against the passage to determine which is true:\nStatement (a): \"The BTOS started tracking supply chain issues in May 2021.\"\nThis is false. The passage states that the BTOS started tracking supply chain issues in July 2022.\nStatement (b): \"Inflation impacted the logistical operations during the pandemic.\"\nThis is true. The passage discusses how rising inflation was a significant issue during the pandemic, affecting\nbusinesses and their logistical operations.\nStatement (c): \"The SBPS revealed that foreign supplier delays increased to 29.4% by May 2021.\"\nThis is false. The passage indicates that domestic supplier delays were 29.4% by May 2021, not foreign supplier\ndelays.\nStatement (d): \"The disruptions in the supply chain during the pandemic primarily affected large businesses rather\nthan small businesses.\"\nThis is false. The passage specifically mentions that small businesses were particularly affected by supply chain\ndisruptions.\nStatement (e): \"All are false.\"\nThis is not correct because statement (b) is true.\nTherefore, the correct answer is:\n(b) Inflation impacted the logistical operations during the pandemic."
+  },
+  {
+   "id": "2023-q49",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most suitable word to fill in the given blank.",
+   "options": {
+    "A": "forged",
+    "B": "presumed",
+    "C": "calculate",
+    "D": "mirrored",
+    "E": "pressurized"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (46-50): Read the following passage and answer the following questions.\nDuring the Covid-19 pandemic, businesses faced significant challenges, with two major issues taking the forefront:\ndisruptions in the supply chain and rising inflation, a concern that heightened in the spring of 2021.\nThe pandemic, causing isolation measures, led to unpredictable shifts in demand for goods and services, impacting\nglobal supply chains. Ports clogged up, truck driver shortages worsened, and companies struggled to secure raw\nmaterials, particularly affecting small businesses across the United States.\nAs inflation rose due to increased interest rates, it remained a persistent issue. The U.S. Census Bureau tracked its\nimpact on businesses through two surveys: the Small Business Pulse Survey (SBPS) and the more recent Business\nTrends and Outlook Survey (BTOS). These surveys provided real-time insights into the challenges businesses faced.\nThe SBPS, published weekly, revealed that by May 2021, 29.4% of small businesses experienced domestic supplier\ndelays, rising to 35.8% by May 2021. Foreign supplier delays also increased to 19.2% over the course of the survey.\nThe BTOS, starting in July 2022, continued tracking supply chain issues. In the initial phase, 36.1% of small\nbusinesses reported domestic supplier delays and 13% faced foreign supplier delays. However, the most recent\ndata from July 2023 showed significant improvements. Domestic supplier delays dropped to 14.5%, and foreign\nsupplier delays decreased to 4.3%.\nThese surveys not only _____________ national indicators of supply chain pressures but also provided more timely\ninformation, showcasing the evolving challenges businesses encountered during the pandemic.",
+   "explanation": "The most suitable word to fill in the given blank is: “mirrored”.\n(a) forged: Created or developed with effort.\n(b) presumed: Supposed or assumed without sufficient evidence.\n(c) calculate: Determine by reasoning or computation.\n(d) mirrored: Reflected or closely resembled.\n(e) pressurized: Subjected to pressure or stress."
+  },
+  {
+   "id": "2023-q50",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is the tone of the passage?",
+   "options": {
+    "A": "analytical",
+    "B": "enthusiastic",
+    "C": "judgemental",
+    "D": "inquisitive",
+    "E": "didactic"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (46-50): Read the following passage and answer the following questions.\nDuring the Covid-19 pandemic, businesses faced significant challenges, with two major issues taking the forefront:\ndisruptions in the supply chain and rising inflation, a concern that heightened in the spring of 2021.\nThe pandemic, causing isolation measures, led to unpredictable shifts in demand for goods and services, impacting\nglobal supply chains. Ports clogged up, truck driver shortages worsened, and companies struggled to secure raw\nmaterials, particularly affecting small businesses across the United States.\nAs inflation rose due to increased interest rates, it remained a persistent issue. The U.S. Census Bureau tracked its\nimpact on businesses through two surveys: the Small Business Pulse Survey (SBPS) and the more recent Business\nTrends and Outlook Survey (BTOS). These surveys provided real-time insights into the challenges businesses faced.\nThe SBPS, published weekly, revealed that by May 2021, 29.4% of small businesses experienced domestic supplier\ndelays, rising to 35.8% by May 2021. Foreign supplier delays also increased to 19.2% over the course of the survey.\nThe BTOS, starting in July 2022, continued tracking supply chain issues. In the initial phase, 36.1% of small\nbusinesses reported domestic supplier delays and 13% faced foreign supplier delays. However, the most recent\ndata from July 2023 showed significant improvements. Domestic supplier delays dropped to 14.5%, and foreign\nsupplier delays decreased to 4.3%.\nThese surveys not only _____________ national indicators of supply chain pressures but also provided more timely\ninformation, showcasing the evolving challenges businesses encountered during the pandemic.",
+   "explanation": "The tone of the passage is: “analytical”.\nThe choice of \"analytical\" as the tone is based on the passage's focus on presenting information, analyzing\nchallenges faced by businesses during the Covid-19 pandemic, and discussing data from surveys conducted by the\nU.S. Census Bureau. The passage objectively examines the impact of disruptions in the supply chain and rising\ninflation on businesses, using statistical data from the Small Business Pulse Survey (SBPS) and the Business Trends\nand Outlook Survey (BTOS). The language used is informative and neutral, reflecting an analytical approach to\nconveying the challenges faced by businesses during the pandemic."
+  },
+  {
+   "id": "2023-q51",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "The post-pandemic era has significantly enhance (51) work culture, with remote work degrading (52) as a\nlasting trend. The traditional 9-to-5 office routine has given way to a more flexible approach, emphasizing\nproductivity over physical presence. Virtual collaboration (53) tools have become indispensable, enabling\ncoherent (54) communication and collaboration. Employers now criticize (55) employee well-being, recognizing\nthe importance of a balanced work-life equation. As we navigate this new normal, the hybrid model that combines\nremote and in-person work is emblematic of a more adaptable and resilient work culture, marking a lasting\nmaintenance (56) in how we approach work in the modern age.",
+   "options": {
+    "A": "captured",
+    "B": "volunteered",
+    "C": "altered",
+    "D": "realised",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (51-56): In the following passage there are words highlighted which have been numbered. These\nnumbers are printed below the passage and against each, five options are given. In four options, one word\nis suggested in each option. Find out the appropriate word which replaces the highlighted word\nappropriately. If the word given in the passage is correct, choose option (No replacement required) as the\ncorrect choice.",
+   "explanation": "The word \"enhance\" in the passage means to improve or increase. However, in the context of the sentence, a\nmore appropriate word would be \"altered,\" indicating a change in the work culture. Therefore, the correct answer\nis: “altered”.\nMeaning of words:\n(a) captured: to take into one's possession or control.\n(b) volunteered: to offer to do something willingly without being forced.\n(c) altered: to change or modify.\n(d) realised: to become aware of something; to understand.\n(e) No replacement required: indicates that the original word \"enhance\" is appropriate."
+  },
+  {
+   "id": "2023-q52",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "The post-pandemic era has significantly enhance (51) work culture, with remote work degrading (52) as a\nlasting trend. The traditional 9-to-5 office routine has given way to a more flexible approach, emphasizing\nproductivity over physical presence. Virtual collaboration (53) tools have become indispensable, enabling\ncoherent (54) communication and collaboration. Employers now criticize (55) employee well-being, recognizing\nthe importance of a balanced work-life equation. As we navigate this new normal, the hybrid model that combines\nremote and in-person work is emblematic of a more adaptable and resilient work culture, marking a lasting\nmaintenance (56) in how we approach work in the modern age.",
+   "options": {
+    "A": "emerging",
+    "B": "challenging",
+    "C": "risking",
+    "D": "maintaining",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (51-56): In the following passage there are words highlighted which have been numbered. These\nnumbers are printed below the passage and against each, five options are given. In four options, one word\nis suggested in each option. Find out the appropriate word which replaces the highlighted word\nappropriately. If the word given in the passage is correct, choose option (No replacement required) as the\ncorrect choice.",
+   "explanation": "In the original passage, the sentence talks about remote work \"degrading\" as a lasting trend. However,\n\"degrading\" in this context doesn't make sense as it suggests a decline or deterioration, which contradicts the\noverall positive tone of the sentence.\nIn this sentence, \"emerging\" is a more suitable replacement for \"degrading\" as it conveys the idea that virtual\ncollaboration tools are becoming more prominent and important. Therefore, the correct answer is: “emerging”.\nMeaning of words:\n(a) emerging: becoming more prominent or coming into view.\n(b) challenging: difficult, requiring effort or skill.\n(c) risking: exposing oneself to the chance of danger or loss.\n(d) maintaining: preserving or keeping in a particular state.\n(e) No replacement required: indicates that the original word \"degrading\" is appropriate."
+  },
+  {
+   "id": "2023-q53",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "The post-pandemic era has significantly enhance (51) work culture, with remote work degrading (52) as a\nlasting trend. The traditional 9-to-5 office routine has given way to a more flexible approach, emphasizing\nproductivity over physical presence. Virtual collaboration (53) tools have become indispensable, enabling\ncoherent (54) communication and collaboration. Employers now criticize (55) employee well-being, recognizing\nthe importance of a balanced work-life equation. As we navigate this new normal, the hybrid model that combines\nremote and in-person work is emblematic of a more adaptable and resilient work culture, marking a lasting\nmaintenance (56) in how we approach work in the modern age.",
+   "options": {
+    "A": "invitation",
+    "B": "practice",
+    "C": "division",
+    "D": "generation",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (51-56): In the following passage there are words highlighted which have been numbered. These\nnumbers are printed below the passage and against each, five options are given. In four options, one word\nis suggested in each option. Find out the appropriate word which replaces the highlighted word\nappropriately. If the word given in the passage is correct, choose option (No replacement required) as the\ncorrect choice.",
+   "explanation": "The original word \"collaboration\" is appropriate, and there is no need for replacement. Therefore, the correct\nanswer is (e) No replacement required.\nIn this context, \"collaboration\" refers to the act of working together or cooperating, and it fits appropriately with\nthe overall meaning of the sentence. \"Collaboration tools\" are tools that facilitate working together, and there is no\nneed to replace or change the word \"collaboration\" in this context.\nMeaning of words:\n(a) invitation: a formal request to attend or participate in an event.\n(b) practice: the act of doing something regularly.\n(c) division: the act or process of dividing.\n(d) generation: a group of individuals born and living at the same time.\n(e) No replacement required: indicates that the original word \"collaboration\" is appropriate."
+  },
+  {
+   "id": "2023-q54",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "The post-pandemic era has significantly enhance (51) work culture, with remote work degrading (52) as a\nlasting trend. The traditional 9-to-5 office routine has given way to a more flexible approach, emphasizing\nproductivity over physical presence. Virtual collaboration (53) tools have become indispensable, enabling\ncoherent (54) communication and collaboration. Employers now criticize (55) employee well-being, recognizing\nthe importance of a balanced work-life equation. As we navigate this new normal, the hybrid model that combines\nremote and in-person work is emblematic of a more adaptable and resilient work culture, marking a lasting\nmaintenance (56) in how we approach work in the modern age.",
+   "options": {
+    "A": "intellectual",
+    "B": "seamless",
+    "C": "diligent",
+    "D": "impediment",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (51-56): In the following passage there are words highlighted which have been numbered. These\nnumbers are printed below the passage and against each, five options are given. In four options, one word\nis suggested in each option. Find out the appropriate word which replaces the highlighted word\nappropriately. If the word given in the passage is correct, choose option (No replacement required) as the\ncorrect choice.",
+   "explanation": "The word \"seamless\" is a suitable replacement for \"coherent,\" emphasizing smooth and uninterrupted\ncommunication. Therefore, the correct answer is (b) seamless.\nMeaning of words:\n(a) intellectual: related to or involving the intellect or intelligence.\n(b) seamless: smooth and continuous, without interruptions or inconsistencies.\n(c) diligent: characterized by careful and persistent effort.\n(d) impediment: a hindrance or obstruction to progress.\n(e) No replacement required: indicates that the original word \"communication\" is appropriate."
+  },
+  {
+   "id": "2023-q55",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "The post-pandemic era has significantly enhance (51) work culture, with remote work degrading (52) as a\nlasting trend. The traditional 9-to-5 office routine has given way to a more flexible approach, emphasizing\nproductivity over physical presence. Virtual collaboration (53) tools have become indispensable, enabling\ncoherent (54) communication and collaboration. Employers now criticize (55) employee well-being, recognizing\nthe importance of a balanced work-life equation. As we navigate this new normal, the hybrid model that combines\nremote and in-person work is emblematic of a more adaptable and resilient work culture, marking a lasting\nmaintenance (56) in how we approach work in the modern age.",
+   "options": {
+    "A": "restrict",
+    "B": "concern",
+    "C": "ignore",
+    "D": "prioritize",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (51-56): In the following passage there are words highlighted which have been numbered. These\nnumbers are printed below the passage and against each, five options are given. In four options, one word\nis suggested in each option. Find out the appropriate word which replaces the highlighted word\nappropriately. If the word given in the passage is correct, choose option (No replacement required) as the\ncorrect choice.",
+   "explanation": "The word \"criticize\" means to express disapproval, but in the context of the sentence, the more appropriate\nword is \"prioritize,\" indicating that employers are giving importance to employee well-being. Therefore, the\ncorrect answer is (d) prioritize.\nMeaning of words:\n(a) restrict: to limit or control.\n(b) concern: a feeling of worry or interest in something.\n(c) ignore: to pay no attention to or disregard.\n(d) prioritize: to give importance or precedence to something.\n(e) No replacement required: indicates that the original word \"criticize\" is appropriate."
+  },
+  {
+   "id": "2023-q56",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "The post-pandemic era has significantly enhance (51) work culture, with remote work degrading (52) as a\nlasting trend. The traditional 9-to-5 office routine has given way to a more flexible approach, emphasizing\nproductivity over physical presence. Virtual collaboration (53) tools have become indispensable, enabling\ncoherent (54) communication and collaboration. Employers now criticize (55) employee well-being, recognizing\nthe importance of a balanced work-life equation. As we navigate this new normal, the hybrid model that combines\nremote and in-person work is emblematic of a more adaptable and resilient work culture, marking a lasting\nmaintenance (56) in how we approach work in the modern age.",
+   "options": {
+    "A": "transformation",
+    "B": "event",
+    "C": "term",
+    "D": "affect",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (51-56): In the following passage there are words highlighted which have been numbered. These\nnumbers are printed below the passage and against each, five options are given. In four options, one word\nis suggested in each option. Find out the appropriate word which replaces the highlighted word\nappropriately. If the word given in the passage is correct, choose option (No replacement required) as the\ncorrect choice.",
+   "explanation": "The word \"transformation\" is a suitable replacement for \"maintenance\" in the context of describing a\nsignificant change in how work is approached. Therefore, the correct answer is (a) transformation.\nMeaning of words:\n(a) transformation: a thorough or dramatic change.\n(b) event: a happening or occurrence.\n(c) term: a fixed or limited period for which something lasts.\n(d) affect: to have an influence on or make a change in.\n(e) No replacement required: indicates that the original word \"maintenance\" is appropriate."
+  },
+  {
+   "id": "2023-q57",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Neither the teacher / or the students (A) / in the advanced physics class (B) /was satisfied with the (C) /\ncontent of the textbook. (D)",
+   "options": {
+    "A": "A-B",
+    "B": "C-D",
+    "C": "A-C",
+    "D": "B-D",
+    "E": "No error"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (57-61): In the given question, a sentence is presented in segments. One part is highlighted, free\nfrom grammatical errors. From the remaining parts, identify those that contain grammatical errors. If the\nsentence is correct, select \"No error\" as your answer choice.",
+   "explanation": "The sentence contains a grammatical error in parts (A) and (C).\nIn part (A), \"or\" is incorrect after \"Neither.\" The correct conjunction is \"nor\" to maintain parallelism.\nIn part (C), \"was\" is incorrect because it does not agree with the plural subject \"students.\" The correct verb is\n\"were.\"\nSo, the corrected sentence is: \"Neither the teacher nor the students in the advanced physics class were satisfied\nwith the content of the textbook.\""
+  },
+  {
+   "id": "2023-q58",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Not only the storm did (A)/disrupt the power supply, /but it also caused significant (B)/damaged to the\ninfrastructure (C) / in the coastal region. (D)",
+   "options": {
+    "A": "A-B",
+    "B": "C-D",
+    "C": "A-C",
+    "D": "B-D",
+    "E": "No error"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (57-61): In the given question, a sentence is presented in segments. One part is highlighted, free\nfrom grammatical errors. From the remaining parts, identify those that contain grammatical errors. If the\nsentence is correct, select \"No error\" as your answer choice.",
+   "explanation": "The sentence contains a grammatical error in parts (A) and (C). Here's the corrected sentence:\n\"Not only did the storm disrupt the power supply, but it also caused significant damage to the infrastructure in the\ncoastal region.\"\nThe errors and corrections are as follows:\nIn part (A), the word \"did\" should be placed after \"Not only\" to make the sentence grammatically correct.\nIn part (C), \"damaged\" should be corrected to \"damage\" to maintain parallelism in the sentence.\nSo, the correct answer is (c) A-C."
+  },
+  {
+   "id": "2023-q59",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "During her vacation, she hope (A)/ to explore charming local markets, (B)/ indulge in delicious regional\ncuisines, (C)/ and immerse her in the (D)/ rich cultural traditions of the area.",
+   "options": {
+    "A": "A-D",
+    "B": "C-D",
+    "C": "A-B",
+    "D": "B-D",
+    "E": "No error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (57-61): In the given question, a sentence is presented in segments. One part is highlighted, free\nfrom grammatical errors. From the remaining parts, identify those that contain grammatical errors. If the\nsentence is correct, select \"No error\" as your answer choice.",
+   "explanation": "The sentence contains a grammatical error in parts (A) and (D). Here's the corrected sentence:\n\"During her vacation, she hopes to explore charming local markets, indulge in delicious regional cuisines, and\nimmerse herself in the rich cultural traditions of the area.\"\nThe errors and corrections are as follows:\nIn part (A), \"hope\" should be corrected to \"hopes\" to agree with the singular subject \"she.\"\nIn part (D), \"her\" should be corrected to \"herself\". When expressing actions that the subject (she) does to herself, a\nreflexive pronoun is required for grammatical correctness.\nSo, the correct answer is (a) A-D."
+  },
+  {
+   "id": "2023-q60",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "After the disagreement,/ they each took a moment/ to calm themselves /before discussing / the issue\nfurther.",
+   "options": {
+    "A": "A-D",
+    "B": "C-D",
+    "C": "A-B",
+    "D": "B-D",
+    "E": "No error"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (57-61): In the given question, a sentence is presented in segments. One part is highlighted, free\nfrom grammatical errors. From the remaining parts, identify those that contain grammatical errors. If the\nsentence is correct, select \"No error\" as your answer choice.",
+   "explanation": "The sentence is correct, and there is no error. Therefore, the correct answer is (e) No error."
+  },
+  {
+   "id": "2023-q61",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Scarcely she had entered the room (A)/ when the unexpected applause erupted, (B)/ surprising her(C) / as\nthe audience acknowledged her /a remarkable performance. (D)",
+   "options": {
+    "A": "A-C",
+    "B": "A-D",
+    "C": "C-B",
+    "D": "B-D",
+    "E": "No error"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (57-61): In the given question, a sentence is presented in segments. One part is highlighted, free\nfrom grammatical errors. From the remaining parts, identify those that contain grammatical errors. If the\nsentence is correct, select \"No error\" as your answer choice.",
+   "explanation": "The sentence contains a grammatical error in parts (A) and (D). Here's the corrected sentence:\n\" Scarcely had she entered the room when the unexpected applause erupted, surprising her as the audience\nacknowledged her remarkable performance.\"\nIn part (A), the word order is incorrect. The correct word order for \"scarcely\" is to use inversion, placing the\nauxiliary verb before the subject.\nThe error in part (D) involves the misuse of the indefinite article \"a\" before \"remarkable performance.\""
+  },
+  {
+   "id": "2023-q62",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "(A) the concept of artificial intelligence\n(B) privacy and data security\n(C) life raises important ethical\n(D) becoming ubiquitous in everyday\n(E) considerations regarding",
+   "options": {
+    "A": "DCABE",
+    "B": "BCEDA",
+    "C": "ADCEB",
+    "D": "EADBC",
+    "E": "CBADE"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (62-62): The given sentence is divided in five parts. Rearrange the parts in correct sequence to\nmake sentence grammatically correct and contextually meaningful.",
+   "explanation": "The correct sequence of rearrangement is “ADCEB”.\nThus, the correct sentence formed will be “The concept of artificial intelligence becoming ubiquitous in everyday\nlife raises important ethical considerations regarding privacy and data security.”"
+  },
+  {
+   "id": "2023-q63",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the THIRD sentence after rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "F"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (63-67): In the following questions SIX sentences are given. Further, these sentences may or may\nnot form a contextually meaningful sequence. You have to rearrange these sentences to make a contextually\nmeaningful paragraph. Later, answer the follow-up questions.\n(A) In summary, studying how people shop and use products is vital for businesses to make smart marketing plans\nand keep customers loyal.\n(B) Successful businesses leverage insights into consumer behaviour to create targeted marketing strategies, build\nbrand loyalty, and adapt to evolving market dynamics.\n(C) Understanding this study of individuals’ actions is crucial for businesses aiming to meet customer needs\neffectively.\n(D) Consumer behaviour refers to the study of individuals' actions when acquiring, using, and disposing of goods\nand services.\n(E) It encompasses various factors, such as cultural influences, social interactions, and psychological motivations.\n(F) Marketers analyse buying patterns, preferences, and decision-making processes to tailor products and\ncampaigns.",
+   "explanation": "The third sentence after rearrangement should be “C”.\nThe sequence \"DECBFA\" is structured to present a cohesive and logical narrative about consumer behaviour. It\nstarts by defining consumer behaviour (D), then elaborates on its various influencing factors (E). The passage\nemphasizes the practical significance of understanding consumer behaviour for businesses (C), followed by\nexamples of how successful businesses apply this knowledge in marketing (B, F). The concluding sentence (A)\nwraps up the information by summarizing the critical role of studying consumer behaviour in crafting effective\nmarketing strategies and maintaining customer loyalty."
+  },
+  {
+   "id": "2023-q64",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the FIRST sentence after rearrangement?",
+   "options": {
+    "A": "B",
+    "B": "D",
+    "C": "E",
+    "D": "C",
+    "E": "A"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (63-67): In the following questions SIX sentences are given. Further, these sentences may or may\nnot form a contextually meaningful sequence. You have to rearrange these sentences to make a contextually\nmeaningful paragraph. Later, answer the follow-up questions.\n(A) In summary, studying how people shop and use products is vital for businesses to make smart marketing plans\nand keep customers loyal.\n(B) Successful businesses leverage insights into consumer behaviour to create targeted marketing strategies, build\nbrand loyalty, and adapt to evolving market dynamics.\n(C) Understanding this study of individuals’ actions is crucial for businesses aiming to meet customer needs\neffectively.\n(D) Consumer behaviour refers to the study of individuals' actions when acquiring, using, and disposing of goods\nand services.\n(E) It encompasses various factors, such as cultural influences, social interactions, and psychological motivations.\n(F) Marketers analyse buying patterns, preferences, and decision-making processes to tailor products and\ncampaigns.",
+   "explanation": "The first sentence after rearrangement should be “D”.\nThe sequence \"DECBFA\" is structured to present a cohesive and logical narrative about consumer behaviour. It\nstarts by defining consumer behaviour (D), then elaborates on its various influencing factors (E). The passage\nemphasizes the practical significance of understanding consumer behaviour for businesses (C), followed by\nexamples of how successful businesses apply this knowledge in marketing (B, F). The concluding sentence (A)\nwraps up the information by summarizing the critical role of studying consumer behaviour in crafting effective\nmarketing strategies and maintaining customer loyalty."
+  },
+  {
+   "id": "2023-q65",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the SIXTH sentence after rearrangement?",
+   "options": {
+    "A": "C",
+    "B": "A",
+    "C": "F",
+    "D": "E",
+    "E": "B"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (63-67): In the following questions SIX sentences are given. Further, these sentences may or may\nnot form a contextually meaningful sequence. You have to rearrange these sentences to make a contextually\nmeaningful paragraph. Later, answer the follow-up questions.\n(A) In summary, studying how people shop and use products is vital for businesses to make smart marketing plans\nand keep customers loyal.\n(B) Successful businesses leverage insights into consumer behaviour to create targeted marketing strategies, build\nbrand loyalty, and adapt to evolving market dynamics.\n(C) Understanding this study of individuals’ actions is crucial for businesses aiming to meet customer needs\neffectively.\n(D) Consumer behaviour refers to the study of individuals' actions when acquiring, using, and disposing of goods\nand services.\n(E) It encompasses various factors, such as cultural influences, social interactions, and psychological motivations.\n(F) Marketers analyse buying patterns, preferences, and decision-making processes to tailor products and\ncampaigns.",
+   "explanation": "The sixth sentence after rearrangement should be “A”.\nThe sequence \"DECBFA\" is structured to present a cohesive and logical narrative about consumer behaviour. It\nstarts by defining consumer behaviour (D), then elaborates on its various influencing factors (E). The passage\nemphasizes the practical significance of understanding consumer behaviour for businesses (C), followed by\nexamples of how successful businesses apply this knowledge in marketing (B, F). The concluding sentence (A)\nwraps up the information by summarizing the critical role of studying consumer behaviour in crafting effective\nmarketing strategies and maintaining customer loyalty."
+  },
+  {
+   "id": "2023-q66",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the FOURTH sentence after rearrangement?",
+   "options": {
+    "A": "E",
+    "B": "A",
+    "C": "C",
+    "D": "B",
+    "E": "D"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (63-67): In the following questions SIX sentences are given. Further, these sentences may or may\nnot form a contextually meaningful sequence. You have to rearrange these sentences to make a contextually\nmeaningful paragraph. Later, answer the follow-up questions.\n(A) In summary, studying how people shop and use products is vital for businesses to make smart marketing plans\nand keep customers loyal.\n(B) Successful businesses leverage insights into consumer behaviour to create targeted marketing strategies, build\nbrand loyalty, and adapt to evolving market dynamics.\n(C) Understanding this study of individuals’ actions is crucial for businesses aiming to meet customer needs\neffectively.\n(D) Consumer behaviour refers to the study of individuals' actions when acquiring, using, and disposing of goods\nand services.\n(E) It encompasses various factors, such as cultural influences, social interactions, and psychological motivations.\n(F) Marketers analyse buying patterns, preferences, and decision-making processes to tailor products and\ncampaigns.",
+   "explanation": "The fourth sentence after rearrangement should be “B”.\nThe sequence \"DECBFA\" is structured to present a cohesive and logical narrative about consumer behaviour. It\nstarts by defining consumer behaviour (D), then elaborates on its various influencing factors (E). The passage\nemphasizes the practical significance of understanding consumer behaviour for businesses (C), followed by\nexamples of how successful businesses apply this knowledge in marketing (B, F). The concluding sentence (A)\nwraps up the information by summarizing the critical role of studying consumer behaviour in crafting effective\nmarketing strategies and maintaining customer loyalty."
+  },
+  {
+   "id": "2023-q67",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the PENULTIMATE sentence after rearrangement?",
+   "options": {
+    "A": "F",
+    "B": "A",
+    "C": "B",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (63-67): In the following questions SIX sentences are given. Further, these sentences may or may\nnot form a contextually meaningful sequence. You have to rearrange these sentences to make a contextually\nmeaningful paragraph. Later, answer the follow-up questions.\n(A) In summary, studying how people shop and use products is vital for businesses to make smart marketing plans\nand keep customers loyal.\n(B) Successful businesses leverage insights into consumer behaviour to create targeted marketing strategies, build\nbrand loyalty, and adapt to evolving market dynamics.\n(C) Understanding this study of individuals’ actions is crucial for businesses aiming to meet customer needs\neffectively.\n(D) Consumer behaviour refers to the study of individuals' actions when acquiring, using, and disposing of goods\nand services.\n(E) It encompasses various factors, such as cultural influences, social interactions, and psychological motivations.\n(F) Marketers analyse buying patterns, preferences, and decision-making processes to tailor products and\ncampaigns.",
+   "explanation": "The Penultimate sentence after rearrangement should be “F”.\nThe sequence \"DECBFA\" is structured to present a cohesive and logical narrative about consumer behaviour. It\nstarts by defining consumer behaviour (D), then elaborates on its various influencing factors (E). The passage\nemphasizes the practical significance of understanding consumer behaviour for businesses (C), followed by\nexamples of how successful businesses apply this knowledge in marketing (B, F). The concluding sentence (A)\nwraps up the information by summarizing the critical role of studying consumer behaviour in crafting effective\nmarketing strategies and maintaining customer loyalty."
+  },
+  {
+   "id": "2023-q68",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The book on the shelf, __________________, belongs to a friend who has a passion for collecting rare\neditions.",
+   "options": {
+    "A": "besides several others",
+    "B": "along with several others",
+    "C": "over many other",
+    "D": "through others",
+    "E": "and the much others"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (68-72): In the provided questions, a sentence contains a blank. Select the most suitable phrase\nto complete the sentence, ensuring grammatical correctness and contextual relevance.",
+   "explanation": "The correct choice is: (b) along with several others\nExplanation:\n(a) \"besides several others\" doesn't fit well in the context. It implies that the book is in addition to several others,\nbut it doesn't convey the idea that the friend owns them.\n(b) \"along with several others\" is the correct choice. This phrase indicates that the book on the shelf is part of a\ncollection owned by the friend.\n(c) \"over many other\" is not appropriate in this context. It suggests a physical placement of the book, which is not\nthe intended meaning.\n(d) \"through others\" doesn't convey the idea of ownership or inclusion in a collection.\n(e) \"and the much others\" is grammatically incorrect and doesn't convey a clear meaning.\nSo, the correct choice is (b) \"along with several others\" as it appropriately indicates that the book on the shelf is\npart of a collection owned by the friend."
+  },
+  {
+   "id": "2023-q69",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The committee, composed of experts in their fields, ____________________ every month to discuss and make\ndecisions.",
+   "options": {
+    "A": "are going to meet",
+    "B": "is scheduled to meet",
+    "C": "is witnessing to meet",
+    "D": "is scheduling to see",
+    "E": "are scheduling to meet"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (68-72): In the provided questions, a sentence contains a blank. Select the most suitable phrase\nto complete the sentence, ensuring grammatical correctness and contextual relevance.",
+   "explanation": "The correct choice is: (b) is scheduled to meet\nExplanation:\n\"The committee\" is a singular entity, so we need a singular verb. Therefore, options (a) and (e) with \"are going to\nmeet\" are incorrect.\nOption (c) with \"is witnessing to meet\" doesn't convey the intended meaning and is grammatically awkward.\nOption (d) with \"is scheduling to see\" is not appropriate; we need to express a regular, planned meeting.\nThe correct and most suitable choice is (b) \"is scheduled to meet,\" indicating a planned, regular occurrence."
+  },
+  {
+   "id": "2023-q70",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Each of the students _________________ his or her homework assignment before the deadline.",
+   "options": {
+    "A": "require to submit",
+    "B": "is required to be submitted",
+    "C": "are required to submit",
+    "D": "is required to submit",
+    "E": "requires to submits"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (68-72): In the provided questions, a sentence contains a blank. Select the most suitable phrase\nto complete the sentence, ensuring grammatical correctness and contextual relevance.",
+   "explanation": "The correct choice is: (d) is required to submit\nExplanation:\n\"Each of the students\" is a singular subject, so we need a singular verb. Therefore, options (a) and (c) with \"require\"\nare incorrect.\nOption (b) with \"is required to be submitted\" changes the intended meaning; it suggests the homework itself needs\nto be submitted, not the students.\nOption (e) with \"requires to submits\" has a subject-verb agreement error and is not grammatically correct.\nThe correct and most suitable choice is (d) \"is required to submit,\" which\naccurately conveys that each student is individually required to submit\ntheir homework assignment."
+  },
+  {
+   "id": "2023-q71",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The company's decision to relocate its headquarters _______________ debate among employees, with\nopinions varying widely.",
+   "options": {
+    "A": "is a subject of much",
+    "B": "are a subject of much",
+    "C": "is the subject of more",
+    "D": "is a subject at many",
+    "E": "is a subject of several"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (68-72): In the provided questions, a sentence contains a blank. Select the most suitable phrase\nto complete the sentence, ensuring grammatical correctness and contextual relevance.",
+   "explanation": "The correct choice is: (a) is a subject of much\nExplanation:\n\"The company's decision\" is a singular subject, so we need a singular verb.\nTherefore, option (b) with \"are a subject of much\" is incorrect.\nOption (c) with \"is the subject of more\" changes the intended meaning and\ndoesn't fit well in the context.\nOption (d) with \"is a subject at many\" is grammatically incorrect and\ndoesn't convey the idea of being a subject of debate.\nOption (e) with \"is a subject of several\" is less appropriate in this context; \"much\" better emphasizes the intensity\nof the debate.\nThe correct and most suitable choice is (a) \"is a subject of much,\" indicating that the company's decision is a\nsignificant topic of debate."
+  },
+  {
+   "id": "2023-q72",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The concept of time, as explored in the novel, ________________ their perspectives and reconsider the\nvalue of each moment.",
+   "options": {
+    "A": "challenge readers to prospect",
+    "B": "challenges reader to be rethought",
+    "C": "introspect readers to value",
+    "D": "insist readers to read",
+    "E": "challenges readers to rethink"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (68-72): In the provided questions, a sentence contains a blank. Select the most suitable phrase\nto complete the sentence, ensuring grammatical correctness and contextual relevance.",
+   "explanation": "The correct choice is: (e) challenges readers to rethink\nExplanation:\n\"The concept of time\" is a singular subject, so we need a singular verb. Therefore, options (a) and (c) with\n\"challenge\" are incorrect.\nOption (b) with \"challenges reader to be rethought\" is awkward and changes the intended meaning.\nOption (d) with \"insist readers to read\" is grammatically incorrect and doesn't convey the idea of reconsidering\nperspectives.\nThe correct and most suitable choice is (e) \"challenges readers to rethink,\" indicating that the exploration of the\nconcept of time prompts readers to reconsider their perspectives."
+  },
+  {
+   "id": "2023-q73",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "In the presentation of well-being, each mindful trick became a step on the path to reliability , weaving a\ntapestry of good steps and self-care.",
+   "options": {
+    "A": "placid, options, caution, relation",
+    "B": "junction, function, feasibility, rescue",
+    "C": "organisation, modesty, walk, honesty",
+    "D": "pursuit, choice, vitality, habit",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (73-77): In the provided questions, a sentence is presented with four highlighted words. Choose\nthe most appropriate set of words to replace the highlighted words, ensuring both grammatical correctness\nand contextual relevance.",
+   "explanation": "The most appropriate set of words to replace the highlighted words is option (d).\nMeanings of the words in option (d):\nPursuit: The action of following or pursuing someone or something.\nChoice: An act of selecting or making a decision when faced with two or more possibilities.\nVitality: The state of being strong and active; energy.\nHabit: A settled or regular tendency or practice, especially one that is hard to give up.\nHere are brief meanings of all the words in each option:\n(a) placid, options, caution, relation\nPlacid: Calm and peaceful.\nOptions: Choices or alternatives.\nCaution: Careful attention to avoid danger.\nRelation: Connection or association.\n(b) junction, function, feasibility, rescue\nJunction: A point where two or more things are joined.\nFunction: The purpose or role of something.\nFeasibility: The practicality or possibility of something.\nRescue: The act of saving someone or something from harm or danger.\n(c) organisation, modesty, walk, honesty\nOrganisation: A structured group of people with a common purpose.\nModesty: Humility or lack of arrogance.\nWalk: The action of moving on foot.\nHonesty: Truthfulness and integrity."
+  },
+  {
+   "id": "2023-q74",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "In the subset of technology, imitation dances with possibility, rescuing a future where artificial intelligence\nand human mentality converge.",
+   "options": {
+    "A": "kingdom, growth, moulding, relativity",
+    "B": "adversity, upgradation, revamping, transaction",
+    "C": "realm, innovation, shaping, creativity",
+    "D": "outlet, imagination, connecting, practical",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (73-77): In the provided questions, a sentence is presented with four highlighted words. Choose\nthe most appropriate set of words to replace the highlighted words, ensuring both grammatical correctness\nand contextual relevance.",
+   "explanation": "The most appropriate set of words to replace the highlighted words is option (c).\nMeanings of the words in option (c):\nRealm: A field or domain of activity or influence.\nInnovation: The introduction of something new or a new idea, method, or device.\nShaping: The act of giving a particular form or structure to something.\nCreativity: The ability to produce or use original and unusual ideas.\nIn the context of the sentence, these words convey the idea of technology, innovation, and the shaping of a future\nwhere artificial intelligence and human mentality converge.\nHere are brief meanings of all the words in each option:\n(a) kingdom, growth, moulding, relativity\nKingdom: A country or state.\nGrowth: The process of increasing in size or developing.\nMoulding: Shaping or forming.\nRelativity: The dependence of a phenomenon on the frame of reference.\n(b) adversity, upgradation, revamping, transaction\nAdversity: Difficulties or misfortune.\nUpgradation: The act of improving or upgrading.\nRevamping: Renovating or restructuring.\nTransaction: An instance of buying or selling goods or services.\n(d) outlet, imagination, connecting, practical\nOutlet: A means of expressing one's talents, energy, or em"
+  },
+  {
+   "id": "2023-q75",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "In the microscope's gaze, tiny resources unveiled the detail dance of life, a symphony hidden by the unseen\nforces of biology.",
+   "options": {
+    "A": "Under, organisms, intricate, conducted",
+    "B": "On, creature, wide, collaborated",
+    "C": "Beneath, mammals, fine, co-related",
+    "D": "At, animals, optimal, merged",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (73-77): In the provided questions, a sentence is presented with four highlighted words. Choose\nthe most appropriate set of words to replace the highlighted words, ensuring both grammatical correctness\nand contextual relevance.",
+   "explanation": "(a) Under, organisms, intricate, conducted is the correct choice.\nmeanings of all the words:\n(a) Under, organisms, intricate, conducted\nUnder: Below or beneath.\nOrganisms: Living entities, especially those of a microscopic nature or belonging to a particular group.\nIntricate: Complicated or detailed.\nConducted: Carried out or performed.\n(b) On, creature, wide, collaborated\nOn: In contact with or supported by.\nCreature: A living being; an animal.\nWide: Extending over a large area; broad.\nCollaborated: Worked together with others.\n(c) Beneath, mammals, fine, co-related\nBeneath: Below or under.\nMammals: Warm-blooded vertebrate animals characterized by the presence of mammary glands.\nFine: Of high quality or precision.\nCo-related: Having a mutual or reciprocal relationship.\n(d) At, animals, optimal, merged\nAt: Expressing location or position.\nAnimals: Living organisms that are not plants.\nOptimal: Most favorable or desirable.\nMerged: Combined or blended."
+  },
+  {
+   "id": "2023-q76",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Against the canvas of adversity, hope painted resilient strokes, turning despair into a masterpiece of\nunwavering optimism and strength.",
+   "options": {
+    "A": "fulfilment, degraded, generosity, ridicule",
+    "B": "positivity, swift, sadness, misery",
+    "C": "growth, untidy, beauty, advantage",
+    "D": "hypocrisy, ignorant, virtue, destruction",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (73-77): In the provided questions, a sentence is presented with four highlighted words. Choose\nthe most appropriate set of words to replace the highlighted words, ensuring both grammatical correctness\nand contextual relevance.",
+   "explanation": "The original sentence is well-constructed, and the highlighted words do not require replacement. Therefore,\nthe correct answer is indeed (e) No replacement required.\nHere are the meanings of the words in each option:\n(a) fulfillment, degraded, generosity, ridicule\nFulfillment: The state of being satisfied or happy because one's desires have been achieved.\nDegraded: Reduced in quality or value.\nGenerosity: The quality of being kind, understanding, and not selfish.\nRidicule: The act of mocking or making fun of someone in a contemptuous manner.\n(b) positivity, swift, sadness, misery\nPositivity: The state or character of being positive, optimistic, or constructive.\nSwift: Moving or capable of moving with great speed.\nSadness: The state or quality of being sad or unhappy.\nMisery: Extreme unhappiness or suffering.\n(c) growth, untidy, beauty, advantage\nGrowth: The process of increasing in size, number, value, or importance.\nUntidy: Not neat or well-organized; messy.\nBeauty: A combination of qualities, such as shape, color, or form, that pleases the aesthetic senses.\nAdvantage: A condition or circumstance that puts one in a favorable or superior position.\n(d) hypocrisy, ignorant, virtue, d"
+  },
+  {
+   "id": "2023-q77",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The point of family gatherings, filled with problems and shared stories, explored a tapestry of stories that\ntime could never unravel.",
+   "options": {
+    "A": "hindrance, despaired, transcribed, collection",
+    "B": "brevity, happiness, forms, elation",
+    "C": "problems, melancholy, narrates, delight",
+    "D": "warmth, laughter, created, memories",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (73-77): In the provided questions, a sentence is presented with four highlighted words. Choose\nthe most appropriate set of words to replace the highlighted words, ensuring both grammatical correctness\nand contextual relevance.",
+   "explanation": "Option (d) combines the positive elements of warmth and laughter with a focus on creating lasting memories,\nproviding a well-rounded and contextually appropriate sentence.\nHere are the meanings of the words in each option:\n(a) hindrance, despaired, transcribed, collection\nHindrance: Something that provides resistance, delay, or obstruction to progress.\nDespaired: Felt or expressed a complete loss of hope; to be in a state of despair.\nTranscribed: Converted or recorded in a written or typed form.\nCollection: A group of objects or things gathered together.\n(b) brevity, happiness, forms, elation\nBrevity: Conciseness and exact use of words in writing or speech.\nHappiness: The state of being happy; characterized by joy and contentment.\nForms: Various types or kinds; structures or shapes.\nElation: A state of great happiness or joy.\n(c) problems, melancholy, narrates, delight\nProblems: Difficulties or challenges; situations that require resolution.\nMelancholy: A feeling of deep sadness or sorrow.\nNarrates: Tells a story or gives an account of events.\nDelight: A high degree of pleasure or enjoyment.\n(d) warmth, laughter, created, memories\nWarmth: The quality, state, or sensation of being w"
+  },
+  {
+   "id": "2023-q78",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "ON THE RUN\n(A) The journalist filed the report while on the run, capturing the essence of the breaking news story.\n(B) Parents often find themselves doing chores on the run, multitasking to keep up with the demands of family life.\n(C) Instead of crying over spilled milk, she quickly cleaned up the mess and on the run.",
+   "options": {
+    "A": "Only (A)",
+    "B": "Both (B) and (C)",
+    "C": "Only (C)",
+    "D": "Both (A) and (B)",
+    "E": "Only (B)"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (78-80): In the provided questions, an idiom is presented, followed by three statements. Identify\nthe statements that correctly use the given idiom.",
+   "explanation": "Meaning of the idiom \"on the run\":\nThe idiom \"on the run\" means to be in a hurry or to be constantly busy and active, usually because of a busy\nschedule or the need to avoid capture or detection.\nDetailed Solution:\n(A) The journalist filed the report while on the run, capturing the essence of the breaking news story.\nThis statement correctly uses the idiom \"on the run\" to convey that the journalist filed the report while being busy\nor actively involved.\n(B) Parents often find themselves doing chores on the run, multitasking to keep up with the demands of family life.\nThis statement also correctly uses the idiom \"on the run\" to describe parents being busy and multitasking to\nmanage family responsibilities.\n(C) Instead of crying over spilled milk, she quickly cleaned up the mess and on the run.\nThis statement contains an error in the use of the idiom. The correct form should be \"cleaned up the mess and\nmoved on\" or a similar expression.\nCorrect Statements:\nBoth (A) and (B) correctly use the idiom \"on the run.\""
+  },
+  {
+   "id": "2023-q79",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "UNDER THE WEATHER\n(A) Feeling under the weather, John decided to stay home and get some rest instead of going to the party.\n(B) Unable to contain the excitement, she finally decided to be under the weather about the surprise party.\n(C) Faced with a challenging decision, he had to be under the weather and confront the issue head-on.",
+   "options": {
+    "A": "Only (A)",
+    "B": "Both (B) and (C)",
+    "C": "Only (C)",
+    "D": "Both (A) and (B)",
+    "E": "Only (B)"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (78-80): In the provided questions, an idiom is presented, followed by three statements. Identify\nthe statements that correctly use the given idiom.",
+   "explanation": "Meaning of the idiom \"under the weather\":\nThe idiom \"under the weather\" means to feel unwell or sick.\nDetailed Solution:\n(A) Feeling under the weather, John decided to stay home and get some rest instead of going to the party.\nThis statement correctly uses the idiom to convey that John was not feeling well and chose to rest.\n(B) Unable to contain the excitement, she finally decided to be under the weather about the surprise party.\nThis statement contains an error. The idiom \"under the weather\" is used to express being unwell, not to describe\nexcitement. The correct expression for excitement would be something like \"over the moon.\"\n(C) Faced with a challenging decision, he had to be under the weather and confront the issue head-on.\nThis statement also contains an error. The idiom is used to describe physical unwellness, not a challenging decision.\nCorrect Statement:\nOnly (A) correctly uses the idiom \"under the weather.\""
+  },
+  {
+   "id": "2023-q80",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "PIECE OF CAKE\n(A) As the deadline approached, the dedicated student had a piece of cake to complete the research paper.\n(B) Completing the puzzle turned out to be a piece of cake for the experienced crossword enthusiast.\n(C) Taking the exam was a piece of cake for the well-prepared student who had studied diligently all semester.",
+   "options": {
+    "A": "Only (A)",
+    "B": "Both (B) and (C)",
+    "C": "Only (C)",
+    "D": "Both (A) and (B)",
+    "E": "Only (B)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (78-80): In the provided questions, an idiom is presented, followed by three statements. Identify\nthe statements that correctly use the given idiom.",
+   "explanation": "Meaning of the idiom \"piece of cake\":\nThe idiom \"piece of cake\" means something that is very easy to do or accomplish.\nDetailed Solution:\n(A) As the deadline approached, the dedicated student had a piece of cake to complete the research paper.\nThis statement contains an error. The idiom is used to describe something that is easy to do, not the act of having a\npiece of cake.\n(B) Completing the puzzle turned out to be a piece of cake for the experienced crossword enthusiast.\nThis statement correctly uses the idiom to convey that completing the puzzle was very easy for the crossword\nenthusiast.\n(C) Taking the exam was a piece of cake for the well-prepared student who had studied diligently all semester.\nThis statement also correctly uses the idiom to describe that taking the exam was very easy for the well-prepared\nstudent.\nCorrect Statements:\nBoth (B) and (C) correctly use the idiom \"piece of cake.\""
+  },
+  {
+   "id": "2023-q81",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Shop B sold 50% of the chair at profit of 10% and 5 of the table at 20% loss and remaining tables and\nchairs are sold at no profit no loss. Find the profit/loss he gets (in Rs)",
+   "options": {
+    "A": "420",
+    "B": "200",
+    "C": "300",
+    "D": "100",
+    "E": "155"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (81-85): The information given about three shops A, B and C sold tables and chairs. Read the\ngiven information carefully and answer the following questions.\nShop A: Number of chairs sold by A is 25% more than that of tables. Cost of the table is Rs 240 and the cost of the\npair of table & chair is Rs 390.\nShop B: Ratio of tables sold by A to B is 4: 5 and cost of a chair and a pair of table and chair is Rs 200 and Rs 500\nrespectively. Total number of chairs sold by A is 220.\nShop C: Total tables sold is 40 less than the chairs. Total table sold by all the shops are 500. Cost of each table is\n25% less than the cost of table of shop B and cost of pair of table and chair is Rs 300. Ratio of total chair sold by B to\ntotal chairs sold by C is 1:2."
+  },
+  {
+   "id": "2023-q82",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the ratio of total table sold by A and C together to total chairs sold by A.",
+   "options": {
+    "A": "15:11",
+    "B": "2:1",
+    "C": "14:11",
+    "D": "10:9",
+    "E": "15:53"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (81-85): The information given about three shops A, B and C sold tables and chairs. Read the\ngiven information carefully and answer the following questions.\nShop A: Number of chairs sold by A is 25% more than that of tables. Cost of the table is Rs 240 and the cost of the\npair of table & chair is Rs 390.\nShop B: Ratio of tables sold by A to B is 4: 5 and cost of a chair and a pair of table and chair is Rs 200 and Rs 500\nrespectively. Total number of chairs sold by A is 220.\nShop C: Total tables sold is 40 less than the chairs. Total table sold by all the shops are 500. Cost of each table is\n25% less than the cost of table of shop B and cost of pair of table and chair is Rs 300. Ratio of total chair sold by B to\ntotal chairs sold by C is 1:2.",
+   "explanation": "Required ratio = 176+104: 220 = 280: 220 = 14:11"
+  },
+  {
+   "id": "2023-q83",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If shop A, marked up all the chairs at 20% above cost price and sold 10% of the chairs at 12.5%\ndiscount and remaining at the marked price, then find the total selling price of the chairs which are sold by\ngiving discount (in Rs).",
+   "options": {
+    "A": "3150",
+    "B": "3200",
+    "C": "3500",
+    "D": "3465",
+    "E": "3555"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (81-85): The information given about three shops A, B and C sold tables and chairs. Read the\ngiven information carefully and answer the following questions.\nShop A: Number of chairs sold by A is 25% more than that of tables. Cost of the table is Rs 240 and the cost of the\npair of table & chair is Rs 390.\nShop B: Ratio of tables sold by A to B is 4: 5 and cost of a chair and a pair of table and chair is Rs 200 and Rs 500\nrespectively. Total number of chairs sold by A is 220.\nShop C: Total tables sold is 40 less than the chairs. Total table sold by all the shops are 500. Cost of each table is\n25% less than the cost of table of shop B and cost of pair of table and chair is Rs 300. Ratio of total chair sold by B to\ntotal chairs sold by C is 1:2."
+  },
+  {
+   "id": "2023-q84",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Shops C sold x chairs at profit of 20% and (x – 10) table at a profit of 40%. The total profit generated\nfrom selling these items is Rs 675. Find the value of x.",
+   "options": {
+    "A": "12",
+    "B": "20",
+    "C": "30",
+    "D": "15",
+    "E": "10"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (81-85): The information given about three shops A, B and C sold tables and chairs. Read the\ngiven information carefully and answer the following questions.\nShop A: Number of chairs sold by A is 25% more than that of tables. Cost of the table is Rs 240 and the cost of the\npair of table & chair is Rs 390.\nShop B: Ratio of tables sold by A to B is 4: 5 and cost of a chair and a pair of table and chair is Rs 200 and Rs 500\nrespectively. Total number of chairs sold by A is 220.\nShop C: Total tables sold is 40 less than the chairs. Total table sold by all the shops are 500. Cost of each table is\n25% less than the cost of table of shop B and cost of pair of table and chair is Rs 300. Ratio of total chair sold by B to\ntotal chairs sold by C is 1:2."
+  },
+  {
+   "id": "2023-q85",
+   "section": "Quantitative Aptitude",
+   "topic": "Word Swap",
+   "question": "If number of chairs and tables sold by shop A are interchanged, then find the chairs sold by A is what\npercentage of total tables sold by B.",
+   "options": {
+    "A": "80%",
+    "B": "90%",
+    "C": "105%",
+    "D": "50%",
+    "E": "55%"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (81-85): The information given about three shops A, B and C sold tables and chairs. Read the\ngiven information carefully and answer the following questions.\nShop A: Number of chairs sold by A is 25% more than that of tables. Cost of the table is Rs 240 and the cost of the\npair of table & chair is Rs 390.\nShop B: Ratio of tables sold by A to B is 4: 5 and cost of a chair and a pair of table and chair is Rs 200 and Rs 500\nrespectively. Total number of chairs sold by A is 220.\nShop C: Total tables sold is 40 less than the chairs. Total table sold by all the shops are 500. Cost of each table is\n25% less than the cost of table of shop B and cost of pair of table and chair is Rs 300. Ratio of total chair sold by B to\ntotal chairs sold by C is 1:2."
+  },
+  {
+   "id": "2023-q86",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Out of his total income which is equal to Rs. 100y, a person spent x% of rent and (x + 10) % on travel.\nFrom the remaining, he invests 40% on a policy and from the remaining he saved only 50%. If his savings is\nRs10500, then find the value of the option/options is/are correct.\n(i) x = 10, y = 500\n(ii) x = 20, y = 700\n(iii) x = 15, y = 700",
+   "options": {
+    "A": "only (iii)",
+    "B": "only (i)",
+    "C": "both (i) and (iii)",
+    "D": "both (i) and (ii)",
+    "E": "none of these"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q87",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A boat takes total 78 hours to cover 180 km downstream and 120 km upstream. If it takes 22.8 hour\nmore to travel 60 km upstream than to travel 72 km downstream, then find the upstream distance (km)\ntravelled by boat in 4 hours.",
+   "options": {
+    "A": "8",
+    "B": "20",
+    "C": "30",
+    "D": "15",
+    "E": "10"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2023-q88",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Container A has 240 L of milk and water in the ratio of 8: 7. 30 L of mixture is taken out and replaced\nwith same quantity of water and again 60 L of mixture is taken out and replaced with same quantity of\nwater. Now container A and B which has 260 L of milk and water in the ratio of 8: 5 are mixed. Find the\nquantity of milk in the resultant mixture (in liters).",
+   "options": {
+    "A": "212",
+    "B": "220",
+    "C": "230",
+    "D": "244",
+    "E": "210"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q89",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A sum of Rs (x + 500) is invested for 5 years at 10% simple interest and the amount received is\ninvested for 2 years at 10% annual rate of compound interest. If total compound interest received is Rs\n3780, then find x.",
+   "options": {
+    "A": "11500",
+    "B": "20000",
+    "C": "11300",
+    "D": "15000",
+    "E": "10000"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2023-q90",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The ratio of ages of C and D eight year hence will be 25: 29. If B is 11 years younger to C and sum of\nages of B and D is 27 years, then find the present age of D (in year).",
+   "options": {
+    "A": "21",
+    "B": "25",
+    "C": "22",
+    "D": "29",
+    "E": "30"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2023-q96",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Time taken by a boat to cover 36 km downstream is 20% less than the time taken by same boat to\ncover 15 upstream. If difference between downstream and upstream speed of boat is 6 km, then find the\ndistance (in km) travelled by boat in 4 hours 10 minutes in still water.",
+   "options": {
+    "A": "24",
+    "B": "20",
+    "C": "30",
+    "D": "25",
+    "E": "10"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q101",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Total items manufactured by shop E is 50% less than the average number of items manufactured by\n(𝒛−𝒚)\nA and B. Total items sold by shop E is , then find the total number of items that remains unsold by shop\n𝟐\nE.",
+   "options": {
+    "A": "310",
+    "B": "200",
+    "C": "300",
+    "D": "150",
+    "E": "100"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (101-105): Table shows the total items manufactured, number of items sold and number of\nitems remain unsold in four (A, B, C and D) different shops. Some of values are missing from the table. Read\nthe given data carefully and answer the following questions.\nNote: Average of total items manufactured by C and D together is 765 and total items sold by shops A and D\ntogether is 1280."
+  },
+  {
+   "id": "2023-q102",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Average of total number of items sold by all the four shops together is X. Which of the statement/s is\n/are correct.\n(i) X is equal to the number of total items manufactured by shop D.\n(ii) X is equal to the 200 less than the value of 'y'.\n(iii) X is greater than the number of items that are remains unsold by shops A.",
+   "options": {
+    "A": "Both (i) and (ii)",
+    "B": "Only (iii)",
+    "C": "Only (ii)",
+    "D": "Only (i)",
+    "E": "Both (i) and (iii)"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (101-105): Table shows the total items manufactured, number of items sold and number of\nitems remain unsold in four (A, B, C and D) different shops. Some of values are missing from the table. Read\nthe given data carefully and answer the following questions.\nNote: Average of total items manufactured by C and D together is 765 and total items sold by shops A and D\ntogether is 1280."
+  },
+  {
+   "id": "2023-q103",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Total number of items sold by shop D out of total items manufactured is x%. Which of the following\nstatement/s is/are correct about x.\n(i) (y + 80)/18\n(ii) Same as the percent of items remains unsold by shop A out of total manufactured items.\n(iii) p/10",
+   "options": {
+    "A": "Both (i) and (ii)",
+    "B": "Only (iii)",
+    "C": "Only (ii)",
+    "D": "Only (i)",
+    "E": "Both (i) and (iii)"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (101-105): Table shows the total items manufactured, number of items sold and number of\nitems remain unsold in four (A, B, C and D) different shops. Some of values are missing from the table. Read\nthe given data carefully and answer the following questions.\nNote: Average of total items manufactured by C and D together is 765 and total items sold by shops A and D\ntogether is 1280."
+  },
+  {
+   "id": "2023-q104",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "If shop C sold y/10 items more than the items sold by him now, then find the average of total number\nof items remains unsold by all the four shops after C sold more.",
+   "options": {
+    "A": "444.5",
+    "B": "224.5",
+    "C": "413.5",
+    "D": "450.5",
+    "E": "400.5"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (101-105): Table shows the total items manufactured, number of items sold and number of\nitems remain unsold in four (A, B, C and D) different shops. Some of values are missing from the table. Read\nthe given data carefully and answer the following questions.\nNote: Average of total items manufactured by C and D together is 765 and total items sold by shops A and D\ntogether is 1280."
+  },
+  {
+   "id": "2023-q105",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "If shops C and D together manufactured 60 more items each and unsold items remain same, then find\nthe sold items by C and D together is what percentage of p.",
+   "options": {
+    "A": "150%",
+    "B": "120%",
+    "C": "300%",
+    "D": "100%",
+    "E": "124%"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (101-105): Table shows the total items manufactured, number of items sold and number of\nitems remain unsold in four (A, B, C and D) different shops. Some of values are missing from the table. Read\nthe given data carefully and answer the following questions.\nNote: Average of total items manufactured by C and D together is 765 and total items sold by shops A and D\ntogether is 1280."
+  },
+  {
+   "id": "2023-q106",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A and B enter into a partnership and invested (x + 1800) and (x -1200). Profit of A out of total profit\n8: 11. Find the value of 'x'. (Note: Time period is same for both the person)",
+   "options": {
+    "A": "3310",
+    "B": "3200",
+    "C": "3500",
+    "D": "3000",
+    "E": "3100"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q107",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The average of set A of five consecutive even number is 18 and set B contains three consecutives even\nnumber such that ratio of smallest to largest number is 7:9. Set C contains six consecutive natural number\nsuch that second smallest number of set C is the sum of smallest number of sets A and B. Find the second\nlargest number of set C.",
+   "options": {
+    "A": "30",
+    "B": "20",
+    "C": "31",
+    "D": "15",
+    "E": "9"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2023-q108",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Cost price of five items K, L, M, N, and O is Rs 620 each. If items K, L, M, N, and 0 are sold at 'x', 'x + 25',\n'x + 50', 'x + 75', and 'x + 100' respectively and after selling all the items 25% profit is earned. Find the\nprofit earned after selling item O (in Rs).",
+   "options": {
+    "A": "210",
+    "B": "200",
+    "C": "300",
+    "D": "205",
+    "E": "400"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q109",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "I. 75\nII. Q",
+   "options": {
+    "A": "I>II",
+    "B": "II>I",
+    "C": "No relation or equal.",
+    "D": "I≥II",
+    "E": "II≥I"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (109-113): Given below are two\nhave to determine the relation between the"
+  },
+  {
+   "id": "2023-q112",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "LCM of a and b is 88 and HCF of b and",
+   "options": {
+    "A": "I>II",
+    "B": "II>I",
+    "C": "No relation or equal.",
+    "D": "I≥II",
+    "E": "II≥I"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (109-113): Given below are two\nhave to determine the relation between the"
+  },
+  {
+   "id": "2023-q114",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Ratio of total number of students in classes A to B is 9: 11 and the ratio becomes 14: 11 when 10\nmore students join class A. Which of the following statement/s is/are correct\nStatement I: Difference between initial number of students in both the classes is 5.\nStatement II: If ratio of boys to girls in class B is 7: 4, then number of girls in class B is 10.",
+   "options": {
+    "A": "only statement I is correct",
+    "B": "only statement II is correct",
+    "C": "both I and II are correct",
+    "D": "cannot determined",
+    "E": "none is correct."
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2023-q115",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Two statements have been given. Analyze the given statements and answer whether the data given in\nthe statements are sufficient to answer the question or not.\nA mixture contains milk and water in the ratio of 16: 9, then find the total quantity of water in the mixture\ninitially.\nStatement I: Difference between quantity of milk and water in the mixture becomes 8 liter when quantity of water\nbecomes double of initial.\nStatement II: When 4 liters of milk is added and 2 liters of water is removed, then the milk in mixture becomes\ndouble of water.",
+   "options": {
+    "A": "Only statement I",
+    "B": "Only statement II",
+    "C": "Both I and II are together",
+    "D": "Either I or II",
+    "E": "Neither I nor II"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q116",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "?, 192, 1536, 6144, 12288, 12288",
+   "options": {
+    "A": "12",
+    "B": "10",
+    "C": "6",
+    "D": "15",
+    "E": "36"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (116-120): Find the missing term in the given series."
+  },
+  {
+   "id": "2023-q117",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "1726, 996, 506, 208, 54, ?",
+   "options": {
+    "A": "-4",
+    "B": "2",
+    "C": "- 2",
+    "D": "0",
+    "E": "18"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (116-120): Find the missing term in the given series."
+  },
+  {
+   "id": "2023-q118",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "1296, ?, 648, 324, 486, 405",
+   "options": {
+    "A": "6",
+    "B": "4",
+    "C": "0",
+    "D": "5",
+    "E": "2"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (116-120): Find the missing term in the given series."
+  },
+  {
+   "id": "2023-q119",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "8, ?, 16, 44, 158, 715",
+   "options": {
+    "A": "2",
+    "B": "0",
+    "C": "16",
+    "D": "4",
+    "E": "8"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (116-120): Find the missing term in the given series."
+  },
+  {
+   "id": "2023-q120",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "?, 70, 346, 1378, 4126, 8242",
+   "options": {
+    "A": "hindrance, despaired, transcribed, collection\nHindrance: Something that provides resistance, delay, or obstruction to progress.\nDespaired: Felt or expressed a complete loss of hope; to be in a state of despair.\nTranscribed: Converted or recorded in a written or typed form.\nCollection: A group of objects or things gathered together.",
+    "B": "brevity, happiness, forms, elation\nBrevity: Conciseness and exact use of words in writing or speech.\nHappiness: The state of being happy; characterized by joy and contentment.\nForms: Various types or kinds; structures or shapes.\nElation: A state of great happiness or joy.",
+    "C": "problems, melancholy, narrates, delight\nProblems: Difficulties or challenges; situations that require resolution.\nMelancholy: A feeling of deep sadness or sorrow.\nNarrates: Tells a story or gives an account of events.\nDelight: A high degree of pleasure or enjoyment.",
+    "D": "warmth, laughter, created, memories\nWarmth: The quality, state, or sensation of being warm; friendliness or affection.\nLaughter: The action or sound of laughing.\nCreated: Brought into existence or formed.\nMemories: Recollections or remembrances of past events.\nS78. Ans.(d)\nSol. Meaning of the idiom \"on the run\":\nThe idiom \"on the run\" means to be in a hurry or to be constantly busy and active, usually because of a busy\nschedule or the need to avoid capture or detection.\nDetailed Solution:\n(A) The journalist filed the report while on the run, capturing the essence of the breaking news story.\nThis statement correctly uses the idiom \"on the run\" to convey that the journalist filed the report while being busy\nor actively involved.\n(B) Parents often find themselves doing chores on the run, multitasking to keep up with the demands of family life.\nThis statement also correctly uses the idiom \"on the run\" to describe parents being busy and multitasking to\nmanage family responsibilities.\n(C) Instead of crying over spilled milk, she quickly cleaned up the mess and on the run.\nThis statement contains an error in the use of the idiom. The correct form should be \"cleaned up the mess and\nmoved on\" or a similar expression.\nCorrect Statements:\nBoth (A) and (B) correctly use the idiom \"on the run.\"\nS79. Ans.(a)\nSol. Meaning of the idiom \"under the weather\":\nThe idiom \"under the weather\" means to feel unwell or sick.\nDetailed Solution:\n(A) Feeling under the weather, John decided to stay home and get some rest instead of going to the party.\nThis statement correctly uses the idiom to convey that John was not feeling well and chose to rest.\n(B) Unable to contain the excitement, she finally decided to be under the weather about the surprise party.\nThis statement contains an error. The idiom \"under the weather\" is used to express being unwell, not to describe\nexcitement. The correct expression for excitement would be something like \"over the moon.\"\n(C) Faced with a challenging decision, he had to be under the weather and confront the issue head-on.\nThis statement also contains an error. The idiom is used to describe physical unwellness, not a challenging decision.\nCorrect Statement:\nOnly (A) correctly uses the idiom \"under the weather.\"\nS80. Ans.(b)\nSol. Meaning of the idiom \"piece of cake\":\nThe idiom \"piece of cake\" means something that is very easy to do or accomplish.\nDetailed Solution:\n(A) As the deadline approached, the dedicated student had a piece of cake to complete the research paper.\nThis statement contains an error. The idiom is used to describe something that is easy to do, not the act of having a\npiece of cake.\n(B) Completing the puzzle turned out to be a piece of cake for the experienced crossword enthusiast.\nThis statement correctly uses the idiom to convey that completing the puzzle was very easy for the crossword\nenthusiast.\n(C) Taking the exam was a piece of cake for the well-prepared student who had studied diligently all semester.\nThis statement also correctly uses the idiom to describe that taking the exam was very easy for the well-prepared\nstudent.\nCorrect Statements:\nBoth (B) and (C) correctly use the idiom \"piece of cake.\"\nS81. Ans.(a)\nSol.\nS82. Ans.(c)\nSol.\n\nRequired ratio = 176+104: 220 = 280: 220 = 14:11\nS83. Ans.(d)\nSol.\n\nS84. Ans.(d)\nSol.\n\nS85. Ans.(a)\nSol.\n\nS86. Ans.(d)\nSol.\n\nS87. Ans.(a)\nSol.\nS88. Ans.(d)\nSol.\nS89. Ans.(a)\nSol.\n\nS90. Ans.(a)\nSol.\nS91. Ans.(a)\nSol.\n\nLet px and y boys like music in D and E respectively.\nAnd qx and 3y boys does not like music D and E respectively.\nATQ,\npx + qx = 20… (i)\npx + y = 21 …(ii)\ny + 3y = 12\n3 = y …(iii)\npx = 21 – 3 = 18\nqx = 20 – 18 = 2\npx : qx = 18 : 2 = 9:1\nRequired answer = 9\nS92. Ans.(c)\nSol.\n\nS93. Ans.(d)\nSol.\n\nRequired ratio = (12+28):28 = 40:28 = 10:7\nS94. Ans.(e)\nSol.\n\nTotal students in X = 120% of 30 = 36\nLet the boys be b\nSo girls in X =b + 8\n36 = b + b+ 8\n28 = 2b\n14 = b\nTotal girls = 22\nS95. Ans.(b)\nSol.\n\nS96. Ans.(d)\nSol.\n\nS97. Ans.(e)\nSol.\nS98. Ans.(a)\nSol.\n\nS99. Ans.(c)\nSol.\nS100. Ans.(e)\nSol.\nS101. Ans.(a)\nSol.\n\nS102. Ans.(d)\nSol.\n\nS103. Ans.(d)\nSol.\nS104. Ans.(a)\nSol.\n\nS105. Ans.(a)\nSol.\nS106. Ans.(d)\nSol.\nS107. Ans.(c)\nSol.\n\nS108. Ans.(d)\nSol.\nS109. Ans.(c)\nSol.\nS110. Ans.(c)\nSol.\n\nS111. Ans.(c)\nSol.\nS112. Ans.(a)\nSol.\nS113. Ans.(c)\nSol.\n\nS114. Ans.(e)\nSol.\nS115. Ans.(d)\nSol.\nS116. Ans.(a)\nSol.\n\nS117. Ans.(a)\nSol.\nS118. Ans.(c)\nSol.\nS119. Ans.(e)\nSol.\nS120. Ans.(a)\nSol.",
+    "E": "\"and the much others\" is grammatically incorrect and doesn't convey a clear meaning.\nSo, the correct choice is (b) \"along with several others\" as it appropriately indicates that the book on the shelf is\npart of a collection owned by the friend.\nS69. Ans.(b)\nSol. The correct choice is: (b) is scheduled to meet\nExplanation:\n\"The committee\" is a singular entity, so we need a singular verb. Therefore, options (a) and (e) with \"are going to\nmeet\" are incorrect.\nOption (c) with \"is witnessing to meet\" doesn't convey the intended meaning and is grammatically awkward.\nOption (d) with \"is scheduling to see\" is not appropriate; we need to express a regular, planned meeting.\nThe correct and most suitable choice is (b) \"is scheduled to meet,\" indicating a planned, regular occurrence.\nS70. Ans.(d)\nSol. The correct choice is: (d) is required to submit\nExplanation:\n\"Each of the students\" is a singular subject, so we need a singular verb. Therefore, options (a) and (c) with \"require\"\nare incorrect.\nOption (b) with \"is required to be submitted\" changes the intended meaning; it suggests the homework itself needs\nto be submitted, not the students.\nOption (e) with \"requires to submits\" has a subject-verb agreement error and is not grammatically correct.\nThe correct and most suitable choice is (d) \"is required to submit,\" which\naccurately conveys that each student is individually required to submit\ntheir homework assignment.\nS71. Ans.(a)\nSol. The correct choice is: (a) is a subject of much\nExplanation:\n\"The company's decision\" is a singular subject, so we need a singular verb.\nTherefore, option (b) with \"are a subject of much\" is incorrect.\nOption (c) with \"is the subject of more\" changes the intended meaning and\ndoesn't fit well in the context.\nOption (d) with \"is a subject at many\" is grammatically incorrect and\ndoesn't convey the idea of being a subject of debate.\nOption (e) with \"is a subject of several\" is less appropriate in this context; \"much\" better emphasizes the intensity\nof the debate.\nThe correct and most suitable choice is (a) \"is a subject of much,\" indicating that the company's decision is a\nsignificant topic of debate.\nS72. Ans.(e)\nSol. The correct choice is: (e) challenges readers to rethink\nExplanation:\n\"The concept of time\" is a singular subject, so we need a singular verb. Therefore, options (a) and (c) with\n\"challenge\" are incorrect.\nOption (b) with \"challenges reader to be rethought\" is awkward and changes the intended meaning.\nOption (d) with \"insist readers to read\" is grammatically incorrect and doesn't convey the idea of reconsidering\nperspectives.\nThe correct and most suitable choice is (e) \"challenges readers to rethink,\" indicating that the exploration of the\nconcept of time prompts readers to reconsider their perspectives.\nS73. Ans.(d)\nSol. The most appropriate set of words to replace the highlighted words is option (d).\nMeanings of the words in option (d):\nPursuit: The action of following or pursuing someone or something.\nChoice: An act of selecting or making a decision when faced with two or more possibilities.\nVitality: The state of being strong and active; energy.\nHabit: A settled or regular tendency or practice, especially one that is hard to give up.\nHere are brief meanings of all the words in each option:"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (116-120): Find the missing term in the given series."
+  }
+ ]
+}

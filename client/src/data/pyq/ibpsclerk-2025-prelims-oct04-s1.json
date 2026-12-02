@@ -1,0 +1,1475 @@
+{
+ "id": "ibpsclerk-2025-prelims-oct04-s1",
+ "questions": [
+  {
+   "id": "2025-q1",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the number of English book sold by A and B\ntogether is what percentage of Hindi books sold by A.",
+   "options": {
+    "A": "166%",
+    "B": "120%",
+    "C": "66%",
+    "D": "20%",
+    "E": "100%"
+   },
+   "correctAnswer": "A",
+   "explanation": "Required answer = ×100=166%\n50"
+  },
+  {
+   "id": "2025-q2",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If X sold 25% more English books than A, then find the\ndifference between English book sold by X and Hindi\nbooks sold by B.",
+   "options": {
+    "A": "16",
+    "B": "19",
+    "C": "20",
+    "D": "22",
+    "E": "24"
+   },
+   "correctAnswer": "B",
+   "explanation": "English books sold by X = 125% of 28 = 35\nRequired answer = 54 – 35 = 19\nQ96. Who was born in April?\n(a) W\n(b) Q\n(c) T\n(d) U\n(e) V\nQ97. How many persons were born between W and T?\n(a) One\n(b) Two\n(c) Three\n(d) Four\n(e) None\nQ98. W was born in which month?\n(a) February\n(b) October\n(c) June\n(d) November\n(e) July\nQ99. Four of the following five are similar in a certain\nmanner and related to a group, which of the following is\nnot related to the group?\n(a) T\n(b) U\n(c) S\n(d) W\n(e) R\nQ100. Which of the following statement is/are true?\nI. One person was born between R and P\nII. Two persons were born before V\nIII. S is older to U\n(a) Only I\n(b) Only III\n(c) Only II\n(d) Only I and II\n(e) Only II and III\nution"
+  },
+  {
+   "id": "2025-q3",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the ratio of Hindi book sold by B to Urdu books\nsold by A.",
+   "options": {
+    "A": "3:2",
+    "B": "2:3",
+    "C": "2:1",
+    "D": "2:5",
+    "E": "2:9"
+   },
+   "correctAnswer": "A",
+   "explanation": "Required answer = 54:36 = 6:4 = 3:2"
+  },
+  {
+   "id": "2025-q4",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the average number of books of three languages\nsold by B.",
+   "options": {
+    "A": "46",
+    "B": "49",
+    "C": "47",
+    "D": "42",
+    "E": "44"
+   },
+   "correctAnswer": "C",
+   "explanation": "Required answer = =47"
+  },
+  {
+   "id": "2025-q5",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the difference between total books sold by A and\nB.",
+   "options": {
+    "A": "16",
+    "B": "32",
+    "C": "20",
+    "D": "27",
+    "E": "18\nsed Paper Based on 4 October 1st Shift"
+   },
+   "correctAnswer": "D",
+   "explanation": "Required answer = 141 – 114 = 27"
+  },
+  {
+   "id": "2025-q11",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "784 + 1297 – 613 = ?",
+   "options": {
+    "A": "1468",
+    "B": "1342",
+    "C": "1454",
+    "D": "1086",
+    "E": "1338"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (11-22): What should come in place of\nquestion mark (?) in the following questions?",
+   "explanation": "784 + 1297 – 613 = ?\n2081 – 613 = ?\n1468 = ?"
+  },
+  {
+   "id": "2025-q12",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "?=225÷45÷5×75",
+   "options": {
+    "A": "25",
+    "B": "75",
+    "C": "50",
+    "D": "15",
+    "E": "90"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (11-22): What should come in place of\nquestion mark (?) in the following questions?",
+   "explanation": "?=225× × ×75\n45 5\n?=75"
+  },
+  {
+   "id": "2025-q13",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "7? =343÷512×64×56÷49",
+   "options": {
+    "A": "1",
+    "B": "3",
+    "C": "5",
+    "D": "4",
+    "E": "2"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (11-22): What should come in place of\nquestion mark (?) in the following questions?",
+   "explanation": "7? = 343 ×64× 56\n512 49\n7? =49\n?=2"
+  },
+  {
+   "id": "2025-q14",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "(120 +36) ÷ (12 – 6 ) = ?",
+   "options": {
+    "A": "21.5",
+    "B": "26.5",
+    "C": "21.5",
+    "D": "23.5",
+    "E": "22.5"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (11-22): What should come in place of\nquestion mark (?) in the following questions?",
+   "explanation": "? = = =26.5\n12−6 6"
+  },
+  {
+   "id": "2025-q15",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "(3080 + 6160) ÷ ? = 330",
+   "options": {
+    "A": "26",
+    "B": "22",
+    "C": "28",
+    "D": "29",
+    "E": "18"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (11-22): What should come in place of\nquestion mark (?) in the following questions?",
+   "explanation": "=330\n?\n?=28"
+  },
+  {
+   "id": "2025-q16",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "144-(10800÷36)+?2=100",
+   "options": {
+    "A": "10",
+    "B": "18",
+    "C": "15",
+    "D": "9",
+    "E": "16\n4 1 1 1"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (11-22): What should come in place of\nquestion mark (?) in the following questions?",
+   "explanation": "144-(10800÷36)+ ?2=100\n?2 = 100 – 144 +(10800÷36)\n?2 = 256\n16 = ?"
+  },
+  {
+   "id": "2025-q17",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "of √1225 ÷ of (729)3 = ? +\n5 3 3",
+   "options": {
+    "A": "10",
+    "B": "18",
+    "C": "15",
+    "D": "9",
+    "E": "3\n5"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (11-22): What should come in place of\nquestion mark (?) in the following questions?",
+   "explanation": "×35÷( ×9)= ? +\n5 3 3\n28 1\n= ?+\n3 3\n?= 9"
+  },
+  {
+   "id": "2025-q18",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "th of 160% of ? =√225×4\n8",
+   "options": {
+    "A": "70",
+    "B": "80",
+    "C": "60",
+    "D": "40",
+    "E": "50"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (11-22): What should come in place of\nquestion mark (?) in the following questions?",
+   "explanation": "× ×?=15×4\n8 100\n? = 60"
+  },
+  {
+   "id": "2025-q19",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "24×?=225% of 2400",
+   "options": {
+    "A": "144",
+    "B": "121",
+    "C": "225",
+    "D": "324",
+    "E": "81"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (11-22): What should come in place of\nquestion mark (?) in the following questions?",
+   "explanation": "24×?=225% of 2400\n24×?=225% of 2400\n24×?= 5400\n225 = ?"
+  },
+  {
+   "id": "2025-q20",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "[(40)2×8]÷50÷16=?",
+   "options": {
+    "A": "3",
+    "B": "9",
+    "C": "16",
+    "D": "12",
+    "E": "15"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (11-22): What should come in place of\nquestion mark (?) in the following questions?",
+   "explanation": "= ?\n50×16\n?= 16"
+  },
+  {
+   "id": "2025-q21",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "65%𝑜𝑓 1700 +172 =?\n13",
+   "options": {
+    "A": "412",
+    "B": "413",
+    "C": "374",
+    "D": "339",
+    "E": "328"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (11-22): What should come in place of\nquestion mark (?) in the following questions?",
+   "explanation": "× +289=?\n100 13\n85+289=?\n374 = ?"
+  },
+  {
+   "id": "2025-q22",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "(35% of 40 ×10)+29= ?",
+   "options": {
+    "A": "144",
+    "B": "169",
+    "C": "225",
+    "D": "81",
+    "E": "25"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (11-22): What should come in place of\nquestion mark (?) in the following questions?",
+   "explanation": "(35% of 40 ×10)+29= ?\n35\n( ×40×10)+29=?\n100\n169 = ?"
+  },
+  {
+   "id": "2025-q23",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A vessel contains 56 liters of milk and water in the\nratio of 4:3, respectively. If Y liters of water are added to\nthe mixture, then the ratio of milk to water in the\nresultant mixture becomes 8:7, respectively. Find Y.",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "5",
+    "D": "3",
+    "E": "6"
+   },
+   "correctAnswer": "B",
+   "explanation": "Quantity of milk = 56× =32 liters\n7\nQuantity of water = 56 – 32 = 24 liters\nATQ.\n32 8\n=\n24+𝑌 7\n28 = 24 + Y\n4 = Y"
+  },
+  {
+   "id": "2025-q24",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A started a business with an investment of Rs 2400,\nand after 3 months, B joined with an investment of Rs X.\nAt the end of the year the profit share of A to B is 2:1,\nrespectively. Find X.",
+   "options": {
+    "A": "1600",
+    "B": "1200",
+    "C": "1800",
+    "D": "1500",
+    "E": "1000"
+   },
+   "correctAnswer": "A",
+   "explanation": "ATQ,\n2400×12 2\n=\n𝑋×9 1\n1600=𝑋"
+  },
+  {
+   "id": "2025-q25",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "There are two positive integers, A and B, and the\nratio of A to B is 3:2, respectively. If 16 is subtracted from\nA and added to B, then the final ratio of A to B is 19:26,\nrespectively. Find the initial value of A.",
+   "options": {
+    "A": "42",
+    "B": "48",
+    "C": "56",
+    "D": "40",
+    "E": "54"
+   },
+   "correctAnswer": "E",
+   "explanation": "Let A and B be 3x and 2x respectively.\nATQ,\n3𝑥−16 19\n=\n2𝑥+16 26\n78x – 416 = 38x + 304\n40x = 720\nx = 18\nThe initial value of A = 3x = 3(18) = 54"
+  },
+  {
+   "id": "2025-q26",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A man invested Rs 1600 in simple interest at X% p.a.\nfor five years and received interest of Rs 840. If he\ninvested the same amount in simple interest at (X+5)%\np.a. for 3 years, then find the interest received (in Rs).",
+   "options": {
+    "A": "650",
+    "B": "840",
+    "C": "744",
+    "D": "966",
+    "E": "624"
+   },
+   "correctAnswer": "C",
+   "explanation": "ATQ,\n𝑋\n1600× ×5=840\n100\nX = 10.5\n10.5+5\nRequired interest = 1600× ×3= Rs 744\n100"
+  },
+  {
+   "id": "2025-q27",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The area of a right-angle triangle is 180 cm² and the\nheight of the triangle is 24 cm. If the side of a square is 3\ncm less than the base of the triangle, then find the area of\nthe square (in cm²).",
+   "options": {
+    "A": "100",
+    "B": "196",
+    "C": "144",
+    "D": "169",
+    "E": "121"
+   },
+   "correctAnswer": "C",
+   "explanation": "Let the base of the triangle be B cm\nATQ,\n1\n×𝐵×24=180\n2\nB = 15\nSide of the square = 15 – 3 = 12 cm\nRequired area = 12² = 144 cm²"
+  },
+  {
+   "id": "2025-q28",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The ratio of the present ages of A to B is 9:5,\nrespectively. If the ratio of A five years hence and B 5 years\nago is 16:5, respectively, then find the sum of ages of A and\nB after 10 years (in years).",
+   "options": {
+    "A": "42",
+    "B": "77",
+    "C": "72",
+    "D": "57",
+    "E": "62"
+   },
+   "correctAnswer": "E",
+   "explanation": "Let the present ages of A and B be 9a and 5a respectively.\nATQ,\n9𝑎+5 16\n=\n5𝑎−5 5\n45a + 25 = 80a – 80\n105 = 35a\n3 = a\nThe present ages of A and B is 27 and 15 years respectively\nRequired sum = (27+10) + (15 + 10)\n= 37 + 25\n= 62 years"
+  },
+  {
+   "id": "2025-q29",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A boat can cover 192 km downstream in 4 hours and\n210 km upstream in 5 hours. If the speed of the boat in\nstill water is decreased by 20%, then find the distance\ncovered by the boat in still water in 3 hours.",
+   "options": {
+    "A": "102 km",
+    "B": "120 km",
+    "C": "110 km",
+    "D": "108 km",
+    "E": "116 km"
+   },
+   "correctAnswer": "D",
+   "explanation": "Downstream speed of the boat = =48 km/hr\n4\n210\nUpstream speed of the boat = =42 km/hr\n5\n48+42\nSpeed of the boat in still water = =45 km/hr\n2\n80\nNew speed of the boat in still water = 45× =36 km/hr\n100\nRequired distance = 36×3=108 km"
+  },
+  {
+   "id": "2025-q30",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A person brought X chocolates to distribute equally\namong his 30 friends. However, 3 friends did not arrive,\nso the remaining friends each received 1 chocolate more\nthan they would have if all 30 friends were present. Find\nthe total number of chocolates, X.",
+   "options": {
+    "A": "300",
+    "B": "270",
+    "C": "240",
+    "D": "210",
+    "E": "180"
+   },
+   "correctAnswer": "B",
+   "explanation": "Distribute if all 30 friends come\nEach would get: X/30\nDistribute if only 27 friends come\nEach would get: X/27\nEach of the 27 friends got 1 chocolate more:\nX X\n= +1\n27 30\nX X\n− =1\n27 30\n30X−27X\n=1\n810\n3𝑋\n=1\n810\nX =270"
+  },
+  {
+   "id": "2025-q31",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The number of adults and children together who\nvisited a park on Sunday is 50. If the ticket price for each\nadult is Rs 30 and each child is Rs 20 and the total amount\nreceived by the park on Sunday is Rs 1350, then find the\nnumber of adults.",
+   "options": {
+    "A": "15",
+    "B": "27",
+    "C": "25",
+    "D": "20",
+    "E": "35"
+   },
+   "correctAnswer": "E",
+   "explanation": "Let the number of adults be X\nAnd the number of children = 50 - X\nATQ,\n𝑋×30+(50−𝑋)×20=1350\n30X + 1000 – 20X = 1350\n10X = 350\nX = 35"
+  },
+  {
+   "id": "2025-q32",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A shopkeeper marked article A is 25% above its cost\nprice and allowed a 10% discount on it. The shopkeeper\nearned a profit on article A of Rs 75, and the cost price of\narticle B is 40% more than that of article A. If he gets a\n20% loss on article B, then find the selling price of article\nB (in Rs).",
+   "options": {
+    "A": "642",
+    "B": "688",
+    "C": "672",
+    "D": "698",
+    "E": "666"
+   },
+   "correctAnswer": "C",
+   "explanation": "let cost price of article A be Rs 100x\n125\nMarked price of article A = 100𝑥× =125𝑥 Rs\n100\n90\nSelling price of article A = 125𝑥× =112.5𝑥 Rs\n100\nATQ,\n112.5x – 100x = 75\nx = 6\n140\nCost price of article B = 100×6× = Rs 840\n100\n80\nSelling price of article B = 840× = Rs 672\n100"
+  },
+  {
+   "id": "2025-q33",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A car travels from City A to City B at a speed of 60\nkm/h, and returns from City B to City A at a speed of 90\nkm/h. Find the average speed of the car during the entire\njourney.",
+   "options": {
+    "A": "60 km/hr",
+    "B": "78 km/hr",
+    "C": "72 km/hr",
+    "D": "66 km/hr",
+    "E": "50 km/hr"
+   },
+   "correctAnswer": "C",
+   "explanation": "Required average speed = =72 km/hr\n60+90"
+  },
+  {
+   "id": "2025-q34",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A, B, and C together can complete a piece of work in\n10 days, and B and C together can do the same work in 25\ndays. Find the time taken by A alone to complete the work\n(in days).",
+   "options": {
+    "A": "6.67",
+    "B": "8.33",
+    "C": "12.5",
+    "D": "13.33",
+    "E": "16.67"
+   },
+   "correctAnswer": "E",
+   "explanation": "Let the total work (LCM of 10 and 25) = 50 units\nEfficiency of A, B and C together = 50/10 = 5 units/day\nEfficiency of B and C together = 50/25 = 2 units/day\nEfficiency of A = 5 – 2 = 3 units/day\nRequired time = 50/3 =16.67 days"
+  },
+  {
+   "id": "2025-q35",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "In a college, 40% of the students participated in\nscience fair, 25% participated in sports, and the\nremaining participated in cultural events. If 315 students\nparticipated in cultural events, find the difference\nbetween the number of students who participated in\nscience fair and sports.",
+   "options": {
+    "A": "125",
+    "B": "135",
+    "C": "130",
+    "D": "120",
+    "E": "115"
+   },
+   "correctAnswer": "B",
+   "explanation": "Let total students in the college be 100a\n100−(40+25)\nStudents participated cultural events = 100𝑎× =\n100\n35𝑎\nATQ,\n315 = 35a\n9 = a\nTotal students in the college = 100a = 900\n40−25\nRequired difference = 900× =135\n100"
+  },
+  {
+   "id": "2025-q36",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct synonym of the word “trained” as\nhighlighted in the passage:",
+   "options": {
+    "A": "adapted",
+    "B": "rehearsed",
+    "C": "conditioned",
+    "D": "informed",
+    "E": "corrected"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nIn the world of armed forces, dogs play an extraordinary role\nthat goes far beyond companionship. They serve as trackers,\nguards, messengers, and protectors, often working in harsh\nterrains and unpredictable missions. Military dogs are\nessential for detecting hidden explosives, tracking infiltrators,\nand alerting troops to potential threats. Their sharp instincts,\nunmatched loyalty, and rigorous preparation make them\nindispensable partners in critical operations. They are not\njust supporting figures; they are front-line defenders. Far\nfrom being fillers in military structures, these brave animals\nare sentinels, standing watch when danger lurks and acting\nwith courage when every second counts.\nAmong these remarkable canines was Snowy, a spirited dog\nwith a gleaming white coat that earned him his name. From\nthe moment he arrived at the training center, his alert eyes and\nquick learning impressed everyone. Snowy was trained at a\nspecialized military academy where he mastered complex\ncommands, learned to detect explosives, and adapted to\nchallenging terrains. He was conditioned to remain calm\nunder pressure, respond to silent signals, and work\nseamlessly with his handler. His training was not merely about\nobedience; it was about building instincts, discipline, and\ntrust.\nOnce Snowy joined the unit at a remote border post, he\nquickly became a beloved member of the team. Soldiers\nadmired his energy, while his handler relied on his sharp\nsenses during night patrols. One freezing night, the camp lay\nquiet under a pale moonlight. The soldiers were resting after\na long day when Snowy’s ears suddenly __________________. He\nsensed movement near the perimeter. Without hesitation, he\nbarked sharply and ran toward the fence, alerting the guards.\nHis timely reaction allowed the soldiers to spot and intercept\na group trying to cross the border secretly. Snowy’s vigilance\naverted a potential threat, and that night, he truly embodied\nthe role of a sentinel—watchful, fearless, and devoted.\nBeyond his operational duties, Snowy shared a deep\nemotional bond with the soldiers. He sensed when someone\nwas anxious, resting his head gently on their knees, as if\noffering silent comfort. He celebrated victories with wagging\nenthusiasm and stood quietly beside those who missed home.\nSnowy was more than a military dog; he was a loyal friend, a\ntrusted partner, and a hero in his own right. His story reflects\nthe invaluable role dogs play in safeguarding lives and\nsupporting those who protect the nation.",
+   "explanation": "“Trained” in this context refers to systematic\npreparation through repetition, which is best matched by\n“conditioned.”\n• English meaning: taught or prepared through repeated\npractice to behave or respond in a particular way.\n• Hindi meaning: अभ्यास द्वारा तैयार किया गया / अनुशाससत किया\nगया\n• Example: The athletes were conditioned to stay focused\neven under pressure.\nWhy correct:\nIn the passage, “trained” refers to how Snowy was prepared to\nrespond instinctively to commands, signals, and situations.\n“Conditioned” fits best because it implies systematic training\nto create disciplined and automatic responses, which\naligns with military dog training.\nMeanings and Analysis:\n(a) adapted\n• English meaning: adjusted to new conditions or\nsurroundings.\n• Hindi meaning: अनुिूसित / ढािना\n• Example: He adapted quickly to the new environment.\n• Why wrong: “Adapted” focuses on adjusting to\ncircumstances, not systematic training.\n(b) rehearsed\n• English meaning: practiced repeatedly for a performance.\n• Hindi meaning: अभ्यास किया गया (किशेष रूप स ेप्रदशशन िे किए)\n• Example: The dancers rehearsed their steps before the\nshow.\n• Why wrong: This is more about practicing a performance,\nnot rigorous mil"
+  },
+  {
+   "id": "2025-q37",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct synonym of the word “just” as\nhighlighted in the passage:",
+   "options": {
+    "A": "only",
+    "B": "fair",
+    "C": "upright",
+    "D": "balanced",
+    "E": "truthful"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nIn the world of armed forces, dogs play an extraordinary role\nthat goes far beyond companionship. They serve as trackers,\nguards, messengers, and protectors, often working in harsh\nterrains and unpredictable missions. Military dogs are\nessential for detecting hidden explosives, tracking infiltrators,\nand alerting troops to potential threats. Their sharp instincts,\nunmatched loyalty, and rigorous preparation make them\nindispensable partners in critical operations. They are not\njust supporting figures; they are front-line defenders. Far\nfrom being fillers in military structures, these brave animals\nare sentinels, standing watch when danger lurks and acting\nwith courage when every second counts.\nAmong these remarkable canines was Snowy, a spirited dog\nwith a gleaming white coat that earned him his name. From\nthe moment he arrived at the training center, his alert eyes and\nquick learning impressed everyone. Snowy was trained at a\nspecialized military academy where he mastered complex\ncommands, learned to detect explosives, and adapted to\nchallenging terrains. He was conditioned to remain calm\nunder pressure, respond to silent signals, and work\nseamlessly with his handler. His training was not merely about\nobedience; it was about building instincts, discipline, and\ntrust.\nOnce Snowy joined the unit at a remote border post, he\nquickly became a beloved member of the team. Soldiers\nadmired his energy, while his handler relied on his sharp\nsenses during night patrols. One freezing night, the camp lay\nquiet under a pale moonlight. The soldiers were resting after\na long day when Snowy’s ears suddenly __________________. He\nsensed movement near the perimeter. Without hesitation, he\nbarked sharply and ran toward the fence, alerting the guards.\nHis timely reaction allowed the soldiers to spot and intercept\na group trying to cross the border secretly. Snowy’s vigilance\naverted a potential threat, and that night, he truly embodied\nthe role of a sentinel—watchful, fearless, and devoted.\nBeyond his operational duties, Snowy shared a deep\nemotional bond with the soldiers. He sensed when someone\nwas anxious, resting his head gently on their knees, as if\noffering silent comfort. He celebrated victories with wagging\nenthusiasm and stood quietly beside those who missed home.\nSnowy was more than a military dog; he was a loyal friend, a\ntrusted partner, and a hero in his own right. His story reflects\nthe invaluable role dogs play in safeguarding lives and\nsupporting those who protect the nation.",
+   "explanation": "In this context, “just” means “merely” or “only,”\nemphasizing that dogs are more than just animals—they're\nsentinels.\nEnglish meaning: no more than; merely\nHindi meaning: मात्र / िेिि\nExample: He is not just a student, he is also a brilliant\nmusician.\nWhy correct:\nIn this sentence, “just” is used in the sense of “merely” or\n“only”, indicating that military dogs are more than only\nsupporting figures. Hence, “only” is the best synonym in this\ncontext.\nMeanings and Analysis:\n(b) fair\n• English meaning: treating people equally and honestly\n• Hindi meaning: न्यायपूर्श / कनष्पक्ष\n• Example: The judge gave a fair verdict.\n• Why wrong: This relates to justice, not the meaning “only”.\n(c) upright\n• English meaning: honest and morally correct\n• Hindi meaning: ईमानदार / सीधा-सादा\n• Example: He was known as an upright citizen.\n• Why wrong: This refers to moral character, not limitation.\n(d) balanced\n• English meaning: keeping equal proportions; fair and not\nextreme\n• Hindi meaning: संतुकित / कनष्पक्ष\n• Example: She gave a balanced opinion on the issue.\n• Why wrong: This is unrelated to the meaning of “only”.\n(e) truthful\n• English meaning: honest; telling the truth\n• Hindi meaning: सच्िा / सत्"
+  },
+  {
+   "id": "2025-q38",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following statements best reflects the role\nof military dogs as described in the passage?",
+   "options": {
+    "A": "Military dogs are used mostly for companionship and\nstress relief for soldiers.",
+    "B": "These dogs are generally involved in ceremonial roles and\nparade formations.",
+    "C": "Military dogs are essential field operatives with specialized\nskills for real-time threats.",
+    "D": "They are deployed occasionally in supportive roles but\nrarely during combat situations.",
+    "E": "Dogs are preferred mainly for their obedience and general\ndiscipline in camps."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nIn the world of armed forces, dogs play an extraordinary role\nthat goes far beyond companionship. They serve as trackers,\nguards, messengers, and protectors, often working in harsh\nterrains and unpredictable missions. Military dogs are\nessential for detecting hidden explosives, tracking infiltrators,\nand alerting troops to potential threats. Their sharp instincts,\nunmatched loyalty, and rigorous preparation make them\nindispensable partners in critical operations. They are not\njust supporting figures; they are front-line defenders. Far\nfrom being fillers in military structures, these brave animals\nare sentinels, standing watch when danger lurks and acting\nwith courage when every second counts.\nAmong these remarkable canines was Snowy, a spirited dog\nwith a gleaming white coat that earned him his name. From\nthe moment he arrived at the training center, his alert eyes and\nquick learning impressed everyone. Snowy was trained at a\nspecialized military academy where he mastered complex\ncommands, learned to detect explosives, and adapted to\nchallenging terrains. He was conditioned to remain calm\nunder pressure, respond to silent signals, and work\nseamlessly with his handler. His training was not merely about\nobedience; it was about building instincts, discipline, and\ntrust.\nOnce Snowy joined the unit at a remote border post, he\nquickly became a beloved member of the team. Soldiers\nadmired his energy, while his handler relied on his sharp\nsenses during night patrols. One freezing night, the camp lay\nquiet under a pale moonlight. The soldiers were resting after\na long day when Snowy’s ears suddenly __________________. He\nsensed movement near the perimeter. Without hesitation, he\nbarked sharply and ran toward the fence, alerting the guards.\nHis timely reaction allowed the soldiers to spot and intercept\na group trying to cross the border secretly. Snowy’s vigilance\naverted a potential threat, and that night, he truly embodied\nthe role of a sentinel—watchful, fearless, and devoted.\nBeyond his operational duties, Snowy shared a deep\nemotional bond with the soldiers. He sensed when someone\nwas anxious, resting his head gently on their knees, as if\noffering silent comfort. He celebrated victories with wagging\nenthusiasm and stood quietly beside those who missed home.\nSnowy was more than a military dog; he was a loyal friend, a\ntrusted partner, and a hero in his own right. His story reflects\nthe invaluable role dogs play in safeguarding lives and\nsupporting those who protect the nation.",
+   "explanation": "The passage emphasizes the front-line role of military\ndogs in real-time operations such as detecting explosives,\nalerting soldiers, and tracking infiltrators. Option (c)\ncaptures this most accurately. Options (a), (b), (d), and (e)\neither undermine their operational importance or focus on\nlimited aspects not central to the passage.\nAnalysis:\nThe passage clearly mentions that dogs “serve as trackers,\nguards, messengers, and protectors”, and are crucial for\n“detecting hidden explosives, tracking infiltrators, and\nalerting troops to potential threats.”\nIt emphasizes that they are “front-line defenders” and\n“indispensable partners in critical operations.”\nThis directly supports option (c).\n(a) Incorrect\n• While the passage does mention their emotional bond with\nsoldiers, their primary role is operational, not merely\ncompanionship or stress relief.\n(b) Incorrect\n• There is no reference to ceremonial or parade roles\nanywhere in the passage.\n(d) Incorrect\n• The passage explicitly says they are not just supporting\nfigures but front-line defenders, which contradicts this\nstatement.\n(e) Incorrect\n• Obedience and discipline are mentioned as part of their\ntraining, but the main focus is their"
+  },
+  {
+   "id": "2025-q39",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most suitable word to fill the given blank.",
+   "options": {
+    "A": "flattened down",
+    "B": "tuned out",
+    "C": "perked up",
+    "D": "drooped slowly",
+    "E": "looked away"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nIn the world of armed forces, dogs play an extraordinary role\nthat goes far beyond companionship. They serve as trackers,\nguards, messengers, and protectors, often working in harsh\nterrains and unpredictable missions. Military dogs are\nessential for detecting hidden explosives, tracking infiltrators,\nand alerting troops to potential threats. Their sharp instincts,\nunmatched loyalty, and rigorous preparation make them\nindispensable partners in critical operations. They are not\njust supporting figures; they are front-line defenders. Far\nfrom being fillers in military structures, these brave animals\nare sentinels, standing watch when danger lurks and acting\nwith courage when every second counts.\nAmong these remarkable canines was Snowy, a spirited dog\nwith a gleaming white coat that earned him his name. From\nthe moment he arrived at the training center, his alert eyes and\nquick learning impressed everyone. Snowy was trained at a\nspecialized military academy where he mastered complex\ncommands, learned to detect explosives, and adapted to\nchallenging terrains. He was conditioned to remain calm\nunder pressure, respond to silent signals, and work\nseamlessly with his handler. His training was not merely about\nobedience; it was about building instincts, discipline, and\ntrust.\nOnce Snowy joined the unit at a remote border post, he\nquickly became a beloved member of the team. Soldiers\nadmired his energy, while his handler relied on his sharp\nsenses during night patrols. One freezing night, the camp lay\nquiet under a pale moonlight. The soldiers were resting after\na long day when Snowy’s ears suddenly __________________. He\nsensed movement near the perimeter. Without hesitation, he\nbarked sharply and ran toward the fence, alerting the guards.\nHis timely reaction allowed the soldiers to spot and intercept\na group trying to cross the border secretly. Snowy’s vigilance\naverted a potential threat, and that night, he truly embodied\nthe role of a sentinel—watchful, fearless, and devoted.\nBeyond his operational duties, Snowy shared a deep\nemotional bond with the soldiers. He sensed when someone\nwas anxious, resting his head gently on their knees, as if\noffering silent comfort. He celebrated victories with wagging\nenthusiasm and stood quietly beside those who missed home.\nSnowy was more than a military dog; he was a loyal friend, a\ntrusted partner, and a hero in his own right. His story reflects\nthe invaluable role dogs play in safeguarding lives and\nsupporting those who protect the nation.",
+   "explanation": "In the passage, the phrase is:\n“The soldiers were resting after a long day when Snowy’s ears\nsuddenly perked up.”\nThis indicates alertness or sudden attention, suggesting\nSnowy detected something unusual.\nAnalysis:\n(c) perked up – Correct\n• English meaning: became alert or attentive suddenly\n• Hindi meaning: खडे हो जाना / सतिश हो जाना (िानों िा अिानि िौिन्ना होना)\n• Example: The dog’s ears perked up when it heard a noise\noutside.\n• Why correct:\n• The context describes Snowy sensing movement near the\nperimeter. “Perked up” fits naturally as it expresses sudden\nalertness and attentiveness — a typical reaction of a trained\ndog detecting something unusual.\n(a) flattened down\n• English meaning: ears lying back against the head (often\nindicating fear or submission)\n• Hindi meaning: झुि जाना / नीिे दब जाना\n• Example: The dog’s ears flattened down in fear.\n• Why wrong: This doesn’t match Snowy’s alert reaction.\n(b) tuned out\n• English meaning: stopped paying attention\n• Hindi meaning: ध्यान हटाना / अनदेखा िरना\n• Example: He tuned out during the boring lecture.\n• Why wrong: Opposite meaning — Snowy became more\nalert, not less.\n(d) drooped slowly\n• English meaning: hung down limply, showing "
+  },
+  {
+   "id": "2025-q40",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following is NOT TRUE according to the\npassage?",
+   "options": {
+    "A": "Snowy was recognized early on for his ability to adapt to\nsilent cues.",
+    "B": "The soldiers trusted Snowy with night-time surveillance\nresponsibilities.",
+    "C": "Snowy’s training included emotional sensitivity training\ntowards soldiers.",
+    "D": "Snowy demonstrated promptness in averting a potential\nborder infiltration.",
+    "E": "Snowy played a meaningful role in both operational and\nemotional support capacities."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nIn the world of armed forces, dogs play an extraordinary role\nthat goes far beyond companionship. They serve as trackers,\nguards, messengers, and protectors, often working in harsh\nterrains and unpredictable missions. Military dogs are\nessential for detecting hidden explosives, tracking infiltrators,\nand alerting troops to potential threats. Their sharp instincts,\nunmatched loyalty, and rigorous preparation make them\nindispensable partners in critical operations. They are not\njust supporting figures; they are front-line defenders. Far\nfrom being fillers in military structures, these brave animals\nare sentinels, standing watch when danger lurks and acting\nwith courage when every second counts.\nAmong these remarkable canines was Snowy, a spirited dog\nwith a gleaming white coat that earned him his name. From\nthe moment he arrived at the training center, his alert eyes and\nquick learning impressed everyone. Snowy was trained at a\nspecialized military academy where he mastered complex\ncommands, learned to detect explosives, and adapted to\nchallenging terrains. He was conditioned to remain calm\nunder pressure, respond to silent signals, and work\nseamlessly with his handler. His training was not merely about\nobedience; it was about building instincts, discipline, and\ntrust.\nOnce Snowy joined the unit at a remote border post, he\nquickly became a beloved member of the team. Soldiers\nadmired his energy, while his handler relied on his sharp\nsenses during night patrols. One freezing night, the camp lay\nquiet under a pale moonlight. The soldiers were resting after\na long day when Snowy’s ears suddenly __________________. He\nsensed movement near the perimeter. Without hesitation, he\nbarked sharply and ran toward the fence, alerting the guards.\nHis timely reaction allowed the soldiers to spot and intercept\na group trying to cross the border secretly. Snowy’s vigilance\naverted a potential threat, and that night, he truly embodied\nthe role of a sentinel—watchful, fearless, and devoted.\nBeyond his operational duties, Snowy shared a deep\nemotional bond with the soldiers. He sensed when someone\nwas anxious, resting his head gently on their knees, as if\noffering silent comfort. He celebrated victories with wagging\nenthusiasm and stood quietly beside those who missed home.\nSnowy was more than a military dog; he was a loyal friend, a\ntrusted partner, and a hero in his own right. His story reflects\nthe invaluable role dogs play in safeguarding lives and\nsupporting those who protect the nation.",
+   "explanation": "The passage shows Snowy naturally sensed emotional\nstates and provided comfort, but it does not state that\nemotional sensitivity was part of his formal training.\nTherefore, option (c) is not true.\nThe passage mentions Snowy was emotionally sensitive to\nsoldiers — he comforted anxious soldiers by resting his head\non their knees, celebrated victories, and stood quietly beside\nthose who missed home.\nHowever, this emotional connection developed naturally,\nnot as part of his formal military training. His training\nfocused on mastering commands, detecting explosives,\nadapting to terrains, staying calm, and responding to signals\n— not emotional sensitivity.\nAnalysis:\n(a) TRUE\n• Snowy was trained to respond to silent signals, and his\nalert eyes and quick learning were recognized early at the\ntraining center.\n(b) TRUE\n• The passage says: “his handler relied on his sharp senses\nduring night patrols”, which clearly indicates trust during\nsurveillance duties.\n(d) TRUE\n• Snowy’s prompt reaction to movement near the perimeter\nalerted soldiers, who then intercepted infiltrators. This\nshows he acted swiftly to prevent a threat.\n(e) TRUE\n• The passage explicitly mentions both his operational role\n(d"
+  },
+  {
+   "id": "2025-q41",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following statements is correct as per the\ninformation in the passage?",
+   "options": {
+    "A": "Dogs like Snowy operate under constant supervision due\nto their unpredictable behavior.",
+    "B": "Snowy's quick actions resulted in capturing multiple\nterrorists attempting a direct assault.",
+    "C": "Emotional bonds between military dogs and soldiers\ndevelop mainly through training exercises.",
+    "D": "Snowy adapted to hostile environments and acted\nproactively during critical moments.",
+    "E": "Military dogs are used primarily to bridge the\ncommunication gap between different units."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nIn the world of armed forces, dogs play an extraordinary role\nthat goes far beyond companionship. They serve as trackers,\nguards, messengers, and protectors, often working in harsh\nterrains and unpredictable missions. Military dogs are\nessential for detecting hidden explosives, tracking infiltrators,\nand alerting troops to potential threats. Their sharp instincts,\nunmatched loyalty, and rigorous preparation make them\nindispensable partners in critical operations. They are not\njust supporting figures; they are front-line defenders. Far\nfrom being fillers in military structures, these brave animals\nare sentinels, standing watch when danger lurks and acting\nwith courage when every second counts.\nAmong these remarkable canines was Snowy, a spirited dog\nwith a gleaming white coat that earned him his name. From\nthe moment he arrived at the training center, his alert eyes and\nquick learning impressed everyone. Snowy was trained at a\nspecialized military academy where he mastered complex\ncommands, learned to detect explosives, and adapted to\nchallenging terrains. He was conditioned to remain calm\nunder pressure, respond to silent signals, and work\nseamlessly with his handler. His training was not merely about\nobedience; it was about building instincts, discipline, and\ntrust.\nOnce Snowy joined the unit at a remote border post, he\nquickly became a beloved member of the team. Soldiers\nadmired his energy, while his handler relied on his sharp\nsenses during night patrols. One freezing night, the camp lay\nquiet under a pale moonlight. The soldiers were resting after\na long day when Snowy’s ears suddenly __________________. He\nsensed movement near the perimeter. Without hesitation, he\nbarked sharply and ran toward the fence, alerting the guards.\nHis timely reaction allowed the soldiers to spot and intercept\na group trying to cross the border secretly. Snowy’s vigilance\naverted a potential threat, and that night, he truly embodied\nthe role of a sentinel—watchful, fearless, and devoted.\nBeyond his operational duties, Snowy shared a deep\nemotional bond with the soldiers. He sensed when someone\nwas anxious, resting his head gently on their knees, as if\noffering silent comfort. He celebrated victories with wagging\nenthusiasm and stood quietly beside those who missed home.\nSnowy was more than a military dog; he was a loyal friend, a\ntrusted partner, and a hero in his own right. His story reflects\nthe invaluable role dogs play in safeguarding lives and\nsupporting those who protect the nation.",
+   "explanation": "Option (d) is correct – Snowy was trained to operate\nunder pressure and responded quickly during the infiltration\nattempt.\nThe passage clearly mentions:\n• Snowy “adapted to challenging terrains” during training.\n• He “sensed movement near the perimeter” and alerted\nthe guards without hesitation, preventing infiltration.\n• These details confirm that Snowy adapted well to harsh\nconditions and acted proactively during critical situations.\nAnalysis:\n(a) Incorrect\n• The passage portrays military dogs, including Snowy, as\nhighly trained and dependable, not unpredictable. In fact,\nthey are trusted for independent alertness during night\npatrols.\n(b) Incorrect\n• The passage states Snowy helped intercept a group trying\nto cross the border secretly, but it does not say anything\nabout multiple terrorists or a direct assault.\n(c) Incorrect\n• Emotional bonds developed through daily interactions and\nshared experiences, not through formal training exercises.\nThe passage describes Snowy comforting soldiers\nemotionally, which is not part of training.\n(e) Incorrect\n• Military dogs are described as trackers, guards, messengers,\nand protectors. They are not used to bridge communication\ngaps between uni"
+  },
+  {
+   "id": "2025-q42",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct synonym of the word “sentinel” as\nused in the passage:",
+   "options": {
+    "A": "officer",
+    "B": "guardian",
+    "C": "warrior",
+    "D": "protectorate",
+    "E": "disciplinarian"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nIn the world of armed forces, dogs play an extraordinary role\nthat goes far beyond companionship. They serve as trackers,\nguards, messengers, and protectors, often working in harsh\nterrains and unpredictable missions. Military dogs are\nessential for detecting hidden explosives, tracking infiltrators,\nand alerting troops to potential threats. Their sharp instincts,\nunmatched loyalty, and rigorous preparation make them\nindispensable partners in critical operations. They are not\njust supporting figures; they are front-line defenders. Far\nfrom being fillers in military structures, these brave animals\nare sentinels, standing watch when danger lurks and acting\nwith courage when every second counts.\nAmong these remarkable canines was Snowy, a spirited dog\nwith a gleaming white coat that earned him his name. From\nthe moment he arrived at the training center, his alert eyes and\nquick learning impressed everyone. Snowy was trained at a\nspecialized military academy where he mastered complex\ncommands, learned to detect explosives, and adapted to\nchallenging terrains. He was conditioned to remain calm\nunder pressure, respond to silent signals, and work\nseamlessly with his handler. His training was not merely about\nobedience; it was about building instincts, discipline, and\ntrust.\nOnce Snowy joined the unit at a remote border post, he\nquickly became a beloved member of the team. Soldiers\nadmired his energy, while his handler relied on his sharp\nsenses during night patrols. One freezing night, the camp lay\nquiet under a pale moonlight. The soldiers were resting after\na long day when Snowy’s ears suddenly __________________. He\nsensed movement near the perimeter. Without hesitation, he\nbarked sharply and ran toward the fence, alerting the guards.\nHis timely reaction allowed the soldiers to spot and intercept\na group trying to cross the border secretly. Snowy’s vigilance\naverted a potential threat, and that night, he truly embodied\nthe role of a sentinel—watchful, fearless, and devoted.\nBeyond his operational duties, Snowy shared a deep\nemotional bond with the soldiers. He sensed when someone\nwas anxious, resting his head gently on their knees, as if\noffering silent comfort. He celebrated victories with wagging\nenthusiasm and stood quietly beside those who missed home.\nSnowy was more than a military dog; he was a loyal friend, a\ntrusted partner, and a hero in his own right. His story reflects\nthe invaluable role dogs play in safeguarding lives and\nsupporting those who protect the nation.",
+   "explanation": "A sentinel is someone who keeps watch or guards an\narea. “Guardian” fits this meaning precisely.\n(b) guardian – Correct\n• English meaning: a person or being who guards or protects\nsomething or someone\n• Hindi meaning: रक्षि / पहरेदार / संरक्षि\n• Example: The lighthouse stood as a guardian over the rocky\nshore.\n• Why correct:\n• In the passage, “sentinel” refers to dogs acting as watchful\nprotectors, guarding troops and alerting them to danger.\n“Guardian” captures this meaning accurately.\nMeanings:\n(a) officer\n• English meaning: a person holding a position of authority\nin the armed forces\n• Hindi meaning: अकधिारी\n• Example: The officer led the squad into the field.\n• Why wrong: A sentinel is not necessarily an officer; it’s\nsomeone or something that keeps watch.\n(c) warrior\n• English meaning: a person engaged in warfare\n• Hindi meaning: योद्धा / सैकनि\n• Example: The warrior fought bravely.\n• Why wrong: A sentinel guards and watches, not\nnecessarily fights like a warrior.\n(d) protectorate\n• English meaning: a state controlled and protected by\nanother\n• Hindi meaning: संरकक्षत प्रदेश / आकित राज्य\n• Example: The island became a protectorate under the\nempire.\n• Why wrong: This is a polit"
+  },
+  {
+   "id": "2025-q43",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why is Snowy's reaction on the freezing night a\nsignificant event in the narrative?",
+   "options": {
+    "A": "It reveals how animals tend to become hyperactive in\ncolder temperatures.",
+    "B": "It highlights the failure of automated systems to detect\nintruders.",
+    "C": "It exemplifies how a trained dog can respond faster than\nhuman guards.",
+    "D": "It marks the first instance of Snowy disobeying his\nhandler’s commands.",
+    "E": "It shows how dogs can create panic in secure areas if not\ntrained properly."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nIn the world of armed forces, dogs play an extraordinary role\nthat goes far beyond companionship. They serve as trackers,\nguards, messengers, and protectors, often working in harsh\nterrains and unpredictable missions. Military dogs are\nessential for detecting hidden explosives, tracking infiltrators,\nand alerting troops to potential threats. Their sharp instincts,\nunmatched loyalty, and rigorous preparation make them\nindispensable partners in critical operations. They are not\njust supporting figures; they are front-line defenders. Far\nfrom being fillers in military structures, these brave animals\nare sentinels, standing watch when danger lurks and acting\nwith courage when every second counts.\nAmong these remarkable canines was Snowy, a spirited dog\nwith a gleaming white coat that earned him his name. From\nthe moment he arrived at the training center, his alert eyes and\nquick learning impressed everyone. Snowy was trained at a\nspecialized military academy where he mastered complex\ncommands, learned to detect explosives, and adapted to\nchallenging terrains. He was conditioned to remain calm\nunder pressure, respond to silent signals, and work\nseamlessly with his handler. His training was not merely about\nobedience; it was about building instincts, discipline, and\ntrust.\nOnce Snowy joined the unit at a remote border post, he\nquickly became a beloved member of the team. Soldiers\nadmired his energy, while his handler relied on his sharp\nsenses during night patrols. One freezing night, the camp lay\nquiet under a pale moonlight. The soldiers were resting after\na long day when Snowy’s ears suddenly __________________. He\nsensed movement near the perimeter. Without hesitation, he\nbarked sharply and ran toward the fence, alerting the guards.\nHis timely reaction allowed the soldiers to spot and intercept\na group trying to cross the border secretly. Snowy’s vigilance\naverted a potential threat, and that night, he truly embodied\nthe role of a sentinel—watchful, fearless, and devoted.\nBeyond his operational duties, Snowy shared a deep\nemotional bond with the soldiers. He sensed when someone\nwas anxious, resting his head gently on their knees, as if\noffering silent comfort. He celebrated victories with wagging\nenthusiasm and stood quietly beside those who missed home.\nSnowy was more than a military dog; he was a loyal friend, a\ntrusted partner, and a hero in his own right. His story reflects\nthe invaluable role dogs play in safeguarding lives and\nsupporting those who protect the nation.",
+   "explanation": "The passage describes Snowy’s immediate and alert\nresponse to danger, allowing soldiers to intercept\nintruders—demonstrating how instinct and training made\nhim act faster than humans.\nThe passage describes how Snowy’s ears perked up, he\nsensed movement, and alerted the guards immediately,\nleading to the interception of a group trying to cross the\nborder secretly.\nHis timely reaction was crucial in averting a potential\nthreat, demonstrating that a trained dog can detect and\nrespond to danger more quickly than humans.\nOption (c) reflects this significance.\nAnalysis:\n(a) Incorrect\n• The narrative does not mention anything about animals\nbecoming hyperactive in cold weather. The focus is on\nalertness and training, not temperature effects.\n(b) Incorrect\n• There is no reference to automated systems failing. The\nemphasis is on Snowy’s vigilance, not a technological failure.\n(d) Incorrect\n• Snowy did not disobey his handler; he acted instinctively\nand correctly, aligning with his training.\n(e) Incorrect\n• Snowy’s reaction was calculated and effective, not panic-\ninducing. The passage portrays him as alert and disciplined."
+  },
+  {
+   "id": "2025-q44",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Identify the incorrect statement from the options\nbelow:",
+   "options": {
+    "A": "Snowy’s bond with the soldiers helped him recognize their\nemotional states.",
+    "B": "Dogs in the army are trained in both physical endurance\nand situational response.",
+    "C": "Snowy's white coat was the primary reason for his\nplacement at the snowy border.",
+    "D": "The narrative uses Snowy's experience to exemplify the\nrole of military dogs.",
+    "E": "Dogs like Snowy act without hesitation when sensing\nsuspicious activity."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nIn the world of armed forces, dogs play an extraordinary role\nthat goes far beyond companionship. They serve as trackers,\nguards, messengers, and protectors, often working in harsh\nterrains and unpredictable missions. Military dogs are\nessential for detecting hidden explosives, tracking infiltrators,\nand alerting troops to potential threats. Their sharp instincts,\nunmatched loyalty, and rigorous preparation make them\nindispensable partners in critical operations. They are not\njust supporting figures; they are front-line defenders. Far\nfrom being fillers in military structures, these brave animals\nare sentinels, standing watch when danger lurks and acting\nwith courage when every second counts.\nAmong these remarkable canines was Snowy, a spirited dog\nwith a gleaming white coat that earned him his name. From\nthe moment he arrived at the training center, his alert eyes and\nquick learning impressed everyone. Snowy was trained at a\nspecialized military academy where he mastered complex\ncommands, learned to detect explosives, and adapted to\nchallenging terrains. He was conditioned to remain calm\nunder pressure, respond to silent signals, and work\nseamlessly with his handler. His training was not merely about\nobedience; it was about building instincts, discipline, and\ntrust.\nOnce Snowy joined the unit at a remote border post, he\nquickly became a beloved member of the team. Soldiers\nadmired his energy, while his handler relied on his sharp\nsenses during night patrols. One freezing night, the camp lay\nquiet under a pale moonlight. The soldiers were resting after\na long day when Snowy’s ears suddenly __________________. He\nsensed movement near the perimeter. Without hesitation, he\nbarked sharply and ran toward the fence, alerting the guards.\nHis timely reaction allowed the soldiers to spot and intercept\na group trying to cross the border secretly. Snowy’s vigilance\naverted a potential threat, and that night, he truly embodied\nthe role of a sentinel—watchful, fearless, and devoted.\nBeyond his operational duties, Snowy shared a deep\nemotional bond with the soldiers. He sensed when someone\nwas anxious, resting his head gently on their knees, as if\noffering silent comfort. He celebrated victories with wagging\nenthusiasm and stood quietly beside those who missed home.\nSnowy was more than a military dog; he was a loyal friend, a\ntrusted partner, and a hero in his own right. His story reflects\nthe invaluable role dogs play in safeguarding lives and\nsupporting those who protect the nation.",
+   "explanation": "The passage states that Snowy was named for his white\ncoat, but it does not imply that this was why he was posted to\na snowy border area. The passage mentions that Snowy got\nhis name because of his gleaming white coat, but nowhere\ndoes it state that this was the reason for his posting at a\nsnowy border. His placement was linked to his training,\nskills, and operational readiness, not his appearance.\nTherefore, (c) is logically incorrect. Others are justified or\ndirectly supported.\nAnalysis:\n(a) Correct\n• The passage clearly says Snowy could sense when\nsomeone was anxious, and would rest his head gently on\ntheir knees, showing emotional awareness through his bond\nwith soldiers.\n(b) Correct\n• Snowy was trained to master complex commands, detect\nexplosives, and adapt to challenging terrains, proving\ntraining in physical endurance and situational response.\n(d) Correct\n• Snowy’s story is used as a representative example to\nhighlight the indispensable role of military dogs in\noperations and emotional support.\n(e) Correct\n• On the freezing night, Snowy’s ears perked up, he barked\nsharply, and alerted the guards immediately, showing he\nacted without hesitation when sensing danger."
+  },
+  {
+   "id": "2025-q45",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words will fit in the given blank\n(A)?",
+   "options": {
+    "A": "built",
+    "B": "given",
+    "C": "taken",
+    "D": "produced",
+    "E": "shifted"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (45-50): In the following passage there are\nblanks, each of which has been denoted by letters. For\neach blank, five options are given. Choose the most\nappropriate word from the options that fits the blank\nappropriately.\nMedical research in Country X has recently ____(A)____ a\nremarkable step by combining modern science with ancient\ndiscoveries. During a/an ____(B)____ in a remote desert region,\nthe archaeological department unearthed ancient ruins\nbelieved to be more than two thousand years old. Among the\nartifacts and broken pottery, researchers found a nearly intact\nhuman skeleton. This discovery opened the door to a unique\n____(C)____ between archaeologists and medical scientists.\nThe team decided to reconstruct the skeleton using advanced\nimaging and 3D modeling techniques. Each bone was carefully\nscanned to ____(D)____ the physical structure and study the\nindividual’s health conditions. Early findings revealed signs of\njoint wear, healed fractures, and dental patterns that gave\nclues about diet and lifestyle. Interestingly, traces on some\nbones suggested the use of basic surgical techniques,\nindicating a surprisingly advanced medical understanding in\nancient times.\nThis interdisciplinary research provided valuable ____(E)____\nnot only into historical practices but also into genetic traits\nand disease patterns relevant today. By merging archaeology\nwith medical science, Country X demonstrated how ancient\n____(F)____ can guide modern research. Through this\nreconstruction, the past was revived, offering a clearer picture\nof human history and medical evolution.",
+   "explanation": "“Has recently taken a remarkable step” is a standard\ncollocation meaning to make progress or initiate a significant\naction.\n(a) “built” a step is incorrect; (b) “given” a step is unidiomatic;\n(d) “produced” a step is illogical; (e) “shifted” a step doesn't fit\nthe intended meaning.\nMeanings:\n(c) taken – Correct\n• English meaning: to make or perform an action\n• Hindi meaning: उठाना / िरना (िदम या िायश)\n• Example: The company has taken a big step towards digital\ntransformation.\n(a) built\n• English meaning: to construct or create something physical\n• Hindi meaning: बनाना / कनमाशर् िरना\n• Example: They built a bridge over the river.\n(b) given\n• English meaning: to provide or offer something\n• Hindi meaning: देना / प्रदान िरना\n• Example: She has given him a book.\n(d) produced\n• English meaning: to create or manufacture\n• Hindi meaning: उत्पन्न िरना / बनाना\n• Example: The factory produced thousands of toys last year.\n(e) shifted\n• English meaning: to move from one place or position to\nanother\n• Hindi meaning: स्थानांतररत िरना / बदिना\n• Example: He shifted the table near the window."
+  },
+  {
+   "id": "2025-q46",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words will fit in the given blank\n(B)?",
+   "options": {
+    "A": "excavation",
+    "B": "production",
+    "C": "elevation",
+    "D": "execution",
+    "E": "implementation"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (45-50): In the following passage there are\nblanks, each of which has been denoted by letters. For\neach blank, five options are given. Choose the most\nappropriate word from the options that fits the blank\nappropriately.\nMedical research in Country X has recently ____(A)____ a\nremarkable step by combining modern science with ancient\ndiscoveries. During a/an ____(B)____ in a remote desert region,\nthe archaeological department unearthed ancient ruins\nbelieved to be more than two thousand years old. Among the\nartifacts and broken pottery, researchers found a nearly intact\nhuman skeleton. This discovery opened the door to a unique\n____(C)____ between archaeologists and medical scientists.\nThe team decided to reconstruct the skeleton using advanced\nimaging and 3D modeling techniques. Each bone was carefully\nscanned to ____(D)____ the physical structure and study the\nindividual’s health conditions. Early findings revealed signs of\njoint wear, healed fractures, and dental patterns that gave\nclues about diet and lifestyle. Interestingly, traces on some\nbones suggested the use of basic surgical techniques,\nindicating a surprisingly advanced medical understanding in\nancient times.\nThis interdisciplinary research provided valuable ____(E)____\nnot only into historical practices but also into genetic traits\nand disease patterns relevant today. By merging archaeology\nwith medical science, Country X demonstrated how ancient\n____(F)____ can guide modern research. Through this\nreconstruction, the past was revived, offering a clearer picture\nof human history and medical evolution.",
+   "explanation": "The context involves archaeological work in a desert\nregion. “During an excavation” means a digging process to\nuncover remains.\n(b) “production” refers to manufacturing; (c) “elevation” is\nabout raising; (d) “execution” is about carrying out an action;\n(e) “implementation” is about putting a plan into effect. None\nmatch the archaeological context.\nMeanings:\n(a) excavation – Correct\n• English meaning: the process of digging to find buried\nremains\n• Hindi meaning: खुदाई / उत्खनन\n• Example: The excavation revealed several ancient coins.\n(b) production\n• English meaning: the act of making or creating goods\n• Hindi meaning: उत्पादन\n• Example: The production of sugar increased last year.\n(c) elevation\n• English meaning: the act of raising or being raised to a\nhigher position\n• Hindi meaning: ऊँिाई / पदोन्नकत\n• Example: The city is at a high elevation above sea level.\n(d) execution\n• English meaning: the act of carrying out a plan or task\n• Hindi meaning: कियान्ियन / िायाशन्ियन\n• Example: The execution of the plan was flawless.\n(e) implementation\n• English meaning: the process of putting a plan into action\n• Hindi meaning: अमि / िायाशन्ियन\n• Example: The implementation of new rules took p"
+  },
+  {
+   "id": "2025-q47",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words will fit in the given blank\n(C)?",
+   "options": {
+    "A": "continuation",
+    "B": "collaboration",
+    "C": "joint",
+    "D": "merge",
+    "E": "togetherness"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (45-50): In the following passage there are\nblanks, each of which has been denoted by letters. For\neach blank, five options are given. Choose the most\nappropriate word from the options that fits the blank\nappropriately.\nMedical research in Country X has recently ____(A)____ a\nremarkable step by combining modern science with ancient\ndiscoveries. During a/an ____(B)____ in a remote desert region,\nthe archaeological department unearthed ancient ruins\nbelieved to be more than two thousand years old. Among the\nartifacts and broken pottery, researchers found a nearly intact\nhuman skeleton. This discovery opened the door to a unique\n____(C)____ between archaeologists and medical scientists.\nThe team decided to reconstruct the skeleton using advanced\nimaging and 3D modeling techniques. Each bone was carefully\nscanned to ____(D)____ the physical structure and study the\nindividual’s health conditions. Early findings revealed signs of\njoint wear, healed fractures, and dental patterns that gave\nclues about diet and lifestyle. Interestingly, traces on some\nbones suggested the use of basic surgical techniques,\nindicating a surprisingly advanced medical understanding in\nancient times.\nThis interdisciplinary research provided valuable ____(E)____\nnot only into historical practices but also into genetic traits\nand disease patterns relevant today. By merging archaeology\nwith medical science, Country X demonstrated how ancient\n____(F)____ can guide modern research. Through this\nreconstruction, the past was revived, offering a clearer picture\nof human history and medical evolution.",
+   "explanation": "The sentence talks about archaeologists and medical\nscientists working together. The right word is\n“collaboration.”\n(a) “continuation” means carrying on; (c) “joint” is an\nadjective, not fitting grammatically; (d) “merge” is a verb; (e)\n“togetherness” is informal and emotional in tone.\nMeanings:\n(b) collaboration – Correct\n• English meaning: working together with someone to\nachieve a common goal\n• Hindi meaning: सहयोग / साझेदारी\n• Example: The two teams worked in close collaboration to\nsolve the problem.\n(a) continuation\n• English meaning: the act of carrying something on\n• Hindi meaning: जारी रहना / कनरंतरता\n• Example: The continuation of the project depends on\nfunding.\n(c) joint\n• English meaning: shared by two or more; combined\n• Hindi meaning: संयुि / कमिाजुिा\n• Example: They opened a joint account.\n(d) merge\n• English meaning: to combine into a single unit\n• Hindi meaning: कििय होना / कमि जाना\n• Example: The two companies decided to merge.\n(e) togetherness\n• English meaning: the state of being close to others\n• Hindi meaning: एिता / साथ होना\n• Example: Festivals bring a sense of togetherness among\npeople."
+  },
+  {
+   "id": "2025-q48",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words will fit in the given blank\n(D)?",
+   "options": {
+    "A": "initiate",
+    "B": "entangle",
+    "C": "chain",
+    "D": "recreate",
+    "E": "revolve"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (45-50): In the following passage there are\nblanks, each of which has been denoted by letters. For\neach blank, five options are given. Choose the most\nappropriate word from the options that fits the blank\nappropriately.\nMedical research in Country X has recently ____(A)____ a\nremarkable step by combining modern science with ancient\ndiscoveries. During a/an ____(B)____ in a remote desert region,\nthe archaeological department unearthed ancient ruins\nbelieved to be more than two thousand years old. Among the\nartifacts and broken pottery, researchers found a nearly intact\nhuman skeleton. This discovery opened the door to a unique\n____(C)____ between archaeologists and medical scientists.\nThe team decided to reconstruct the skeleton using advanced\nimaging and 3D modeling techniques. Each bone was carefully\nscanned to ____(D)____ the physical structure and study the\nindividual’s health conditions. Early findings revealed signs of\njoint wear, healed fractures, and dental patterns that gave\nclues about diet and lifestyle. Interestingly, traces on some\nbones suggested the use of basic surgical techniques,\nindicating a surprisingly advanced medical understanding in\nancient times.\nThis interdisciplinary research provided valuable ____(E)____\nnot only into historical practices but also into genetic traits\nand disease patterns relevant today. By merging archaeology\nwith medical science, Country X demonstrated how ancient\n____(F)____ can guide modern research. Through this\nreconstruction, the past was revived, offering a clearer picture\nof human history and medical evolution.",
+   "explanation": "“Each bone was carefully scanned to recreate the\nphysical structure” fits perfectly, as it refers to digitally\nreconstructing the skeleton.\n(a) “initiate” means to begin something, not to reconstruct; (b)\n“entangle” means to twist together; (c) “chain” is unrelated;\n(e) “revolve” means to rotate around something.\nMeanings:\n(d) recreate – Correct\n• English meaning: to make something again; to reproduce\n• Hindi meaning: पुनकनशमाशर् िरना / दोबारा बनाना\n• Example: The artist recreated the scene beautifully.\n(a) initiate\n• English meaning: to start something\n• Hindi meaning: आरंभ िरना / शुरू िरना\n• Example: They initiated a new health campaign.\n(b) entangle\n• English meaning: to twist or trap in something\n• Hindi meaning: उिझाना / फँसाना\n• Example: The kite was entangled in the wires.\n(c) chain\n• English meaning: to fasten or connect with a chain\n• Hindi meaning: जंजीर स ेबांधना\n• Example: The dog was chained near the gate.\n(e) revolve\n• English meaning: to move around a central point\n• Hindi meaning: घूमना / पररिमा िरना\n• Example: The earth revolves around the sun."
+  },
+  {
+   "id": "2025-q49",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words will fit in the given blank\n(E)?",
+   "options": {
+    "A": "point",
+    "B": "intuition",
+    "C": "perceiving",
+    "D": "understands",
+    "E": "insights"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (45-50): In the following passage there are\nblanks, each of which has been denoted by letters. For\neach blank, five options are given. Choose the most\nappropriate word from the options that fits the blank\nappropriately.\nMedical research in Country X has recently ____(A)____ a\nremarkable step by combining modern science with ancient\ndiscoveries. During a/an ____(B)____ in a remote desert region,\nthe archaeological department unearthed ancient ruins\nbelieved to be more than two thousand years old. Among the\nartifacts and broken pottery, researchers found a nearly intact\nhuman skeleton. This discovery opened the door to a unique\n____(C)____ between archaeologists and medical scientists.\nThe team decided to reconstruct the skeleton using advanced\nimaging and 3D modeling techniques. Each bone was carefully\nscanned to ____(D)____ the physical structure and study the\nindividual’s health conditions. Early findings revealed signs of\njoint wear, healed fractures, and dental patterns that gave\nclues about diet and lifestyle. Interestingly, traces on some\nbones suggested the use of basic surgical techniques,\nindicating a surprisingly advanced medical understanding in\nancient times.\nThis interdisciplinary research provided valuable ____(E)____\nnot only into historical practices but also into genetic traits\nand disease patterns relevant today. By merging archaeology\nwith medical science, Country X demonstrated how ancient\n____(F)____ can guide modern research. Through this\nreconstruction, the past was revived, offering a clearer picture\nof human history and medical evolution.",
+   "explanation": "“Provided valuable insights” is a standard phrase,\nmeaning deep understanding or revelations.\n(a) “point” doesn’t fit idiomatically; (b) “intuition” refers to\ninstinct; (c) “perceiving” is a verb; (d) “understands” is\ngrammatically incorrect.\nMeanings:\n(e) insights – Correct\n• English meaning: deep understanding of a complex\nproblem\n• Hindi meaning: गहरी समझ / अंतर्दशकि\n• Example: Her insights into human behavior are impressive.\n(a) point\n• English meaning: a particular detail or idea\n• Hindi meaning: कबंदु / बात\n• Example: He made an important point during the\ndiscussion.\n(b) intuition\n• English meaning: the ability to understand something\ninstinctively\n• Hindi meaning: अंतर्ज्ाशन / सहज र्ज्ान\n• Example: Her intuition told her something was wrong.\n(c) perceiving\n• English meaning: the act of becoming aware of something\n• Hindi meaning: समझना / अनुभि िरना\n• Example: He is good at perceiving other people's feelings.\n(d) understands\n• English meaning: grasps the meaning of something (verb)\n• Hindi meaning: समझता ह ै\n• Example: She understands the subject well."
+  },
+  {
+   "id": "2025-q50",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words will fit in the given blank\n(F)?",
+   "options": {
+    "A": "ruin",
+    "B": "remains",
+    "C": "decayed",
+    "D": "dispose",
+    "E": "excesses"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (45-50): In the following passage there are\nblanks, each of which has been denoted by letters. For\neach blank, five options are given. Choose the most\nappropriate word from the options that fits the blank\nappropriately.\nMedical research in Country X has recently ____(A)____ a\nremarkable step by combining modern science with ancient\ndiscoveries. During a/an ____(B)____ in a remote desert region,\nthe archaeological department unearthed ancient ruins\nbelieved to be more than two thousand years old. Among the\nartifacts and broken pottery, researchers found a nearly intact\nhuman skeleton. This discovery opened the door to a unique\n____(C)____ between archaeologists and medical scientists.\nThe team decided to reconstruct the skeleton using advanced\nimaging and 3D modeling techniques. Each bone was carefully\nscanned to ____(D)____ the physical structure and study the\nindividual’s health conditions. Early findings revealed signs of\njoint wear, healed fractures, and dental patterns that gave\nclues about diet and lifestyle. Interestingly, traces on some\nbones suggested the use of basic surgical techniques,\nindicating a surprisingly advanced medical understanding in\nancient times.\nThis interdisciplinary research provided valuable ____(E)____\nnot only into historical practices but also into genetic traits\nand disease patterns relevant today. By merging archaeology\nwith medical science, Country X demonstrated how ancient\n____(F)____ can guide modern research. Through this\nreconstruction, the past was revived, offering a clearer picture\nof human history and medical evolution.",
+   "explanation": "The sentence talks about how ancient findings can guide\nmodern research. “Ancient remains” (archaeological\nremains) is the correct phrase.\n(a) “ruin” (singular) doesn't collocate well; (c) “decayed” is an\nadjective; (d) “dispose” is a verb; (e) “excesses” doesn't fit the\nmeaning.\nMeanings:\n(b) remains – Correct\n• English meaning: the parts that are left of something;\nancient objects or bones\n• Hindi meaning: अिशेष / अिकशि\n• Example: Archaeologists discovered the remains of a\nRoman temple.\n(a) ruin\n• English meaning: the destroyed part of a building or city\n• Hindi meaning: खंडहर\n• Example: The castle now stands in ruins.\n(c) decayed\n• English meaning: broken down through natural processes\n• Hindi meaning: सडा-गिा / नि हुआ\n• Example: The decayed wood fell apart.\n(d) dispose\n• English meaning: to get rid of something\n• Hindi meaning: कनपटाना / छुटिारा पाना\n• Example: Please dispose of the waste properly.\n(e) excesses\n• English meaning: things that are more than needed\n• Hindi meaning: अकत / अकधिता\n• Example: The party was criticized for its excesses."
+  },
+  {
+   "id": "2025-q51",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "A word has been given in the question and used in\nthe sentences below. Identify the statements where the\nword has been used in a contextually and grammatically\ncorrect manner.\nDISCORD\n(I) There was growing discord among the team members\nafter the project deadline was missed.\n(II) The sweet discord of the violin filled the concert hall with\npeace.\n(III) Political discord between the two countries led to years\nof tension.",
+   "options": {
+    "A": "Only (I)",
+    "B": "Only (II)",
+    "C": "Both (I) and (III)",
+    "D": "Both (II) and (III)",
+    "E": "All of these"
+   },
+   "correctAnswer": "C",
+   "explanation": "Let’s analyze the word “DISCORD” carefully:\nMeaning of DISCORD\n• English: lack of agreement or harmony; conflict or tension\nbetween people, groups, or ideas.\n• Hindi: असहमकत, ििह, मतभेद, झगडा\nSentence Analysis\n(I) There was growing discord among the team members after\nthe project deadline was missed.\nCorrect Usage — Here, “discord” means conflict or\ndisagreement among team members. The sentence is both\ngrammatically and contextually correct.\n(II) The sweet discord of the violin filled the concert hall with\npeace.\nIncorrect Usage — “Discord” means lack of harmony, so it\ncannot be described as “sweet” or producing “peace.” The\ncorrect word here would be melody or harmony.\n(III) Political discord between the two countries led to years of\ntension.\nCorrect Usage — “Political discord” correctly conveys\ndisagreement or conflict between countries. Grammatically\nand contextually correct.\nCorrect Answer: (c) Both (I) and (III)\nExample for clarity:\n• Correct use: Religious discord often leads to prolonged social\nunrest.\n• Incorrect use: The discord of the choir was pleasing to the\naudience. (It should be “harmony,” not “discord.”)"
+  },
+  {
+   "id": "2025-q52",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "She couldn’t restrain her excitement upon hearing the\nnews.",
+   "options": {
+    "A": "express her excitement",
+    "B": "hide her disappointment",
+    "C": "control her excitement",
+    "D": "intensify her excitement",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (52-55): In the following question, a word or\nphrase has been highlighted in the sentence. Choose the\noption that can best replace the highlighted word or\nphrase to make the sentence both grammatically and\ncontextually correct. If no replacement is required, select\n“No replacement required” as the answer.",
+   "explanation": "Let’s analyze the question carefully:\nOriginal sentence:\n“She couldn’t restrain her excitement upon hearing the\nnews.”\nStep 1: Meaning of the key phrase\nRestrains her excitement means “to control or hold back her\nfeelings of excitement.”\n• Hindi: अपनी उत्तेजना या उत्साह िो कनयंकत्रत िरना या रोिना।\n• Example: He tried to restrain his excitement when he\nreceived the award.\nSo, the sentence means — She was so happy that she couldn’t\ncontrol her excitement.\nStep 2: Analyze each option\n(a) express her excitement\n• Meaning: To show or convey excitement openly. (अपनी उत्सुकता\nव्यक्त करना)\n• This gives the opposite meaning. The original sentence says\nshe couldn’t control her excitement, not that she expressed it\ndeliberately.\n• Incorrect.\n(b) hide her disappointment\n• Meaning: To conceal one’s sadness or letdown. (अपनी ननराशा\nनिपाना)\n• This changes both the emotion and meaning —\ndisappointment ≠ excitement.\n• Incorrect.\n(c) control her excitement\n• Meaning: To hold back or manage excitement. (अपनी उत्सुकता को\nननयनंित करना)\n• This matches perfectly with “restrain her excitement.”\n• Correct.\n(d) intensify her excitement\n• Meaning: To make the excitement stronger. (उत्साह को और बढाना)\n• This "
+  },
+  {
+   "id": "2025-q53",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The leader attempted to curb the growing unrest\namong the workers.",
+   "options": {
+    "A": "ignore the unrest",
+    "B": "control the increasing unrest",
+    "C": "provoke the unrest",
+    "D": "spread the unrest further",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (52-55): In the following question, a word or\nphrase has been highlighted in the sentence. Choose the\noption that can best replace the highlighted word or\nphrase to make the sentence both grammatically and\ncontextually correct. If no replacement is required, select\n“No replacement required” as the answer.",
+   "explanation": "Let’s analyze the question carefully:\nOriginal sentence:\n“The leader attempted to curb the growing unrest among\nthe workers.”\nStep 1: Meaning of the key phrase\nCurb the growing unrest means to control or reduce the\nincreasing dissatisfaction or agitation.\n• Hindi: बढ़ती अशांकत या असंतोष िो रोिन ेया कनयंकत्रत िरन ेिा प्रयास किया।\n• Example: The government imposed restrictions to curb\npublic unrest.\nSo, the sentence means — The leader tried to bring the\nworkers’ agitation under control.\nStep 2: Analyze each option\n(a) ignore the unrest\n• Meaning: To neglect or pay no attention to the unrest. (अशांनत\nको अनदेखा करना)\n• This changes the meaning completely — curb means to\ncontrol, not to ignore.\n• Incorrect.\n(b) control the increasing unrest\n• Meaning: To manage or restrain the rising dissatisfaction.\n(बढत ेअसंतोष को ननयनंित करना)\n• This has the exact same meaning as “curb the growing\nunrest.”\n• Grammatically and contextually correct.\n• Correct.\n(c) provoke the unrest\n• Meaning: To cause or incite the unrest. (अशांनत को भड़काना)\n• This is the opposite of “curb.”\n• Incorrect.\n(d) spread the unrest further\n• Meaning: To increase the reach or intensity of unrest. (अशांनत\nको और फैलाना)\n• Aga"
+  },
+  {
+   "id": "2025-q54",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "She tried to mask her embarrassment after making the\nmistake.",
+   "options": {
+    "A": "explain her action",
+    "B": "reveal her shame",
+    "C": "hide her discomfort",
+    "D": "increase her confidence",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (52-55): In the following question, a word or\nphrase has been highlighted in the sentence. Choose the\noption that can best replace the highlighted word or\nphrase to make the sentence both grammatically and\ncontextually correct. If no replacement is required, select\n“No replacement required” as the answer.",
+   "explanation": "Let’s analyze the question carefully:\nOriginal sentence:\n“She tried to mask her embarrassment after making the\nmistake.”\nStep 1: Meaning of the key phrase\nMask her embarrassment means to hide or conceal her\nfeelings of shame or discomfort.\n• Hindi: अपनी कझझि या शमश िो कछपाने िी िोकशश िी।\n• Example: He tried to mask his embarrassment with a\nnervous laugh.\nSo, the sentence means — She tried not to show that she felt\nembarrassed after the mistake.\nStep 2: Analyze each option\n(a) explain her action\n• Meaning: To justify or clarify what she did. (अपन ेकायय को समझाना)\n• This changes the meaning; “mask her embarrassment”\nmeans to hide feelings, not to explain actions.\n• Incorrect.\n(b) reveal her shame\n• Meaning: To show or display her shame openly. (अपनी शमय को\nनदखाना)\n• This is the opposite of “mask,” which means to hide.\n• Incorrect.\n(c) hide her discomfort\n• Meaning: To conceal her feeling of awkwardness or unease.\n(अपनी असहजता को निपाना)\n• This perfectly matches the meaning of “mask her\nembarrassment.”\n• Grammatically and contextually correct.\n• Correct.\n(d) increase her confidence\n• Meaning: To make herself feel more confident. (अपना आत्मनिश्वास\nबढाना)\n• Not related in meaning to mas"
+  },
+  {
+   "id": "2025-q55",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "She managed to temper her frustration despite the\ndelay.",
+   "options": {
+    "A": "amplify her annoyance",
+    "B": "moderate her anger",
+    "C": "dismiss her patience",
+    "D": "prolong her agitation",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (52-55): In the following question, a word or\nphrase has been highlighted in the sentence. Choose the\noption that can best replace the highlighted word or\nphrase to make the sentence both grammatically and\ncontextually correct. If no replacement is required, select\n“No replacement required” as the answer.",
+   "explanation": "Let’s analyze the question carefully:\nOriginal sentence:\n“She managed to temper her frustration despite the delay.”\nStep 1: Meaning of the key phrase\nTemper her frustration means to control, moderate, or soften\nher feelings of anger or irritation.\n• Hindi: अपनी झुंझिाहट या गुस्से िो कनयंकत्रत िरना या शांत िरना।\n• Example: He tempered his anger with patience during the\nargument.\nSo, the sentence means — She was able to keep her frustration\nunder control even though things were delayed.\nStep 2: Analyze each option\n(a) amplify her annoyance\n• Meaning: To increase or intensify her irritation. (अपनी झझुं लाहट\nको बढाना)\n• This is the opposite of temper (which means to reduce or\nsoften).\n• Incorrect.\n(b) moderate her anger\n• Meaning: To calm or reduce the intensity of her anger. (अपन े\nगुस्से को ननयंनित करना या कम करना)\n• This matches perfectly with “temper her frustration.”\n• Grammatically and contextually correct.\n• Correct.\n(c) dismiss her patience\n• Meaning: To ignore or lose her patience. (अपन े धैयय को त्यागना या\nनज़रअंदाज़ करना)\n• This doesn’t fit the meaning of “temper” and changes the\nsense of the sentence.\n• Incorrect.\n(d) prolong her agitation\n• Meaning: To make her irritation "
+  },
+  {
+   "id": "2025-q56",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "The judge have (A)/ ordered an inquiry (B)/ into the\nfinancial irregularities (C)/ reported by the media. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (56-60): Read the sentence to find out whether\nthere is any grammatical or idiomatic error in it. The\nerror, if any, will be in one part of the sentence. The\ncorresponding letter of that part is the answer. If the given\nsentence is correct as it is, then choose option ‘No error’\nas the answer response. (Ignore errors of punctuation, if\nany).",
+   "explanation": "Let’s analyze each part of the sentence carefully:\nSentence:\n“The judge have ordered an inquiry into the financial\nirregularities reported by the media.”\nPart (A): “The judge have”\nError:\nThe subject “judge” is singular, but the verb “have” is plural.\nAccording to subject–verb agreement, a singular subject\ntakes a singular verb.\nHence, “have” should be replaced with “has.”\nCorrection: The judge has ordered...\nPart (B): “ordered an inquiry”\nCorrect: Grammatically and contextually fine.\nPart (C): “into the financial irregularities”\nCorrect: The preposition “into” correctly indicates the\ninvestigation’s direction or subject.\nPart (D): “reported by the media”\nCorrect: Proper past participle usage; no error.\nCorrected Sentence:\nThe judge has ordered an inquiry into the financial\nirregularities reported by the media.\nAnswer: (a) A\nGrammar Rule:\nSubject–Verb Agreement Rule:\n• Singular subjects → singular verbs (he has, she goes, the\njudge has).\n• Plural subjects → plural verbs (they have, judges have).\nExample:\n• The teacher have corrected the papers.\n• The teacher has corrected the papers."
+  },
+  {
+   "id": "2025-q57",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "The cyberattack (A)/ was so severe (B)/ that it disrupted\nservices (C)/ across several countries yesterday. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (56-60): Read the sentence to find out whether\nthere is any grammatical or idiomatic error in it. The\nerror, if any, will be in one part of the sentence. The\ncorresponding letter of that part is the answer. If the given\nsentence is correct as it is, then choose option ‘No error’\nas the answer response. (Ignore errors of punctuation, if\nany).",
+   "explanation": "Let’s examine each part of the sentence step by step for\ngrammatical or idiomatic errors.\nSentence:\nThe cyberattack was so severe that it disrupted services\nacross several countries yesterday.\nPart (A): “The cyberattack”\nThis is correct. The noun “cyberattack” is used properly as the\nsubject of the sentence.\nPart (B): “was so severe”\nThis is grammatically correct. The structure “so + adjective”\n(so severe) is correctly used here.\nPart (C): “that it disrupted services”\nThis is also correct. The conjunction “that” properly connects\nthe result clause (“it disrupted services”) to the cause (“was so\nsevere”).\nPart (D): “across several countries yesterday”\nThis is grammatically and contextually correct. The adverb\n“yesterday” correctly indicates time, and “across several\ncountries” correctly shows the extent of the disruption.\nAll parts of the sentence are grammatically and contextually\naccurate.\nCorrect Answer: (e) No error\nExplanation:\nThe sentence follows the correct “so…that” cause–effect\nconstruction and maintains appropriate tense consistency\n(past tense “was” and “disrupted”).\nExample:\n“The storm was so strong that it uprooted trees across the\ntown.”\nSimilarly, “The cyberattack wa"
+  },
+  {
+   "id": "2025-q58",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "The government is (A)/ planning to increase (B)/ the\nnumber of EV charging station (C)/ in the next fiscal year. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (56-60): Read the sentence to find out whether\nthere is any grammatical or idiomatic error in it. The\nerror, if any, will be in one part of the sentence. The\ncorresponding letter of that part is the answer. If the given\nsentence is correct as it is, then choose option ‘No error’\nas the answer response. (Ignore errors of punctuation, if\nany).",
+   "explanation": "Let’s examine the sentence part by part:\nSentence:\nThe government is planning to increase the number of EV\ncharging station in the next fiscal year.\nPart (A): “The government is”\nCorrect. The subject “government” agrees with the singular\nverb “is.”\nPart (B): “planning to increase”\nCorrect. The infinitive “to increase” is properly used after\n“planning.”\nPart (C): “the number of EV charging station”\nIncorrect.\nHere, “station” should be plural — “stations” — because it\nrefers to multiple EV charging locations.\nThe phrase “the number of” is always followed by a plural\nnoun (though the verb remains singular).\nCorrect form: “the number of EV charging stations”\nPart (D): “in the next fiscal year”\nCorrect. The prepositional phrase is grammatically and\ncontextually accurate.\nCorrected sentence:\nThe government is planning to increase the number of EV\ncharging stations in the next fiscal year.\nAnswer: (c) C\nRule:\nWhen using “the number of + noun,” the noun must be plural.\nExample: “The number of applicants has increased.” (Not\napplicant)"
+  },
+  {
+   "id": "2025-q59",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "The journalist has being (A)/ reporting live (B)/ from the\nconflict zone (C)/ for over a week now. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (56-60): Read the sentence to find out whether\nthere is any grammatical or idiomatic error in it. The\nerror, if any, will be in one part of the sentence. The\ncorresponding letter of that part is the answer. If the given\nsentence is correct as it is, then choose option ‘No error’\nas the answer response. (Ignore errors of punctuation, if\nany).",
+   "explanation": "Let’s analyze each part carefully:\nSentence:\nThe journalist has being reporting live from the conflict zone\nfor over a week now.\nPart (A): “The journalist has being”\nIncorrect.\nThe phrase “has being” is grammatically wrong.\nAfter “has” (or “have”), we must use the past participle form\nof the verb be, which is “been,” not “being.”\nCorrect form: “has been”\nRule:\n• Present Perfect Continuous Tense structure → has/have +\nbeen + verb-ing\n• Example:\n• She has been studying for hours.\n• She has being studying for hours.\nPart (B): “reporting live” — Correct.\nPart (C): “from the conflict zone” — Correct.\nPart (D): “for over a week now.” — Correct.\nCorrected sentence:\nThe journalist has been reporting live from the conflict zone\nfor over a week now.\nAnswer: (a) A"
+  },
+  {
+   "id": "2025-q60",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Many voters (A)/ expressed their concerns (B)/ about\nhow the new law will affects (C)/ digital privacy rights. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (56-60): Read the sentence to find out whether\nthere is any grammatical or idiomatic error in it. The\nerror, if any, will be in one part of the sentence. The\ncorresponding letter of that part is the answer. If the given\nsentence is correct as it is, then choose option ‘No error’\nas the answer response. (Ignore errors of punctuation, if\nany).",
+   "explanation": "Let’s analyze each part step by step:\nSentence:\nMany voters expressed their concerns about how the new law\nwill affects digital privacy rights.\nPart (A): “Many voters” — Correct.\nPlural subject; grammatically fine.\nPart (B): “expressed their concerns” — Correct.\nVerb “expressed” correctly in past tense; no error.\nPart (C): “about how the new law will affects” — Incorrect.\nAfter “will” (a modal auxiliary), the base form of the verb\n(without “-s”) should be used.\nHere, “affects” (with -s) is incorrect; it should be “affect.”\nRule:\nAfter modals like will, shall, can, may, must, etc., always use the\nbase verb (first form).\nExample:\n(correct) She will go tomorrow.\n(incorrect) She will goes tomorrow.\nCorrect phrase: “will affect.”\nPart (D): “digital privacy rights” — Correct.\nCorrected sentence:\nMany voters expressed their concerns about how the new law\nwill affect digital privacy rights.\nAnswer: (c) C"
+  },
+  {
+   "id": "2025-q61",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Urban demand (A) projects often threaten historical\n(B) sites, prompting activists to development (C) stricter\ncultural preservation laws.",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "CBA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (61-65): For the following question, a sentence\nis provided with few highlighted words that may be\nincorrectly positioned. Choose the correct sequence to\nrearrange these words, ensuring the sentence is both\ngrammatically and contextually correct.",
+   "explanation": "Let’s analyze carefully:\nOriginal sentence:\nUrban demand (A) projects often threaten historical (B)\nsites, prompting activists to development (C) stricter cultural\npreservation laws.\nStep 1: Meanings of highlighted words\n1. Demand (A)\no English: The desire or need for goods, services, or actions.\no Hindi: माँग या आिश्यिता।\no Example: The demand for electric vehicles is increasing\nrapidly.\n2. Historical (B)\no English: Related to history or past events.\no Hindi: ऐकतहाकसि, इकतहास स ेजुडा हुआ।\no Example: The city is known for its historical monuments.\n3. Development (C)\no English: The process of growth, progress, or construction.\no Hindi: कििास, प्रगकत या कनमाशर् िी प्रकिया।\no Example: Urban development has changed the skyline of\nthe city.\nStep 2: Identifying incorrect placement\n• “Urban demand projects” → Incorrect. The phrase doesn’t\nmake sense because ‘demand projects’ is not a logical\ncombination.\n• “to development stricter laws” → Incorrect. After “to,” the\nverb form should be the base form ‘develop’, not the noun\n‘development’.\nSo, the correct logical and grammatical order should connect:\n• “Urban development projects” (makes sense as projects\nrelated to city growth).\n• “historic"
+  },
+  {
+   "id": "2025-q62",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "New enforcement (A) aim to protect user data online,\nyet regulations (B) across international platforms remains\n(C) inconsistent.",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "CBA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (61-65): For the following question, a sentence\nis provided with few highlighted words that may be\nincorrectly positioned. Choose the correct sequence to\nrearrange these words, ensuring the sentence is both\ngrammatically and contextually correct.",
+   "explanation": "Let’s analyze this step by step carefully:\nOriginal sentence:\nNew enforcement (A) aim to protect user data online, yet\nregulations (B) across international platforms remains (C)\ninconsistent.\nStep 1: Meanings of the highlighted words\n1. Enforcement (A)\no English: The act of ensuring that laws or rules are followed.\no Hindi: प्रितशन; िानूनों या कनयमों िा पािन सुकनकित िरन ेिी प्रकिया।\no Example: Strict enforcement of traffic laws reduces\naccidents.\n2. Regulations (B)\no English: Rules or laws made by authorities to control\nconduct.\no Hindi: किकनयम; कनयम या िानून जो व्यिहार िो कनयंकत्रत िरत ेहैं।\no Example: Environmental regulations are becoming more\nstringent.\n3. Remains (C)\no English: Continues to be; stays the same.\no Hindi: बना रहना, जारी रहना।\no Example: The issue remains unresolved despite several\ndiscussions.\nStep 2: Identify grammatical and contextual errors\n• “New enforcement aim…” → Incorrect because\n“enforcement” is a singular noun, so it cannot “aim.” The\nsubject performing the action should be plural —\n“regulations aim” makes sense.\n• “regulations … remains” → Incorrect subject-verb\nagreement. “Regulations” is plural, so the verb should be\n“remain,” not “remains.”\nHence, A"
+  },
+  {
+   "id": "2025-q63",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Trade tensions (A) between major businesses (B) have\ndisrupted supply chains, forcing economies (C) to diversify\ntheir sourcing strategies.",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "CBA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (61-65): For the following question, a sentence\nis provided with few highlighted words that may be\nincorrectly positioned. Choose the correct sequence to\nrearrange these words, ensuring the sentence is both\ngrammatically and contextually correct.",
+   "explanation": "Let’s carefully analyze this question:\nOriginal sentence:\nTrade tensions (A) between major businesses (B) have\ndisrupted supply chains, forcing economies (C) to diversify\ntheir sourcing strategies.\nStep 1: Meanings of the highlighted words\n1. Tensions (A)\no English: Strained relations or stress between groups or\nnations.\no Hindi: तनाि; मतभेद या असहमकत िी कस्थकत।\no Example: Political tensions between the two countries\nescalated after the summit.\n2. Businesses (B)\no English: Companies or organizations engaged in trade or\ncommerce.\no Hindi: व्यिसाय; व्यापार या िाकर्ज्य म ेंसिं ग्न संगठन।\no Example: Many small businesses struggled during the\neconomic downturn.\n3. Economies (C)\no English: Systems of production and trade within a country\nor region.\no Hindi: अथशव्यिस्थाएँ; उत्पादन और व्यापार िी प्रर्ािी।\no Example: Emerging economies are growing faster than\ndeveloped nations.\nStep 2: Identifying the issue\n• “Trade tensions between major businesses” sounds slightly\noff contextually because trade tensions are typically between\nnations or economies, not businesses.\n• Similarly, “forcing economies” makes sense only after we\nidentify that trade tensions are between economies, not\ncompanies.\n• "
+  },
+  {
+   "id": "2025-q64",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Rising ocean temperatures are leading (A) marine\necosystems, altering (B) to shifts in species distribution (C)\nand coral reef degradation.",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "CBA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (61-65): For the following question, a sentence\nis provided with few highlighted words that may be\nincorrectly positioned. Choose the correct sequence to\nrearrange these words, ensuring the sentence is both\ngrammatically and contextually correct.",
+   "explanation": "Let’s analyze the question carefully:\nOriginal sentence:\nRising ocean temperatures are leading (A) marine\necosystems, altering (B) to shifts in species distribution (C)\nand coral reef degradation.\nStep 1: Meanings of the highlighted words\n1. Leading (A)\no English: Causing or resulting in something.\no Hindi: िारर् बनना, किसी पररर्ाम िी ओर ि ेजाना।\no Example: Increased pollution is leading to poor air quality\nin cities.\n2. Altering (B)\no English: Changing or modifying something.\no Hindi: बदिना, संशोकधत िरना।\no Example: Climate change is altering weather patterns\nacross the world.\n3. Distribution (C)\no English: The way something is spread or arranged.\no Hindi: कितरर्; फैिाि या कितरर् िी व्यिस्था।\no Example: Unequal income distribution leads to social\ninequality.\nStep 2: Identifying the problem\nThe original sentence structure is grammatically incorrect\nbecause:\n• The phrase “leading marine ecosystems” is wrong —\n“leading” must be followed by “to,” indicating a result or\nconsequence.\n• Similarly, “altering to shifts” is also incorrect — the correct\nphrasing is “altering marine ecosystems,” not “altering to\nshifts.”\nSo, the words A (leading) and B (altering) need to swap\npositions for co"
+  },
+  {
+   "id": "2025-q65",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Although turnout influenced (A) in the recent election,\nmisinformation campaigns still behavior (B) public\nperception and voter increased (C).",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "CBA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (61-65): For the following question, a sentence\nis provided with few highlighted words that may be\nincorrectly positioned. Choose the correct sequence to\nrearrange these words, ensuring the sentence is both\ngrammatically and contextually correct.",
+   "explanation": "Let’s analyze the question carefully:\nOriginal sentence:\nAlthough turnout influenced (A) in the recent election,\nmisinformation campaigns still behavior (B) public\nperception and voter increased (C).\nStep 1: Meanings of the highlighted words\n1. Influenced (A)\no English: Affected or had an impact on something.\no Hindi: प्रभाकित किया, असर डािा।\no Example: Social media heavily influenced public opinion\nduring the campaign.\n2. Behavior (B)\no English: The way a person acts or conducts themselves.\no Hindi: व्यिहार, आिरर्।\no Example: His calm behavior under pressure impressed\neveryone.\n3. Increased (C)\no English: Became greater in size, amount, or number.\no Hindi: बढ़ा हुआ, िकृद्ध हुई।\no Example: The company’s profits increased significantly this\nyear.\nStep 2: Identifying the grammatical issue\nIn the original sentence:\n• “Although turnout influenced in the recent election” is\nincorrect, because turnout (subject) cannot be followed\ndirectly by a past participle without an object — it should be\n“Although turnout increased in the recent election.”\n• “Misinformation campaigns still behavior public\nperception” is incorrect, since behavior is a noun, but a verb\nis needed. The correct word here "
+  },
+  {
+   "id": "2025-q66",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "How many boxes are placed above box U?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "More than four"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (66-70): Read the given information carefully\nand answer the related questions:\nEight boxes P, Q, R, S, T, U, V and W are placed one above\nanother in a stack but not in the same order as given.\nThree boxes are placed between box W and box R. Box T is\nplaced two boxes above box R. Box P is placed just below box\nT but above box W. Two boxes are placed between box P and\nbox V. Box S is placed three boxes below box V. Box Q is placed\nadjacent to box W."
+  },
+  {
+   "id": "2025-q67",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Which box is placed just above box Q?",
+   "options": {
+    "A": "Box U",
+    "B": "Box R",
+    "C": "Box P",
+    "D": "Box S",
+    "E": "Box V"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (66-70): Read the given information carefully\nand answer the related questions:\nEight boxes P, Q, R, S, T, U, V and W are placed one above\nanother in a stack but not in the same order as given.\nThree boxes are placed between box W and box R. Box T is\nplaced two boxes above box R. Box P is placed just below box\nT but above box W. Two boxes are placed between box P and\nbox V. Box S is placed three boxes below box V. Box Q is placed\nadjacent to box W."
+  },
+  {
+   "id": "2025-q68",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Which of the following statement is/are correct?\nI. Two boxes are placed between box Q and box S\nII. Box R is placed adjacent to box U\nIII. Box T is at topmost position",
+   "options": {
+    "A": "Only I",
+    "B": "Only II",
+    "C": "Only I and II",
+    "D": "Only II and III",
+    "E": "Only I and III"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (66-70): Read the given information carefully\nand answer the related questions:\nEight boxes P, Q, R, S, T, U, V and W are placed one above\nanother in a stack but not in the same order as given.\nThree boxes are placed between box W and box R. Box T is\nplaced two boxes above box R. Box P is placed just below box\nT but above box W. Two boxes are placed between box P and\nbox V. Box S is placed three boxes below box V. Box Q is placed\nadjacent to box W."
+  },
+  {
+   "id": "2025-q69",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "If all boxes are placed alphabetically from top to\nbottom, then how many box will remain same on their\nposition?",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Two",
+    "D": "Three",
+    "E": "Four"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (66-70): Read the given information carefully\nand answer the related questions:\nEight boxes P, Q, R, S, T, U, V and W are placed one above\nanother in a stack but not in the same order as given.\nThree boxes are placed between box W and box R. Box T is\nplaced two boxes above box R. Box P is placed just below box\nT but above box W. Two boxes are placed between box P and\nbox V. Box S is placed three boxes below box V. Box Q is placed\nadjacent to box W."
+  },
+  {
+   "id": "2025-q70",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Which box is placed five boxes below box T?",
+   "options": {
+    "A": "Box Q",
+    "B": "Box W",
+    "C": "Box S",
+    "D": "Box V",
+    "E": "Box U"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (66-70): Read the given information carefully\nand answer the related questions:\nEight boxes P, Q, R, S, T, U, V and W are placed one above\nanother in a stack but not in the same order as given.\nThree boxes are placed between box W and box R. Box T is\nplaced two boxes above box R. Box P is placed just below box\nT but above box W. Two boxes are placed between box P and\nbox V. Box S is placed three boxes below box V. Box Q is placed\nadjacent to box W."
+  },
+  {
+   "id": "2025-q71",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: K ≥ R > M = J > T ≤ F > H\nConclusions:\nI. M > F\nII. R > T",
+   "options": {
+    "A": "If only conclusion I is true",
+    "B": "If only conclusion II is true",
+    "C": "If either conclusion I or II is true",
+    "D": "If both conclusions I and II are true",
+    "E": "If neither conclusion I nor II is true"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-73): In these questions, the relationship\nbetween different elements is shown in the statements.\nThe statements are followed by two conclusions. Study\nthe conclusions based on the given statements and select\nthe appropriate answer:",
+   "explanation": "I. M > F (False) II. R > T (True)"
+  },
+  {
+   "id": "2025-q72",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: L ≤ T < W < Z = D ≤ P < G\nConclusions:\nI. P > T\nII. L < Z",
+   "options": {
+    "A": "If only conclusion I is true",
+    "B": "If only conclusion II is true",
+    "C": "If either conclusion I or II is true",
+    "D": "If both conclusions I and II are true",
+    "E": "If neither conclusion I nor II is true"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-73): In these questions, the relationship\nbetween different elements is shown in the statements.\nThe statements are followed by two conclusions. Study\nthe conclusions based on the given statements and select\nthe appropriate answer:",
+   "explanation": "I. P > T (True) II. L < Z (True)"
+  },
+  {
+   "id": "2025-q73",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: A ≤ M > Y > B ≥ X > C ≤ F\nConclusions:\nI. Y > C\nII. M ≥ F",
+   "options": {
+    "A": "If only conclusion I is true",
+    "B": "If only conclusion II is true",
+    "C": "If either conclusion I or II is true",
+    "D": "If both conclusions I and II are true",
+    "E": "If neither conclusion I nor II is true"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-73): In these questions, the relationship\nbetween different elements is shown in the statements.\nThe statements are followed by two conclusions. Study\nthe conclusions based on the given statements and select\nthe appropriate answer:",
+   "explanation": "I. Y > C (True) II. M ≥ F (False)"
+  },
+  {
+   "id": "2025-q74",
+   "section": "Reasoning Ability",
+   "topic": "Number Series",
+   "question": "How many pair of digits are in the number ‘37481265’,\neach of which have as many digits between them as in the\nnumber series (both forward and backward order)?",
+   "options": {
+    "A": "Three",
+    "B": "One",
+    "C": "Four",
+    "D": "Two",
+    "E": "None"
+   },
+   "correctAnswer": "D",
+   "explanation": "Two pairs\nDirections (75-77):"
+  },
+  {
+   "id": "2025-q75",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the shortest distance between point C and\npoint G?",
+   "options": {
+    "A": "19m",
+    "B": "27m",
+    "C": "15m",
+    "D": "21m",
+    "E": "None of the above"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (75-77): Read the given information carefully\nand answer the related questions:\nPoint A is 5m west of point B which is 9m north of point C.\nPoint D is 12m east of point D. Point E is 15m north of point D.\nPoint F is 12m west of point E. Point G is 4m north of point F."
+  },
+  {
+   "id": "2025-q76",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the direction of point D with respect to point\nA?",
+   "options": {
+    "A": "North",
+    "B": "North-west",
+    "C": "North-east",
+    "D": "East",
+    "E": "South-east"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (75-77): Read the given information carefully\nand answer the related questions:\nPoint A is 5m west of point B which is 9m north of point C.\nPoint D is 12m east of point D. Point E is 15m north of point D.\nPoint F is 12m west of point E. Point G is 4m north of point F."
+  },
+  {
+   "id": "2025-q77",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are similar in a certain\nmanner and related to a group, which of the following is\nnot related to the group?",
+   "options": {
+    "A": "A - D",
+    "B": "B - E",
+    "C": "A - C",
+    "D": "G - E",
+    "E": "F - D"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (75-77): Read the given information carefully\nand answer the related questions:\nPoint A is 5m west of point B which is 9m north of point C.\nPoint D is 12m east of point D. Point E is 15m north of point D.\nPoint F is 12m west of point E. Point G is 4m north of point F."
+  },
+  {
+   "id": "2025-q78",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "What is the position of X with respect to Y?",
+   "options": {
+    "A": "Third to the left",
+    "B": "Second to the left",
+    "C": "Third to the right",
+    "D": "Immediate right",
+    "E": "Second to the right"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (78-82): Read the given information carefully\nand answer the related questions:\nEight persons H, K, M, P, O, T, X and Y sit around a circular\nshaped table facing inside, but not in same order as given.\nP sits second to the right of T. Two persons sit between P and\nO. Three persons sit between M and H. K sits immediate left of\nH who sits second to the left of Y."
+  },
+  {
+   "id": "2025-q79",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "How many persons sit between O and T when\ncounted from the left of T?",
+   "options": {
+    "A": "Two",
+    "B": "One",
+    "C": "Three",
+    "D": "None",
+    "E": "Four"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (78-82): Read the given information carefully\nand answer the related questions:\nEight persons H, K, M, P, O, T, X and Y sit around a circular\nshaped table facing inside, but not in same order as given.\nP sits second to the right of T. Two persons sit between P and\nO. Three persons sit between M and H. K sits immediate left of\nH who sits second to the left of Y."
+  },
+  {
+   "id": "2025-q80",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Who among the following sist second to the right of\nX?",
+   "options": {
+    "A": "Y",
+    "B": "O",
+    "C": "T",
+    "D": "K",
+    "E": "M"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (78-82): Read the given information carefully\nand answer the related questions:\nEight persons H, K, M, P, O, T, X and Y sit around a circular\nshaped table facing inside, but not in same order as given.\nP sits second to the right of T. Two persons sit between P and\nO. Three persons sit between M and H. K sits immediate left of\nH who sits second to the left of Y."
+  },
+  {
+   "id": "2025-q81",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Four of the following five are similar in a certain\nmanner and related to a group, which of the following is\nnot related to the group?",
+   "options": {
+    "A": "K - P",
+    "B": "H - M",
+    "C": "X - T",
+    "D": "O - Y",
+    "E": "K - O"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (78-82): Read the given information carefully\nand answer the related questions:\nEight persons H, K, M, P, O, T, X and Y sit around a circular\nshaped table facing inside, but not in same order as given.\nP sits second to the right of T. Two persons sit between P and\nO. Three persons sit between M and H. K sits immediate left of\nH who sits second to the left of Y."
+  },
+  {
+   "id": "2025-q82",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Who among the following sits fourth to the left of Y?",
+   "options": {
+    "A": "X",
+    "B": "O",
+    "C": "K",
+    "D": "P",
+    "E": "T"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (78-82): Read the given information carefully\nand answer the related questions:\nEight persons H, K, M, P, O, T, X and Y sit around a circular\nshaped table facing inside, but not in same order as given.\nP sits second to the right of T. Two persons sit between P and\nO. Three persons sit between M and H. K sits immediate left of\nH who sits second to the left of Y."
+  },
+  {
+   "id": "2025-q83",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "What is the position of B with respect to D?",
+   "options": {
+    "A": "Second to the left",
+    "B": "Sixth to the right",
+    "C": "Eighth to the left",
+    "D": "Fifth to the right",
+    "E": "Second to the right"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (83-85): Read the given information carefully\nand answer the related questions:\nA certain number of persons sit in a row facing north. Two\npersons sit between B and E. C sits immediate right of E. Three\npersons sit between D and C. No one sits to the left of D. Four\npersons sit between A and C. Number of persons sit to the left\nof B is same as the number of persons sit to the right of A."
+  },
+  {
+   "id": "2025-q84",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "How many persons sit in the row?",
+   "options": {
+    "A": "13",
+    "B": "18",
+    "C": "15",
+    "D": "17",
+    "E": "16"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (83-85): Read the given information carefully\nand answer the related questions:\nA certain number of persons sit in a row facing north. Two\npersons sit between B and E. C sits immediate right of E. Three\npersons sit between D and C. No one sits to the left of D. Four\npersons sit between A and C. Number of persons sit to the left\nof B is same as the number of persons sit to the right of A."
+  },
+  {
+   "id": "2025-q85",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "How many persons sit between A and D?",
+   "options": {
+    "A": "Six",
+    "B": "Nine",
+    "C": "Eight",
+    "D": "Seven",
+    "E": "Ten"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (83-85): Read the given information carefully\nand answer the related questions:\nA certain number of persons sit in a row facing north. Two\npersons sit between B and E. C sits immediate right of E. Three\npersons sit between D and C. No one sits to the left of D. Four\npersons sit between A and C. Number of persons sit to the left\nof B is same as the number of persons sit to the right of A."
+  },
+  {
+   "id": "2025-q86",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many symbols are immediately followed by an\neven digit?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "More than four"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (86-90): Read the given series carefully and\nanswer the related questions:\n2 # 4 5 $ * 8 3 ^ 9 2 7 1 & 1 6 % 4 9 3 @ 2 5",
+   "explanation": "# 4, * 8, % 4, @ 2"
+  },
+  {
+   "id": "2025-q87",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following element is 11th from the right\nend?",
+   "options": {
+    "A": "1",
+    "B": "&",
+    "C": "7",
+    "D": "6",
+    "E": "2"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (86-90): Read the given series carefully and\nanswer the related questions:\n2 # 4 5 $ * 8 3 ^ 9 2 7 1 & 1 6 % 4 9 3 @ 2 5"
+  },
+  {
+   "id": "2025-q88",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many od digits are between % and #?",
+   "options": {
+    "A": "Four",
+    "B": "Five",
+    "C": "Six",
+    "D": "Three",
+    "E": "Seven"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (86-90): Read the given series carefully and\nanswer the related questions:\n2 # 4 5 $ * 8 3 ^ 9 2 7 1 & 1 6 % 4 9 3 @ 2 5"
+  },
+  {
+   "id": "2025-q89",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following is the second symbol to the\nright of third even digit from the left end?",
+   "options": {
+    "A": "%",
+    "B": "&",
+    "C": "@",
+    "D": "$",
+    "E": "*"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (86-90): Read the given series carefully and\nanswer the related questions:\n2 # 4 5 $ * 8 3 ^ 9 2 7 1 & 1 6 % 4 9 3 @ 2 5",
+   "explanation": "3rd even digit from left = 8, 2nd symbol to the right of 8 =\n&"
+  },
+  {
+   "id": "2025-q90",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many digits are immediately followed and\nimmediately preceded by a symbol?",
+   "options": {
+    "A": "Two",
+    "B": "Three",
+    "C": "Four",
+    "D": "One",
+    "E": "None"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (86-90): Read the given series carefully and\nanswer the related questions:\n2 # 4 5 $ * 8 3 ^ 9 2 7 1 & 1 6 % 4 9 3 @ 2 5"
+  },
+  {
+   "id": "2025-q91",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Find the odd one out.",
+   "options": {
+    "A": "ROU",
+    "B": "JGM",
+    "C": "DFA",
+    "D": "LIO",
+    "E": "VSX"
+   },
+   "correctAnswer": "C",
+   "explanation": "The logic is:"
+  },
+  {
+   "id": "2025-q92",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If we form a four-letter meaningful word using first,\nsecond, fourth and eighth letter (from left) of the word\n‘CATEGORIZE’, then what would be the second letter from\nright end of that meaningful word. If no such meaningful word\nis formed, then mark the answer as X and if more than one\nmeaningful word is formed, mark the answer as Y?",
+   "options": {
+    "A": "C",
+    "B": "E",
+    "C": "A",
+    "D": "X",
+    "E": "Y"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q93",
+   "section": "Reasoning Ability",
+   "topic": "Blood Relation",
+   "question": "What is the relation of C with respect to M?",
+   "options": {
+    "A": "Father-in-law",
+    "B": "Uncle",
+    "C": "Father",
+    "D": "Cousin",
+    "E": "Brother-in-law"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (93-95): Read the given information carefully\nand answer the related questions:\nIn a family of eight-persons, G is mother-in-law of M who is\nfather of V and B only. D is sister-in-law of V who is not\nmarried. H is the son of G’s spouse. K has one daughter. C is a\nmale member."
+  },
+  {
+   "id": "2025-q94",
+   "section": "Reasoning Ability",
+   "topic": "Blood Relation",
+   "question": "Who among the following is K’s daughter?",
+   "options": {
+    "A": "G",
+    "B": "V",
+    "C": "D",
+    "D": "B",
+    "E": "Either B or V"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (93-95): Read the given information carefully\nand answer the related questions:\nIn a family of eight-persons, G is mother-in-law of M who is\nfather of V and B only. D is sister-in-law of V who is not\nmarried. H is the son of G’s spouse. K has one daughter. C is a\nmale member."
+  },
+  {
+   "id": "2025-q95",
+   "section": "Reasoning Ability",
+   "topic": "Blood Relation",
+   "question": "What is the relation of B with respect to H?",
+   "options": {
+    "A": "Niece",
+    "B": "Nephew",
+    "C": "Son-in-law",
+    "D": "Daughter-in-law",
+    "E": "Granddaughter"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (93-95): Read the given information carefully\nand answer the related questions:\nIn a family of eight-persons, G is mother-in-law of M who is\nfather of V and B only. D is sister-in-law of V who is not\nmarried. H is the son of G’s spouse. K has one daughter. C is a\nmale member."
+  },
+  {
+   "id": "2025-q96",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Who was born in April?",
+   "options": {
+    "A": "W",
+    "B": "Q",
+    "C": "T",
+    "D": "U",
+    "E": "V"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (96-100): Read the given information carefully\nand answer the related questions:\nEight persons P, Q, R, S, T, U, V and W were born on same date\nof different months of a year, but not in same order as given.\nThe months are February, March, April, May, June, July,\nOctober and November.\nS was born after June. Three persons were born between S and\nT. Q was born just before T but not in March. Number of\npersons born before Q and after P is same. R was born three\npersons before P. V was born just before U.\nSolu\nS1. Ans.(a)\n28+55\nSol. Required answer = ×100=166%\n50\nS2. Ans.(b)\nSol. English books sold by X = 125% of 28 = 35\nRequired answer = 54 – 35 = 19"
+  },
+  {
+   "id": "2025-q97",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "How many persons were born between W and T?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "None"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (96-100): Read the given information carefully\nand answer the related questions:\nEight persons P, Q, R, S, T, U, V and W were born on same date\nof different months of a year, but not in same order as given.\nThe months are February, March, April, May, June, July,\nOctober and November.\nS was born after June. Three persons were born between S and\nT. Q was born just before T but not in March. Number of\npersons born before Q and after P is same. R was born three\npersons before P. V was born just before U.\nSolu\nS1. Ans.(a)\n28+55\nSol. Required answer = ×100=166%\n50\nS2. Ans.(b)\nSol. English books sold by X = 125% of 28 = 35\nRequired answer = 54 – 35 = 19"
+  },
+  {
+   "id": "2025-q98",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "W was born in which month?",
+   "options": {
+    "A": "February",
+    "B": "October",
+    "C": "June",
+    "D": "November",
+    "E": "July"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (96-100): Read the given information carefully\nand answer the related questions:\nEight persons P, Q, R, S, T, U, V and W were born on same date\nof different months of a year, but not in same order as given.\nThe months are February, March, April, May, June, July,\nOctober and November.\nS was born after June. Three persons were born between S and\nT. Q was born just before T but not in March. Number of\npersons born before Q and after P is same. R was born three\npersons before P. V was born just before U.\nSolu\nS1. Ans.(a)\n28+55\nSol. Required answer = ×100=166%\n50\nS2. Ans.(b)\nSol. English books sold by X = 125% of 28 = 35\nRequired answer = 54 – 35 = 19"
+  },
+  {
+   "id": "2025-q99",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Four of the following five are similar in a certain\nmanner and related to a group, which of the following is\nnot related to the group?",
+   "options": {
+    "A": "T",
+    "B": "U",
+    "C": "S",
+    "D": "W",
+    "E": "R"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (96-100): Read the given information carefully\nand answer the related questions:\nEight persons P, Q, R, S, T, U, V and W were born on same date\nof different months of a year, but not in same order as given.\nThe months are February, March, April, May, June, July,\nOctober and November.\nS was born after June. Three persons were born between S and\nT. Q was born just before T but not in March. Number of\npersons born before Q and after P is same. R was born three\npersons before P. V was born just before U.\nSolu\nS1. Ans.(a)\n28+55\nSol. Required answer = ×100=166%\n50\nS2. Ans.(b)\nSol. English books sold by X = 125% of 28 = 35\nRequired answer = 54 – 35 = 19"
+  },
+  {
+   "id": "2025-q100",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Which of the following statement is/are true?\nI. One person was born between R and P\nII. Two persons were born before V\nIII. S is older to U",
+   "options": {
+    "A": "ACB\nS64. Ans.(b)\nSol. Let’s analyze the question carefully:\nOriginal sentence:\nRising ocean temperatures are leading (A) marine\necosystems, altering (B) to shifts in species distribution (C)\nand coral reef degradation.\nStep 1: Meanings of the highlighted words\n1. Leading (A)\no English: Causing or resulting in something.\no Hindi: िारर् बनना, किसी पररर्ाम िी ओर ि ेजाना।\no Example: Increased pollution is leading to poor air quality\nin cities.\n2. Altering (B)\no English: Changing or modifying something.\no Hindi: बदिना, संशोकधत िरना।\no Example: Climate change is altering weather patterns\nacross the world.\n3. Distribution (C)\no English: The way something is spread or arranged.\no Hindi: कितरर्; फैिाि या कितरर् िी व्यिस्था।\no Example: Unequal income distribution leads to social\ninequality.\nStep 2: Identifying the problem\nThe original sentence structure is grammatically incorrect\nbecause:\n• The phrase “leading marine ecosystems” is wrong —\n“leading” must be followed by “to,” indicating a result or\nconsequence.\n• Similarly, “altering to shifts” is also incorrect — the correct\nphrasing is “altering marine ecosystems,” not “altering to\nshifts.”\nSo, the words A (leading) and B (altering) need to swap\npositions for correct grammar and logical sense.\nStep 3: Rearrangement (B–A–C)\nCorrected sentence:\nRising ocean temperatures are altering marine ecosystems,\nleading to shifts in species distribution and coral reef\ndegradation.\nStep 4: Explanation\n• “Altering marine ecosystems” → correct because\necosystems are changed or modified by temperature rise.\n• “Leading to shifts in species distribution” → correct\ncause-effect expression; rising temperatures lead to changes\nin species patterns.\n• Logical flow: cause (rising temperatures) → effect\n(ecosystem changes and species shifts).\nStep 5: Example for clarity\nExample:\n“Deforestation is altering forest habitats, leading to loss of\nbiodiversity.”\nThis mirrors the corrected structure — altering (changing) →\nleading to (causing).\nFinal Answer: (b) BAC\nCorrect sentence:\nRising ocean temperatures are altering marine ecosystems,\nleading to shifts in species distribution and coral reef\ndegradation.\nS65. Ans.(c)\nSol. Let’s analyze the question carefully:\nOriginal sentence:\nAlthough turnout influenced (A) in the recent election,\nmisinformation campaigns still behavior (B) public\nperception and voter increased (C).\nStep 1: Meanings of the highlighted words\n1. Influenced (A)\no English: Affected or had an impact on something.\no Hindi: प्रभाकित किया, असर डािा।\no Example: Social media heavily influenced public opinion\nduring the campaign.\n2. Behavior (B)\no English: The way a person acts or conducts themselves.\no Hindi: व्यिहार, आिरर्।\no Example: His calm behavior under pressure impressed\neveryone.\n3. Increased (C)\no English: Became greater in size, amount, or number.\no Hindi: बढ़ा हुआ, िकृद्ध हुई।\no Example: The company’s profits increased significantly this\nyear.\nStep 2: Identifying the grammatical issue\nIn the original sentence:\n• “Although turnout influenced in the recent election” is\nincorrect, because turnout (subject) cannot be followed\ndirectly by a past participle without an object — it should be\n“Although turnout increased in the recent election.”\n• “Misinformation campaigns still behavior public\nperception” is incorrect, since behavior is a noun, but a verb\nis needed. The correct word here is “influenced.”\n• The word “increased” at the end (“voter increased”) doesn’t\nmake sense; it should be “voter behavior.”\nHence, the correct sequence must swap A (influenced), B\n(behavior), and C (increased) as C–A–B.\nStep 3: Correct rearrangement (C–A–B)\nCorrected sentence:\nAlthough turnout increased in the recent election,\nmisinformation campaigns still influenced public perception\nand voter behavior.\nStep 4: Explanation\n• “Turnout increased” — grammatically correct, as turnout\n(subject) takes the verb increased to describe what happened.\n• “Campaigns influenced public perception” — correct\ncause-effect structure; influenced works as the verb showing\nimpact.\n• “Voter behavior” — correct noun phrase meaning “the way\nvoters act.”\nThe sentence is now grammatically correct and contextually\nmeaningful.\nStep 5: Example for clarity\nExample:\n“Although sales increased last quarter, misleading\nadvertisements still influenced customer behavior.”\nThis mirrors the same structure and logic.\nFinal Answer: (c) CAB\nCorrect sentence:\nAlthough turnout increased in the recent election,\nmisinformation campaigns still influenced public perception\nand voter behavior.",
+    "B": "moderate her anger\n• Meaning: To calm or reduce the intensity of her anger. (अपन े\nगुस्से को ननयंनित करना या कम करना)\n• This matches perfectly with “temper her frustration.”\n• Grammatically and contextually correct.\n• Correct.",
+    "C": "dismiss her patience\n• Meaning: To ignore or lose her patience. (अपन े धैयय को त्यागना या\nनज़रअंदाज़ करना)\n• This doesn’t fit the meaning of “temper” and changes the\nsense of the sentence.\n• Incorrect.",
+    "D": "prolong her agitation\n• Meaning: To make her irritation last longer. (अपनी बेचैनी को लंबे\nसमय तक बढाना)\n• This again means the opposite of “temper.”\n• Incorrect.",
+    "E": "No replacement required\n• The original phrase is already correct, but option (b) gives a\ndirect synonym and is thus the most suitable replacement.\n• Incorrect.\nStep 3: Correct answer\nCorrect Option: (b) moderate her anger\nStep 4: Example\nExample:\n“She managed to moderate her anger even when the meeting\nwas postponed.”\nMeaning — She controlled her irritation and remained calm\ndespite the delay.\nS56. Ans.(a)\nSol. Let’s analyze each part of the sentence carefully:\nSentence:\n“The judge have ordered an inquiry into the financial\nirregularities reported by the media.”\nPart (A): “The judge have”\nError:\nThe subject “judge” is singular, but the verb “have” is plural.\nAccording to subject–verb agreement, a singular subject\ntakes a singular verb.\nHence, “have” should be replaced with “has.”\nCorrection: The judge has ordered...\nPart (B): “ordered an inquiry”\nCorrect: Grammatically and contextually fine.\nPart (C): “into the financial irregularities”\nCorrect: The preposition “into” correctly indicates the\ninvestigation’s direction or subject.\nPart (D): “reported by the media”\nCorrect: Proper past participle usage; no error.\nCorrected Sentence:\nThe judge has ordered an inquiry into the financial\nirregularities reported by the media.\nAnswer: (a) A\nGrammar Rule:\nSubject–Verb Agreement Rule:\n• Singular subjects → singular verbs (he has, she goes, the\njudge has).\n• Plural subjects → plural verbs (they have, judges have).\nExample:\n• The teacher have corrected the papers.\n• The teacher has corrected the papers.\nS57. Ans.(e)\nSol. Let’s examine each part of the sentence step by step for\ngrammatical or idiomatic errors.\nSentence:\nThe cyberattack was so severe that it disrupted services\nacross several countries yesterday.\nPart (A): “The cyberattack”\nThis is correct. The noun “cyberattack” is used properly as the\nsubject of the sentence.\nPart (B): “was so severe”\nThis is grammatically correct. The structure “so + adjective”\n(so severe) is correctly used here.\nPart (C): “that it disrupted services”\nThis is also correct. The conjunction “that” properly connects\nthe result clause (“it disrupted services”) to the cause (“was so\nsevere”).\nPart (D): “across several countries yesterday”\nThis is grammatically and contextually correct. The adverb\n“yesterday” correctly indicates time, and “across several\ncountries” correctly shows the extent of the disruption.\nAll parts of the sentence are grammatically and contextually\naccurate.\nCorrect Answer: (e) No error\nExplanation:\nThe sentence follows the correct “so…that” cause–effect\nconstruction and maintains appropriate tense consistency\n(past tense “was” and “disrupted”).\nExample:\n“The storm was so strong that it uprooted trees across the\ntown.”\nSimilarly, “The cyberattack was so severe that it disrupted\nservices across several countries yesterday.”\nS58. Ans.(c)\nSol. Let’s examine the sentence part by part:\nSentence:\nThe government is planning to increase the number of EV\ncharging station in the next fiscal year.\nPart (A): “The government is”\nCorrect. The subject “government” agrees with the singular\nverb “is.”\nPart (B): “planning to increase”\nCorrect. The infinitive “to increase” is properly used after\n“planning.”\nPart (C): “the number of EV charging station”\nIncorrect.\nHere, “station” should be plural — “stations” — because it\nrefers to multiple EV charging locations.\nThe phrase “the number of” is always followed by a plural\nnoun (though the verb remains singular).\nCorrect form: “the number of EV charging stations”\nPart (D): “in the next fiscal year”\nCorrect. The prepositional phrase is grammatically and\ncontextually accurate.\nCorrected sentence:\nThe government is planning to increase the number of EV\ncharging stations in the next fiscal year.\nAnswer: (c) C\nRule:\nWhen using “the number of + noun,” the noun must be plural.\nExample: “The number of applicants has increased.” (Not\napplicant)\nS59. Ans.(a)\nSol. Let’s analyze each part carefully:\nSentence:\nThe journalist has being reporting live from the conflict zone\nfor over a week now.\nPart (A): “The journalist has being”\nIncorrect.\nThe phrase “has being” is grammatically wrong.\nAfter “has” (or “have”), we must use the past participle form\nof the verb be, which is “been,” not “being.”\nCorrect form: “has been”\nRule:\n• Present Perfect Continuous Tense structure → has/have +\nbeen + verb-ing\n• Example:\n• She has been studying for hours.\n• She has being studying for hours.\nPart (B): “reporting live” — Correct.\nPart (C): “from the conflict zone” — Correct.\nPart (D): “for over a week now.” — Correct.\nCorrected sentence:\nThe journalist has been reporting live from the conflict zone\nfor over a week now.\nAnswer: (a) A\nS60. Ans.(c)\nSol. Let’s analyze each part step by step:\nSentence:\nMany voters expressed their concerns about how the new law\nwill affects digital privacy rights.\nPart (A): “Many voters” — Correct.\nPlural subject; grammatically fine.\nPart (B): “expressed their concerns” — Correct.\nVerb “expressed” correctly in past tense; no error.\nPart (C): “about how the new law will affects” — Incorrect.\nAfter “will” (a modal auxiliary), the base form of the verb\n(without “-s”) should be used.\nHere, “affects” (with -s) is incorrect; it should be “affect.”\nRule:\nAfter modals like will, shall, can, may, must, etc., always use the\nbase verb (first form).\nExample:\n(correct) She will go tomorrow.\n(incorrect) She will goes tomorrow.\nCorrect phrase: “will affect.”\nPart (D): “digital privacy rights” — Correct.\nCorrected sentence:\nMany voters expressed their concerns about how the new law\nwill affect digital privacy rights.\nAnswer: (c) C\nS61. Ans.(d)\nSol. Let’s analyze carefully:\nOriginal sentence:\nUrban demand (A) projects often threaten historical (B)\nsites, prompting activists to development (C) stricter cultural\npreservation laws.\nStep 1: Meanings of highlighted words\n1. Demand (A)\no English: The desire or need for goods, services, or actions.\no Hindi: माँग या आिश्यिता।\no Example: The demand for electric vehicles is increasing\nrapidly.\n2. Historical (B)\no English: Related to history or past events.\no Hindi: ऐकतहाकसि, इकतहास स ेजुडा हुआ।\no Example: The city is known for its historical monuments.\n3. Development (C)\no English: The process of growth, progress, or construction.\no Hindi: कििास, प्रगकत या कनमाशर् िी प्रकिया।\no Example: Urban development has changed the skyline of\nthe city.\nStep 2: Identifying incorrect placement\n• “Urban demand projects” → Incorrect. The phrase doesn’t\nmake sense because ‘demand projects’ is not a logical\ncombination.\n• “to development stricter laws” → Incorrect. After “to,” the\nverb form should be the base form ‘develop’, not the noun\n‘development’.\nSo, the correct logical and grammatical order should connect:\n• “Urban development projects” (makes sense as projects\nrelated to city growth).\n• “historical sites” (fits naturally).\nStep 3: Correct rearrangement\nRearranging the highlighted words CBA gives:\nUrban development projects often threaten historical sites,\nprompting activists to demand stricter cultural preservation\nlaws.\nStep 4: Explanation\n• “Development projects” — Correct collocation; projects\nare developed for growth.\n• “Historical sites” — Grammatically correct; describes the\ntype of sites.\n• “To demand” — Correct verb form after “to.”\nCorrected sentence:\nUrban development projects often threaten historical sites,\nprompting activists to demand stricter cultural preservation\nlaws.\nAnswer: (d) CBA\nS62. Ans.(b)\nSol. Let’s analyze this step by step carefully:\nOriginal sentence:\nNew enforcement (A) aim to protect user data online, yet\nregulations (B) across international platforms remains (C)\ninconsistent.\nStep 1: Meanings of the highlighted words\n1. Enforcement (A)\no English: The act of ensuring that laws or rules are followed.\no Hindi: प्रितशन; िानूनों या कनयमों िा पािन सुकनकित िरन ेिी प्रकिया।\no Example: Strict enforcement of traffic laws reduces\naccidents.\n2. Regulations (B)\no English: Rules or laws made by authorities to control\nconduct.\no Hindi: किकनयम; कनयम या िानून जो व्यिहार िो कनयंकत्रत िरत ेहैं।\no Example: Environmental regulations are becoming more\nstringent.\n3. Remains (C)\no English: Continues to be; stays the same.\no Hindi: बना रहना, जारी रहना।\no Example: The issue remains unresolved despite several\ndiscussions.\nStep 2: Identify grammatical and contextual errors\n• “New enforcement aim…” → Incorrect because\n“enforcement” is a singular noun, so it cannot “aim.” The\nsubject performing the action should be plural —\n“regulations aim” makes sense.\n• “regulations … remains” → Incorrect subject-verb\nagreement. “Regulations” is plural, so the verb should be\n“remain,” not “remains.”\nHence, A and B need to be swapped for contextual and\ngrammatical correctness.\nStep 3: Rearrangement (B–A–C)\nAfter swapping A and B, we get:\nNew regulations aim to protect user data online, yet\nenforcement across international platforms remains\ninconsistent.\nStep 4: Explanation\n• “Regulations aim” — Correct plural subject-verb\nagreement.\n• “Enforcement remains inconsistent” — Grammatically\nand contextually correct; refers to the uneven application of\nlaws.\n• “Remains” — Correctly used here for singular noun\n“enforcement.”\nCorrected sentence:\nNew regulations aim to protect user data online, yet\nenforcement across international platforms remains\ninconsistent.\nAnswer: (b) BAC\nS63. Ans.(a)\nSol. Let’s carefully analyze this question:\nOriginal sentence:\nTrade tensions (A) between major businesses (B) have\ndisrupted supply chains, forcing economies (C) to diversify\ntheir sourcing strategies.\nStep 1: Meanings of the highlighted words\n1. Tensions (A)\no English: Strained relations or stress between groups or\nnations.\no Hindi: तनाि; मतभेद या असहमकत िी कस्थकत।\no Example: Political tensions between the two countries\nescalated after the summit.\n2. Businesses (B)\no English: Companies or organizations engaged in trade or\ncommerce.\no Hindi: व्यिसाय; व्यापार या िाकर्ज्य म ेंसिं ग्न संगठन।\no Example: Many small businesses struggled during the\neconomic downturn.\n3. Economies (C)\no English: Systems of production and trade within a country\nor region.\no Hindi: अथशव्यिस्थाएँ; उत्पादन और व्यापार िी प्रर्ािी।\no Example: Emerging economies are growing faster than\ndeveloped nations.\nStep 2: Identifying the issue\n• “Trade tensions between major businesses” sounds slightly\noff contextually because trade tensions are typically between\nnations or economies, not businesses.\n• Similarly, “forcing economies” makes sense only after we\nidentify that trade tensions are between economies, not\ncompanies.\n• So, A (tensions) and C (economies)** need to be swapped**\nto fix both the contextual and logical flow.\nStep 3: Rearrangement — (A–C–B → C–A–B or A–C–B? Let’s\ncheck)\nCorrect rearrangement: ACB\nSentence after rearrangement:\nTrade economies (C) between major tensions (A) have\ndisrupted supply chains — incorrect grammatically.\nNow check A–C–B:\nTrade tensions between major economies have disrupted\nsupply chains, forcing businesses to diversify their sourcing\nstrategies.\nStep 4: Explanation\n• “Tensions between major economies” — Correct\ncollocation (commonly used phrase).\n• “Forcing businesses” — Makes logical sense, as companies\nadjust their sourcing due to international trade tensions.\n• “Economies” fits as the entities between which tensions\nexist.\nCorrected sentence:\nTrade tensions between major economies have disrupted\nsupply chains, forcing businesses to diversify their sourcing\nstrategies.\nFinal Answer:"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (96-100): Read the given information carefully\nand answer the related questions:\nEight persons P, Q, R, S, T, U, V and W were born on same date\nof different months of a year, but not in same order as given.\nThe months are February, March, April, May, June, July,\nOctober and November.\nS was born after June. Three persons were born between S and\nT. Q was born just before T but not in March. Number of\npersons born before Q and after P is same. R was born three\npersons before P. V was born just before U.\nSolu\nS1. Ans.(a)\n28+55\nSol. Required answer = ×100=166%\n50\nS2. Ans.(b)\nSol. English books sold by X = 125% of 28 = 35\nRequired answer = 54 – 35 = 19"
+  }
+ ]
+}

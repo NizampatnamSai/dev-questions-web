@@ -105,7 +105,7 @@ function SalaryRow({ label, fig, children, strong }) {
   );
 }
 
-export default function RecruitmentDetail({ row, siblings, onSelect, onClose, onOpenMockTest }) {
+export default function RecruitmentDetail({ row, siblings, onSelect, onClose, onOpenMockTest, onAskAI }) {
   const closeRef = useRef(null);
   const { exam, cycle, elig } = row;
   const s = exam.salary;
@@ -142,6 +142,16 @@ export default function RecruitmentDetail({ row, siblings, onSelect, onClose, on
               <h3 id="rt-detail-title" className="text-lg font-bold text-slate-800 dark:text-slate-100">{exam.name}</h3>
               <p className="text-[12px] text-slate-500 dark:text-slate-400">{cycle.label}</p>
             </div>
+            <div className="flex items-center gap-2 flex-shrink-0">
+            {onAskAI && (
+              <button
+                type="button"
+                onClick={() => onAskAI(exam)}
+                className="text-xs font-semibold px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-indigo-400"
+              >
+                ✨ Ask AI about this exam
+              </button>
+            )}
             <button
               ref={closeRef}
               type="button"
@@ -150,6 +160,7 @@ export default function RecruitmentDetail({ row, siblings, onSelect, onClose, on
             >
               Close <span className="sr-only">details</span>
             </button>
+            </div>
           </div>
           <div className="flex flex-wrap items-center gap-1.5">
             <StatusBadge cycle={cycle} />

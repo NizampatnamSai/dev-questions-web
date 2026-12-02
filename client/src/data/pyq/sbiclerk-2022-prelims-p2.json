@@ -1,0 +1,1287 @@
+{
+ "id": "sbiclerk-2022-prelims-p2",
+ "questions": [
+  {
+   "id": "2022-q1",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons face inside the centre?",
+   "options": {
+    "A": "Two",
+    "B": "Three",
+    "C": "Four",
+    "D": "Five",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "explanation": "T sits second to the left of V and both face\nand Case-2. Two persons sit between V and A.\nT.\nL sits immediate left of G. L does not face same\ninside the centre. Case-1 is eliminated here.\nSo, the final arrangement is:"
+  },
+  {
+   "id": "2022-q2",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following sits immediate left of C?",
+   "options": {
+    "A": "V",
+    "B": "G",
+    "C": "A",
+    "D": "L",
+    "E": "T"
+   },
+   "correctAnswer": "A",
+   "explanation": "T sits second to the left of V and both face\nand Case-2. Two persons sit between V and A.\nT.\nL sits immediate left of G. L does not face same\ninside the centre. Case-1 is eliminated here.\nSo, the final arrangement is:\nSolutions\nin same direction. Here, we have two possible cases: Case-1\n. One person sits between A and G. G does not sit adjacent to\ndirection as G. G, A and C face same direction but do not face\nin same direction. Here, we have two possible cases: Case-1\n. One person sits between A and G. G does not sit adjacent to\ndirection as G. G, A and C face same direction but do not face"
+  },
+  {
+   "id": "2022-q3",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit between T and L, when counted from the left of L?",
+   "options": {
+    "A": "One",
+    "B": "None",
+    "C": "Three",
+    "D": "Two",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "explanation": "T sits second to the left of V and both face\nand Case-2. Two persons sit between V and A.\nT.\nL sits immediate left of G. L does not face same\ninside the centre. Case-1 is eliminated here.\nSo, the final arrangement is:"
+  },
+  {
+   "id": "2022-q4",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five pairs are alike in a certain way and so form a group, find the one which\ndoes not belong to the group?",
+   "options": {
+    "A": "A-T",
+    "B": "C-V",
+    "C": "G-V",
+    "D": "A-L",
+    "E": "L-T"
+   },
+   "correctAnswer": "E",
+   "explanation": "T sits second to the left of V and both face\nand Case-2. Two persons sit between V and A.\nT.\nin same direction. Here, we have two possible cases: Case-1\n. One person sits between A and G. G does not sit adjacent to\ndirection as G. G, A and C face same direction but do not face\nin same direction. Here, we have two possible cases: Case-1\n. One person sits between A and G. G does not sit adjacent to\nL sits immediate left of G. L does not face same\ninside the centre. Case-1 is eliminated here.\nSo, the final arrangement is:"
+  },
+  {
+   "id": "2022-q5",
+   "section": "Reasoning Ability",
+   "topic": "Word Swap",
+   "question": "If L and C interchanges their positions, then who among the following sits third to the right of L?",
+   "options": {
+    "A": "V",
+    "B": "G",
+    "C": "C",
+    "D": "A",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "explanation": "T sits second to the left of V and both face\nand Case-2. Two persons sit between V and A.\nT.\nL sits immediate left of G. L does not face same\ninside the centre. Case-1 is eliminated here.\nSo, the final arrangement is:"
+  },
+  {
+   "id": "2022-q6",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Statements: All grammar is poetry. Some poetry is not novel. All novel is book.\nConclusion: I. Some book can be poetry. II. All grammar being book is a possibility.",
+   "options": {
+    "A": "If only conclusion I follows.",
+    "B": "If only conclusion II follows.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If neither conclusion I nor II follows.",
+    "E": "If both conclusions I and II follow."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (6-7): In each of the questions below some statements are given followed by two\nconclusions. You have to take the given statements to be true even if they seem to be at variance with\ncommonly known facts. Read all the conclusions and then decide which of the given conclusions\nlogically follows from the given statements disregarding commonly known facts.",
+   "explanation": "direction as G. G, A and C face same direction but do not face\nin same direction. Here, we have two possible cases: Case-1\n. One person sits between A and G. G does not sit adjacent to\ndirection as G. G, A and C face same direction but do not face"
+  },
+  {
+   "id": "2022-q7",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Statements: Only a few lion is tiger. All tiger is cat. No cat is dog.\nConclusion: I. No tiger is dog. II. All lion is dog.",
+   "options": {
+    "A": "If only conclusion I follows.",
+    "B": "If only conclusion II follows.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If neither conclusion I nor II follows.",
+    "E": "If both conclusions I and II follow."
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (6-7): In each of the questions below some statements are given followed by two\nconclusions. You have to take the given statements to be true even if they seem to be at variance with\ncommonly known facts. Read all the conclusions and then decide which of the given conclusions\nlogically follows from the given statements disregarding commonly known facts."
+  },
+  {
+   "id": "2022-q8",
+   "section": "Reasoning Ability",
+   "topic": "Blood Relation",
+   "question": "How is E related to F?",
+   "options": {
+    "A": "Mother",
+    "B": "Father-in-law",
+    "C": "Mother-in-law",
+    "D": "Father",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (8-9): Study the following information carefully and answer the questions given below:\nSeven persons of three generations are living in a family. There are three married couples in the family. H\nis married to F who is daughter-in-law of G. E is grandmother of C. B is grand-daughter of G. B is sister-in-\nlaw of K. F has only one son."
+  },
+  {
+   "id": "2022-q9",
+   "section": "Reasoning Ability",
+   "topic": "Blood Relation",
+   "question": "If L is the brother of F then, how is C related to L?",
+   "options": {
+    "A": "Sister",
+    "B": "Niece",
+    "C": "Brother",
+    "D": "Nephew",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (8-9): Study the following information carefully and answer the questions given below:\nSeven persons of three generations are living in a family. There are three married couples in the family. H\nis married to F who is daughter-in-law of G. E is grandmother of C. B is grand-daughter of G. B is sister-in-\nlaw of K. F has only one son."
+  },
+  {
+   "id": "2022-q10",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Statements: Only a few News are TV. All TV are Remote.\nConclusion I: All News can be Remote\nII: All Remote can be TV",
+   "options": {
+    "A": "If only conclusion I follows.",
+    "B": "If only conclusion II follows.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If neither conclusion I nor II follows.",
+    "E": "If both conclusions I and II follow."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (10-11): In each of the questions below some statements are given followed by two\nconclusions. You have to take the given statements to be true even if they seem to be at variance with\ncommonly known facts. Read all the conclusions and then decide which of the given conclusions\nlogically follows from the given statements disregarding commonly known facts."
+  },
+  {
+   "id": "2022-q11",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Statements: All Girl are Female. No Female are Train.\nConclusion I: No Girl is Train\nII: Some Train can be Girl",
+   "options": {
+    "A": "If only conclusion I follows.",
+    "B": "If only conclusion II follows.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If neither conclusion I nor II follows.",
+    "E": "If both conclusions I and II follow."
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (10-11): In each of the questions below some statements are given followed by two\nconclusions. You have to take the given statements to be true even if they seem to be at variance with\ncommonly known facts. Read all the conclusions and then decide which of the given conclusions\nlogically follows from the given statements disregarding commonly known facts."
+  },
+  {
+   "id": "2022-q14",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following lives just below the flat of P?",
+   "options": {
+    "A": "T",
+    "B": "Q",
+    "C": "X",
+    "D": "V",
+    "E": "S"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (14-18): Study the following information carefully and answer the given questions:\nEight persons P, Q, R, S, T, U, V and X live in a four-storey building such as ground floor is numbered as 1,\nabove it is floor 2 then topmost floor is numbered as 4. Each of the floor has 2 flats in it as flat-1 and flat-2.\nFlat-1 of floor-2 is immediately above flat-1 of floor-1 and immediately below flat-1 of floor-3 and so on. In\nthe same way flat-2 of floor-2 is immediately above flat-2 of floor-1 and immediately below flat-2 of floor-\n3 and so on. Flat 1 is in the west of Flat 2.\nTwo floors gap between S and R. S lives in the west of U. One floor gap between P and R, who lives in the\nSouth-east of P. One floor gap between Q and T. X lives in the North-east of T.",
+   "explanation": "From the given statements, Two floors gap b\npossible cases – Case 1 and Case 2.\nOne floor gap between P and R, who lives in the\nbetween Q and T. X lives in the North-east of T. So,"
+  },
+  {
+   "id": "2022-q15",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and so form a group. Find the one who does\nnot belong to that group?",
+   "options": {
+    "A": "S-U",
+    "B": "P-T",
+    "C": "V-X",
+    "D": "T-R",
+    "E": "P-Q"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (14-18): Study the following information carefully and answer the given questions:\nEight persons P, Q, R, S, T, U, V and X live in a four-storey building such as ground floor is numbered as 1,\nabove it is floor 2 then topmost floor is numbered as 4. Each of the floor has 2 flats in it as flat-1 and flat-2.\nFlat-1 of floor-2 is immediately above flat-1 of floor-1 and immediately below flat-1 of floor-3 and so on. In\nthe same way flat-2 of floor-2 is immediately above flat-2 of floor-1 and immediately below flat-2 of floor-\n3 and so on. Flat 1 is in the west of Flat 2.\nTwo floors gap between S and R. S lives in the west of U. One floor gap between P and R, who lives in the\nSouth-east of P. One floor gap between Q and T. X lives in the North-east of T.",
+   "explanation": "From the given statements, Two floors gap betwee\ncases – Case 1 and Case 2.\nOne floor gap between P and R, who lives in the\nbetween Q and T. X lives in the North-east of T. So,\nbetween S and R. S lives in the west of U. Here we get 2\nSouth-east of P. case 2 is ruled out now. One floor gap\nthe final arrangement is-\nen S and R. S lives in the west of U. Here we get 2 possible\nSouth-east of P. case 2 is ruled out now. One floor gap\nthe final arrangement is-"
+  },
+  {
+   "id": "2022-q16",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "S lives to the ____ of T?",
+   "options": {
+    "A": "North",
+    "B": "South-east",
+    "C": "North-west",
+    "D": "South",
+    "E": "South-west"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (14-18): Study the following information carefully and answer the given questions:\nEight persons P, Q, R, S, T, U, V and X live in a four-storey building such as ground floor is numbered as 1,\nabove it is floor 2 then topmost floor is numbered as 4. Each of the floor has 2 flats in it as flat-1 and flat-2.\nFlat-1 of floor-2 is immediately above flat-1 of floor-1 and immediately below flat-1 of floor-3 and so on. In\nthe same way flat-2 of floor-2 is immediately above flat-2 of floor-1 and immediately below flat-2 of floor-\n3 and so on. Flat 1 is in the west of Flat 2.\nTwo floors gap between S and R. S lives in the west of U. One floor gap between P and R, who lives in the\nSouth-east of P. One floor gap between Q and T. X lives in the North-east of T.",
+   "explanation": "From the given statements, Two floors\npossible cases – Case 1 and Case 2.\nOne floor gap between P and R, who lives in\nbetween Q and T. X lives in the North-east of"
+  },
+  {
+   "id": "2022-q17",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following lives in flat – 1 of 2nd floor?",
+   "options": {
+    "A": "P",
+    "B": "Q",
+    "C": "X",
+    "D": "U",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (14-18): Study the following information carefully and answer the given questions:\nEight persons P, Q, R, S, T, U, V and X live in a four-storey building such as ground floor is numbered as 1,\nabove it is floor 2 then topmost floor is numbered as 4. Each of the floor has 2 flats in it as flat-1 and flat-2.\nFlat-1 of floor-2 is immediately above flat-1 of floor-1 and immediately below flat-1 of floor-3 and so on. In\nthe same way flat-2 of floor-2 is immediately above flat-2 of floor-1 and immediately below flat-2 of floor-\n3 and so on. Flat 1 is in the west of Flat 2.\nTwo floors gap between S and R. S lives in the west of U. One floor gap between P and R, who lives in the\nSouth-east of P. One floor gap between Q and T. X lives in the North-east of T.",
+   "explanation": "From the given statements, Two floors\npossible cases – Case 1 and Case 2.\nOne floor gap between P and R, who lives in\nbetween Q and T. X lives in the North-east of"
+  },
+  {
+   "id": "2022-q18",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following persons live on the same floor?",
+   "options": {
+    "A": "P-X",
+    "B": "T-R",
+    "C": "U-Q",
+    "D": "Both (B) and (E)",
+    "E": "X-V"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (14-18): Study the following information carefully and answer the given questions:\nEight persons P, Q, R, S, T, U, V and X live in a four-storey building such as ground floor is numbered as 1,\nabove it is floor 2 then topmost floor is numbered as 4. Each of the floor has 2 flats in it as flat-1 and flat-2.\nFlat-1 of floor-2 is immediately above flat-1 of floor-1 and immediately below flat-1 of floor-3 and so on. In\nthe same way flat-2 of floor-2 is immediately above flat-2 of floor-1 and immediately below flat-2 of floor-\n3 and so on. Flat 1 is in the west of Flat 2.\nTwo floors gap between S and R. S lives in the west of U. One floor gap between P and R, who lives in the\nSouth-east of P. One floor gap between Q and T. X lives in the North-east of T.",
+   "explanation": "From the given statements, Two floors\npossible cases – Case 1 and Case 2.\ngap between S and R. S lives in the west of U. Here we get 2\nn the South-east of P. case 2 is ruled out now. One floor gap\nT. So, the final arrangement is-\ngap between S and R. S lives in the west of U. Here we get 2\nn the South-east of P. case 2 is ruled out now. One floor gap\nT. So, the final arrangement is-\ngap between S and R. S lives in the west of U. Here we get 2\nOne floor gap between P and R, who lives in the South-east of P. case 2 is ruled out now. One floor gap\nbetween Q and T. X lives in the North-east of T. So, the final arrangement is-"
+  },
+  {
+   "id": "2022-q19",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following cities is/are placed in A3 zone?",
+   "options": {
+    "A": "D",
+    "B": "C",
+    "C": "Both (a) and (b)",
+    "D": "F",
+    "E": "Both (a) and (d)"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (19-23): Study the following information carefully to answer the given questions:\nEight cities i.e. A, B, C, D, E, F, G and H are categorized in three different zones i.e., A1, A2 and A3 but not\nnecessarily in the same order. Not more than three cities are placed in one zone. A is not placed in A2 zone.\nH is placed in the same zone as A. B is not placed in A1 zone. B is placed with G in the same zone. G is not\nplaced in A3 zone. Only F is placed with D in the same zone. E is not placed in the zone in which H is placed.\nH is not placed in A3 zone.",
+   "explanation": "From the given statements, A is not placed in A2 zone. So, here we have two possible cases i.e., case 1\nand case 2. H is placed in the same zone as A. B is not placed in A1 zone. B is placed with G in the same zone.\nG is not placed in A3 zone.\nH is not placed in A3 zone. So, case 2 gets eliminated here. Only F is placed with D in the same zone. E is not\nplaced in the zone in which H is placed. So, the final arrangement is-"
+  },
+  {
+   "id": "2022-q20",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following statements is/are not true?\nI. C is placed in A1 zone\nII. F is placed in A3 zone\nIII. C is placed in the same zone as G",
+   "options": {
+    "A": "Only (I)",
+    "B": "Both (I) and (II)",
+    "C": "Only (III)",
+    "D": "Only (II)",
+    "E": "Both (II) and (III)"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (19-23): Study the following information carefully to answer the given questions:\nEight cities i.e. A, B, C, D, E, F, G and H are categorized in three different zones i.e., A1, A2 and A3 but not\nnecessarily in the same order. Not more than three cities are placed in one zone. A is not placed in A2 zone.\nH is placed in the same zone as A. B is not placed in A1 zone. B is placed with G in the same zone. G is not\nplaced in A3 zone. Only F is placed with D in the same zone. E is not placed in the zone in which H is placed.\nH is not placed in A3 zone.",
+   "explanation": "From the given statements, A is not placed in A2 zone. So, here we have two possible cases i.e., case 1\nand case 2. H is placed in the same zone as A. B is not placed in A1 zone. B is placed with G in the same zone.\nG is not placed in A3 zone.\nH is not placed in A3 zone. So, case 2 gets eliminated here. Only F is placed with D in the same zone. E is not\nplaced in the zone in which H is placed. So, the final arrangement is-"
+  },
+  {
+   "id": "2022-q21",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and hence form a group, which of the\nfollowing does not belong to the group?",
+   "options": {
+    "A": "A- A1",
+    "B": "B- A3",
+    "C": "H- A1",
+    "D": "F- A3",
+    "E": "B- A2"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (19-23): Study the following information carefully to answer the given questions:\nEight cities i.e. A, B, C, D, E, F, G and H are categorized in three different zones i.e., A1, A2 and A3 but not\nnecessarily in the same order. Not more than three cities are placed in one zone. A is not placed in A2 zone.\nH is placed in the same zone as A. B is not placed in A1 zone. B is placed with G in the same zone. G is not\nplaced in A3 zone. Only F is placed with D in the same zone. E is not placed in the zone in which H is placed.\nH is not placed in A3 zone.",
+   "explanation": "From the given statements, A is not placed in A2 zone. So, here we have two possible cases i.e., case 1\nand case 2. H is placed in the same zone as A. B is not placed in A1 zone. B is placed with G in the same zone.\nG is not placed in A3 zone.\nH is not placed in A3 zone. So, case 2 gets eliminated here. Only F is placed with D in the same zone. E is not\nplaced in the zone in which H is placed. So, the final arrangement is-"
+  },
+  {
+   "id": "2022-q22",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following zone has categorized only two cities?",
+   "options": {
+    "A": "A1",
+    "B": "A3",
+    "C": "Either (A) or (B)",
+    "D": "Either (B) or (E)",
+    "E": "A2"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (19-23): Study the following information carefully to answer the given questions:\nEight cities i.e. A, B, C, D, E, F, G and H are categorized in three different zones i.e., A1, A2 and A3 but not\nnecessarily in the same order. Not more than three cities are placed in one zone. A is not placed in A2 zone.\nH is placed in the same zone as A. B is not placed in A1 zone. B is placed with G in the same zone. G is not\nplaced in A3 zone. Only F is placed with D in the same zone. E is not placed in the zone in which H is placed.\nH is not placed in A3 zone.",
+   "explanation": "From the given statements, A is not placed in A2 zone. So, here we have two possible cases i.e., case 1\nand case 2. H is placed in the same zone as A. B is not placed in A1 zone. B is placed with G in the same zone.\nG is not placed in A3 zone.\nH is not placed in A3 zone. So, case 2 gets eliminated here. Only F is placed with D in the same zone. E is not\nplaced in the zone in which H is placed. So, the final arrangement is-"
+  },
+  {
+   "id": "2022-q23",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following cities is/are placed in A2 zone?",
+   "options": {
+    "A": "H",
+    "B": "Both (C) and (D)",
+    "C": "E",
+    "D": "B",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (19-23): Study the following information carefully to answer the given questions:\nEight cities i.e. A, B, C, D, E, F, G and H are categorized in three different zones i.e., A1, A2 and A3 but not\nnecessarily in the same order. Not more than three cities are placed in one zone. A is not placed in A2 zone.\nH is placed in the same zone as A. B is not placed in A1 zone. B is placed with G in the same zone. G is not\nplaced in A3 zone. Only F is placed with D in the same zone. E is not placed in the zone in which H is placed.\nH is not placed in A3 zone.",
+   "explanation": "From the given statements, A is not placed in A2 zone. So, here we have two possible cases i.e., case 1\nand case 2. H is placed in the same zone as A. B is not placed in A1 zone. B is placed with G in the same zone.\nG is not placed in A3 zone.\nH is not placed in A3 zone. So, case 2 gets eliminated here. Only F is placed with D in the same zone. E is not\nplaced in the zone in which H is placed. So, the final arrangement is-"
+  },
+  {
+   "id": "2022-q24",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the word ‘COMPETITION’, how many pairs of the letters have the same number of letters\nbetween them in the word as in English alphabet?",
+   "options": {
+    "A": "Four",
+    "B": "Two",
+    "C": "One",
+    "D": "Three",
+    "E": "More than four"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2022-q25",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such numerals are there in the number ‘584697123’ which will remain at the same\nposition when arranged in descending order from left to right?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "None",
+    "E": "More than Three"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2022-q26",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons are facing in North direction?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (26-30): Study the following information carefully and answer the questions given\nbelow:\nSeven Persons i.e. P, Q, R, S, J, K and L are sitting in a linear row with some of them facing in North direction\nand some are facing in the South direction. Not more than two persons sitting together faces in the same\ndirection. L sits fifth to the right of P. L does not sits at the corner. K sits second to the right of L. S sits third\nto the right of K. J sits to the immediate left of Q and both faces in opposite direction. J does not sit next to\nK. R and S faces in opposite direction. R faces in South direction.",
+   "explanation": "From the given conditions, L sits fifth to the right of P.\nright of L. S sits third to the right of K. J sits to the immedia\nJ does not sit next to K. R and S faces in opposite direction.\ncase 2.\nR faces in South direction. Here case 2 gets eliminated. So,"
+  },
+  {
+   "id": "2022-q27",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit between J and R?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (26-30): Study the following information carefully and answer the questions given\nbelow:\nSeven Persons i.e. P, Q, R, S, J, K and L are sitting in a linear row with some of them facing in North direction\nand some are facing in the South direction. Not more than two persons sitting together faces in the same\ndirection. L sits fifth to the right of P. L does not sits at the corner. K sits second to the right of L. S sits third\nto the right of K. J sits to the immediate left of Q and both faces in opposite direction. J does not sit next to\nK. R and S faces in opposite direction. R faces in South direction.",
+   "explanation": "From the given conditions, L sits fifth to the right of P.\nright of L. S sits third to the right of K. J sits to the immedia\nJ does not sit next to K. R and S faces in opposite direction.\ncase 2.\nR faces in South direction. Here case 2 gets eliminated. So,\nL does not sits at the corner. K sits second to the\nate left of Q and both faces in opposite direction.\nHere there are two cases possible i.e., case 1 and\nthe final solution is given below.\nL does not sits at the corner. K sits second to the\nate left of Q and both faces in opposite direction.\nHere there are two cases possible i.e., case 1 and\nthe final solution is given below."
+  },
+  {
+   "id": "2022-q28",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following sits third to the left of K?",
+   "options": {
+    "A": "J",
+    "B": "Q",
+    "C": "P",
+    "D": "L",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (26-30): Study the following information carefully and answer the questions given\nbelow:\nSeven Persons i.e. P, Q, R, S, J, K and L are sitting in a linear row with some of them facing in North direction\nand some are facing in the South direction. Not more than two persons sitting together faces in the same\ndirection. L sits fifth to the right of P. L does not sits at the corner. K sits second to the right of L. S sits third\nto the right of K. J sits to the immediate left of Q and both faces in opposite direction. J does not sit next to\nK. R and S faces in opposite direction. R faces in South direction.",
+   "explanation": "From the given conditions, L sits fifth to the right of P.\nright of L. S sits third to the right of K. J sits to the immedia\nJ does not sit next to K. R and S faces in opposite direction.\ncase 2.\nR faces in South direction. Here case 2 gets eliminated. So,"
+  },
+  {
+   "id": "2022-q29",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following pair sits at the extreme",
+   "options": {
+    "A": "P-S",
+    "B": "J-L",
+    "C": "P-L",
+    "D": "Q-S",
+    "E": "P-R"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (26-30): Study the following information carefully and answer the questions given\nbelow:\nSeven Persons i.e. P, Q, R, S, J, K and L are sitting in a linear row with some of them facing in North direction\nand some are facing in the South direction. Not more than two persons sitting together faces in the same\ndirection. L sits fifth to the right of P. L does not sits at the corner. K sits second to the right of L. S sits third\nto the right of K. J sits to the immediate left of Q and both faces in opposite direction. J does not sit next to\nK. R and S faces in opposite direction. R faces in South direction.",
+   "explanation": "From the given conditions, L sits fifth to the right of P.\nright of L. S sits third to the right of K. J sits to the immedia\nJ does not sit next to K. R and S faces in opposite direction.\ncase 2.\nR faces in South direction. Here case 2 gets eliminated. So,"
+  },
+  {
+   "id": "2022-q30",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way a\nthe following does not belong to that group?",
+   "options": {
+    "A": "P-Q",
+    "B": "K-L",
+    "C": "J-Q",
+    "D": "R-Q",
+    "E": "L-K"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (26-30): Study the following information carefully and answer the questions given\nbelow:\nSeven Persons i.e. P, Q, R, S, J, K and L are sitting in a linear row with some of them facing in North direction\nand some are facing in the South direction. Not more than two persons sitting together faces in the same\ndirection. L sits fifth to the right of P. L does not sits at the corner. K sits second to the right of L. S sits third\nto the right of K. J sits to the immediate left of Q and both faces in opposite direction. J does not sit next to\nK. R and S faces in opposite direction. R faces in South direction.",
+   "explanation": "From the given conditions, L sits fifth to the right of P.\nright of L. S sits third to the right of K. J sits to the immedia\nJ does not sit next to K. R and S faces in opposite direction.\ncase 2.\nR faces in South direction. Here case 2 gets eliminated. So,\nL does not sits at the corner. K sits second to the\nate left of Q and both faces in opposite direction.\nHere there are two cases possible i.e., case 1 and\nthe final solution is given below.\nL does not sits at the corner. K sits second to the\nate left of Q and both faces in opposite direction.\nHere there are two cases possible i.e., case 1 and\nthe final solution is given below.\nL does not sits at the corner. K sits second to the\nate left of Q and both faces in opposite direction.\nHere there are two cases possible i.e., case 1 and\nthe final solution is given below."
+  },
+  {
+   "id": "2022-q31",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the word ‘STATIONERY’, how many pairs of the\nbetween them in the word as in English alphabet?",
+   "options": {
+    "A": "Four",
+    "B": "Two",
+    "C": "One",
+    "D": "Three",
+    "E": "More than four"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q32",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which element is exactly midway between seventh\nend?",
+   "options": {
+    "A": "A",
+    "B": "R",
+    "C": "4",
+    "D": "6",
+    "E": "1"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (32-35): These questions are based on the foll\nanswer the questions below it.\nB 7 E H $ 3 L % 8 I F M 4 1 A R 6 # ↑ 9 D 5 K U 2 T",
+   "explanation": "7th from the left is- L and 6th from the right end is-"
+  },
+  {
+   "id": "2022-q33",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If from the above arrangement all the numbers are\nright of tenth from the right end?",
+   "options": {
+    "A": "↑",
+    "B": "#",
+    "C": "R",
+    "D": "D",
+    "E": "None of these\nend of the row?\nand hence they form a group. Which one of\nletters have the same number of letters\nlowing arrangement. Study it carefully and\nfrom the left end and sixth from the right\ne deleted, which one will be fourth to the"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (32-35): These questions are based on the foll\nanswer the questions below it.\nB 7 E H $ 3 L % 8 I F M 4 1 A R 6 # ↑ 9 D 5 K U 2 T",
+   "explanation": "B E H $ L % I F M A R # ↑ D K U T\nFourth to the right of tenth from the right end i.e sixth"
+  },
+  {
+   "id": "2022-q34",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such vowels are there in the above\npreceded by a consonant and also immediately follow",
+   "options": {
+    "A": "None",
+    "B": "Three",
+    "C": "Two",
+    "D": "One",
+    "E": "More than three"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (32-35): These questions are based on the foll\nanswer the questions below it.\nB 7 E H $ 3 L % 8 I F M 4 1 A R 6 # ↑ 9 D 5 K U 2 T",
+   "explanation": "K U 2"
+  },
+  {
+   "id": "2022-q35",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such symbols are there in the given\nfollowed by a number, but not immediately preceded",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Two",
+    "D": "Three",
+    "E": "More than three"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (32-35): These questions are based on the foll\nanswer the questions below it.\nB 7 E H $ 3 L % 8 I F M 4 1 A R 6 # ↑ 9 D 5 K U 2 T",
+   "explanation": "H $ 3, L % 8"
+  },
+  {
+   "id": "2022-q51",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If area of a rectangle is 375 and the ratio of perimeter of the rectangle to its length is 16 :\n5, then find the breadth of the rectangle?",
+   "options": {
+    "A": "15 cm",
+    "B": "12 cm",
+    "C": "18 cm",
+    "D": "20 cm",
+    "E": "25 cm"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q52",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Anurag invested Rs. 15000 in scheme A on simple interest for two years at 15% per annum. If\nhe again invests the total amount received from scheme A in scheme B on compound interest at 20%\nper annum for two years, then find the interest obtained in scheme B?",
+   "options": {
+    "A": "Rs. 7260",
+    "B": "Rs. 4850",
+    "C": "Rs. 5860",
+    "D": "Rs. 8580",
+    "E": "Rs. 6390"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q53",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Six men can complete a work in 128 days, then find how many men will be required to complete\n66 ⅔% of the same work in 32 days?",
+   "options": {
+    "A": "14",
+    "B": "12",
+    "C": "18",
+    "D": "16",
+    "E": "24"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q54",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A train running at the speed of 144 kmph crosses a pole in 15 seconds. Find the time taken by\nthe same train to cross the pole with the speed of 108 kmph (in sec)?",
+   "options": {
+    "A": "21",
+    "B": "24",
+    "C": "27",
+    "D": "22.5",
+    "E": "20"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2022-q55",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Two person P and Q entered in a business with investments of Rs. 11000 and Rs. 13200\nrespectively. If Q left the business after ‘X’ months and at the end of a year P & Q get equal profit\nshare, then find X?",
+   "options": {
+    "A": "10",
+    "B": "9",
+    "C": "8",
+    "D": "11",
+    "E": "7"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q56",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "In 84 liters mixture, the ratio of alcohol to water is 3 : 4. If\nmixture, then the ratio of alcohol to water becomes 2 : 5. Find th",
+   "options": {
+    "A": "40",
+    "B": "32",
+    "C": "42",
+    "D": "36",
+    "E": "52"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2022-q57",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If speed of B is 20% more than that of A, then find the\ndistance which is covered by B in five hours?",
+   "options": {
+    "A": "4 hours",
+    "B": "5 hours",
+    "C": "6 hours",
+    "D": "7 hours",
+    "E": "3 hours"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2022-q58",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Pipe A and pipe B can fill a tank in 15 hours and 18 hours\ntogether, after five hours pipe A closed. Find the total time take",
+   "options": {
+    "A": "12 hours",
+    "B": "15 hours",
+    "C": "9 hours",
+    "D": "14 hours",
+    "E": "16 hours"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q59",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A shopkeeper fixes the marked price (MP) of a shoe 40%\namount should he sell the product to gain a profit of 20%, if he",
+   "options": {
+    "A": "Rs 1000",
+    "B": "Rs 750",
+    "C": "Rs 960",
+    "D": "Rs 900",
+    "E": "Rs 840"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q60",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If a number is reduced by 25%, then it becomes 150.\nincreased to make it 250?",
+   "options": {
+    "A": "35%",
+    "B": "25%",
+    "C": "45%",
+    "D": "75%",
+    "E": "20%\nsome quantity water is added to the\nhe added quantity of water (in liter).\ntime taken by A to cover the same\nrespectively. Both the pipes opened\nen to fill the tank.\n% above the cost price (CP). At what\nmarks the price at Rs 1050.\nFind by what percent should it be"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q61",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the difference between total boys and girls in class B?",
+   "options": {
+    "A": "15",
+    "B": "10",
+    "C": "5",
+    "D": "0",
+    "E": "20"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (61-64): Read the paragraph carefully and answer the questions.\nTotal boys in class A are equal to total girls in class B and girls in class A are half of the total boys in B. Total\nboys in class A are 15 more than total girls in same class and sum of total boys & girls in class B is 30."
+  },
+  {
+   "id": "2022-q62",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find total number of boys in both classes?",
+   "options": {
+    "A": "20",
+    "B": "30",
+    "C": "25",
+    "D": "40",
+    "E": "45"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (61-64): Read the paragraph carefully and answer the questions.\nTotal boys in class A are equal to total girls in class B and girls in class A are half of the total boys in B. Total\nboys in class A are 15 more than total girls in same class and sum of total boys & girls in class B is 30."
+  },
+  {
+   "id": "2022-q63",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If total girls in class C are 20% more than that of in class B and total boys in class C are\nmore than total girls in the same class, then find total students in class C?",
+   "options": {
+    "A": "46",
+    "B": "64",
+    "C": "60",
+    "D": "54",
+    "E": "56"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (61-64): Read the paragraph carefully and answer the questions.\nTotal boys in class A are equal to total girls in class B and girls in class A are half of the total boys in B. Total\nboys in class A are 15 more than total girls in same class and sum of total boys & girls in class B is 30."
+  },
+  {
+   "id": "2022-q64",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the ratio of total students in class A to that of in class B?",
+   "options": {
+    "A": "5 : 8",
+    "B": "5 : 4",
+    "C": "4 : 5",
+    "D": "5 : 6",
+    "E": "5 : 7"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (61-64): Read the paragraph carefully and answer the questions.\nTotal boys in class A are equal to total girls in class B and girls in class A are half of the total boys in B. Total\nboys in class A are 15 more than total girls in same class and sum of total boys & girls in class B is 30."
+  },
+  {
+   "id": "2022-q65",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Find the average number of people who casted",
+   "options": {
+    "A": "1000",
+    "B": "1055",
+    "C": "1505",
+    "D": "1550",
+    "E": "1005"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (65-70): The table given below shows the number of registered voters and the\npercentage of people who cast their votes at five different centers. Read the data carefully and\nanswer the questions.\nNote: Total number of registered voters = People who cast their vote + People who didn’t cast their vote"
+  },
+  {
+   "id": "2022-q66",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Number of people who did not casted their vote\nof at center C?",
+   "options": {
+    "A": "375",
+    "B": "350",
+    "C": "400",
+    "D": "325",
+    "E": "300"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (65-70): The table given below shows the number of registered voters and the\npercentage of people who cast their votes at five different centers. Read the data carefully and\nanswer the questions.\nNote: Total number of registered voters = People who cast their vote + People who didn’t cast their vote"
+  },
+  {
+   "id": "2022-q67",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Find the respective ratio of registered voters\ncasted their vote at center E?",
+   "options": {
+    "A": "3:25",
+    "B": "25:3",
+    "C": "23:19",
+    "D": "19:23",
+    "E": "21:23"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (65-70): The table given below shows the number of registered voters and the\npercentage of people who cast their votes at five different centers. Read the data carefully and\nanswer the questions.\nNote: Total number of registered voters = People who cast their vote + People who didn’t cast their vote"
+  },
+  {
+   "id": "2022-q68",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Find the registered voters at center D is what p",
+   "options": {
+    "A": "125%",
+    "B": "50%",
+    "C": "120%",
+    "D": "150%",
+    "E": "100%"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (65-70): The table given below shows the number of registered voters and the\npercentage of people who cast their votes at five different centers. Read the data carefully and\nanswer the questions.\nNote: Total number of registered voters = People who cast their vote + People who didn’t cast their vote"
+  },
+  {
+   "id": "2022-q69",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Find the difference between number of people\ndid not casted their vote at center E?",
+   "options": {
+    "A": "890",
+    "B": "960",
+    "C": "240",
+    "D": "840",
+    "E": "800"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (65-70): The table given below shows the number of registered voters and the\npercentage of people who cast their votes at five different centers. Read the data carefully and\nanswer the questions.\nNote: Total number of registered voters = People who cast their vote + People who didn’t cast their vote"
+  },
+  {
+   "id": "2022-q70",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "In center F, 200 more people casted their vote\nnot casted their vote in center F is 20% less than\nregistered voters in center F.",
+   "options": {
+    "A": "1267",
+    "B": "1188",
+    "C": "1277",
+    "D": "1006",
+    "E": "1067\ntheir vote at centers A and D?\ne at center D are how many more/less than that\nat center B to number of people who did not\npercentage of registered voters at center B?\nwho casted their vote at center A and that who\nthan that of C and the number people who did\nthat of in center A. Find the total number of"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (65-70): The table given below shows the number of registered voters and the\npercentage of people who cast their votes at five different centers. Read the data carefully and\nanswer the questions.\nNote: Total number of registered voters = People who cast their vote + People who didn’t cast their vote"
+  },
+  {
+   "id": "2022-q71",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "In the earliest times, why did the encroachers of Indian subcontinent prefer Delhi as their\ncapital?",
+   "options": {
+    "A": "As Delhi was a huge place, they used it as a shelter for their soldiers during wars",
+    "B": "Because they were very impressed by the tactical location of Delhi",
+    "C": "Because Delhi had always been blessed with resources and treasures",
+    "D": "As Delhi had always been an important city, they wanted to show their power by capturing it and making\nit their capital",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nDelhi has a long history, and has been an important political centre of India as the capital of several empires.\nEarliest coverage of Delhi's history is in the onset of the Tomar's kingdom in the 8th century. It is considered\nto be a city built, destroyed and rebuilt several times, as outsiders who successfully invaded the Indian\nSubcontinent would ransack the existing capital city in Delhi, and those who came to conquer and stay\nwould be so impressed by the city's strategic location as to make it their capital and rebuild it in their own\nway. In the medieval era, Delhi was ruled by the Tomara dynasty and Chauhan from 736 to 1193.\nThe Delhi Sultanate is the name given for a series of five successive dynasties, which remained as a\ndominant power of Indian subcontinent with Delhi as their capital. During Sultanate period, the city\nbecame a center for culture. The Delhi Sultanate came to an end in 1526, when Babur defeated the forces\nof the last Lodi sultan, Ibrahim Lodi at the first Battle of Panipat, and formed the Mughal Empire. The\nMughals ruled the area for three centuries. During the 16th century, the city declined as the Mughal capital\nwas shifted. The fifth Mughal Emperor Shah Jahan built the walled city of Shahjahanabad within Delhi, and\nits landmarks, the Red Fort and Jama Masjid. His reign would be considered the zenith of the empire. After\nthe death of his successor Aurangzeb, the Mughal Empire was plagued by a series of revolts. They lost\nmajor portions to the Marathas, Sikhs and many governors of erstwhile Mughal provinces like Bengal,\nAwadh and Hyderabad. The Marathas captured Delhi in the battle of Delhi in 1757 and continued to control\nit until 1803 when they were defeated by the British during the second Anglo-Maratha War. In 1803, the\nDelhi was captured by the British East India Company. During Company Rule in India, the Mughal Emperor\nBahadur Shah II was reduced to merely a figurehead. The Indian Rebellion of 1857 sought to end company\nrule and declared Bahadur Shah II the Emperor of India. However, the British soon recaptured Delhi and\ntheir other territories, ending the short-lived rebellion. This also marked the beginning of direct British\nRule in India. In 1911, the capital of British India was shifted from Calcutta to New Delhi, the last inner city\nof Delhi designed by Edwin Lutyens. After India's Independence from the British, New Delhi became the\ncapital of the newly formed Republic of India.",
+   "explanation": "The correct choice is option (b) which can be inferred from the first paragraph which mentions,” It is\nconsidered to be a city built, destroyed and rebuilt several times, as outsiders who successfully invaded the\nIndian Subcontinent would ransack the existing capital city in Delhi, and those who came to conquer and\nstay would be so impressed by the city's strategic location as to make it their capital and rebuild it in their\nown way”"
+  },
+  {
+   "id": "2022-q72",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How Delhi came to be known as “Delhi Sultanate” in the medieval era?",
+   "options": {
+    "A": "Because Delhi has always been the capital of India, so by considering its importance this name was given",
+    "B": "Tomara dynasty and Chauhan conquered Delhi and decided to change its name to Delhi Sultanate",
+    "C": "The name was given due to the rise of the Mughal Empire who ruled Delhi for many years",
+    "D": "It was named for the five successive dynasties who ruled Indian subcontinent with Delhi as their capital",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nDelhi has a long history, and has been an important political centre of India as the capital of several empires.\nEarliest coverage of Delhi's history is in the onset of the Tomar's kingdom in the 8th century. It is considered\nto be a city built, destroyed and rebuilt several times, as outsiders who successfully invaded the Indian\nSubcontinent would ransack the existing capital city in Delhi, and those who came to conquer and stay\nwould be so impressed by the city's strategic location as to make it their capital and rebuild it in their own\nway. In the medieval era, Delhi was ruled by the Tomara dynasty and Chauhan from 736 to 1193.\nThe Delhi Sultanate is the name given for a series of five successive dynasties, which remained as a\ndominant power of Indian subcontinent with Delhi as their capital. During Sultanate period, the city\nbecame a center for culture. The Delhi Sultanate came to an end in 1526, when Babur defeated the forces\nof the last Lodi sultan, Ibrahim Lodi at the first Battle of Panipat, and formed the Mughal Empire. The\nMughals ruled the area for three centuries. During the 16th century, the city declined as the Mughal capital\nwas shifted. The fifth Mughal Emperor Shah Jahan built the walled city of Shahjahanabad within Delhi, and\nits landmarks, the Red Fort and Jama Masjid. His reign would be considered the zenith of the empire. After\nthe death of his successor Aurangzeb, the Mughal Empire was plagued by a series of revolts. They lost\nmajor portions to the Marathas, Sikhs and many governors of erstwhile Mughal provinces like Bengal,\nAwadh and Hyderabad. The Marathas captured Delhi in the battle of Delhi in 1757 and continued to control\nit until 1803 when they were defeated by the British during the second Anglo-Maratha War. In 1803, the\nDelhi was captured by the British East India Company. During Company Rule in India, the Mughal Emperor\nBahadur Shah II was reduced to merely a figurehead. The Indian Rebellion of 1857 sought to end company\nrule and declared Bahadur Shah II the Emperor of India. However, the British soon recaptured Delhi and\ntheir other territories, ending the short-lived rebellion. This also marked the beginning of direct British\nRule in India. In 1911, the capital of British India was shifted from Calcutta to New Delhi, the last inner city\nof Delhi designed by Edwin Lutyens. After India's Independence from the British, New Delhi became the\ncapital of the newly formed Republic of India.",
+   "explanation": "The correct choice is option (d) which can be inferred from the second paragraph which mentions,”\nThe Delhi Sultanate is the name given for a series of five successive dynasties, which remained as a\ndominant power of Indian subcontinent with Delhi as their capital.”"
+  },
+  {
+   "id": "2022-q73",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What marked the end of Delhi sultanate?",
+   "options": {
+    "A": "When Babur defeated the forces of the last Lodi sultan.",
+    "B": "When the last Lodi sultan was renounced and Babur was elected as the governor.",
+    "C": "when the last Lodi sultan died due to a prolonged disease",
+    "D": "When the last Lodi Sultan was compelled to relinquish his throne due to series of protests that emerged\nwithin the state.",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nDelhi has a long history, and has been an important political centre of India as the capital of several empires.\nEarliest coverage of Delhi's history is in the onset of the Tomar's kingdom in the 8th century. It is considered\nto be a city built, destroyed and rebuilt several times, as outsiders who successfully invaded the Indian\nSubcontinent would ransack the existing capital city in Delhi, and those who came to conquer and stay\nwould be so impressed by the city's strategic location as to make it their capital and rebuild it in their own\nway. In the medieval era, Delhi was ruled by the Tomara dynasty and Chauhan from 736 to 1193.\nThe Delhi Sultanate is the name given for a series of five successive dynasties, which remained as a\ndominant power of Indian subcontinent with Delhi as their capital. During Sultanate period, the city\nbecame a center for culture. The Delhi Sultanate came to an end in 1526, when Babur defeated the forces\nof the last Lodi sultan, Ibrahim Lodi at the first Battle of Panipat, and formed the Mughal Empire. The\nMughals ruled the area for three centuries. During the 16th century, the city declined as the Mughal capital\nwas shifted. The fifth Mughal Emperor Shah Jahan built the walled city of Shahjahanabad within Delhi, and\nits landmarks, the Red Fort and Jama Masjid. His reign would be considered the zenith of the empire. After\nthe death of his successor Aurangzeb, the Mughal Empire was plagued by a series of revolts. They lost\nmajor portions to the Marathas, Sikhs and many governors of erstwhile Mughal provinces like Bengal,\nAwadh and Hyderabad. The Marathas captured Delhi in the battle of Delhi in 1757 and continued to control\nit until 1803 when they were defeated by the British during the second Anglo-Maratha War. In 1803, the\nDelhi was captured by the British East India Company. During Company Rule in India, the Mughal Emperor\nBahadur Shah II was reduced to merely a figurehead. The Indian Rebellion of 1857 sought to end company\nrule and declared Bahadur Shah II the Emperor of India. However, the British soon recaptured Delhi and\ntheir other territories, ending the short-lived rebellion. This also marked the beginning of direct British\nRule in India. In 1911, the capital of British India was shifted from Calcutta to New Delhi, the last inner city\nof Delhi designed by Edwin Lutyens. After India's Independence from the British, New Delhi became the\ncapital of the newly formed Republic of India.",
+   "explanation": "The correct choice is option (a) which can be inferred from the second paragraph which mentions,”\nDuring Sultanate period, the city became a center for culture. The Delhi Sultanate came to an end in 1526,\nwhen Babur defeated the forces of the last Lodi sultan, Ibrahim Lodi at the first Battle of Panipat, and\nformed the Mughal Empire.”"
+  },
+  {
+   "id": "2022-q74",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following is NOT TRUE about Mughal Empire?",
+   "options": {
+    "A": "The duration of Shah Jahan’s reign was the most successful Mughal period",
+    "B": "Aurangzeb was a descendant of Shah Jahan",
+    "C": "Shah Jahan was the fifth Mughal emperor who built Shahjahanbad",
+    "D": "Mughal empire was formed in Delhi after the first battle of Panipat.",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nDelhi has a long history, and has been an important political centre of India as the capital of several empires.\nEarliest coverage of Delhi's history is in the onset of the Tomar's kingdom in the 8th century. It is considered\nto be a city built, destroyed and rebuilt several times, as outsiders who successfully invaded the Indian\nSubcontinent would ransack the existing capital city in Delhi, and those who came to conquer and stay\nwould be so impressed by the city's strategic location as to make it their capital and rebuild it in their own\nway. In the medieval era, Delhi was ruled by the Tomara dynasty and Chauhan from 736 to 1193.\nThe Delhi Sultanate is the name given for a series of five successive dynasties, which remained as a\ndominant power of Indian subcontinent with Delhi as their capital. During Sultanate period, the city\nbecame a center for culture. The Delhi Sultanate came to an end in 1526, when Babur defeated the forces\nof the last Lodi sultan, Ibrahim Lodi at the first Battle of Panipat, and formed the Mughal Empire. The\nMughals ruled the area for three centuries. During the 16th century, the city declined as the Mughal capital\nwas shifted. The fifth Mughal Emperor Shah Jahan built the walled city of Shahjahanabad within Delhi, and\nits landmarks, the Red Fort and Jama Masjid. His reign would be considered the zenith of the empire. After\nthe death of his successor Aurangzeb, the Mughal Empire was plagued by a series of revolts. They lost\nmajor portions to the Marathas, Sikhs and many governors of erstwhile Mughal provinces like Bengal,\nAwadh and Hyderabad. The Marathas captured Delhi in the battle of Delhi in 1757 and continued to control\nit until 1803 when they were defeated by the British during the second Anglo-Maratha War. In 1803, the\nDelhi was captured by the British East India Company. During Company Rule in India, the Mughal Emperor\nBahadur Shah II was reduced to merely a figurehead. The Indian Rebellion of 1857 sought to end company\nrule and declared Bahadur Shah II the Emperor of India. However, the British soon recaptured Delhi and\ntheir other territories, ending the short-lived rebellion. This also marked the beginning of direct British\nRule in India. In 1911, the capital of British India was shifted from Calcutta to New Delhi, the last inner city\nof Delhi designed by Edwin Lutyens. After India's Independence from the British, New Delhi became the\ncapital of the newly formed Republic of India.",
+   "explanation": "All the given statements are correct. Refer to the last paragraph which mentions,” During Sultanate\nperiod, the city became a center for culture. The Delhi Sultanate came to an end in 1526 ………………………the\nMughal Empire was plagued by a series of revolts.”"
+  },
+  {
+   "id": "2022-q75",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following is the correct sequence of the events took place in Delhi?\n(A) Britishers started ruling over other territories and gained dominance over Delhi again\n(B) The Indian rebellion started with the aim to end the British company rule\n(C) Capital of British India was changed to Delhi from Calcutta",
+   "options": {
+    "A": "BAC",
+    "B": "ABC",
+    "C": "ACB",
+    "D": "CAB",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nDelhi has a long history, and has been an important political centre of India as the capital of several empires.\nEarliest coverage of Delhi's history is in the onset of the Tomar's kingdom in the 8th century. It is considered\nto be a city built, destroyed and rebuilt several times, as outsiders who successfully invaded the Indian\nSubcontinent would ransack the existing capital city in Delhi, and those who came to conquer and stay\nwould be so impressed by the city's strategic location as to make it their capital and rebuild it in their own\nway. In the medieval era, Delhi was ruled by the Tomara dynasty and Chauhan from 736 to 1193.\nThe Delhi Sultanate is the name given for a series of five successive dynasties, which remained as a\ndominant power of Indian subcontinent with Delhi as their capital. During Sultanate period, the city\nbecame a center for culture. The Delhi Sultanate came to an end in 1526, when Babur defeated the forces\nof the last Lodi sultan, Ibrahim Lodi at the first Battle of Panipat, and formed the Mughal Empire. The\nMughals ruled the area for three centuries. During the 16th century, the city declined as the Mughal capital\nwas shifted. The fifth Mughal Emperor Shah Jahan built the walled city of Shahjahanabad within Delhi, and\nits landmarks, the Red Fort and Jama Masjid. His reign would be considered the zenith of the empire. After\nthe death of his successor Aurangzeb, the Mughal Empire was plagued by a series of revolts. They lost\nmajor portions to the Marathas, Sikhs and many governors of erstwhile Mughal provinces like Bengal,\nAwadh and Hyderabad. The Marathas captured Delhi in the battle of Delhi in 1757 and continued to control\nit until 1803 when they were defeated by the British during the second Anglo-Maratha War. In 1803, the\nDelhi was captured by the British East India Company. During Company Rule in India, the Mughal Emperor\nBahadur Shah II was reduced to merely a figurehead. The Indian Rebellion of 1857 sought to end company\nrule and declared Bahadur Shah II the Emperor of India. However, the British soon recaptured Delhi and\ntheir other territories, ending the short-lived rebellion. This also marked the beginning of direct British\nRule in India. In 1911, the capital of British India was shifted from Calcutta to New Delhi, the last inner city\nof Delhi designed by Edwin Lutyens. After India's Independence from the British, New Delhi became the\ncapital of the newly formed Republic of India.",
+   "explanation": "The correct sequence of the events is BAC. To validate the answer, refer to the last lines of the second\nparagraph which mentions,” The Indian Rebellion of 1857 sought to end company rule and declared\nBahadur Shah II the Emperor of India. However, the British soon recaptured Delhi and their other\nterritories, ending the short-lived rebellion. This also marked the beginning of direct British Rule in India.\nIn 1911, the capital of British India was shifted from Calcutta to New Delhi, the last inner city of Delhi\ndesigned by Edwin Lutyens.”"
+  },
+  {
+   "id": "2022-q76",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words is the synonym of “ransack” highlighted in the passage?",
+   "options": {
+    "A": "concur",
+    "B": "plunder",
+    "C": "lenient",
+    "D": "resemble",
+    "E": "flourish"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nDelhi has a long history, and has been an important political centre of India as the capital of several empires.\nEarliest coverage of Delhi's history is in the onset of the Tomar's kingdom in the 8th century. It is considered\nto be a city built, destroyed and rebuilt several times, as outsiders who successfully invaded the Indian\nSubcontinent would ransack the existing capital city in Delhi, and those who came to conquer and stay\nwould be so impressed by the city's strategic location as to make it their capital and rebuild it in their own\nway. In the medieval era, Delhi was ruled by the Tomara dynasty and Chauhan from 736 to 1193.\nThe Delhi Sultanate is the name given for a series of five successive dynasties, which remained as a\ndominant power of Indian subcontinent with Delhi as their capital. During Sultanate period, the city\nbecame a center for culture. The Delhi Sultanate came to an end in 1526, when Babur defeated the forces\nof the last Lodi sultan, Ibrahim Lodi at the first Battle of Panipat, and formed the Mughal Empire. The\nMughals ruled the area for three centuries. During the 16th century, the city declined as the Mughal capital\nwas shifted. The fifth Mughal Emperor Shah Jahan built the walled city of Shahjahanabad within Delhi, and\nits landmarks, the Red Fort and Jama Masjid. His reign would be considered the zenith of the empire. After\nthe death of his successor Aurangzeb, the Mughal Empire was plagued by a series of revolts. They lost\nmajor portions to the Marathas, Sikhs and many governors of erstwhile Mughal provinces like Bengal,\nAwadh and Hyderabad. The Marathas captured Delhi in the battle of Delhi in 1757 and continued to control\nit until 1803 when they were defeated by the British during the second Anglo-Maratha War. In 1803, the\nDelhi was captured by the British East India Company. During Company Rule in India, the Mughal Emperor\nBahadur Shah II was reduced to merely a figurehead. The Indian Rebellion of 1857 sought to end company\nrule and declared Bahadur Shah II the Emperor of India. However, the British soon recaptured Delhi and\ntheir other territories, ending the short-lived rebellion. This also marked the beginning of direct British\nRule in India. In 1911, the capital of British India was shifted from Calcutta to New Delhi, the last inner city\nof Delhi designed by Edwin Lutyens. After India's Independence from the British, New Delhi became the\ncapital of the newly formed Republic of India.",
+   "explanation": "The correct synonym for the highlighted word is “plunder”\nconcur means be of the same opinion; agree.\nPlunder means go through (a place) stealing things and causing damage.\nlenient meAns.(of a punishment or person in authority) more merciful or tolerant than expected.\nresemble means have a similar appearance to or qualities in common with (someone or something); look\nor seem like.\nflourish means wave (something) about to attract attention."
+  },
+  {
+   "id": "2022-q77",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words is the synonym of ‘Revolt’ given in the passage?",
+   "options": {
+    "A": "acquit",
+    "B": "upheaval",
+    "C": "retrograde",
+    "D": "mutiny",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nDelhi has a long history, and has been an important political centre of India as the capital of several empires.\nEarliest coverage of Delhi's history is in the onset of the Tomar's kingdom in the 8th century. It is considered\nto be a city built, destroyed and rebuilt several times, as outsiders who successfully invaded the Indian\nSubcontinent would ransack the existing capital city in Delhi, and those who came to conquer and stay\nwould be so impressed by the city's strategic location as to make it their capital and rebuild it in their own\nway. In the medieval era, Delhi was ruled by the Tomara dynasty and Chauhan from 736 to 1193.\nThe Delhi Sultanate is the name given for a series of five successive dynasties, which remained as a\ndominant power of Indian subcontinent with Delhi as their capital. During Sultanate period, the city\nbecame a center for culture. The Delhi Sultanate came to an end in 1526, when Babur defeated the forces\nof the last Lodi sultan, Ibrahim Lodi at the first Battle of Panipat, and formed the Mughal Empire. The\nMughals ruled the area for three centuries. During the 16th century, the city declined as the Mughal capital\nwas shifted. The fifth Mughal Emperor Shah Jahan built the walled city of Shahjahanabad within Delhi, and\nits landmarks, the Red Fort and Jama Masjid. His reign would be considered the zenith of the empire. After\nthe death of his successor Aurangzeb, the Mughal Empire was plagued by a series of revolts. They lost\nmajor portions to the Marathas, Sikhs and many governors of erstwhile Mughal provinces like Bengal,\nAwadh and Hyderabad. The Marathas captured Delhi in the battle of Delhi in 1757 and continued to control\nit until 1803 when they were defeated by the British during the second Anglo-Maratha War. In 1803, the\nDelhi was captured by the British East India Company. During Company Rule in India, the Mughal Emperor\nBahadur Shah II was reduced to merely a figurehead. The Indian Rebellion of 1857 sought to end company\nrule and declared Bahadur Shah II the Emperor of India. However, the British soon recaptured Delhi and\ntheir other territories, ending the short-lived rebellion. This also marked the beginning of direct British\nRule in India. In 1911, the capital of British India was shifted from Calcutta to New Delhi, the last inner city\nof Delhi designed by Edwin Lutyens. After India's Independence from the British, New Delhi became the\ncapital of the newly formed Republic of India.",
+   "explanation": "‘Mutiny’ is a synonym of ‘revolt’\nrevolt means take violent action against an established government or ruler; rebel.\nacquit means free (someone) from a criminal charge by a verdict of not guilty.\nretrograde means reverting to an earlier and inferior condition.\nmutiny means an open rebellion against the proper authorities, especially by soldiers or sailors against\ntheir officers.\nupheaval means a violent or sudden change or disruption to something"
+  },
+  {
+   "id": "2022-q78",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words is an antonym of ‘Capture’ given in the passage?",
+   "options": {
+    "A": "provocation",
+    "B": "censure",
+    "C": "partial",
+    "D": "liberty",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nDelhi has a long history, and has been an important political centre of India as the capital of several empires.\nEarliest coverage of Delhi's history is in the onset of the Tomar's kingdom in the 8th century. It is considered\nto be a city built, destroyed and rebuilt several times, as outsiders who successfully invaded the Indian\nSubcontinent would ransack the existing capital city in Delhi, and those who came to conquer and stay\nwould be so impressed by the city's strategic location as to make it their capital and rebuild it in their own\nway. In the medieval era, Delhi was ruled by the Tomara dynasty and Chauhan from 736 to 1193.\nThe Delhi Sultanate is the name given for a series of five successive dynasties, which remained as a\ndominant power of Indian subcontinent with Delhi as their capital. During Sultanate period, the city\nbecame a center for culture. The Delhi Sultanate came to an end in 1526, when Babur defeated the forces\nof the last Lodi sultan, Ibrahim Lodi at the first Battle of Panipat, and formed the Mughal Empire. The\nMughals ruled the area for three centuries. During the 16th century, the city declined as the Mughal capital\nwas shifted. The fifth Mughal Emperor Shah Jahan built the walled city of Shahjahanabad within Delhi, and\nits landmarks, the Red Fort and Jama Masjid. His reign would be considered the zenith of the empire. After\nthe death of his successor Aurangzeb, the Mughal Empire was plagued by a series of revolts. They lost\nmajor portions to the Marathas, Sikhs and many governors of erstwhile Mughal provinces like Bengal,\nAwadh and Hyderabad. The Marathas captured Delhi in the battle of Delhi in 1757 and continued to control\nit until 1803 when they were defeated by the British during the second Anglo-Maratha War. In 1803, the\nDelhi was captured by the British East India Company. During Company Rule in India, the Mughal Emperor\nBahadur Shah II was reduced to merely a figurehead. The Indian Rebellion of 1857 sought to end company\nrule and declared Bahadur Shah II the Emperor of India. However, the British soon recaptured Delhi and\ntheir other territories, ending the short-lived rebellion. This also marked the beginning of direct British\nRule in India. In 1911, the capital of British India was shifted from Calcutta to New Delhi, the last inner city\nof Delhi designed by Edwin Lutyens. After India's Independence from the British, New Delhi became the\ncapital of the newly formed Republic of India.",
+   "explanation": "‘Liberty’ is an antonym of ‘capture’\nCapture means take into one's possession or control by force.\nprovocation means action or speech that makes someone angry, especially deliberately.\ncensure means express severe disapproval of (someone or something), especially in a formal statement.\npartial means existing only in part; incomplete.\nliberty means the state of being free within society from oppressive restrictions imposed by authority on\none's way of life, behaviour, or political views."
+  },
+  {
+   "id": "2022-q79",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words is an antonym of ‘shifted’ given in the passage?",
+   "options": {
+    "A": "secured",
+    "B": "carried",
+    "C": "relocated",
+    "D": "removed",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nDelhi has a long history, and has been an important political centre of India as the capital of several empires.\nEarliest coverage of Delhi's history is in the onset of the Tomar's kingdom in the 8th century. It is considered\nto be a city built, destroyed and rebuilt several times, as outsiders who successfully invaded the Indian\nSubcontinent would ransack the existing capital city in Delhi, and those who came to conquer and stay\nwould be so impressed by the city's strategic location as to make it their capital and rebuild it in their own\nway. In the medieval era, Delhi was ruled by the Tomara dynasty and Chauhan from 736 to 1193.\nThe Delhi Sultanate is the name given for a series of five successive dynasties, which remained as a\ndominant power of Indian subcontinent with Delhi as their capital. During Sultanate period, the city\nbecame a center for culture. The Delhi Sultanate came to an end in 1526, when Babur defeated the forces\nof the last Lodi sultan, Ibrahim Lodi at the first Battle of Panipat, and formed the Mughal Empire. The\nMughals ruled the area for three centuries. During the 16th century, the city declined as the Mughal capital\nwas shifted. The fifth Mughal Emperor Shah Jahan built the walled city of Shahjahanabad within Delhi, and\nits landmarks, the Red Fort and Jama Masjid. His reign would be considered the zenith of the empire. After\nthe death of his successor Aurangzeb, the Mughal Empire was plagued by a series of revolts. They lost\nmajor portions to the Marathas, Sikhs and many governors of erstwhile Mughal provinces like Bengal,\nAwadh and Hyderabad. The Marathas captured Delhi in the battle of Delhi in 1757 and continued to control\nit until 1803 when they were defeated by the British during the second Anglo-Maratha War. In 1803, the\nDelhi was captured by the British East India Company. During Company Rule in India, the Mughal Emperor\nBahadur Shah II was reduced to merely a figurehead. The Indian Rebellion of 1857 sought to end company\nrule and declared Bahadur Shah II the Emperor of India. However, the British soon recaptured Delhi and\ntheir other territories, ending the short-lived rebellion. This also marked the beginning of direct British\nRule in India. In 1911, the capital of British India was shifted from Calcutta to New Delhi, the last inner city\nof Delhi designed by Edwin Lutyens. After India's Independence from the British, New Delhi became the\ncapital of the newly formed Republic of India.",
+   "explanation": "‘secured’ is an antonym of ‘shifted’.\nShifted: to change the place or position of.\nSecured (verb): to make safe or certain; to fasten or attach firmly.\nCarried (verb): to hold or support and move from one place to another.\nRelocated (verb): to move to a different location.\nRemoved (verb): to take away or move from a place."
+  },
+  {
+   "id": "2022-q80",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "and its feeding characteristics could affect (A)/ composition in the South Korean forests (B)/\nthe growing wild boar population has become a social issue (C)/ the physical condition and the\nplant species (D)",
+   "options": {
+    "A": "ACBD",
+    "B": "CADB",
+    "C": "CDAB",
+    "D": "DACB",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (80-83): In each of the questions given below, a grammatically correct and contextually\nmeaningful sentence has been divided into various phrases. These phrases have been jumbled. You\nare required to choose the correct rearrangement of the jumbled phrases to form a coherent\nsentence. If the given phrases are in correct sequential order and do not require rearrangement\nthen choose option ‘No rearrangement required’ as your answer choice.",
+   "explanation": "The correct rearrangement of the given phrases would be CADB. The sentence thus formed would be\n“The growing wild boar population has become a social issue and its feeding characteristics could affect\nthe physical condition and the plant species composition in the South Korean forests”."
+  },
+  {
+   "id": "2022-q81",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "studies of morphological variation within (A)/ to understand local adaptation and (B)/\npotential patterns of gene flow (C)/ and among populations provide an opportunity (D)",
+   "options": {
+    "A": "ACBD",
+    "B": "CDAB",
+    "C": "CBAD",
+    "D": "ADBC",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (80-83): In each of the questions given below, a grammatically correct and contextually\nmeaningful sentence has been divided into various phrases. These phrases have been jumbled. You\nare required to choose the correct rearrangement of the jumbled phrases to form a coherent\nsentence. If the given phrases are in correct sequential order and do not require rearrangement\nthen choose option ‘No rearrangement required’ as your answer choice.",
+   "explanation": "The correct rearrangement of the given phrases would be ADBC. The sentence thus formed would be\n“Studies of morphological variation within and among populations provide an opportunity to understand\nlocal adaptation and potential patterns of gene flow”."
+  },
+  {
+   "id": "2022-q82",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "their unique assemblages of species and are (A)/ sensitive to environmental change because\n(B)/ oceanic islands are biologically important for (C)/ of their isolation and small species source\npools (D)",
+   "options": {
+    "A": "CABD",
+    "B": "ACDB",
+    "C": "CDAB",
+    "D": "DACB",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (80-83): In each of the questions given below, a grammatically correct and contextually\nmeaningful sentence has been divided into various phrases. These phrases have been jumbled. You\nare required to choose the correct rearrangement of the jumbled phrases to form a coherent\nsentence. If the given phrases are in correct sequential order and do not require rearrangement\nthen choose option ‘No rearrangement required’ as your answer choice.",
+   "explanation": "The correct rearrangement of the given phrases would be CABD. The sentence thus formed would be\n“Oceanic islands are biologically important for their unique assemblages of species and are sensitive to\nenvironmental change because of their isolation and small species source pools”."
+  },
+  {
+   "id": "2022-q83",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Korean wild boars, because of their (A)/ adaptability, are a widespread large (B)/ mammal,\nhowever, they sometimes cause (C)/ problems by invading farms and eating the crops (D)",
+   "options": {
+    "A": "ACBD",
+    "B": "CADB",
+    "C": "DCAB",
+    "D": "BACD",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (80-83): In each of the questions given below, a grammatically correct and contextually\nmeaningful sentence has been divided into various phrases. These phrases have been jumbled. You\nare required to choose the correct rearrangement of the jumbled phrases to form a coherent\nsentence. If the given phrases are in correct sequential order and do not require rearrangement\nthen choose option ‘No rearrangement required’ as your answer choice.",
+   "explanation": "The given phrases are already arranged in correct sequential order, thus, they do not require\nrearrangement."
+  },
+  {
+   "id": "2022-q84",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(I) The batsman got criticized for ________________ batting against opponent team.\n(II) This month bitcoin has marked its ninth consecutive month of ______________ funding rates.",
+   "options": {
+    "A": "swift",
+    "B": "expedite",
+    "C": "cult",
+    "D": "hinder",
+    "E": "sluggish"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (84-89): In each question below two sentences with blanks have been given. Followed by\nsentences five words have also been given. Find out which one of the following words will be most\nsuitable for the given blanks.",
+   "explanation": "‘Sluggish’ is the correct word for the both the given blanks.\n(a) swift means happening quickly or promptly.\n(b) expedite means make (an action or process) happen sooner or be accomplished more quickly.\n(c) cult means a person or thing that is popular or fashionable among a particular group or section of\nsociety.\n(d) hinder means make it difficult for (someone) to do something or for (something) to happen.\n(e) sluggish means lacking energy or alertness."
+  },
+  {
+   "id": "2022-q85",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(I)After a month in hospital, the young boy began his ______________ journey to recovery.\n(II) A/An _______________ operating environment for Lebanese reinsurers has remained after Beirut\nexplosion.",
+   "options": {
+    "A": "quandary",
+    "B": "arduous",
+    "C": "rampant",
+    "D": "repugnant",
+    "E": "ferocious"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (84-89): In each question below two sentences with blanks have been given. Followed by\nsentences five words have also been given. Find out which one of the following words will be most\nsuitable for the given blanks.",
+   "explanation": "‘Arduous’ is the correct word for the both the given blanks.\n(a) quandary means a state of perplexity or uncertainty over what to do in a difficult situation.\n(b) arduous means involving or requiring strenuous effort; difficult and tiring.\n(c) rampant means flourishing or spreading unchecked.\n(d) repugnant means extremely distasteful; unacceptable.\n(e) ferocious means savagely fierce, cruel, or violent."
+  },
+  {
+   "id": "2022-q86",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(I) Experts suggests that diabetes can be controlled with a ________________ diet.\n(II) _______________ rules at Japan’s PM office require officials to come in person for official meetings.",
+   "options": {
+    "A": "persist",
+    "B": "insist",
+    "C": "rigid",
+    "D": "timid",
+    "E": "agitate"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (84-89): In each question below two sentences with blanks have been given. Followed by\nsentences five words have also been given. Find out which one of the following words will be most\nsuitable for the given blanks.",
+   "explanation": "‘Rigid’ is correct word for the given blanks in the statements.\n(a) persist means continue in an opinion or course of action in spite of difficulty or opposition.\n(b) insist means demand something forcefully, not accepting refusal.\n(c) rigid means not able to be changed or adapted.\n(d) timid means showing a lack of courage or confidence; easily frightened.\n(e) agitate means make (someone) troubled or nervous."
+  },
+  {
+   "id": "2022-q87",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(I) Lockdowns are __________________ again across the whole of China.\n(II)As satellite and space junk begin _________________ , U.S. will revive the rules.",
+   "options": {
+    "A": "parity",
+    "B": "empirical",
+    "C": "vacating",
+    "D": "delicate",
+    "E": "proliferating"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (84-89): In each question below two sentences with blanks have been given. Followed by\nsentences five words have also been given. Find out which one of the following words will be most\nsuitable for the given blanks.",
+   "explanation": "‘Proliferating’ is the correct word for the given blanks in the statements.\n(a) parity means the state or condition of being equal, especially as regards status or pay.\n(b) empirical means based on, concerned with, or verifiable by observation or experience rather than\ntheory or pure logic.\n(c) vacating means leave (a place that one previously occupied).\n(d) delicate means very fine in texture or structure; of intricate workmanship or quality.\n(e) proliferating means increase rapidly in number; multiply."
+  },
+  {
+   "id": "2022-q88",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(I)The government has decided to send a four-member team to _______________ the condition of\nthe schools.\n(II) The UN’s atomic safety watchdog wasn’t able to ______________ the Russian-occupied nuclear power\nplant.",
+   "options": {
+    "A": "stare",
+    "B": "supervise",
+    "C": "overlook",
+    "D": "neglect",
+    "E": "inspect"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (84-89): In each question below two sentences with blanks have been given. Followed by\nsentences five words have also been given. Find out which one of the following words will be most\nsuitable for the given blanks.",
+   "explanation": "The correct word for the given blanks is ‘inspect’\n(a) stare means look fixedly or vacantly at someone or something with one's eyes wide open.\n(b) supervise means observe and direct the execution of (a task or activity).\n(c) overlook means fail to notice.\n(d) neglect means fail to care for properly.\n(e) inspect means examine (someone or something) to ensure that they reach an official standard."
+  },
+  {
+   "id": "2022-q89",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(I) The cancelation of hundreds of flights in the U.K. caused ______________ at many airports.\n(II) Central Bank can shrink the $9tn balance sheet without causing market ________________.",
+   "options": {
+    "A": "concord",
+    "B": "haggle",
+    "C": "devious",
+    "D": "mayhem",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (84-89): In each question below two sentences with blanks have been given. Followed by\nsentences five words have also been given. Find out which one of the following words will be most\nsuitable for the given blanks.",
+   "explanation": "The correct word for both the blanks is ‘mayhem’.\nconcord means agreement or harmony between people or groups.\nhaggle means bargain persistently, especially over the cost of something.\ndevious means showing a skilful use of underhand tactics to achieve goals.\nmayhem means violent or extreme disorder; chaos."
+  },
+  {
+   "id": "2022-q90",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Corruption is both a major cause and a _________________ (90) (Lapse) of poverty around the world. It\noccurs at all levels of society, from local and national governments, civil society, judiciary functions, large\nand small businesses, military and other services and so on. Corruption _________________ (91) (effect) the\npoorest the most, in rich or poor nations, though all elements of society are affected in some way as\ncorruption _____________________ (92) (exhausted) political development, democracy, economic\ndevelopment, the environment, people’s health and more.\nThe issue of corruption is very much inter-related with other issues. At a global level, the international\neconomic system that has shaped the current form of globalization in the past decades requires further\n________________ (93) (zest) for it has also created conditions whereby corruption can _________________(94)\n(flourish) and exacerbate the conditions of people around the world who already have little say about\n__________________(95) (its)own destiny. At a national level, people’s effective participation and\nrepresentation in society can be undermined by corruption, while at local levels, corruption can make day\nto day lives more painful for all affected.",
+   "options": {
+    "A": "result",
+    "B": "inquiry",
+    "C": "period",
+    "D": "indication",
+    "E": "No correction required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (90-95): There are certain words omitted in the passage given below and followed by a\nnumber and a highlighted word. The options given contain an answer that will fit in those given\nblanks. Choose the correct word to be used to make the sentence coherent and grammatically\ncorrect. If the highlighted word is the best fit for the corresponding blank, choose “No correction\nrequired” as your answer.",
+   "explanation": "The only word which will fit the blank to make the sentence coherent is result.\nResult: a phenomenon that follows and is caused by some previous phenomenon\nInquiry: an act of asking for information.\nPeriod: a length or portion of time.\nIndication: a sign or piece of information that indicates something.\nLapse: a brief or temporary failure of concentration, memory, or judgement."
+  },
+  {
+   "id": "2022-q91",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Corruption is both a major cause and a _________________ (90) (Lapse) of poverty around the world. It\noccurs at all levels of society, from local and national governments, civil society, judiciary functions, large\nand small businesses, military and other services and so on. Corruption _________________ (91) (effect) the\npoorest the most, in rich or poor nations, though all elements of society are affected in some way as\ncorruption _____________________ (92) (exhausted) political development, democracy, economic\ndevelopment, the environment, people’s health and more.\nThe issue of corruption is very much inter-related with other issues. At a global level, the international\neconomic system that has shaped the current form of globalization in the past decades requires further\n________________ (93) (zest) for it has also created conditions whereby corruption can _________________(94)\n(flourish) and exacerbate the conditions of people around the world who already have little say about\n__________________(95) (its)own destiny. At a national level, people’s effective participation and\nrepresentation in society can be undermined by corruption, while at local levels, corruption can make day\nto day lives more painful for all affected.",
+   "options": {
+    "A": "garners",
+    "B": "flourishes",
+    "C": "fluctuates",
+    "D": "affects",
+    "E": "No correction required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (90-95): There are certain words omitted in the passage given below and followed by a\nnumber and a highlighted word. The options given contain an answer that will fit in those given\nblanks. Choose the correct word to be used to make the sentence coherent and grammatically\ncorrect. If the highlighted word is the best fit for the corresponding blank, choose “No correction\nrequired” as your answer.",
+   "explanation": "The only word which will fit the blank to make the sentence coherent is affects.\nGarners: gather or collect (something, especially information or approval).\nFlourishes: to be in a vigorous state; thrive\nFluctuates: rise and fall irregularly in number or amount.\nAffects: have an effect on; make a difference to\nEffects: a change which is a result or consequence of an action or other cause."
+  },
+  {
+   "id": "2022-q92",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Corruption is both a major cause and a _________________ (90) (Lapse) of poverty around the world. It\noccurs at all levels of society, from local and national governments, civil society, judiciary functions, large\nand small businesses, military and other services and so on. Corruption _________________ (91) (effect) the\npoorest the most, in rich or poor nations, though all elements of society are affected in some way as\ncorruption _____________________ (92) (exhausted) political development, democracy, economic\ndevelopment, the environment, people’s health and more.\nThe issue of corruption is very much inter-related with other issues. At a global level, the international\neconomic system that has shaped the current form of globalization in the past decades requires further\n________________ (93) (zest) for it has also created conditions whereby corruption can _________________(94)\n(flourish) and exacerbate the conditions of people around the world who already have little say about\n__________________(95) (its)own destiny. At a national level, people’s effective participation and\nrepresentation in society can be undermined by corruption, while at local levels, corruption can make day\nto day lives more painful for all affected.",
+   "options": {
+    "A": "frangible",
+    "B": "undermines",
+    "C": "impetus",
+    "D": "marred",
+    "E": "No correction required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (90-95): There are certain words omitted in the passage given below and followed by a\nnumber and a highlighted word. The options given contain an answer that will fit in those given\nblanks. Choose the correct word to be used to make the sentence coherent and grammatically\ncorrect. If the highlighted word is the best fit for the corresponding blank, choose “No correction\nrequired” as your answer.",
+   "explanation": "The only word which will fit the blank to make the sentence coherent is undermines.\nFrangible: able to be broken into fragments; brittle or fragile.\nUndermine: lessen the effectiveness, power, or ability of, especially gradually or insidiously.\nImpetus: the force or energy with which a body moves.\nMarred: impair the quality or appearance of; spoil.\nExhausted: very tired."
+  },
+  {
+   "id": "2022-q93",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Corruption is both a major cause and a _________________ (90) (Lapse) of poverty around the world. It\noccurs at all levels of society, from local and national governments, civil society, judiciary functions, large\nand small businesses, military and other services and so on. Corruption _________________ (91) (effect) the\npoorest the most, in rich or poor nations, though all elements of society are affected in some way as\ncorruption _____________________ (92) (exhausted) political development, democracy, economic\ndevelopment, the environment, people’s health and more.\nThe issue of corruption is very much inter-related with other issues. At a global level, the international\neconomic system that has shaped the current form of globalization in the past decades requires further\n________________ (93) (zest) for it has also created conditions whereby corruption can _________________(94)\n(flourish) and exacerbate the conditions of people around the world who already have little say about\n__________________(95) (its)own destiny. At a national level, people’s effective participation and\nrepresentation in society can be undermined by corruption, while at local levels, corruption can make day\nto day lives more painful for all affected.",
+   "options": {
+    "A": "scrutiny",
+    "B": "enchant",
+    "C": "captivate",
+    "D": "intrigue",
+    "E": "No correction required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (90-95): There are certain words omitted in the passage given below and followed by a\nnumber and a highlighted word. The options given contain an answer that will fit in those given\nblanks. Choose the correct word to be used to make the sentence coherent and grammatically\ncorrect. If the highlighted word is the best fit for the corresponding blank, choose “No correction\nrequired” as your answer.",
+   "explanation": "The only word which will fit the blank to make the sentence coherent is scrutiny\nScrutiny: critical observation or examination\nEnchant: fill (someone) with great delight; charm.\nCaptive: a person who has been taken prisoner or an animal that has been confined\nIntrigue: arouse the curiosity or interest of; fascinate.\nZest: great enthusiasm and energy."
+  },
+  {
+   "id": "2022-q94",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Corruption is both a major cause and a _________________ (90) (Lapse) of poverty around the world. It\noccurs at all levels of society, from local and national governments, civil society, judiciary functions, large\nand small businesses, military and other services and so on. Corruption _________________ (91) (effect) the\npoorest the most, in rich or poor nations, though all elements of society are affected in some way as\ncorruption _____________________ (92) (exhausted) political development, democracy, economic\ndevelopment, the environment, people’s health and more.\nThe issue of corruption is very much inter-related with other issues. At a global level, the international\neconomic system that has shaped the current form of globalization in the past decades requires further\n________________ (93) (zest) for it has also created conditions whereby corruption can _________________(94)\n(flourish) and exacerbate the conditions of people around the world who already have little say about\n__________________(95) (its)own destiny. At a national level, people’s effective participation and\nrepresentation in society can be undermined by corruption, while at local levels, corruption can make day\nto day lives more painful for all affected.",
+   "options": {
+    "A": "heinous",
+    "B": "decorum",
+    "C": "lucid",
+    "D": "cherish",
+    "E": "No correction required"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (90-95): There are certain words omitted in the passage given below and followed by a\nnumber and a highlighted word. The options given contain an answer that will fit in those given\nblanks. Choose the correct word to be used to make the sentence coherent and grammatically\ncorrect. If the highlighted word is the best fit for the corresponding blank, choose “No correction\nrequired” as your answer.",
+   "explanation": "The highlighted word is best suited for the given blank\nHeinous: utterly odious or wicked.\nDecorum: behavior in keeping with good taste and propriety.\nLucid: expressed clearly; easy to understand.\nCherish: protect and care for (someone) lovingly.\nFlourish: grow or develop in a healthy or vigorous way"
+  },
+  {
+   "id": "2022-q95",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Corruption is both a major cause and a _________________ (90) (Lapse) of poverty around the world. It\noccurs at all levels of society, from local and national governments, civil society, judiciary functions, large\nand small businesses, military and other services and so on. Corruption _________________ (91) (effect) the\npoorest the most, in rich or poor nations, though all elements of society are affected in some way as\ncorruption _____________________ (92) (exhausted) political development, democracy, economic\ndevelopment, the environment, people’s health and more.\nThe issue of corruption is very much inter-related with other issues. At a global level, the international\neconomic system that has shaped the current form of globalization in the past decades requires further\n________________ (93) (zest) for it has also created conditions whereby corruption can _________________(94)\n(flourish) and exacerbate the conditions of people around the world who already have little say about\n__________________(95) (its)own destiny. At a national level, people’s effective participation and\nrepresentation in society can be undermined by corruption, while at local levels, corruption can make day\nto day lives more painful for all affected.",
+   "options": {
+    "A": "her",
+    "B": "their",
+    "C": "them",
+    "D": "his",
+    "E": "No correction required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (90-95): There are certain words omitted in the passage given below and followed by a\nnumber and a highlighted word. The options given contain an answer that will fit in those given\nblanks. Choose the correct word to be used to make the sentence coherent and grammatically\ncorrect. If the highlighted word is the best fit for the corresponding blank, choose “No correction\nrequired” as your answer.",
+   "explanation": "The only word which will fit the blank to make the sentence coherent is their.\nSince the word is referring “people”, the correct pronoun for this will be “their”. We know all the other\npronouns cannot be used here."
+  },
+  {
+   "id": "2022-q96",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following will be the SECOND sentence after Rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (96-100): Rearrange the following sentences (A), (B), (C), (D) and (E) in the proper\nsequence to form a meaningful paragraph and then answer the questions given below.\nA. The court further observed that it was known that eight people had been killed, and they were farmers\nand a journalist.\nB. Instilling a sense of urgency in the Government, a Bench also ordered the State to facilitate immediate\nmedical care to the needy people.\nC. The Supreme Court on Thursday gave the Uttar Pradesh Government 24 hours to file a status report.\nD. Furthermore, the government of Uttar Pradesh has formed a special inquiry team to look into the\nincident.\nE. The status report is related to the identification of the accused in the First Information Report (FIR)\nregistered on the Lakhimpur Kheri violence.",
+   "explanation": "Statement (C) will be the introductory sentence as it best depicts the theme of the paragraph. Now,\nstatement (C) will be followed by statement (E) as it further adds to the status report as discussed in the\nprevious statement. Now, statement (E) will be followed by statement (B) as it states the initiatives taken\nby the Bench of the Supreme Court to instill a sense of urgency. Now, statement (B) will be followed by\nstatement (A) as it further adds the observations of the court. Finally, statement (D) will be the concluding\nsentence. Hence, the correct rearrangement of the sentences would be ‘CEBAD’."
+  },
+  {
+   "id": "2022-q97",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following will be the THIRD sentence after Rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (96-100): Rearrange the following sentences (A), (B), (C), (D) and (E) in the proper\nsequence to form a meaningful paragraph and then answer the questions given below.\nA. The court further observed that it was known that eight people had been killed, and they were farmers\nand a journalist.\nB. Instilling a sense of urgency in the Government, a Bench also ordered the State to facilitate immediate\nmedical care to the needy people.\nC. The Supreme Court on Thursday gave the Uttar Pradesh Government 24 hours to file a status report.\nD. Furthermore, the government of Uttar Pradesh has formed a special inquiry team to look into the\nincident.\nE. The status report is related to the identification of the accused in the First Information Report (FIR)\nregistered on the Lakhimpur Kheri violence.",
+   "explanation": "Statement (C) will be the introductory sentence as it best depicts the theme of the paragraph. Now,\nstatement (C) will be followed by statement (E) as it further adds to the status report as discussed in the\nprevious statement. Now, statement (E) will be followed by statement (B) as it states the initiatives taken\nby the Bench of the Supreme Court to instill a sense of urgency. Now, statement (B) will be followed by\nstatement (A) as it further adds the observations of the court. Finally, statement (D) will be the concluding\nsentence. Hence, the correct rearrangement of the sentences would be ‘CEBAD’."
+  },
+  {
+   "id": "2022-q98",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following will be the FIFTH sentence after Rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (96-100): Rearrange the following sentences (A), (B), (C), (D) and (E) in the proper\nsequence to form a meaningful paragraph and then answer the questions given below.\nA. The court further observed that it was known that eight people had been killed, and they were farmers\nand a journalist.\nB. Instilling a sense of urgency in the Government, a Bench also ordered the State to facilitate immediate\nmedical care to the needy people.\nC. The Supreme Court on Thursday gave the Uttar Pradesh Government 24 hours to file a status report.\nD. Furthermore, the government of Uttar Pradesh has formed a special inquiry team to look into the\nincident.\nE. The status report is related to the identification of the accused in the First Information Report (FIR)\nregistered on the Lakhimpur Kheri violence.",
+   "explanation": "Statement (C) will be the introductory sentence as it best depicts the theme of the paragraph. Now,\nstatement (C) will be followed by statement (E) as it further adds to the status report as discussed in the\nprevious statement. Now, statement (E) will be followed by statement (B) as it states the initiatives taken\nby the Bench of the Supreme Court to instill a sense of urgency. Now, statement (B) will be followed by\nstatement (A) as it further adds the observations of the court. Finally, statement (D) will be the concluding\nsentence. Hence, the correct rearrangement of the sentences would be ‘CEBAD’."
+  },
+  {
+   "id": "2022-q99",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following will be the FIRST sentence after Rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (96-100): Rearrange the following sentences (A), (B), (C), (D) and (E) in the proper\nsequence to form a meaningful paragraph and then answer the questions given below.\nA. The court further observed that it was known that eight people had been killed, and they were farmers\nand a journalist.\nB. Instilling a sense of urgency in the Government, a Bench also ordered the State to facilitate immediate\nmedical care to the needy people.\nC. The Supreme Court on Thursday gave the Uttar Pradesh Government 24 hours to file a status report.\nD. Furthermore, the government of Uttar Pradesh has formed a special inquiry team to look into the\nincident.\nE. The status report is related to the identification of the accused in the First Information Report (FIR)\nregistered on the Lakhimpur Kheri violence.",
+   "explanation": "Statement (C) will be the introductory sentence as it best depicts\nthe theme of the paragraph. Now, statement (C) will be followed by\nstatement (E) as it further adds to the status report as discussed in\nthe previous statement. Now, statement (E) will be followed by\nstatement (B) as it states the initiatives taken by the Bench of the\nSupreme Court to instill a sense of urgency. Now, statement (B) will\nbe followed by statement (A) as it further adds the observations of\nthe court. Finally, statement (D) will be the concluding sentence.\nHence, the correct rearrangement of the sentences would be ‘CEBAD’."
+  },
+  {
+   "id": "2022-q100",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following will be the FOURTH sentence after Rearrangement?",
+   "options": {
+    "A": "stare means look fixedly or vacantly at someone or something with one's eyes wide open.",
+    "B": "supervise means observe and direct the execution of (a task or activity).",
+    "C": "overlook means fail to notice.",
+    "D": "neglect means fail to care for properly.",
+    "E": "inspect means examine (someone or something) to ensure that they reach an official standard.\nS89. Ans.(d)\nSol. The correct word for both the blanks is ‘mayhem’.\nconcord means agreement or harmony between people or groups.\nhaggle means bargain persistently, especially over the cost of something.\ndevious means showing a skilful use of underhand tactics to achieve goals.\nmayhem means violent or extreme disorder; chaos.\nS90. Ans.(a)\nSol. The only word which will fit the blank to make the sentence coherent is result.\nResult: a phenomenon that follows and is caused by some previous phenomenon\nInquiry: an act of asking for information.\nPeriod: a length or portion of time.\nIndication: a sign or piece of information that indicates something.\nLapse: a brief or temporary failure of concentration, memory, or judgement.\nS91. Ans.(d)\nSol. The only word which will fit the blank to make the sentence coherent is affects.\nGarners: gather or collect (something, especially information or approval).\nFlourishes: to be in a vigorous state; thrive\nFluctuates: rise and fall irregularly in number or amount.\nAffects: have an effect on; make a difference to\nEffects: a change which is a result or consequence of an action or other cause.\nS92. Ans.(b)\nSol. The only word which will fit the blank to make the sentence coherent is undermines.\nFrangible: able to be broken into fragments; brittle or fragile.\nUndermine: lessen the effectiveness, power, or ability of, especially gradually or insidiously.\nImpetus: the force or energy with which a body moves.\nMarred: impair the quality or appearance of; spoil.\nExhausted: very tired.\nS93. Ans.(a)\nSol. The only word which will fit the blank to make the sentence coherent is scrutiny\nScrutiny: critical observation or examination\nEnchant: fill (someone) with great delight; charm.\nCaptive: a person who has been taken prisoner or an animal that has been confined\nIntrigue: arouse the curiosity or interest of; fascinate.\nZest: great enthusiasm and energy.\nS94. Ans.(e)\nSol. The highlighted word is best suited for the given blank\nHeinous: utterly odious or wicked.\nDecorum: behavior in keeping with good taste and propriety.\nLucid: expressed clearly; easy to understand.\nCherish: protect and care for (someone) lovingly.\nFlourish: grow or develop in a healthy or vigorous way\nS95. Ans.(b)\nSol. The only word which will fit the blank to make the sentence coherent is their.\nSince the word is referring “people”, the correct pronoun for this will be “their”. We know all the other\npronouns cannot be used here.\nS96. Ans.(e)\nSol. Statement (C) will be the introductory sentence as it best depicts the theme of the paragraph. Now,\nstatement (C) will be followed by statement (E) as it further adds to the status report as discussed in the\nprevious statement. Now, statement (E) will be followed by statement (B) as it states the initiatives taken\nby the Bench of the Supreme Court to instill a sense of urgency. Now, statement (B) will be followed by\nstatement (A) as it further adds the observations of the court. Finally, statement (D) will be the concluding\nsentence. Hence, the correct rearrangement of the sentences would be ‘CEBAD’.\nS97. Ans.(b)\nSol. Statement (C) will be the introductory sentence as it best depicts the theme of the paragraph. Now,\nstatement (C) will be followed by statement (E) as it further adds to the status report as discussed in the\nprevious statement. Now, statement (E) will be followed by statement (B) as it states the initiatives taken\nby the Bench of the Supreme Court to instill a sense of urgency. Now, statement (B) will be followed by\nstatement (A) as it further adds the observations of the court. Finally, statement (D) will be the concluding\nsentence. Hence, the correct rearrangement of the sentences would be ‘CEBAD’.\nS98. Ans.(d)\nSol. Statement (C) will be the introductory sentence as it best depicts the theme of the paragraph. Now,\nstatement (C) will be followed by statement (E) as it further adds to the status report as discussed in the\nprevious statement. Now, statement (E) will be followed by statement (B) as it states the initiatives taken\nby the Bench of the Supreme Court to instill a sense of urgency. Now, statement (B) will be followed by\nstatement (A) as it further adds the observations of the court. Finally, statement (D) will be the concluding\nsentence. Hence, the correct rearrangement of the sentences would be ‘CEBAD’.\nS99. Ans.(c)\nSol. Statement (C) will be the introductory sentence as it best depicts\nthe theme of the paragraph. Now, statement (C) will be followed by\nstatement (E) as it further adds to the status report as discussed in\nthe previous statement. Now, statement (E) will be followed by\nstatement (B) as it states the initiatives taken by the Bench of the\nSupreme Court to instill a sense of urgency. Now, statement (B) will\nbe followed by statement (A) as it further adds the observations of\nthe court. Finally, statement (D) will be the concluding sentence.\nHence, the correct rearrangement of the sentences would be ‘CEBAD’.\nS100. Ans.(a)\nSol. Statement (C) will be the introductory sentence as it best depicts the theme of the paragraph. Now,\nstatement (C) will be followed by statement (E) as it further adds to the status report as discussed in the\nprevious statement. Now, statement (E) will be followed by statement (B) as it states the initiatives taken\nby the Bench of the Supreme Court to instill a sense of urgency. Now, statement (B) will be followed by\nstatement (A) as it further adds the observations of the court. Finally, statement (D) will be the concluding\nsentence. Hence, the correct rearrangement of the sentences would be ‘CEBAD’."
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (96-100): Rearrange the following sentences (A), (B), (C), (D) and (E) in the proper\nsequence to form a meaningful paragraph and then answer the questions given below.\nA. The court further observed that it was known that eight people had been killed, and they were farmers\nand a journalist.\nB. Instilling a sense of urgency in the Government, a Bench also ordered the State to facilitate immediate\nmedical care to the needy people.\nC. The Supreme Court on Thursday gave the Uttar Pradesh Government 24 hours to file a status report.\nD. Furthermore, the government of Uttar Pradesh has formed a special inquiry team to look into the\nincident.\nE. The status report is related to the identification of the accused in the First Information Report (FIR)\nregistered on the Lakhimpur Kheri violence.",
+   "explanation": "Statement (C) will be the introductory sentence as it best depicts the theme of the paragraph. Now,\nstatement (C) will be followed by statement (E) as it further adds to the status report as discussed in the\nprevious statement. Now, statement (E) will be followed by statement (B) as it states the initiatives taken\nby the Bench of the Supreme Court to instill a sense of urgency. Now, statement (B) will be followed by\nstatement (A) as it further adds the observations of the court. Finally, statement (D) will be the concluding\nsentence. Hence, the correct rearrangement of the sentences would be ‘CEBAD’."
+  }
+ ]
+}

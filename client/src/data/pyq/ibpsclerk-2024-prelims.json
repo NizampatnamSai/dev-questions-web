@@ -1,0 +1,1311 @@
+{
+ "id": "ibpsclerk-2024-prelims",
+ "questions": [
+  {
+   "id": "2024-q1",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which one of the following is true?",
+   "options": {
+    "A": "A purchases product immediately after C",
+    "B": "F is the fourth last person to purchase a product",
+    "C": "H is second last person to purchase a product",
+    "D": "D purchases product just after A",
+    "E": "None is true"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2024-q2",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many people purchase the product between A and H?",
+   "options": {
+    "A": "Three",
+    "B": "One",
+    "C": "Two",
+    "D": "Four",
+    "E": "More than Four"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2024-q3",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five pair are alike in a certain way and thus form a group. Which among\nthe following does not belong to that group?",
+   "options": {
+    "A": "E and C",
+    "B": "D and G",
+    "C": "A and B",
+    "D": "F and D",
+    "E": "C and G"
+   },
+   "correctAnswer": "E",
+   "explanation": "In all the options (except last option) first person\nperson.\ntions\npurchases product three persons before the second"
+  },
+  {
+   "id": "2024-q4",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "As many persons purchase product after D is same as many persons purchase product between\nF and ____.",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "E",
+    "D": "None of these",
+    "E": "G"
+   },
+   "correctAnswer": "B",
+   "explanation": "As many persons purchase product after D is same as"
+  },
+  {
+   "id": "2024-q5",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many people purchase the product",
+   "options": {
+    "A": "Two",
+    "B": "Four",
+    "C": "Three",
+    "D": "Five",
+    "E": "Six"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2024-q6",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: X ≥ Y > U = W, Z > U ≤ V\nConclusions:\nI. V > W\nII. W < X",
+   "options": {
+    "A": "If only conclusion I is true",
+    "B": "If only conclusion II is true",
+    "C": "If either conclusion I or II is true",
+    "D": "If both conclusions I and II are true",
+    "E": "If neither conclusion I nor II is true"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (6-10): In each of the questions,\nstatements. These statements are followed\nand give the answer."
+  },
+  {
+   "id": "2024-q7",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: G ≥ H = I > E ≥ F\nConclusions:\nI. G > F\nII. F = G",
+   "options": {
+    "A": "If only conclusion I is true",
+    "B": "If only conclusion II is true",
+    "C": "If either conclusion I or II is true",
+    "D": "If both conclusions I and II are true",
+    "E": "If neither conclusion I nor II is true"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (6-10): In each of the questions,\nstatements. These statements are followed\nand give the answer."
+  },
+  {
+   "id": "2024-q8",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: A ≤ B < C = D, F ≤ C = I\nConclusions:\nI. A < C\nII. D ≥ F",
+   "options": {
+    "A": "If only conclusion I is true",
+    "B": "If only conclusion II is true",
+    "C": "If either conclusion I or II is true",
+    "D": "If both conclusions I and II are true",
+    "E": "If neither conclusion I nor II is true"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-10): In each of the questions,\nstatements. These statements are followed\nand give the answer."
+  },
+  {
+   "id": "2024-q9",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: L > A = N > C ≥ Q\nConclusions:\nI. N < L\nII. A ≥ Q\nt before B?\nrelationships between some elements are shown in the\nby conclusions numbered I and II. Read the statements",
+   "options": {
+    "A": "If only conclusion I is true",
+    "B": "If only conclusion II is true",
+    "C": "If either conclusion I or II is true",
+    "D": "If both conclusions I and II are true",
+    "E": "If neither conclusion I nor II is true"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (6-10): In each of the questions,\nstatements. These statements are followed\nand give the answer."
+  },
+  {
+   "id": "2024-q10",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: J ≥ K < L = M, O ≤ L > T\nConclusions:\nI. J > L\nII. O < M",
+   "options": {
+    "A": "If only conclusion I is true",
+    "B": "If only conclusion II is true",
+    "C": "If either conclusion I or II is true",
+    "D": "If both conclusions I and II are true",
+    "E": "If neither conclusion I nor II is true"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (6-10): In each of the questions,\nstatements. These statements are followed\nand give the answer."
+  },
+  {
+   "id": "2024-q11",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If we form a four-letter meaningful word by using the fourth, sixth, seventh and ninth letters\nfrom the left end of the word “PROMOTION”, then which of the following will be the third letter from\nthe left end of the meaningful word thus formed. If more than one such word is formed mark X as\nyour answer. If no meaningful word is formed, mark Y as your answer?",
+   "options": {
+    "A": "M",
+    "B": "Y",
+    "C": "N",
+    "D": "T",
+    "E": "X"
+   },
+   "correctAnswer": "C",
+   "explanation": "We have letters- M, I, N, T\nWe get – Mint.\nmany persons purchase product between F and B."
+  },
+  {
+   "id": "2024-q12",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Four of the following five are alike in a certain way and thus form a group. Which among the\nfollowing does not belong to that group?",
+   "options": {
+    "A": "Q",
+    "B": "R",
+    "C": "U",
+    "D": "T",
+    "E": "W"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (12-16): Study the following information carefully and answer the questions given below.\nEight persons – P, Q, R, S, T, U, V and W were born in eight different months- January, April, May, August,\nSeptember, October, November and December but not necessarily in the same order.\nP was born in a month having even number of days. U was born one month before P. As many persons were\nborn before V is same as many persons were born after W. V was born three months after Q. Two persons\nwere born between R and S who was born after R.",
+   "explanation": "Final arrangement-\nExcept W, rest were born in a month having odd"
+  },
+  {
+   "id": "2024-q13",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "How many persons were born between Q and S?",
+   "options": {
+    "A": "Three",
+    "B": "One",
+    "C": "Two",
+    "D": "Four",
+    "E": "More than Four"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (12-16): Study the following information carefully and answer the questions given below.\nEight persons – P, Q, R, S, T, U, V and W were born in eight different months- January, April, May, August,\nSeptember, October, November and December but not necessarily in the same order.\nP was born in a month having even number of days. U was born one month before P. As many persons were\nborn before V is same as many persons were born after W. V was born three months after Q. Two persons\nwere born between R and S who was born after R.",
+   "explanation": "Final arrangement-"
+  },
+  {
+   "id": "2024-q14",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "As many persons were born before U is same as m",
+   "options": {
+    "A": "Q",
+    "B": "R",
+    "C": "P",
+    "D": "T",
+    "E": "S"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (12-16): Study the following information carefully and answer the questions given below.\nEight persons – P, Q, R, S, T, U, V and W were born in eight different months- January, April, May, August,\nSeptember, October, November and December but not necessarily in the same order.\nP was born in a month having even number of days. U was born one month before P. As many persons were\nborn before V is same as many persons were born after W. V was born three months after Q. Two persons\nwere born between R and S who was born after R.",
+   "explanation": "Final arrangement-\nAs many persons were born before U is same as\nnumber of days.\nmany persons were born after P."
+  },
+  {
+   "id": "2024-q15",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "R was born how many months before W?",
+   "options": {
+    "A": "Seven",
+    "B": "Four",
+    "C": "Three",
+    "D": "Five",
+    "E": "Six"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (12-16): Study the following information carefully and answer the questions given below.\nEight persons – P, Q, R, S, T, U, V and W were born in eight different months- January, April, May, August,\nSeptember, October, November and December but not necessarily in the same order.\nP was born in a month having even number of days. U was born one month before P. As many persons were\nborn before V is same as many persons were born after W. V was born three months after Q. Two persons\nwere born between R and S who was born after R.",
+   "explanation": "Final arrangement-"
+  },
+  {
+   "id": "2024-q16",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Which one of the following is true?",
+   "options": {
+    "A": "Three months gap between when Q and U were born",
+    "B": "Q was not the first person to be born",
+    "C": "P was born two persons before W",
+    "D": "S was born in September",
+    "E": "None is true"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (12-16): Study the following information carefully and answer the questions given below.\nEight persons – P, Q, R, S, T, U, V and W were born in eight different months- January, April, May, August,\nSeptember, October, November and December but not necessarily in the same order.\nP was born in a month having even number of days. U was born one month before P. As many persons were\nborn before V is same as many persons were born after W. V was born three months after Q. Two persons\nwere born between R and S who was born after R.",
+   "explanation": "Final arrangement-"
+  },
+  {
+   "id": "2024-q17",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the number ‘671923’, If digit is greater than 5\nif digit is less than 6 than 2 is added to the digit of the\nare appears more than once?",
+   "options": {
+    "A": "Only 3",
+    "B": "Only 4",
+    "C": "Only 3 and 4",
+    "D": "Only 4 and 5",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "explanation": "671923 = 343645"
+  },
+  {
+   "id": "2024-q18",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such digits are there in the above arra\na symbol and immediately preceded by a consonant?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "None",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (18-22): Study the following alphanumer\nquestions.\nW 2 % F 7 # M 3 K & 5 T @ 1 H 9 * L 8 D 4 P ? 6 J",
+   "explanation": "W 2 %, F 7 #, H 9 *"
+  },
+  {
+   "id": "2024-q19",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Find the odd one out?",
+   "options": {
+    "A": "27%",
+    "B": "P8?",
+    "C": "M&3",
+    "D": "TH@",
+    "E": "*DL\nmany persons were born after _____.\nthen 3 is subtracted from the given digit and\ngiven digit, then which of the following digit\nric-symbol series carefully to answer these\nangement which are immediately followed by"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (18-22): Study the following alphanumer\nquestions.\nW 2 % F 7 # M 3 K & 5 T @ 1 H 9 * L 8 D 4 P ? 6 J"
+  },
+  {
+   "id": "2024-q20",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If we dropped all the symbols then how many elements in between 4th letter from the left end\nand 3rd digit from the right end?",
+   "options": {
+    "A": "More than five",
+    "B": "Three",
+    "C": "Five",
+    "D": "Two",
+    "E": "Four"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (18-22): Study the following alphanumer\nquestions.\nW 2 % F 7 # M 3 K & 5 T @ 1 H 9 * L 8 D 4 P ? 6 J",
+   "explanation": "W 2 F 7 M 3 K 5 T 1 H 9 L 8 D 4 P 6 J"
+  },
+  {
+   "id": "2024-q21",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such letters are there in the above arrangement which are Immediately preceded\nby a symbol and immediately followed by a number?",
+   "options": {
+    "A": "One",
+    "B": "Three",
+    "C": "Two",
+    "D": "Four",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (18-22): Study the following alphanumer\nquestions.\nW 2 % F 7 # M 3 K & 5 T @ 1 H 9 * L 8 D 4 P ? 6 J",
+   "explanation": "% F 7, # M 3, * L 8"
+  },
+  {
+   "id": "2024-q22",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such symbols are there in the above arrangement which are immediately preceded\nby a letter and immediately followed by a number?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "None",
+    "D": "Four",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (18-22): Study the following alphanumer\nquestions.\nW 2 % F 7 # M 3 K & 5 T @ 1 H 9 * L 8 D 4 P ? 6 J",
+   "explanation": "K & 5, T @ 1, P ? 6"
+  },
+  {
+   "id": "2024-q23",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons are shorter than C?",
+   "options": {
+    "A": "Three",
+    "B": "One",
+    "C": "Two",
+    "D": "Four",
+    "E": "More than four"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (23-25): Study the following information carefully to answer these questions.\nSix persons are arranged according to their height in descending order from left to right. B is taller than D\nbut shorter than A who is not the tallest among all. D is taller than E. F is taller than D but shorter than C.\nAs many persons are between C and F as many between F and D.",
+   "explanation": "Final arrangement-\nC > A > F > B > D > E"
+  },
+  {
+   "id": "2024-q24",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If the sum of the heights F and B is 76cm and sum of the heights F and D is 65cm then what is\nthe sum of the heights of B and D (If F is 12cm taller than B)?",
+   "options": {
+    "A": "61cm",
+    "B": "53cm",
+    "C": "52cm",
+    "D": "54cm",
+    "E": "55cm"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (23-25): Study the following information carefully to answer these questions.\nSix persons are arranged according to their height in descending order from left to right. B is taller than D\nbut shorter than A who is not the tallest among all. D is taller than E. F is taller than D but shorter than C.\nAs many persons are between C and F as many between F and D.",
+   "explanation": "Final arrangement-\nC > A > F > B > D > E"
+  },
+  {
+   "id": "2024-q25",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons are between A and F?",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Two",
+    "D": "Four",
+    "E": "Three"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (23-25): Study the following information carefully to answer these questions.\nSix persons are arranged according to their height in descending order from left to right. B is taller than D\nbut shorter than A who is not the tallest among all. D is taller than E. F is taller than D but shorter than C.\nAs many persons are between C and F as many between F and D.",
+   "explanation": "Final arrangement-\nC > A > F > B > D > E"
+  },
+  {
+   "id": "2024-q26",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "How many persons sit in the row?",
+   "options": {
+    "A": "23",
+    "B": "14",
+    "C": "18",
+    "D": "21",
+    "E": "19"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (26-29): Study the following information\nA Certain number of persons sit in a row facing north.\nFour persons sit between A and S. S sits 6th to the left of\nsit to the left of K as many right of K. R sits 2nd from on\nand U are not an immediate neighbour. K sits 3rd to the",
+   "explanation": "Final arrangement-"
+  },
+  {
+   "id": "2024-q27",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "What is the position of K with respect to T?",
+   "options": {
+    "A": "5th to the left",
+    "B": "3rd to the left",
+    "C": "4th to the right",
+    "D": "5th to the right",
+    "E": "Immediate left"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (26-29): Study the following information\nA Certain number of persons sit in a row facing north.\nFour persons sit between A and S. S sits 6th to the left of\nsit to the left of K as many right of K. R sits 2nd from on\nand U are not an immediate neighbour. K sits 3rd to the",
+   "explanation": "Final arrangement-"
+  },
+  {
+   "id": "2024-q28",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "How many persons sit between J and S?",
+   "options": {
+    "A": "Four",
+    "B": "Nine",
+    "C": "Eight",
+    "D": "Six",
+    "E": "Seven"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (26-29): Study the following information\nA Certain number of persons sit in a row facing north.\nFour persons sit between A and S. S sits 6th to the left of\nsit to the left of K as many right of K. R sits 2nd from on\nand U are not an immediate neighbour. K sits 3rd to the",
+   "explanation": "Final arrangement-"
+  },
+  {
+   "id": "2024-q29",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Which of the following is true?\nI. Q sits 5th from one of the extreme ends\nII. Two persons sit between S and T\nIII. K and Q are not an immediate neighbour",
+   "options": {
+    "A": "Both II and III",
+    "B": "Both I and II",
+    "C": "Only II",
+    "D": "Only III",
+    "E": "All I, II and III\nn carefully to answer these questions.\nR sits 2nd to the left of J. Q sits 4th to the right of R.\nf U. T sits exactly between S and U. As many persons\nne of the extreme ends. M sits 2nd to the right of U. A\nright of A. One person sits between Q and A."
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (26-29): Study the following information\nA Certain number of persons sit in a row facing north.\nFour persons sit between A and S. S sits 6th to the left of\nsit to the left of K as many right of K. R sits 2nd from on\nand U are not an immediate neighbour. K sits 3rd to the",
+   "explanation": "Final arrangement-"
+  },
+  {
+   "id": "2024-q30",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the given number ‘479851326’, What is the\neven digits and sum of all the odd digits?",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "4",
+    "D": "5",
+    "E": "0"
+   },
+   "correctAnswer": "D",
+   "explanation": "Sum of even digits= 20,\nSum of odd digits = 25\nResultant difference= 25-20= 5"
+  },
+  {
+   "id": "2024-q31",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "What is the position of C with respect to A?",
+   "options": {
+    "A": "2nd to the right",
+    "B": "5th to the left",
+    "C": "3rd to the left",
+    "D": "Immediate right",
+    "E": "Immediate left"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (31-35): Study the following information\nEight persons sit around a circular table facing inside th\nbetween E and A. F is not an immediate neighbour of G.\nH are not an immediate neighbour.",
+   "explanation": "Final arrangement-"
+  },
+  {
+   "id": "2024-q32",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "How many persons sit between D and H, when",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "None"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (31-35): Study the following information\nEight persons sit around a circular table facing inside th\nbetween E and A. F is not an immediate neighbour of G.\nH are not an immediate neighbour.",
+   "explanation": "Final arrangement-"
+  },
+  {
+   "id": "2024-q33",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Which of the following is true?",
+   "options": {
+    "A": "G sits 2nd to the left of E",
+    "B": "A does not face F",
+    "C": "E and D are immediate neighbours",
+    "D": "G sits two persons away from B",
+    "E": "None is true"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (31-35): Study the following information\nEight persons sit around a circular table facing inside th\nbetween E and A. F is not an immediate neighbour of G.\nH are not an immediate neighbour.",
+   "explanation": "Final arrangement-"
+  },
+  {
+   "id": "2024-q34",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Who sits immediately to the right of G?",
+   "options": {
+    "A": "A",
+    "B": "C",
+    "C": "E",
+    "D": "F",
+    "E": "B"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (31-35): Study the following information\nEight persons sit around a circular table facing inside th\nbetween E and A. F is not an immediate neighbour of G.\nH are not an immediate neighbour.",
+   "explanation": "Final arrangement-"
+  },
+  {
+   "id": "2024-q35",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Which of the following pairs represents the im",
+   "options": {
+    "A": "D, E",
+    "B": "F, A",
+    "C": "C, H",
+    "D": "G, H",
+    "E": "C, D\nresultant difference between the sum of all the\nn carefully to answer these questions.\nhe centre. E sits 2nd to the right of C. Two persons sit\nB sits opposite to D. G sits 2nd to the left of H. D and\ncounted from the left of H?\nmmediate neighbours of B?"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (31-35): Study the following information\nEight persons sit around a circular table facing inside th\nbetween E and A. F is not an immediate neighbour of G.\nH are not an immediate neighbour.",
+   "explanation": "Final arrangement-"
+  },
+  {
+   "id": "2024-q36",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following statements is incorrect based on the information given in the passage?",
+   "options": {
+    "A": "Laxmi was a member of a community called Sangam, which aimed to increase awareness about\nindigenous goods and sustainable farming practices.",
+    "B": "Laxmi organized workshops and events to educate villagers on the benefits of traditional farming\nmethods.",
+    "C": "The villagers learned to store agricultural products, which became a vital resource during lean periods,\nthanks to Laxmi's teachings.",
+    "D": "Laxmi started farming of only cereals, focusing on a single crop to ensure high yields and consistency\nin farming practices.",
+    "E": "Laxmi advocated for organic farming methods to improve soil health and produce healthier, chemical-\nfree food for the villagers."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nIn a small village nestled in the heart of the Deccan Plateau, lived a remarkable woman named Laxmi. From\na young age, she was deeply passionate about farming, an interest that set her apart in her community. Her\njourney began in her twenties when she joined a local community called Sangam, an initiative that aimed\nto increase awareness about indigenous goods and sustainable farming practices. Sangam was more than\njust a community; it was a movement dedicated to preserving the rich agricultural heritage of the region.\nLaxmi quickly became a prominent member of Sangam, thanks to her vast knowledge and unwavering\ncommitment to the cause. She took up the cultivation of various crops such as cereals, pulses, and oilseeds,\nmastering the techniques that had been passed down through generations. But Laxmi didn’t stop at just\nfarming; she saw the potential for these crops to transform her village's economy and way of life.\nRecognizing the need for education, Laxmi began organizing workshops and events where she taught the\nvillagers the art of farming these indigenous products. She shared the benefits of traditional agricultural\npractices, emphasizing their role in ensuring food security and promoting sustainability. One of her key\nlessons was the importance of storing agricultural products, a practice that could protect the community\nfrom the uncertainties of weather and market fluctuations.\nLaxmi's efforts bore fruit as more and more villagers embraced her teachings. The community saw a\nsignificant increase in crop yields, and the stored produce became a vital resource during lean periods.\nBeyond farming, Laxmi also advocated for the use of organic methods, which not only improved the soil\nhealth but also produced healthier, chemical-free food for the villagers. Through her tireless work, Laxmi\ntransformed her village, making it a model of sustainable living and self-reliance.",
+   "explanation": "The incorrect statement is Option (d). The passage makes it clear that Laxmi cultivated various crops,\nnot just cereals, which directly contradicts the claim that she focused on a single crop.\nAnalysis:\nOption (a): \"Laxmi was a member of a community called Sangam, which aimed to increase awareness\nabout indigenous goods and sustainable farming practices.\"\n• Validation: The passage states, \"Her journey began in her twenties when she joined a local community\ncalled Sangam, an initiative that aimed to increase awareness about indigenous goods and sustainable\nfarming practices.\"\n• Conclusion: This statement is correct.\nOption (b): \"Laxmi organized workshops and events to educate villagers on the benefits of traditional\nfarming methods.\"\n• Validation: The passage mentions, \"Recognizing the need for education, Laxmi began organizing\nworkshops and events where she taught the villagers the art of farming these indigenous products.\"\n• Conclusion: This statement is correct.\nOption (c): \"The villagers learned to store agricultural products, which became a vital resource during lean\nperiods, thanks to Laxmi's teachings.\"\n• Validation: The passage states, \"One of her key lessons was the importa"
+  },
+  {
+   "id": "2024-q37",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What was the primary objective of the community called Sangam that Laxmi joined in her\ntwenties?",
+   "options": {
+    "A": "To promote modern farming techniques that integrate advanced machinery and technology for\nincreased agricultural productivity.",
+    "B": "To raise awareness about indigenous goods and sustainable farming practices that help preserve the\nregion's agricultural heritage.",
+    "C": "To provide financial support to farmers in the form of low-interest loans and grants to improve their\neconomic stability.",
+    "D": "To introduce genetically modified crops that promise higher yields and resistance to pests and diseases.",
+    "E": "To train villagers in animal husbandry, focusing on improving livestock care and increasing dairy\nproduction."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nIn a small village nestled in the heart of the Deccan Plateau, lived a remarkable woman named Laxmi. From\na young age, she was deeply passionate about farming, an interest that set her apart in her community. Her\njourney began in her twenties when she joined a local community called Sangam, an initiative that aimed\nto increase awareness about indigenous goods and sustainable farming practices. Sangam was more than\njust a community; it was a movement dedicated to preserving the rich agricultural heritage of the region.\nLaxmi quickly became a prominent member of Sangam, thanks to her vast knowledge and unwavering\ncommitment to the cause. She took up the cultivation of various crops such as cereals, pulses, and oilseeds,\nmastering the techniques that had been passed down through generations. But Laxmi didn’t stop at just\nfarming; she saw the potential for these crops to transform her village's economy and way of life.\nRecognizing the need for education, Laxmi began organizing workshops and events where she taught the\nvillagers the art of farming these indigenous products. She shared the benefits of traditional agricultural\npractices, emphasizing their role in ensuring food security and promoting sustainability. One of her key\nlessons was the importance of storing agricultural products, a practice that could protect the community\nfrom the uncertainties of weather and market fluctuations.\nLaxmi's efforts bore fruit as more and more villagers embraced her teachings. The community saw a\nsignificant increase in crop yields, and the stored produce became a vital resource during lean periods.\nBeyond farming, Laxmi also advocated for the use of organic methods, which not only improved the soil\nhealth but also produced healthier, chemical-free food for the villagers. Through her tireless work, Laxmi\ntransformed her village, making it a model of sustainable living and self-reliance.",
+   "explanation": "The passage states, \"Her journey began in her twenties when she joined a local community called\nSangam, an initiative that aimed to increase awareness about indigenous goods and sustainable\nfarming practices.\"\nBased on this, the primary objective of Sangam was:\nOption (b): \"To raise awareness about indigenous goods and sustainable farming practices that help\npreserve the region's agricultural heritage.\"\nThis aligns perfectly with the information provided in the passage.\nAnalysis:\nOption (a): \"To promote modern farming techniques that integrate advanced machinery and technology\nfor increased agricultural productivity.\"\n• Explanation: The passage does not mention Sangam promoting modern farming techniques or\nadvanced machinery. Instead, Sangam focuses on raising awareness about indigenous goods and\nsustainable farming practices.\nOption (c): \"To provide financial support to farmers in the form of low-interest loans and grants to improve\ntheir economic stability.\"\n• Explanation: There is no mention in the passage of Sangam providing financial support, loans, or grants\nto farmers. The focus of Sangam is on awareness and sustainable practices rather than financial\nassistance.\nOption (d):"
+  },
+  {
+   "id": "2024-q38",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following statement(s) is/are correct based on the information given in the\npassage?\nI. Laxmi joined the Sangam community in her twenties to promote the use of modern farming technologies.\nII. Laxmi emphasized the importance of storing agricultural products to protect the community from\nuncertainties.\nIII. Laxmi's efforts led to a significant increase in crop yields and the adoption of organic farming methods\nin the village.",
+   "options": {
+    "A": "Only I is correct.",
+    "B": "Only II is correct.",
+    "C": "Only III is correct.",
+    "D": "Both I and II are correct.",
+    "E": "Both II and III are correct."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nIn a small village nestled in the heart of the Deccan Plateau, lived a remarkable woman named Laxmi. From\na young age, she was deeply passionate about farming, an interest that set her apart in her community. Her\njourney began in her twenties when she joined a local community called Sangam, an initiative that aimed\nto increase awareness about indigenous goods and sustainable farming practices. Sangam was more than\njust a community; it was a movement dedicated to preserving the rich agricultural heritage of the region.\nLaxmi quickly became a prominent member of Sangam, thanks to her vast knowledge and unwavering\ncommitment to the cause. She took up the cultivation of various crops such as cereals, pulses, and oilseeds,\nmastering the techniques that had been passed down through generations. But Laxmi didn’t stop at just\nfarming; she saw the potential for these crops to transform her village's economy and way of life.\nRecognizing the need for education, Laxmi began organizing workshops and events where she taught the\nvillagers the art of farming these indigenous products. She shared the benefits of traditional agricultural\npractices, emphasizing their role in ensuring food security and promoting sustainability. One of her key\nlessons was the importance of storing agricultural products, a practice that could protect the community\nfrom the uncertainties of weather and market fluctuations.\nLaxmi's efforts bore fruit as more and more villagers embraced her teachings. The community saw a\nsignificant increase in crop yields, and the stored produce became a vital resource during lean periods.\nBeyond farming, Laxmi also advocated for the use of organic methods, which not only improved the soil\nhealth but also produced healthier, chemical-free food for the villagers. Through her tireless work, Laxmi\ntransformed her village, making it a model of sustainable living and self-reliance.",
+   "explanation": "Statements II and III are correct.\nAnalysis:\nStatement I: \"Laxmi joined the Sangam community in her twenties to promote the use of modern farming\ntechnologies.\"\n• Explanation: The passage mentions that Laxmi joined Sangam to increase awareness about indigenous\ngoods and sustainable farming practices, not modern farming technologies. Therefore, Statement I is\nincorrect.\nStatement II: \"Laxmi emphasized the importance of storing agricultural products to protect the\ncommunity from uncertainties.\"\n• Explanation: The passage states, \"One of her key lessons was the importance of storing\nagricultural products, a practice that could protect the community from the uncertainties of\nweather and market fluctuations.\" Therefore, Statement II is correct.\nStatement III: \"Laxmi's efforts led to a significant increase in crop yields and the adoption of organic\nfarming methods in the village.\"\n• Explanation: The passage mentions, \"The community saw a significant increase in crop yields,\"\nand also mentions Laxmi advocated for organic farming methods, leading to healthier, chemical-free\nfood. Therefore, Statement III is correct."
+  },
+  {
+   "id": "2024-q39",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which practice did Laxmi emphasize as essential to protect the community from the\nuncertainties of weather and market fluctuations?",
+   "options": {
+    "A": "Exporting crops to other regions, which could provide a higher income but involves risks associated\nwith market demand and transport.",
+    "B": "Relying on monsoon rains as the primary source of water for crops, despite the increasing\nunpredictability of climate patterns.",
+    "C": "Switching to cash crops that offer potentially higher immediate profits but may compromise long-term\nsoil fertility and food security.",
+    "D": "Using chemical fertilizers that promise quick results in boosting crop yields but can lead to soil\ndegradation over time.",
+    "E": "Storing agricultural products in well-maintained facilities to ensure a stable food supply and financial\nsecurity during times of scarcity or poor harvests."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nIn a small village nestled in the heart of the Deccan Plateau, lived a remarkable woman named Laxmi. From\na young age, she was deeply passionate about farming, an interest that set her apart in her community. Her\njourney began in her twenties when she joined a local community called Sangam, an initiative that aimed\nto increase awareness about indigenous goods and sustainable farming practices. Sangam was more than\njust a community; it was a movement dedicated to preserving the rich agricultural heritage of the region.\nLaxmi quickly became a prominent member of Sangam, thanks to her vast knowledge and unwavering\ncommitment to the cause. She took up the cultivation of various crops such as cereals, pulses, and oilseeds,\nmastering the techniques that had been passed down through generations. But Laxmi didn’t stop at just\nfarming; she saw the potential for these crops to transform her village's economy and way of life.\nRecognizing the need for education, Laxmi began organizing workshops and events where she taught the\nvillagers the art of farming these indigenous products. She shared the benefits of traditional agricultural\npractices, emphasizing their role in ensuring food security and promoting sustainability. One of her key\nlessons was the importance of storing agricultural products, a practice that could protect the community\nfrom the uncertainties of weather and market fluctuations.\nLaxmi's efforts bore fruit as more and more villagers embraced her teachings. The community saw a\nsignificant increase in crop yields, and the stored produce became a vital resource during lean periods.\nBeyond farming, Laxmi also advocated for the use of organic methods, which not only improved the soil\nhealth but also produced healthier, chemical-free food for the villagers. Through her tireless work, Laxmi\ntransformed her village, making it a model of sustainable living and self-reliance.",
+   "explanation": "The passage explicitly mentions that Laxmi emphasized \"the importance of storing agricultural\nproducts, a practice that could protect the community from the uncertainties of weather and market\nfluctuations.\" This aligns perfectly with the correct practice mentioned in the passage. Option (e) is the\ncorrect answer, as it directly reflects the practice Laxmi emphasized to protect the community from\nuncertainties.\nAnalysis:\nOption (a): \"Exporting crops to other regions, which could provide a higher income but involves risks\nassociated with market demand and transport.\"\n• Explanation: The passage does not mention anything about Laxmi advocating for exporting crops. This\noption is incorrect because it introduces a concept that is not discussed in the passage.\nOption (b): \"Relying on monsoon rains as the primary source of water for crops, despite the increasing\nunpredictability of climate patterns.\"\n• Explanation: The passage does not mention Laxmi relying on or promoting reliance on monsoon rains.\nInstead, Laxmi focused on practices like storing agricultural products, not relying on unpredictable\nnatural events like monsoons.\nOption (c): \"Switching to cash crops that offer potentially h"
+  },
+  {
+   "id": "2024-q40",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What role did Laxmi play in preserving the agricultural heritage of her region?",
+   "options": {
+    "A": "She documented ancient farming techniques and published them in a local journal.",
+    "B": "She advocated for the use of indigenous crops and traditional farming methods to maintain the region’s\nagricultural practices.",
+    "C": "She imported seeds from other regions to diversify the village's agricultural output.",
+    "D": "She worked with local government to introduce subsidies for farmers using organic methods.",
+    "E": "She built a museum to showcase the history of farming in her village."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nIn a small village nestled in the heart of the Deccan Plateau, lived a remarkable woman named Laxmi. From\na young age, she was deeply passionate about farming, an interest that set her apart in her community. Her\njourney began in her twenties when she joined a local community called Sangam, an initiative that aimed\nto increase awareness about indigenous goods and sustainable farming practices. Sangam was more than\njust a community; it was a movement dedicated to preserving the rich agricultural heritage of the region.\nLaxmi quickly became a prominent member of Sangam, thanks to her vast knowledge and unwavering\ncommitment to the cause. She took up the cultivation of various crops such as cereals, pulses, and oilseeds,\nmastering the techniques that had been passed down through generations. But Laxmi didn’t stop at just\nfarming; she saw the potential for these crops to transform her village's economy and way of life.\nRecognizing the need for education, Laxmi began organizing workshops and events where she taught the\nvillagers the art of farming these indigenous products. She shared the benefits of traditional agricultural\npractices, emphasizing their role in ensuring food security and promoting sustainability. One of her key\nlessons was the importance of storing agricultural products, a practice that could protect the community\nfrom the uncertainties of weather and market fluctuations.\nLaxmi's efforts bore fruit as more and more villagers embraced her teachings. The community saw a\nsignificant increase in crop yields, and the stored produce became a vital resource during lean periods.\nBeyond farming, Laxmi also advocated for the use of organic methods, which not only improved the soil\nhealth but also produced healthier, chemical-free food for the villagers. Through her tireless work, Laxmi\ntransformed her village, making it a model of sustainable living and self-reliance.",
+   "explanation": "The passage highlights Laxmi’s involvement in Sangam, where she \"took up the cultivation of various\ncrops such as cereals, pulses, and oilseeds, mastering the techniques that had been passed down\nthrough generations.\" It also mentions her efforts to promote \"traditional agricultural practices,\" which\nwere crucial in preserving the region’s agricultural heritage. Option (b) is the correct answer, as it\naccurately describes Laxmi's role in advocating for indigenous crops and traditional farming methods to\npreserve the agricultural heritage of her region.\nAnalysis:\nOption (a): \"She documented ancient farming techniques and published them in a local journal.\"\n• Explanation: The passage does not mention Laxmi documenting or publishing ancient farming\ntechniques. This option introduces an action not described in the passage.\nOption (c): \"She imported seeds from other regions to diversify the village's agricultural output.\"\n• Explanation: The passage does not mention Laxmi importing seeds from other regions. Instead, she\nfocused on indigenous crops, which makes this option incorrect.\nOption (d): \"She worked with local government to introduce subsidies for farmers using organic methods.\"\n•"
+  },
+  {
+   "id": "2024-q41",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What was one of the main reasons Laxmi organized events in her village?",
+   "options": {
+    "A": "To celebrate local festivals and strengthen the village's cultural identity.",
+    "B": "To introduce modern agricultural technologies that could enhance crop production.",
+    "C": "To teach the villagers about the benefits of farming indigenous products and how these could lead to\ngreater self-reliance.",
+    "D": "To attract investors and increase funding for the village's agricultural projects.",
+    "E": "To establish connections with other farming communities for the exchange of knowledge and resources."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nIn a small village nestled in the heart of the Deccan Plateau, lived a remarkable woman named Laxmi. From\na young age, she was deeply passionate about farming, an interest that set her apart in her community. Her\njourney began in her twenties when she joined a local community called Sangam, an initiative that aimed\nto increase awareness about indigenous goods and sustainable farming practices. Sangam was more than\njust a community; it was a movement dedicated to preserving the rich agricultural heritage of the region.\nLaxmi quickly became a prominent member of Sangam, thanks to her vast knowledge and unwavering\ncommitment to the cause. She took up the cultivation of various crops such as cereals, pulses, and oilseeds,\nmastering the techniques that had been passed down through generations. But Laxmi didn’t stop at just\nfarming; she saw the potential for these crops to transform her village's economy and way of life.\nRecognizing the need for education, Laxmi began organizing workshops and events where she taught the\nvillagers the art of farming these indigenous products. She shared the benefits of traditional agricultural\npractices, emphasizing their role in ensuring food security and promoting sustainability. One of her key\nlessons was the importance of storing agricultural products, a practice that could protect the community\nfrom the uncertainties of weather and market fluctuations.\nLaxmi's efforts bore fruit as more and more villagers embraced her teachings. The community saw a\nsignificant increase in crop yields, and the stored produce became a vital resource during lean periods.\nBeyond farming, Laxmi also advocated for the use of organic methods, which not only improved the soil\nhealth but also produced healthier, chemical-free food for the villagers. Through her tireless work, Laxmi\ntransformed her village, making it a model of sustainable living and self-reliance.",
+   "explanation": "The passage mentions that Laxmi \"began organizing workshops and events where she taught the\nvillagers the art of farming these indigenous products.\" It also notes that she emphasized the benefits\nof traditional agricultural practices, which helped the community become more self-reliant. This directly\naligns with the reason described in Option (c).\nAnalysis:\nOption (a): \"To celebrate local festivals and strengthen the village's cultural identity.\"\n• Explanation: The passage does not mention Laxmi organizing events for celebrating festivals or\ncultural identity. Her focus was on farming and sustainability, not on cultural celebrations.\nOption (b): \"To introduce modern agricultural technologies that could enhance crop production.\"\n• Explanation: The passage indicates that Laxmi promoted traditional farming methods, not modern\nagricultural technologies. This option is incorrect because it contradicts the practices Laxmi actually\nsupported.\nOption (d): \"To attract investors and increase funding for the village's agricultural projects.\"\n• Explanation: There is no mention in the passage of Laxmi organizing events to attract investors or\nfunding. Her primary goal was to educate villagers a"
+  },
+  {
+   "id": "2024-q42",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words has a similar meaning to \"EVENTS\" as used in the passage?",
+   "options": {
+    "A": "Meets",
+    "B": "Occurrences",
+    "C": "Incidents",
+    "D": "Celebrations",
+    "E": "Companies"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nIn a small village nestled in the heart of the Deccan Plateau, lived a remarkable woman named Laxmi. From\na young age, she was deeply passionate about farming, an interest that set her apart in her community. Her\njourney began in her twenties when she joined a local community called Sangam, an initiative that aimed\nto increase awareness about indigenous goods and sustainable farming practices. Sangam was more than\njust a community; it was a movement dedicated to preserving the rich agricultural heritage of the region.\nLaxmi quickly became a prominent member of Sangam, thanks to her vast knowledge and unwavering\ncommitment to the cause. She took up the cultivation of various crops such as cereals, pulses, and oilseeds,\nmastering the techniques that had been passed down through generations. But Laxmi didn’t stop at just\nfarming; she saw the potential for these crops to transform her village's economy and way of life.\nRecognizing the need for education, Laxmi began organizing workshops and events where she taught the\nvillagers the art of farming these indigenous products. She shared the benefits of traditional agricultural\npractices, emphasizing their role in ensuring food security and promoting sustainability. One of her key\nlessons was the importance of storing agricultural products, a practice that could protect the community\nfrom the uncertainties of weather and market fluctuations.\nLaxmi's efforts bore fruit as more and more villagers embraced her teachings. The community saw a\nsignificant increase in crop yields, and the stored produce became a vital resource during lean periods.\nBeyond farming, Laxmi also advocated for the use of organic methods, which not only improved the soil\nhealth but also produced healthier, chemical-free food for the villagers. Through her tireless work, Laxmi\ntransformed her village, making it a model of sustainable living and self-reliance.",
+   "explanation": "To determine the word that has a similar meaning to \"EVENTS\" as used in the passage, let's consider\nthe context. In the passage, \"events\" refers to organized activities or gatherings that Laxmi arranged to\neducate the villagers about farming practices.\nOption (a): Meets\n• Meaning: Organized gatherings or assemblies, especially for a specific purpose such as education or\ndiscussion.\n• Explanation: In the context of the passage, \"events\" are organized gatherings where Laxmi taught the\nvillagers. \"Meets\" is a term that can refer to such organized gatherings, making it the correct option.\n• Hindi Meaning: बठै कें\nIncorrect Options:\nOption (b): Occurrences\n• Meaning: Things that happen or take place.\n• Explanation: While \"occurrences\" refers to things that happen, it is a broader term that doesn’t\nspecifically refer to organized activities or gatherings. It is not a suitable synonym for \"events\" in this\ncontext.\n• Hindi Meaning: घटनाए ँ\nOption (c): Incidents\n• Meaning: Specific events or occurrences, often of an unusual or noteworthy nature.\n• Explanation: \"Incidents\" usually refers to specific occurrences, often negative or unexpected, which\ndoes not match the context of organized educ"
+  },
+  {
+   "id": "2024-q43",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What additional benefit did Laxmi promote through the use of organic farming methods,\naccording to the passage?",
+   "options": {
+    "A": "Higher profits from export markets that demand organically grown produce, thereby opening up new\nrevenue streams for the village farmers.",
+    "B": "Lower costs due to reduced labor and the avoidance of expensive chemical inputs, making farming more\neconomically viable for small-scale farmers.",
+    "C": "Faster crop growth, allowing farmers to harvest more frequently and meet the growing demand for\nagricultural products in local and regional markets.",
+    "D": "Improvement in soil health and the production of chemical-free food, which contributes to better\nnutrition and long-term sustainability for the community.",
+    "E": "Easier farming techniques that reduce the physical strain on farmers, enabling them to manage larger\nplots of land with less effort and time."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nIn a small village nestled in the heart of the Deccan Plateau, lived a remarkable woman named Laxmi. From\na young age, she was deeply passionate about farming, an interest that set her apart in her community. Her\njourney began in her twenties when she joined a local community called Sangam, an initiative that aimed\nto increase awareness about indigenous goods and sustainable farming practices. Sangam was more than\njust a community; it was a movement dedicated to preserving the rich agricultural heritage of the region.\nLaxmi quickly became a prominent member of Sangam, thanks to her vast knowledge and unwavering\ncommitment to the cause. She took up the cultivation of various crops such as cereals, pulses, and oilseeds,\nmastering the techniques that had been passed down through generations. But Laxmi didn’t stop at just\nfarming; she saw the potential for these crops to transform her village's economy and way of life.\nRecognizing the need for education, Laxmi began organizing workshops and events where she taught the\nvillagers the art of farming these indigenous products. She shared the benefits of traditional agricultural\npractices, emphasizing their role in ensuring food security and promoting sustainability. One of her key\nlessons was the importance of storing agricultural products, a practice that could protect the community\nfrom the uncertainties of weather and market fluctuations.\nLaxmi's efforts bore fruit as more and more villagers embraced her teachings. The community saw a\nsignificant increase in crop yields, and the stored produce became a vital resource during lean periods.\nBeyond farming, Laxmi also advocated for the use of organic methods, which not only improved the soil\nhealth but also produced healthier, chemical-free food for the villagers. Through her tireless work, Laxmi\ntransformed her village, making it a model of sustainable living and self-reliance.",
+   "explanation": "The passage states, \"Laxmi also advocated for the use of organic methods, which not only\nimproved the soil health but also produced healthier, chemical-free food for the villagers.\" This\ndirectly aligns with the benefit described in Option (d).\nAnalysis:\nOption (a): \"Higher profits from export markets that demand organically grown produce, thereby opening\nup new revenue streams for the village farmers.\"\n• Explanation: The passage does not mention Laxmi promoting organic farming for higher profits from\nexport markets. The focus is on sustainability and health, not on exports.\nOption (b): \"Lower costs due to reduced labor and the avoidance of expensive chemical inputs, making\nfarming more economically viable for small-scale farmers.\"\n• Explanation: While organic farming can sometimes lower costs by avoiding chemical inputs, the\npassage does not mention this as a benefit Laxmi promoted. The emphasis was on soil health and\nchemical-free food, not on cost reduction.\nOption (c): \"Faster crop growth, allowing farmers to harvest more frequently and meet the growing\ndemand for agricultural products in local and regional markets.\"\n• Explanation: The passage does not mention faster crop growt"
+  },
+  {
+   "id": "2024-q44",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words has a similar meaning to \"STORED\" as used in the passage?",
+   "options": {
+    "A": "Collected",
+    "B": "Preserved",
+    "C": "Stocked",
+    "D": "Gathered",
+    "E": "Accumulated"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nIn a small village nestled in the heart of the Deccan Plateau, lived a remarkable woman named Laxmi. From\na young age, she was deeply passionate about farming, an interest that set her apart in her community. Her\njourney began in her twenties when she joined a local community called Sangam, an initiative that aimed\nto increase awareness about indigenous goods and sustainable farming practices. Sangam was more than\njust a community; it was a movement dedicated to preserving the rich agricultural heritage of the region.\nLaxmi quickly became a prominent member of Sangam, thanks to her vast knowledge and unwavering\ncommitment to the cause. She took up the cultivation of various crops such as cereals, pulses, and oilseeds,\nmastering the techniques that had been passed down through generations. But Laxmi didn’t stop at just\nfarming; she saw the potential for these crops to transform her village's economy and way of life.\nRecognizing the need for education, Laxmi began organizing workshops and events where she taught the\nvillagers the art of farming these indigenous products. She shared the benefits of traditional agricultural\npractices, emphasizing their role in ensuring food security and promoting sustainability. One of her key\nlessons was the importance of storing agricultural products, a practice that could protect the community\nfrom the uncertainties of weather and market fluctuations.\nLaxmi's efforts bore fruit as more and more villagers embraced her teachings. The community saw a\nsignificant increase in crop yields, and the stored produce became a vital resource during lean periods.\nBeyond farming, Laxmi also advocated for the use of organic methods, which not only improved the soil\nhealth but also produced healthier, chemical-free food for the villagers. Through her tireless work, Laxmi\ntransformed her village, making it a model of sustainable living and self-reliance.",
+   "explanation": "The word \"STORED\" in the passage refers to keeping or reserving agricultural products in a way that\nthey can be used later, especially during times of scarcity or uncertainty.\nCorrect Option:\nOption (c): Stocked\n• Meaning: To keep a supply of something in a store or reserve for future use.\n• Hindi Meaning: संग्रनित\nIncorrect Options:\nOption (a): Collected\n• Meaning: To gather together from various places or sources.\n• Hindi Meaning: एकनित\nOption (b): Preserved\n• Meaning: To maintain something in its original or existing state, often to prevent decay or damage.\n• Hindi Meaning: संरनित\nOption (d): Gathered\n• Meaning: To bring together and assemble items, typically from various sources.\n• Hindi Meaning: संकनित\nOption (e): Accumulated\n• Meaning: To gradually collect or gather a large amount of something over time.\n• Hindi Meaning: एकि\nSummary:\n• The correct answer is Option (c) Stocked, as it closely aligns with the meaning of \"stored\" in the context\nof keeping or reserving products for future use.\n• The other options, while related, don't capture the specific nuance of reserving something for future\nuse as well as \"stocked\" does."
+  },
+  {
+   "id": "2024-q45",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Given below are four sentences, out of which one sentence is grammatically incorrect. Choose\nthe option which points out the grammatically incorrect sentence. If all sentences are correct.\nChoose ‘All are correct’ as your answer.",
+   "options": {
+    "A": "After the long hike, she lay down on the grass, exhausted but content",
+    "B": "Amidst the flickering twilight, she strained to seen the distant silhouette.",
+    "C": "The stock prices rise whenever there is positive news about the company.",
+    "D": "As tensions rise in the negotiations, both sides are seeking a compromise.",
+    "E": "All are correct"
+   },
+   "correctAnswer": "B",
+   "explanation": "Incorrect Sentence: (b) Amidst the flickering twilight, she strained to seen the distant silhouette.\nError Type: Incorrect verb form usage.\nGrammatical Rule:\n• Present Perfect Tense: The present perfect tense is formed by using the auxiliary verb \"has\" or \"have\"\nwith the past participle of the main verb. In this case, \"seen\" is the past participle of \"see.\"\n• Formula: Subject + has/have + past participle.\nCorrect Sentence: \"She has seen many changes over the years, but she has seen nothing like this before.\""
+  },
+  {
+   "id": "2024-q46",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Given below are four sentences, out of which one sentence is grammatically incorrect. Choose\nthe option which points out the grammatically incorrect sentence. If all sentences are correct.\nChoose ‘All are correct’ as your answer.",
+   "options": {
+    "A": "India is knowing for its beautiful culture and different types of crafts and traditions.",
+    "B": "The central bank raised interest rates to combat rising inflation, hoping to stabilize the economy.",
+    "C": "The government introduced a subsidy for renewable energy projects to encourage investment.",
+    "D": "The absence of quality land records specifically affects the ability of marginal farmers to gain access to\ncredit from formal organisations.",
+    "E": "All are correct"
+   },
+   "correctAnswer": "A",
+   "explanation": "Incorrect Sentence: (a) India is knowing for its beautiful culture and different types of crafts and\ntraditions.\nError Type: Incorrect verb form usage.\nGrammatical Rule:\n• Passive Voice Construction: In passive voice, the past participle form of the verb is used after the\nauxiliary verb \"is/was.\" The past participle of \"know\" is \"known.\"\n• Formula: Subject + is/are + past participle.\nCorrect Sentence: \"Amidst the flickering twilight, she strained to see the distant silhouette.\""
+  },
+  {
+   "id": "2024-q47",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Given below are four sentences, out of which one sentence is grammatically incorrect. Choose\nthe option which points out the grammatically incorrect sentence. If all sentences are correct.\nChoose ‘All are correct’ as your answer.",
+   "options": {
+    "A": "Bamboo is a sustainable, eco-friendly and affordable alternative to plastic, wood and even aluminum.",
+    "B": "The manifestation of ‘inclusive development of India’ can be evident from its impact on regional\ndevelopment.",
+    "C": "She felt her spirits rise when she heard the good news.",
+    "D": "The availability of both surface and groundwater varying from one region to another.",
+    "E": "All are correct"
+   },
+   "correctAnswer": "D",
+   "explanation": "Incorrect Sentence: (d) \"The availability of both surface and groundwater varying from one region to\nanother.\"\nError Type: Subject-verb agreement.\nGrammatical Rule:\n• Subject-Verb Agreement: The verb must agree in number with its subject. Here, \"availability\" is a\nsingular noun, so it should be followed by a singular verb \"varies.\"\n• Formula: Subject (singular) + verb (singular).\nCorrect Sentence: \"The availability of both surface and groundwater varies from one region to another.\""
+  },
+  {
+   "id": "2024-q48",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Given below are four sentences, out of which one sentence is grammatically incorrect. Choose\nthe option which points out the grammatically incorrect sentence. If all sentences are correct.\nChoose ‘All are correct’ as your answer.",
+   "options": {
+    "A": "Foreign investment has significantly boosted the local economy, creating new jobs and opportunities.",
+    "B": "Artificial intelligence is rapidly evolving, with the potential to transform industries across the globe.",
+    "C": "Protecting endanger species is crucial for maintaining biodiversity and ecological balance.",
+    "D": "The ancient ruins provide a glimpse into a civilization that once thrived thousands of years ago",
+    "E": "All are correct"
+   },
+   "correctAnswer": "C",
+   "explanation": "Incorrect Sentence: (c) \"Protecting endanger species is crucial for maintaining biodiversity and\necological balance.\"\nError Type: Incorrect word form (adjective vs. verb).\nGrammatical Rule:\n• Adjective Use: Adjectives describe nouns and should be used in the correct form. \"Endangered\" is the\nadjective form that describes species that are at risk.\n• Formula: Adjective + noun.\nCorrect Sentence: \"Protecting endangered species is crucial for maintaining biodiversity and ecological\nbalance.\""
+  },
+  {
+   "id": "2024-q49",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The snakes silently slide ___________ the tall grass, barely making a sound.",
+   "options": {
+    "A": "off",
+    "B": "through",
+    "C": "away",
+    "D": "down",
+    "E": "up"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (49-52): In each question a part is omitted which is then replaced by a blank. Choose the\nword from the given options that will fit into the blank most appropriately.",
+   "explanation": "The most appropriate word to fit into the blank is (b) through (के माध्यम से, के द्वारा).\nSo the correct sentence is:\nThe snakes silently slide through the tall grass, barely making a sound.\n• \"Through\" is used to indicate movement from one side or part of something to the other. In this context,\nit describes the snakes moving within and amidst the tall grass, which makes the most sense in the\nsentence.\nAnalysis of other options:\n(a) off (बंद, दरू , िटना)\n• Meaning: \"Off\" usually indicates movement away from something or a separation from a surface.\n• Why it's incorrect: \"Off\" would imply the snakes are sliding away from the grass, which doesn’t fit the\ncontext of them moving silently within the grass.\n(c) away (दरू , िट जाना)\n• Meaning: \"Away\" implies movement to a different place or direction.\n• Why it's incorrect: \"Away\" suggests the snakes are leaving the area, not moving within or amidst the\ngrass.\n(d) down (नीचे, निरना)\n• Meaning: \"Down\" indicates movement to a lower position.\n• Why it's incorrect: \"Down\" would imply vertical movement, which is not suitable for the context of\nsnakes moving horizontally through the grass.\n(e) up (ऊपर, उठना)\n• Meaning: \"Up\" suggests movement to"
+  },
+  {
+   "id": "2024-q50",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "She felt a mix of excitement and nervousness while _____________ into the unknown territory for\nthe first time.",
+   "options": {
+    "A": "resembling",
+    "B": "gauging",
+    "C": "expanding",
+    "D": "floating",
+    "E": "venturing"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (49-52): In each question a part is omitted which is then replaced by a blank. Choose the\nword from the given options that will fit into the blank most appropriately.",
+   "explanation": "The most appropriate word to fit into the blank is (e) venturing (सािस करना, जोनिम उठाना).\n• \"Venturing\" means to go somewhere that is unknown, dangerous, or involves risk. In this context, it\ndescribes the action of entering an unknown territory for the first time, which fits the emotions of\nexcitement and nervousness mentioned in the sentence.\nAnalysis of Other Options:\n(a) resembling (के समान, सदशृ )\n• Meaning: \"Resembling\" means looking like or similar to something.\n• Why it's incorrect: \"Resembling\" doesn’t fit the context of entering or exploring a new place.\n(b) gauging (मापना, आकिन करना)\n• Meaning: \"Gauging\" means estimating or assessing something.\n• Why it's incorrect: \"Gauging\" doesn’t convey the idea of physically entering a new area, which is\nnecessary in this context.\n(c) expanding (नवस्तार करना, फैिाना)\n• Meaning: \"Expanding\" refers to increasing in size, range, or scope.\n• Why it's incorrect: \"Expanding\" doesn’t fit the idea of exploring or entering a new territory, which the\nsentence is trying to convey.\n(d) floating (तैरना, बिना)\n• Meaning: \"Floating\" means to rest or move on or near the surface of a liquid without sinking.\n• Why it's incorrect: \"Floating\" is unrel"
+  },
+  {
+   "id": "2024-q51",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "He kept going ___________ his dreams, despite the many obstacles in his path.",
+   "options": {
+    "A": "depth",
+    "B": "edition",
+    "C": "emphasis",
+    "D": "ability",
+    "E": "moment"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (49-52): In each question a part is omitted which is then replaced by a blank. Choose the\nword from the given options that will fit into the blank most appropriately.",
+   "explanation": "The most appropriate word to fit into the blank is (d) after (बाद में, पीछा करना).\n• \"After\" in this context means to pursue or strive toward something. The sentence describes someone\nwho continues to pursue their dreams despite facing many obstacles, making \"after\" the most suitable\nchoice.\nAnalysis of Other Options:\n(a) up (ऊपर, उठना)\n• Meaning: \"Up\" suggests movement to a higher position or level.\n• Why it's incorrect: \"Up\" does not convey the idea of pursuing or striving toward dreams, which is the\nintended meaning of the sentence.\n(b) before (पििे, सामने)\n• Meaning: \"Before\" indicates something happening earlier in time or in front of something else.\n• Why it's incorrect: \"Before\" does not fit the context of pursuing dreams; it would change the meaning\nof the sentence entirely.\n(c) out (बािर, ननकिना)\n• Meaning: \"Out\" usually suggests moving from inside to outside or to an open space.\n• Why it's incorrect: \"Out\" does not appropriately describe the action of pursuing dreams, making it\nunsuitable for this context.\n(e) around (चारों ओर, आसपास)\n• Meaning: \"Around\" suggests movement in a circular direction or bypassing something.\n• Why it's incorrect: \"Around\" implies avoiding or go"
+  },
+  {
+   "id": "2024-q53",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the FIRST sentence after rearrangement?",
+   "options": {
+    "A": "D",
+    "B": "A",
+    "C": "E",
+    "D": "C",
+    "E": "B"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (53-57): Rearrange the following sentences in the proper sequence to form a meaningful\nparagraph; then answer the questions given below them.\n(A) Trust in institutions and interpersonal trust are positively correlated with economic prosperity, as they\nreduce transaction costs and encourage investment.\n(B) The survey also highlighted that countries with higher trust levels tend to have better governance,\nwhich further contributes to their economic success.\n(C) A recent survey explored the relationship between trust and prosperity, revealing a strong link between\nthe two.\n(D) Consequently, nations that foster trust within their societies often experience greater economic growth\nand stability.\n(E) According to the survey, trust not only enhances social cohesion but also plays a crucial role in\nfacilitating economic transactions.",
+   "explanation": "Correct Sequence:\nC - E - A - B - D\nAnalysis:\n1. C introduces the main topic by mentioning the recent survey that explores the relationship between\ntrust and prosperity.\n2. E follows by explaining that trust is not just about social cohesion but also plays a vital role in the\neconomy, adding depth to the initial statement.\n3. A then provides a specific explanation of how trust influences economic prosperity, linking it to reduced\ntransaction costs and increased investment.\n4. B adds a further dimension by pointing out the correlation between trust, good governance, and\neconomic success.\n5. D concludes by summarizing the positive outcomes for nations that cultivate trust, tying back to the\neconomic growth and stability mentioned earlier."
+  },
+  {
+   "id": "2024-q54",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the FOURTH sentence after rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "D",
+    "C": "B",
+    "D": "E",
+    "E": "C"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (53-57): Rearrange the following sentences in the proper sequence to form a meaningful\nparagraph; then answer the questions given below them.\n(A) Trust in institutions and interpersonal trust are positively correlated with economic prosperity, as they\nreduce transaction costs and encourage investment.\n(B) The survey also highlighted that countries with higher trust levels tend to have better governance,\nwhich further contributes to their economic success.\n(C) A recent survey explored the relationship between trust and prosperity, revealing a strong link between\nthe two.\n(D) Consequently, nations that foster trust within their societies often experience greater economic growth\nand stability.\n(E) According to the survey, trust not only enhances social cohesion but also plays a crucial role in\nfacilitating economic transactions.",
+   "explanation": "Correct Sequence:\nC - E - A - B - D\nAnalysis:\n1. C introduces the main topic by mentioning the recent survey that explores the relationship between\ntrust and prosperity.\n2. E follows by explaining that trust is not just about social cohesion but also plays a vital role in the\neconomy, adding depth to the initial statement.\n3. A then provides a specific explanation of how trust influences economic prosperity, linking it to reduced\ntransaction costs and increased investment.\n4. B adds a further dimension by pointing out the correlation between trust, good governance, and\neconomic success.\n5. D concludes by summarizing the positive outcomes for nations that cultivate trust, tying back to the\neconomic growth and stability mentioned earlier."
+  },
+  {
+   "id": "2024-q55",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the SECOND sentence after rearrangement?",
+   "options": {
+    "A": "C",
+    "B": "E",
+    "C": "D",
+    "D": "A",
+    "E": "B"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (53-57): Rearrange the following sentences in the proper sequence to form a meaningful\nparagraph; then answer the questions given below them.\n(A) Trust in institutions and interpersonal trust are positively correlated with economic prosperity, as they\nreduce transaction costs and encourage investment.\n(B) The survey also highlighted that countries with higher trust levels tend to have better governance,\nwhich further contributes to their economic success.\n(C) A recent survey explored the relationship between trust and prosperity, revealing a strong link between\nthe two.\n(D) Consequently, nations that foster trust within their societies often experience greater economic growth\nand stability.\n(E) According to the survey, trust not only enhances social cohesion but also plays a crucial role in\nfacilitating economic transactions.",
+   "explanation": "Correct Sequence:\nC - E - A - B - D\nAnalysis:\n1. C introduces the main topic by mentioning the recent survey that explores the relationship between\ntrust and prosperity.\n2. E follows by explaining that trust is not just about social cohesion but also plays a vital role in the\neconomy, adding depth to the initial statement.\n3. A then provides a specific explanation of how trust influences economic prosperity, linking it to reduced\ntransaction costs and increased investment.\n4. B adds a further dimension by pointing out the correlation between trust, good governance, and\neconomic success.\n5. D concludes by summarizing the positive outcomes for nations that cultivate trust, tying back to the\neconomic growth and stability mentioned earlier."
+  },
+  {
+   "id": "2024-q56",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the THIRD sentence after rearrangement?",
+   "options": {
+    "A": "B",
+    "B": "E",
+    "C": "D",
+    "D": "C",
+    "E": "A"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (53-57): Rearrange the following sentences in the proper sequence to form a meaningful\nparagraph; then answer the questions given below them.\n(A) Trust in institutions and interpersonal trust are positively correlated with economic prosperity, as they\nreduce transaction costs and encourage investment.\n(B) The survey also highlighted that countries with higher trust levels tend to have better governance,\nwhich further contributes to their economic success.\n(C) A recent survey explored the relationship between trust and prosperity, revealing a strong link between\nthe two.\n(D) Consequently, nations that foster trust within their societies often experience greater economic growth\nand stability.\n(E) According to the survey, trust not only enhances social cohesion but also plays a crucial role in\nfacilitating economic transactions.",
+   "explanation": "Correct Sequence:\nC - E - A - B - D\nAnalysis:\n1. C introduces the main topic by mentioning the recent survey that explores the relationship between\ntrust and prosperity.\n2. E follows by explaining that trust is not just about social cohesion but also plays a vital role in the\neconomy, adding depth to the initial statement.\n3. A then provides a specific explanation of how trust influences economic prosperity, linking it to reduced\ntransaction costs and increased investment.\n4. B adds a further dimension by pointing out the correlation between trust, good governance, and\neconomic success.\n5. D concludes by summarizing the positive outcomes for nations that cultivate trust, tying back to the\neconomic growth and stability mentioned earlier."
+  },
+  {
+   "id": "2024-q57",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the FIFTH sentence after rearrangement?",
+   "options": {
+    "A": "C",
+    "B": "A",
+    "C": "E",
+    "D": "B",
+    "E": "D"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (53-57): Rearrange the following sentences in the proper sequence to form a meaningful\nparagraph; then answer the questions given below them.\n(A) Trust in institutions and interpersonal trust are positively correlated with economic prosperity, as they\nreduce transaction costs and encourage investment.\n(B) The survey also highlighted that countries with higher trust levels tend to have better governance,\nwhich further contributes to their economic success.\n(C) A recent survey explored the relationship between trust and prosperity, revealing a strong link between\nthe two.\n(D) Consequently, nations that foster trust within their societies often experience greater economic growth\nand stability.\n(E) According to the survey, trust not only enhances social cohesion but also plays a crucial role in\nfacilitating economic transactions.",
+   "explanation": "Correct Sequence:\nC - E - A - B - D\nAnalysis:\n1. C introduces the main topic by mentioning the recent survey that explores the relationship between\ntrust and prosperity.\n2. E follows by explaining that trust is not just about social cohesion but also plays a vital role in the\neconomy, adding depth to the initial statement.\n3. A then provides a specific explanation of how trust influences economic prosperity, linking it to reduced\ntransaction costs and increased investment.\n4. B adds a further dimension by pointing out the correlation between trust, good governance, and\neconomic success.\n5. D concludes by summarizing the positive outcomes for nations that cultivate trust, tying back to the\neconomic growth and stability mentioned earlier."
+  },
+  {
+   "id": "2024-q58",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "A word has been used in the sentences given below. Identify the statement(s) where the word\nhas been used in a contextually and grammatically correct manner.\nKNEE\n(I) She is so powerful that even her toughest opponents were forced to bend their knees in submission.\n(II) While playing basketball, she injured her knee when she landed awkwardly after a jump.\n(III) To make the perfect loaf of bread, you need to knee the dough until it becomes smooth and elastic.",
+   "options": {
+    "A": "Only (III)",
+    "B": "Both (I) and (II)",
+    "C": "Both (II) and (III)",
+    "D": "Only (I)",
+    "E": "All of these"
+   },
+   "correctAnswer": "B",
+   "explanation": "The word \"knee\" has the following meanings:\n1. Noun:\no The joint between the thigh and the lower leg in humans, where the femur, tibia, and patella\n(kneecap) meet.\no The corresponding joint in the hind leg of a four-legged animal.\no A part of clothing that covers the knee, such as in pants or skirts.\n2. Verb:\no To strike or push with the knee, usually as an act of defense or aggression (e.g., \"He kneed his\nopponent during the match.\").\no To cause someone to submit or show deference, often metaphorically (e.g., \"The conquerors forced\nthe defeated to bend their knees in submission.\").\nLet's evaluate each sentence with the word \"knee\":\n• (I) \"She is so powerful that even her toughest opponents were forced to bend their knees in\nsubmission.\"\n• This sentence is correct. \"Bend their knees\" is a common expression meaning to submit or show\ndeference.\n• (II) \"While playing basketball, she injured her knee when she landed awkwardly after a jump.\"\n• This sentence is correct. \"Injured her knee\" is a proper use of the word \"knee.\"\n• (III) \"To make the perfect loaf of bread, you need to knee the dough until it becomes smooth and elastic.\"\n• This sentence is incorrect because \"knee\" is not the co"
+  },
+  {
+   "id": "2024-q59",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "The paper pulled (A) into (B) the inner part of the copy machine and had to be jammed (C) out (D)\nby the printer technician.",
+   "options": {
+    "A": "A-B",
+    "B": "C-D",
+    "C": "A-C",
+    "D": "B-D",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (59-61): In each of the questions given below, a sentence is given with four words\nhighlighted. These four words may or may not be in their correct position. The sentence is then\nfollowed by options with the correct combination of words that should replace each other in order\nto make the sentence grammatically and contextually correct. Find the correct combination of the\nwords that replace each other.",
+   "explanation": "The sentence provided is:\n\"The paper pulled (A) into (B) the inner part of the copy machine and had to be jammed (C) out (D) by\nthe printer technician.\"\nTo make the sentence grammatically and contextually correct, let's analyze the words:\n• \"Pulled\" (A) is an action that should describe what the paper does. However, in the given context, it\nseems the paper should be \"jammed\" (A), as it got stuck in the machine.\n• \"Into\" (B) is correctly placed as it indicates the direction where the paper was moving.\n• \"Jammed\" (C) implies something is stuck, but here we need the action of pulling or extracting the paper,\nwhich should have been \"pulled\" (C).\n• \"Out\" (D) is correct as it describes the direction of the action after the paper got stuck.\nThe correct sentence should be:\n\"The paper jammed (A) into (B) the inner part of the copy machine and had to be pulled (C) out (D) by\nthe printer technician.\"\nThus, \"pulled\" (A) and \"jammed\" (C) need to be interchanged. Hence, the correct answer is option (c) A-C."
+  },
+  {
+   "id": "2024-q60",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "Mrs. Griffin has enough (A) about going (B) her own school but is worried that she wouldn’t have\nthought (C) students to keep it opening (D).",
+   "options": {
+    "A": "A-B",
+    "B": "C-D",
+    "C": "A-B & C-D",
+    "D": "A-C & B-D",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (59-61): In each of the questions given below, a sentence is given with four words\nhighlighted. These four words may or may not be in their correct position. The sentence is then\nfollowed by options with the correct combination of words that should replace each other in order\nto make the sentence grammatically and contextually correct. Find the correct combination of the\nwords that replace each other.",
+   "explanation": "The sentence provided is:\n\"Mrs. Griffin has enough (A) about going (B) her own school but is worried that she wouldn’t have thought\n(C) students to keep it opening (D).\"\nLet's analyze the words:\n• \"Enough (A)\" seems to suggest sufficiency, but in this context, it should be about \"thought,\" as in\nthinking or considering something.\n• \"Going (B)\" is used incorrectly; it would be better suited for the action of something starting or\n\"opening.\"\n• \"Thought (C)\" implies thinking, but it doesn’t fit here; \"enough\" should replace it to express sufficiency.\n• \"Opening (D)\" is used as a verb, but \"going\" would be better to express the action related to starting or\nrunning a school.\nTo correct the sentence:\n• \"Enough (A)\" and \"thought (C)\" need to be interchanged because Mrs. Griffin should have \"thought\"\nabout something and have \"enough\" of something (likely students).\n• \"Going (B)\" and \"opening (D)\" also need to be interchanged because \"going\" should be associated with\nstarting or running a school, while \"opening\" could relate to the school being physically opened.\nThe correct sentence should be:\n\"Mrs. Griffin has thought (A) about opening (B) her own school but is worried that she wouldn’t "
+  },
+  {
+   "id": "2024-q61",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "It was unfortunate that our team’s halftime (A) were raised (B) so high during spirits (C), because\nwe were subsequently crushed (D).",
+   "options": {
+    "A": "A-C",
+    "B": "C-B",
+    "C": "A-B",
+    "D": "B-D",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (59-61): In each of the questions given below, a sentence is given with four words\nhighlighted. These four words may or may not be in their correct position. The sentence is then\nfollowed by options with the correct combination of words that should replace each other in order\nto make the sentence grammatically and contextually correct. Find the correct combination of the\nwords that replace each other.",
+   "explanation": "The sentence provided is:\n\"It was unfortunate that our team’s halftime (A) were raised (B) so high during spirits (C), because we\nwere subsequently crushed (D).\"\nLet's analyze the words:\n• \"Halftime\" (A) refers to the break period during a game, which doesn’t logically fit with being \"raised.\"\n• \"Were raised\" (B) is a phrase that suggests something was lifted or heightened, typically associated with\n\"spirits.\"\n• \"Spirits\" (C) refers to the team's mood or morale, which can indeed be raised.\n• \"Crushed\" (D) is correctly placed as it describes the disappointment or defeat felt afterward.\nTo correct the sentence:\n• \"Halftime\" (A) should be interchanged with \"spirits\" (C) because \"spirits\" should be the subject of \"were\nraised,\" and \"halftime\" should indicate the time during which this occurred.\nThe correct sentence should be:\n\"It was unfortunate that our team’s spirits (A) were raised (B) so high during halftime (C), because we\nwere subsequently crushed (D).\"\nThus, \"halftime\" (A) and \"spirits\" (C) need to be interchanged. The correct answer is option (a) A-C."
+  },
+  {
+   "id": "2024-q62",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Despite renewable energy's potential, the global economy remains heavily reliant in fossil fuels,\ncomplicating the shift to sustainability.",
+   "options": {
+    "A": "remain heavily reliant in",
+    "B": "remained heavily reliant in",
+    "C": "remaining heavily reliant on",
+    "D": "remains heavily reliant on",
+    "E": "No correction required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (62-65): In the following questions, a sentence is provided with a highlighted phrase that\nmay be incorrect. If the highlighted phrase is incorrect, choose the option that best replaces the\nphrase to make the sentence both grammatically and contextually correct.",
+   "explanation": "The correct answer is (d) remains heavily reliant on.\nGrammatical Rule:\nReliant on vs. Reliant in:\n• The word \"reliant\" is an adjective that describes dependence on something.\n• The correct preposition to use after \"reliant\" is \"on.\" For example, we say \"reliant on\nsomeone/something.\"\n• The preposition \"in\" does not follow \"reliant\" because it is incorrect in this context. The word \"reliant\"\nshould always be followed by the preposition \"on.\"\nCorrect Sentence: \"Despite renewable energy's potential, the global economy remains heavily reliant\non fossil fuels, complicating the shift to sustainability.\""
+  },
+  {
+   "id": "2024-q63",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Digital platforms have intensified ideological divisions, leading at concerns about social media's\nimpact on public discourse and dialogue.",
+   "options": {
+    "A": "who lead to concerns about",
+    "B": "leading to concerns about",
+    "C": "lead to concerns about",
+    "D": "leading to concerns on",
+    "E": "No correction required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (62-65): In the following questions, a sentence is provided with a highlighted phrase that\nmay be incorrect. If the highlighted phrase is incorrect, choose the option that best replaces the\nphrase to make the sentence both grammatically and contextually correct.",
+   "explanation": "The correct answer is (b) leading to concerns about.\nGrammatical Rule:\nLeading to vs. Leading at:\n• The phrase \"leading to\" is used to indicate a cause-and-effect relationship, where one action or event\ncauses another. In this context, the intensified ideological divisions are causing or leading to concerns\nabout the impact of social media.\n• The preposition \"at\" does not fit with \"leading\" in this context. \"Leading at\" would be grammatically\nincorrect and would not convey the intended meaning.\nCorrect Sentence: \"Digital platforms have intensified ideological divisions, leading to concerns about\nsocial media's impact on public discourse and dialogue.\""
+  },
+  {
+   "id": "2024-q64",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Cognitive biases often distorting our perception of reality, leading to decisions that contradict\nrational thinking.",
+   "options": {
+    "A": "often distort our perception of reality",
+    "B": "often distorted our perception of reality",
+    "C": "often distorts our perception of reality",
+    "D": "often distort our perception in reality",
+    "E": "No correction required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (62-65): In the following questions, a sentence is provided with a highlighted phrase that\nmay be incorrect. If the highlighted phrase is incorrect, choose the option that best replaces the\nphrase to make the sentence both grammatically and contextually correct.",
+   "explanation": "The correct answer is (a) often distort our perception of reality.\nGrammatical Rule:\nSubject-Verb Agreement:\n• The subject \"Cognitive biases\" is plural, so the verb must also be plural.\n• The verb \"distort\" is the correct plural form to use with the subject \"Cognitive biases.\" \"Cognitive\nbiases\" should be followed by the plural verb \"distort\".\n• The present participle form \"distorting\" would not be correct here unless it was part of a continuous\nverb tense or a clause that required it.\nCorrect Sentence: \"Cognitive biases often distort our perception of reality, leading to decisions that\ncontradict rational thinking.\""
+  },
+  {
+   "id": "2024-q65",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Before I had sat in the car, the driver opened the door for me.",
+   "options": {
+    "A": "Before I have sat",
+    "B": "Before I sat in the car",
+    "C": "Once I had been sitting",
+    "D": "Before I am sitting",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (62-65): In the following questions, a sentence is provided with a highlighted phrase that\nmay be incorrect. If the highlighted phrase is incorrect, choose the option that best replaces the\nphrase to make the sentence both grammatically and contextually correct.",
+   "explanation": "The correct answer is (b) Before I sat in the car.\nGrammatical Rule:\n• The past perfect tense \"had sat\" is not necessary in this context because the sequence of events is clear\nwith the simple past tense \"sat.\" The correct sentence should simply state \"Before I sat in the car,\" which\naccurately reflects the sequence of actions.\nCorrect Sentence: \"Before I sat in the car, the driver opened the door for me.\""
+  },
+  {
+   "id": "2024-q71",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "In April 2019, a man has Rs 17500 and it is increased by 20% every year in the starting of April.\nIf man spends 60% of total amount in April 2021, then find total amount (in Rs.) man has at the end\nof April 2021?",
+   "options": {
+    "A": "15120",
+    "B": "10060",
+    "C": "9080",
+    "D": "10080",
+    "E": "12080"
+   },
+   "correctAnswer": "D",
+   "explanation": "Information given:\nIn April 2019, a man has Rs 17500\nAmount increased by 20% every year in the starting of April\nMan spends 60% of total amount in April 2021\nFormula Used:\nFinal Amount = initial amount × [20% + 20% + (20×20)/100]\nExplanation:\nTotal amount in April 2021 = 17500 × 6/5 × 6/5 = 25200 Rs"
+  },
+  {
+   "id": "2024-q72",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The ratio of length to breadth of a rectangle is 4 : 3 and area of the rectangle is 300 cm square.\nIf the breadth of rectangle decreased by 20% and the length is increased by 10%, then find the new\nperimeter (in cm) of the rectangle?",
+   "options": {
+    "A": "68",
+    "B": "70",
+    "C": "60",
+    "D": "84",
+    "E": "48"
+   },
+   "correctAnswer": "A",
+   "explanation": "Information given:\nThe ratio of length to breadth of a rectangle is 4 : 3\nArea of the rectangle is 300 cm square\nThe breadth of rectangle decreased by 20% and the length is\nFormula Used:\nArea of the rectangle = Length × breadth\nPerimeter of the rectangle = 2 (Length + breadth)\nExplanation:\nLet length and breadth of the rectangle is 4x cm & 3x cm resp\n12x2 = 300\nx2 = 25\nx = 5\nLength of the rectangle = 5 × 4 = 20 cm\nBreadth of the rectangle = 5 × 3=15 cm\nAfter breadth decreased by 20%, new breadth of the rectangl\nAfter length increased by 10%, new length of the rectangle =\nRequired perimeter = 2 × (22+12) = 68 cm\n]\nincreased by 10%,\npectively\nle = 15×4/5 = 12 cm\n20 ×11/10 = 22 cm"
+  },
+  {
+   "id": "2024-q73",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A and B started a business with some amount. After 9 months, A left the business. At the end\nof a year, the profit share of A and B is in the ratio of 9 : 16. Find the ratio of investment of A and B\nrespectively?",
+   "options": {
+    "A": "1 : 3",
+    "B": "3 : 4",
+    "C": "2 : 3",
+    "D": "4 : 3",
+    "E": "3 : 5"
+   },
+   "correctAnswer": "B",
+   "explanation": "Information given:\nAfter 9 months, A left the business\nAt the end of a year, the profit share of A and B is in the ratio of 9 : 16\nFormula Used:\nRatio of profit = investment × time\nExplanation:\nLet A and B invested Rs x & Rs y respectively\nATQ, 9x/12y = 9/16\nx : y = 3 : 4"
+  },
+  {
+   "id": "2024-q74",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A, B and C together can do a work in 4 days, while B and C together can do the same work in\n20/3 days. Find in how many days A alone can do 60% of the work?",
+   "options": {
+    "A": "20",
+    "B": "18",
+    "C": "8",
+    "D": "6",
+    "E": "24"
+   },
+   "correctAnswer": "D",
+   "explanation": "Information given:\nA, B and C together can do a work in 4 days\nB and C together can do the same work in 20/3 days\nFormula Used:\nEfficiency = work/time\nExplanation:\nLet total work = 20 unit (LCM of 4 and 20/3)\nEfficiency of A, B and C = 20/4 = 5 unit/day\nEfficiency of B and C = 20 ×3/20 = 3 unit/day\nEfficiency of A = 5 – 3 = 2 unit/day"
+  },
+  {
+   "id": "2024-q75",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The speed of a train is 72 km/hr and it crosses a pole in 16 seconds. If speed of the train is\nincreased by 12 meters/second, then find the time taken by the train to cross the same pole (in\nseconds)?",
+   "options": {
+    "A": "20",
+    "B": "12",
+    "C": "15",
+    "D": "5",
+    "E": "10"
+   },
+   "correctAnswer": "E",
+   "explanation": "Information given:\nThe speed of a train is 72 km/hr\nTrain crosses the pole in 16 seconds\nTrain is increased by 12 meters/second\nFormula Used:\nLength of train = speed × time\nSpeed of train (in meters/second) = speed of train (in km/hr) × 5/18\nTime = Distance/speed\nExplanation:\nLength of train = 72 × 5/18×16 = 320 meters\nNew speed of train = 72 × 5/18 + 12 = 32 meters/second\nRequired time = 320/32 = 10 seconds"
+  },
+  {
+   "id": "2024-q76",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A man invested Rs X in scheme A at the rate of 20% p.a. for two years on compound interest\nannually. Also, he invested same amount in scheme B at rate of 30% p.a. for two years on simple\ninterest. If the difference between interest received from both schemes is Rs 896, then find the value\nof X (in Rs.)?",
+   "options": {
+    "A": "6000",
+    "B": "6400",
+    "C": "4800",
+    "D": "5600",
+    "E": "3600"
+   },
+   "correctAnswer": "D",
+   "explanation": "Information given:\nRs X invested in scheme A at the rate of 20% p.a. for two years on com\nRs X invested in scheme B in scheme B at rate of 30% p.a. for two year\nDifference between interest received from both schemes is Rs 896\nFormula Used:\nEquivalent rate of interest for two years = [rate + rate + (rate)2/100]\nSimple interest = (principle ×rate × time)/100\nmpound interest annually\nrs on simple interest\nExplanation:\nEquivalent rate of interest for two years at 20% p.a. on compound\n= [20+20+(20×20)/100] = 44%\nATQ,\n16X = 89600\nX = 5600 Rs"
+  },
+  {
+   "id": "2024-q77",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Cost price of two articles A and B is equal. Article A sold\nloss of 30%, so overall loss of Rs 50 occurred. For received a\nwhat price (in Rs)?",
+   "options": {
+    "A": "700",
+    "B": "840",
+    "C": "560",
+    "D": "420",
+    "E": "980"
+   },
+   "correctAnswer": "A",
+   "explanation": "Information given:\nCost price of two articles A and B is equal\nArticle A sold at profit of 20% and article B sold at loss of 30%\nOverall loss of Rs 50 occurred\nFormula Used:\nLoss = cost price – selling price\nSelling price (at profit) = cost price ×(100+profit%)/100\nExplanation:\nLet cost price of each article A and B be Rs 100x\nSelling price of article A = 100x ×6/5 = 120x Rs\nSelling price of article B = 100x ×7/10 = 70x Rs\nATQ, 200x – (120x+70x) = 50\n10x = 50\nx = 5\nCost price of article B = 5 ×100=500 Rs\nRequired selling price = 500 × 7/5 = 700 Rs"
+  },
+  {
+   "id": "2024-q78",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "100, 101, 103, 109, 133, ?",
+   "options": {
+    "A": "253",
+    "B": "216",
+    "C": "240",
+    "D": "200",
+    "E": "210"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (78-82): Find the missing term of the given series.",
+   "explanation": "100 + 1! = 101\n101 + 2! = 103\n103 + 3! = 109\n109 + 4! = 133\n133 + 5! = 253"
+  },
+  {
+   "id": "2024-q79",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "12600, 1800, 300, 60, ?, 5",
+   "options": {
+    "A": "15",
+    "B": "16",
+    "C": "40",
+    "D": "20",
+    "E": "30"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (78-82): Find the missing term of the given series.",
+   "explanation": "interest"
+  },
+  {
+   "id": "2024-q80",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "?, 189, 176, 193, 172, 197",
+   "options": {
+    "A": "150",
+    "B": "180",
+    "C": "140",
+    "D": "120",
+    "E": "130"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (78-82): Find the missing term of the given series.",
+   "explanation": "Pattern of the series"
+  },
+  {
+   "id": "2024-q81",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "8, 224, 249, 313, 322, ?",
+   "options": {
+    "A": "315",
+    "B": "330",
+    "C": "340",
+    "D": "320",
+    "E": "300"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (78-82): Find the missing term of the given series."
+  },
+  {
+   "id": "2024-q82",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "21, ?, 135, 544, 2725, 16356",
+   "options": {
+    "A": "105",
+    "B": "84",
+    "C": "100",
+    "D": "24",
+    "E": "44\nd at profit of 20% and article B sold at\nprofit of 40%, article B should sell at"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (78-82): Find the missing term of the given series.",
+   "explanation": "21×2+2= 44\n44×3+3= 135\n135×4+4= 544\n544×5+5= 2725\n2725×6+6= 16356"
+  },
+  {
+   "id": "2024-q83",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Seven years hence, the ratio of age of A to that of B will be 2:1. If the ratio of age of A to that of\nB three years hence will be 5:2, then find the present age (in years) of B?",
+   "options": {
+    "A": "12",
+    "B": "5",
+    "C": "9",
+    "D": "6",
+    "E": "8"
+   },
+   "correctAnswer": "B",
+   "explanation": "Let the present age of A and B be a years and b"
+  },
+  {
+   "id": "2024-q84",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The difference of two positive numbers is 2. If 50% of bigger number is equal to 60% of smaller\nnumber, then find the bigger number?",
+   "options": {
+    "A": "12",
+    "B": "10",
+    "C": "9",
+    "D": "14",
+    "E": "16"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2024-q85",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A vessel contains 120 liters mixture of milk and water and water is 25% of milk in the vessel.\nIf 12 liters of water added in the vessel, then find the ratio of water to milk in the resulting mixture?",
+   "options": {
+    "A": "5 : 8",
+    "B": "8 : 3",
+    "C": "3 : 8",
+    "D": "1 : 5",
+    "E": "2 : 3"
+   },
+   "correctAnswer": "C",
+   "explanation": "years respectively."
+  },
+  {
+   "id": "2024-q86",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The ratio of upstream speed of a boat and speed of current is 4:1. If in downstream the boat\ncan cover 60 km in 2.5 hours, then find out the speed of current?",
+   "options": {
+    "A": "6 kmph",
+    "B": "4 kmph",
+    "C": "5 kmph",
+    "D": "8 kmph",
+    "E": "3 kmph"
+   },
+   "correctAnswer": "B",
+   "explanation": "Let the upstream speed of a boat and speed of\nSpeed of boat in still water = 4x+x = 5x kmph\nDownstream speed of boat = 5x+x = 6x kmph"
+  },
+  {
+   "id": "2024-q87",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If the numerator of a fraction is increased by 150% and the denominator of the fraction is\ndecreased by 25%, the resultant fraction is of 8. What is the original fraction.?",
+   "options": {
+    "A": "2/7",
+    "B": "4/15",
+    "C": "2/9",
+    "D": "4/17",
+    "E": "5/18"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2024-q93",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "45% of 800 + 60 – 270 = ?",
+   "options": {
+    "A": "90",
+    "B": "60",
+    "C": "120",
+    "D": "180",
+    "E": "150"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (88 -100): What will come in the place of question mark (?) in the place of question mark."
+  },
+  {
+   "id": "2024-q96",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "4 of 143 ÷ 26 × 12 – 200 = ?",
+   "options": {
+    "A": "58",
+    "B": "64",
+    "C": "72",
+    "D": "80",
+    "E": "74"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (88 -100): What will come in the place of question mark (?) in the place of question mark.",
+   "explanation": "? = 572 ÷ 26 × 12– 200\n? = 64"
+  },
+  {
+   "id": "2024-q99",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "1512 ÷36+44×32= ?",
+   "options": {
+    "A": "1450",
+    "B": "1350",
+    "C": "1150",
+    "D": "1460",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (88 -100): What will come in the place of question mark (?) in the place of question mark.",
+   "explanation": "1512 ÷36+44×32= ?\n42+1408 = ?\n1450 = ?"
+  }
+ ]
+}

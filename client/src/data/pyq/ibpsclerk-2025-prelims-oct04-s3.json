@@ -1,0 +1,1414 @@
+{
+ "id": "ibpsclerk-2025-prelims-oct04-s3",
+ "questions": [
+  {
+   "id": "2025-q1",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the total number of runs scored by",
+   "options": {
+    "A": "110",
+    "B": "140",
+    "C": "100",
+    "D": "130",
+    "E": "150\n\nory Based Paper 4-Oct-2025-3rd shift\ngraph carefully and answer the questions given below. The\nby two players, A and B, on Monday and Tuesday.\nPlayer A on Monday and Tuesday together."
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q2",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The number of runs scored by Player\nby Player B on Monday?",
+   "options": {
+    "A": "40%",
+    "B": "45%",
+    "C": "80%",
+    "D": "55%",
+    "E": "60%"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q3",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the ratio of the total runs scored\ntogether.",
+   "options": {
+    "A": "1 : 1",
+    "B": "12 : 13",
+    "C": "13 : 16",
+    "D": "14 : 15",
+    "E": "15 : 17"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q4",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the average number of runs score",
+   "options": {
+    "A": "60",
+    "B": "70",
+    "C": "65",
+    "D": "75",
+    "E": "100"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q5",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The difference between the total runs\non Tuesday is what percentage of the runs",
+   "options": {
+    "A": "80%",
+    "B": "90%",
+    "C": "105%",
+    "D": "110%",
+    "E": "100%"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q6",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A person's income is 25% more than h\nfind his monthly savings.",
+   "options": {
+    "A": "Rs 5,000",
+    "B": "Rs 5,500",
+    "C": "Rs 6,000",
+    "D": "Rs 6,500",
+    "E": "Rs 7,000\n\nB on Tuesday is what percentage more than the runs scored\nby Player A to the total runs scored by Player B on both days\ned by both players on Monday.\nscored by A on both the days and the runs scored by Player B\ns scored by Player B on Monday?\nhis expenditure. If his monthly expenditure is Rs 24,000, then"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q7",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A certain sum is invested at 10% per annum simple interest for 3 years and earns an interest of Rs\n1800. If the same sum is invested at 20% per annum compound interest for 2 years, then find the\namount received after 2 years.",
+   "options": {
+    "A": "Rs 9,600",
+    "B": "Rs 10,080",
+    "C": "Rs 10,800",
+    "D": "Rs 8,640",
+    "E": "Rs 12,000"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q8",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A vessel contains 40 liters of a milk-water mixture in the ratio 3 : 2. 10 liters of the mixture is taken\nout and replaced with 10 liters of pure milk. Find the ratio of milk to water in the final mixture.",
+   "options": {
+    "A": "7 : 3",
+    "B": "4 : 1",
+    "C": "17 : 8",
+    "D": "9 : 4",
+    "E": "5 : 2"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q9",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A and B started a partnership by investing Rs 1200 and Rs 1500, respectively. Both invested their\nmoney for 1 year. If the profit share of A is Rs 3000, then find the profit share of B.",
+   "options": {
+    "A": "Rs 3500",
+    "B": "Rs 3600",
+    "C": "Rs 3750",
+    "D": "Rs 3900",
+    "E": "Rs 4000"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q10",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Pipe A can fill a tank in 4 hours, while Pipe B can fill the same tank in 8 hours. Both pipes are\nopened together for 2 hours, after which Pipe A is closed. Find the additional time taken by Pipe B to fill\nthe remaining part of the tank.",
+   "options": {
+    "A": "1 hour",
+    "B": "1.5 hours",
+    "C": "2 hours",
+    "D": "2.5 hours",
+    "E": "3 hours"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q11",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The area of Square A is 256 cm². The ratio of the side of Square A to the side of Square B is 4 : 5,\nrespectively. Find the perimeter of Square B.",
+   "options": {
+    "A": "60 cm",
+    "B": "64 cm",
+    "C": "72 cm",
+    "D": "80 cm",
+    "E": "84 cm"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q12",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "What is the total number of doors manufactured by Shop Y?\nStudy the following table carefully and answer the questions given below. The table shows the number\nof Metal, Plastic, and Wooden doors manufactured by three shops (X, Y, and Z) during a month.\nShops Metal Doors Plastic Doors Wooden Doors\nX 48 36 24\nY 42 54 30\nZ 60 30 42",
+   "options": {
+    "A": "118",
+    "B": "120",
+    "C": "124",
+    "D": "126",
+    "E": "128"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q13",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "The number of Plastic doors manufactured by Shop X is what percentage of the Metal doors\nmanufactured by Shop Z?\nStudy the following table carefully and answer the questions given below. The table shows the number\nof Metal, Plastic, and Wooden doors manufactured by three shops (X, Y, and Z) during a month.\nShops Metal Doors Plastic Doors Wooden Doors\nX 48 36 24\nY 42 54 30\nZ 60 30 42",
+   "options": {
+    "A": "50%",
+    "B": "55%",
+    "C": "60%",
+    "D": "65%",
+    "E": "70%"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q14",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Find the ratio of the total number of doors manufactured by Shop X to that of Shop Z.\nStudy the following table carefully and answer the questions given below. The table shows the number\nof Metal, Plastic, and Wooden doors manufactured by three shops (X, Y, and Z) during a month.\nShops Metal Doors Plastic Doors Wooden Doors\nX 48 36 24\nY 42 54 30\nZ 60 30 42",
+   "options": {
+    "A": "9 : 11",
+    "B": "9 : 10",
+    "C": "3 : 4",
+    "D": "4 : 5",
+    "E": "5 : 6"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q15",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "The average number of Wooden doors manufactured by all three shops is:\nStudy the following table carefully and answer the questions given below. The table shows the number\nof Metal, Plastic, and Wooden doors manufactured by three shops (X, Y, and Z) during a month.\nShops Metal Doors Plastic Doors Wooden Doors\nX 48 36 24\nY 42 54 30\nZ 60 30 42",
+   "options": {
+    "A": "30",
+    "B": "32",
+    "C": "34",
+    "D": "36",
+    "E": "38"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q16",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "The total number of Metal and Plastic doors manufactured by Shop Y together is how many more\nthan the Wooden doors manufactured by Shop Z?\nStudy the following table carefully and answer the questions given below. The table shows the number\nof Metal, Plastic, and Wooden doors manufactured by three shops (X, Y, and Z) during a month.\nShops Metal Doors Plastic Doors Wooden Doors\nX 48 36 24\nY 42 54 30\nZ 60 30 42",
+   "options": {
+    "A": "48",
+    "B": "50",
+    "C": "52",
+    "D": "54",
+    "E": "56"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q17",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "50% of A is equal to 25% of B. If the value of A is 20, find the sum of A and B.",
+   "options": {
+    "A": "50",
+    "B": "55",
+    "C": "60",
+    "D": "65",
+    "E": "70"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q18",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A shopkeeper allows a 25% discount on the marked price of an article and incurs a 10% loss. If\nthe marked price of the article is ₹180, find the cost price of the article.",
+   "options": {
+    "A": "Rs 145",
+    "B": "Rs 150",
+    "C": "Rs 155",
+    "D": "Rs 160",
+    "E": "Rs 165"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q19",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The average weight of 4 students in a class is\naverage weight increases by 5 kg. Find the weight o",
+   "options": {
+    "A": "53 kg",
+    "B": "55 kg",
+    "C": "57 kg",
+    "D": "60 kg",
+    "E": "61 kg"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q20",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The ratio of the present ages of A and B is 4 :\nfind the present age of B.",
+   "options": {
+    "A": "40 years",
+    "B": "42 years",
+    "C": "44 years",
+    "D": "46 years",
+    "E": "48 years"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q21",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "What will come in place of the question mark\n750÷25×2.5\n×2 =?\n384÷32+0.5",
+   "options": {
+    "A": "6",
+    "B": "12",
+    "C": "18",
+    "D": "3",
+    "E": "7"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q22",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "What will come in the place of question (?) ma\n+ 20",
+   "options": {
+    "A": "130",
+    "B": "150",
+    "C": "120",
+    "D": "110",
+    "E": "140"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q23",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "What will come in place of the question mark\n3454 + 3564 + 7777 ÷ 1100 = ?",
+   "options": {
+    "A": "7205.07",
+    "B": "7025.07",
+    "C": "6025.17",
+    "D": "8020.17\ns 28 kg. When the teacher's weight is included, the\nof the teacher.\n7. If the sum of their present ages is 66 years, then\n(?) in the following questions?\n3 1\nark in following the question: of 250 + of 180 = ?\n5 9\n(?) in the following questions?",
+    "E": "7125.15"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q24",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "What will come in place of the question mark (?)\n√784÷ ∛343×√625-∛1728= ?",
+   "options": {
+    "A": "78",
+    "B": "88",
+    "C": "98",
+    "D": "83",
+    "E": "76"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q25",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "What will come in the place of question (?) mark\n2500 ÷ 25 + 12 × 4 = ?",
+   "options": {
+    "A": "140",
+    "B": "148",
+    "C": "142",
+    "D": "145",
+    "E": "150"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q26",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "What will come in place of the question mark (?)\n23% of 600 + 33% of 800 = ? + 53% of 400",
+   "options": {
+    "A": "170",
+    "B": "180",
+    "C": "190",
+    "D": "210",
+    "E": "150"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q27",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "What will come in place of the question mark (?)\n777 ÷ 700 + 5555 ÷ 5000 – 3333 ÷ 3300 =?",
+   "options": {
+    "A": "1.0211",
+    "B": "2.111",
+    "C": "1.211",
+    "D": "0.211",
+    "E": "2.011"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q28",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "200% of 115 = ? What will come in place of the q",
+   "options": {
+    "A": "230",
+    "B": "225",
+    "C": "240\nin the following questions?\nin following the question:\nin the following questions?\nin the following questions?\nquestion mark (?) in the following questions?",
+    "D": "235",
+    "E": "220"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q29",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the value of given question.\n56 + 35 + 44 + 55",
+   "options": {
+    "A": "190",
+    "B": "120",
+    "C": "130",
+    "D": "140",
+    "E": "150"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q30",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "(976 + 624) ÷ 50 + ? = 3000 ÷ 6 What will come in place\nquestion?",
+   "options": {
+    "A": "471",
+    "B": "468",
+    "C": "491",
+    "D": "476",
+    "E": "499"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q31",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "19, 21, 44, 134, ?, 2692\nFind the missing number in the following number series.",
+   "options": {
+    "A": "537",
+    "B": "547",
+    "C": "541",
+    "D": "538",
+    "E": "540"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q32",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "19, 56, ?, 116, 139, 158\nFind the missing number in the following number series.",
+   "options": {
+    "A": "59",
+    "B": "78",
+    "C": "81",
+    "D": "87",
+    "E": "61"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q33",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "12, 10, 17, 47, ? 909\nFind the missing number in the following number series.",
+   "options": {
+    "A": "180",
+    "B": "183",
+    "C": "140\nof the question mark (?) in the following",
+    "D": "220",
+    "E": "320"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q34",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "12, 13, 28, 87, ?, 1765\nFind the missing number in the following number series.",
+   "options": {
+    "A": "342",
+    "B": "352",
+    "C": "350",
+    "D": "346",
+    "E": "338"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q35",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "8, 16, 48, 192, ?, 5760\nFind the missing number in the following number series.",
+   "options": {
+    "A": "944",
+    "B": "960",
+    "C": "884",
+    "D": "841",
+    "E": "900"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q36",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What does the passage suggest about Colonel Arvind Mehta's transition from military life to\noceanography?",
+   "options": {
+    "A": "He pursued oceanography reluctantly after failing to find other suitable post-retirement\nopportunities",
+    "B": "He enrolled in the programme primarily to reconnect with Dr. Okafor whom he had met during\nmilitary service",
+    "C": "Retirement caused him significant psychological distress that oceanography helped him gradually\novercome",
+    "D": "His disciplined military background was redirected productively toward a new intellectual pursuit\ndriven by genuine curiosity",
+    "E": "His interest in oceans developed only after completing the advanced oceanography programme at\nthe institute"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nColonel Arvind Mehta had spent thirty-two years commanding men across mountain passes and desert\nfrontiers before the sea claimed his imagination entirely. Retirement, rather than slowing him down,\nhad redirected his disciplined energy toward an altogether different kind of mission. Within a year of\nhanging up his uniform, he had enrolled in an advanced oceanography programme at a coastal research\ninstitute, driven by a conviction that the world _________________ the ocean surface remained one of the\nlast genuinely unexplored frontiers available to a curious and determined mind.\nIt was during this programme that he met Dr. Samuel Okafor, a Nigerian marine scientist with a quiet\nbrilliance and an infectious enthusiasm for deep-sea ecosystems. The two men, separated by decades of\ndifferent life experiences yet united by a shared obsession with the unknown, formed an unlikely\nbut highly effective partnership. Their friendship deepened over shared meals, late-night research\ndiscussions, and a mutual frustration with how little attention policymakers paid to the health of the\nworld's oceans.\nTogether, they designed an ambitious experiment aimed at studying bioluminescent organisms living at\nextreme ocean depths — creatures that produce their own light in an environment where sunlight never\nreaches. Securing funding and institutional support took two exhausting years, but Colonel Mehta's\npersistence, sharpened by decades of military planning, eventually prevailed. The duo boarded a\nspecialised marine research vessel equipped with remotely operated underwater vehicles and a\npressure-resistant sampling chamber capable of descending four thousand metres below the surface.\nThe experiment was designed to enable scientists to collect living bioluminescent specimens without\nexposing them to pressure changes that would destroy their cellular structure — a technical challenge\nthat had defeated previous research attempts. Critically, the team was determined not to exploit the\nfragile deep-sea environment beyond what minimal scientific sampling required, embedding strict\necological protocols into every stage of their methodology.\nThree weeks into the voyage, their equipment captured footage of an entirely unknown species glowing\nin absolute darkness — a discovery that would eventually appear in one of the world's most respected\nmarine science journals and remind both men why curiosity, at any age, remains worth following."
+  },
+  {
+   "id": "2025-q37",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the passage, what made the experiment designed by Colonel Mehta and Dr. Okafor\nparticularly challenging?",
+   "options": {
+    "A": "Securing a research vessel capable of travelling to remote oceanic locations within a limited budget",
+    "B": "Collecting living bioluminescent specimens without subjecting them to pressure changes that would\ndestroy their cellular structure",
+    "C": "Convincing policymakers to fund research into deep-sea ecosystems that had already been\nextensively studied",
+    "D": "Identifying the precise ocean location where bioluminescent organisms were most densely\nconcentrated",
+    "E": "Training crew members to operate remotely controlled underwater vehicles at extreme ocean\ndepths safely"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nColonel Arvind Mehta had spent thirty-two years commanding men across mountain passes and desert\nfrontiers before the sea claimed his imagination entirely. Retirement, rather than slowing him down,\nhad redirected his disciplined energy toward an altogether different kind of mission. Within a year of\nhanging up his uniform, he had enrolled in an advanced oceanography programme at a coastal research\ninstitute, driven by a conviction that the world _________________ the ocean surface remained one of the\nlast genuinely unexplored frontiers available to a curious and determined mind.\nIt was during this programme that he met Dr. Samuel Okafor, a Nigerian marine scientist with a quiet\nbrilliance and an infectious enthusiasm for deep-sea ecosystems. The two men, separated by decades of\ndifferent life experiences yet united by a shared obsession with the unknown, formed an unlikely\nbut highly effective partnership. Their friendship deepened over shared meals, late-night research\ndiscussions, and a mutual frustration with how little attention policymakers paid to the health of the\nworld's oceans.\nTogether, they designed an ambitious experiment aimed at studying bioluminescent organisms living at\nextreme ocean depths — creatures that produce their own light in an environment where sunlight never\nreaches. Securing funding and institutional support took two exhausting years, but Colonel Mehta's\npersistence, sharpened by decades of military planning, eventually prevailed. The duo boarded a\nspecialised marine research vessel equipped with remotely operated underwater vehicles and a\npressure-resistant sampling chamber capable of descending four thousand metres below the surface.\nThe experiment was designed to enable scientists to collect living bioluminescent specimens without\nexposing them to pressure changes that would destroy their cellular structure — a technical challenge\nthat had defeated previous research attempts. Critically, the team was determined not to exploit the\nfragile deep-sea environment beyond what minimal scientific sampling required, embedding strict\necological protocols into every stage of their methodology.\nThree weeks into the voyage, their equipment captured footage of an entirely unknown species glowing\nin absolute darkness — a discovery that would eventually appear in one of the world's most respected\nmarine science journals and remind both men why curiosity, at any age, remains worth following."
+  },
+  {
+   "id": "2025-q38",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following statements is/are correct according to the passage?\n(I) Colonel Mehta and Dr. Okafor shared a mutual frustration about inadequate policymaker attention\ntoward ocean health.\n(II) The research vessel was equipped with a sampling chamber capable of descending four thousand\nmetres below the surface.\n(III) The discovered species had previously been documented in marine science journals before their\nvoyage began.",
+   "options": {
+    "A": "Only (I)",
+    "B": "Only (III)",
+    "C": "Both (I) and (II)",
+    "D": "Both (II) and (III)",
+    "E": "All (I), (II) and (III)"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nColonel Arvind Mehta had spent thirty-two years commanding men across mountain passes and desert\nfrontiers before the sea claimed his imagination entirely. Retirement, rather than slowing him down,\nhad redirected his disciplined energy toward an altogether different kind of mission. Within a year of\nhanging up his uniform, he had enrolled in an advanced oceanography programme at a coastal research\ninstitute, driven by a conviction that the world _________________ the ocean surface remained one of the\nlast genuinely unexplored frontiers available to a curious and determined mind.\nIt was during this programme that he met Dr. Samuel Okafor, a Nigerian marine scientist with a quiet\nbrilliance and an infectious enthusiasm for deep-sea ecosystems. The two men, separated by decades of\ndifferent life experiences yet united by a shared obsession with the unknown, formed an unlikely\nbut highly effective partnership. Their friendship deepened over shared meals, late-night research\ndiscussions, and a mutual frustration with how little attention policymakers paid to the health of the\nworld's oceans.\nTogether, they designed an ambitious experiment aimed at studying bioluminescent organisms living at\nextreme ocean depths — creatures that produce their own light in an environment where sunlight never\nreaches. Securing funding and institutional support took two exhausting years, but Colonel Mehta's\npersistence, sharpened by decades of military planning, eventually prevailed. The duo boarded a\nspecialised marine research vessel equipped with remotely operated underwater vehicles and a\npressure-resistant sampling chamber capable of descending four thousand metres below the surface.\nThe experiment was designed to enable scientists to collect living bioluminescent specimens without\nexposing them to pressure changes that would destroy their cellular structure — a technical challenge\nthat had defeated previous research attempts. Critically, the team was determined not to exploit the\nfragile deep-sea environment beyond what minimal scientific sampling required, embedding strict\necological protocols into every stage of their methodology.\nThree weeks into the voyage, their equipment captured footage of an entirely unknown species glowing\nin absolute darkness — a discovery that would eventually appear in one of the world's most respected\nmarine science journals and remind both men why curiosity, at any age, remains worth following."
+  },
+  {
+   "id": "2025-q39",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate word to fill in the blank given in",
+   "options": {
+    "A": "above",
+    "B": "across",
+    "C": "beneath",
+    "D": "beyond",
+    "E": "within"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nColonel Arvind Mehta had spent thirty-two years commanding men across mountain passes and desert\nfrontiers before the sea claimed his imagination entirely. Retirement, rather than slowing him down,\nhad redirected his disciplined energy toward an altogether different kind of mission. Within a year of\nhanging up his uniform, he had enrolled in an advanced oceanography programme at a coastal research\ninstitute, driven by a conviction that the world _________________ the ocean surface remained one of the\nlast genuinely unexplored frontiers available to a curious and determined mind.\nIt was during this programme that he met Dr. Samuel Okafor, a Nigerian marine scientist with a quiet\nbrilliance and an infectious enthusiasm for deep-sea ecosystems. The two men, separated by decades of\ndifferent life experiences yet united by a shared obsession with the unknown, formed an unlikely\nbut highly effective partnership. Their friendship deepened over shared meals, late-night research\ndiscussions, and a mutual frustration with how little attention policymakers paid to the health of the\nworld's oceans.\nTogether, they designed an ambitious experiment aimed at studying bioluminescent organisms living at\nextreme ocean depths — creatures that produce their own light in an environment where sunlight never\nreaches. Securing funding and institutional support took two exhausting years, but Colonel Mehta's\npersistence, sharpened by decades of military planning, eventually prevailed. The duo boarded a\nspecialised marine research vessel equipped with remotely operated underwater vehicles and a\npressure-resistant sampling chamber capable of descending four thousand metres below the surface.\nThe experiment was designed to enable scientists to collect living bioluminescent specimens without\nexposing them to pressure changes that would destroy their cellular structure — a technical challenge\nthat had defeated previous research attempts. Critically, the team was determined not to exploit the\nfragile deep-sea environment beyond what minimal scientific sampling required, embedding strict\necological protocols into every stage of their methodology.\nThree weeks into the voyage, their equipment captured footage of an entirely unknown species glowing\nin absolute darkness — a discovery that would eventually appear in one of the world's most respected\nmarine science journals and remind both men why curiosity, at any age, remains worth following."
+  },
+  {
+   "id": "2025-q40",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the word most similar in meaning to \"highly\" as used i",
+   "options": {
+    "A": "moderately",
+    "B": "exceptionally",
+    "C": "occasionally",
+    "D": "marginally",
+    "E": "adequately"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nColonel Arvind Mehta had spent thirty-two years commanding men across mountain passes and desert\nfrontiers before the sea claimed his imagination entirely. Retirement, rather than slowing him down,\nhad redirected his disciplined energy toward an altogether different kind of mission. Within a year of\nhanging up his uniform, he had enrolled in an advanced oceanography programme at a coastal research\ninstitute, driven by a conviction that the world _________________ the ocean surface remained one of the\nlast genuinely unexplored frontiers available to a curious and determined mind.\nIt was during this programme that he met Dr. Samuel Okafor, a Nigerian marine scientist with a quiet\nbrilliance and an infectious enthusiasm for deep-sea ecosystems. The two men, separated by decades of\ndifferent life experiences yet united by a shared obsession with the unknown, formed an unlikely\nbut highly effective partnership. Their friendship deepened over shared meals, late-night research\ndiscussions, and a mutual frustration with how little attention policymakers paid to the health of the\nworld's oceans.\nTogether, they designed an ambitious experiment aimed at studying bioluminescent organisms living at\nextreme ocean depths — creatures that produce their own light in an environment where sunlight never\nreaches. Securing funding and institutional support took two exhausting years, but Colonel Mehta's\npersistence, sharpened by decades of military planning, eventually prevailed. The duo boarded a\nspecialised marine research vessel equipped with remotely operated underwater vehicles and a\npressure-resistant sampling chamber capable of descending four thousand metres below the surface.\nThe experiment was designed to enable scientists to collect living bioluminescent specimens without\nexposing them to pressure changes that would destroy their cellular structure — a technical challenge\nthat had defeated previous research attempts. Critically, the team was determined not to exploit the\nfragile deep-sea environment beyond what minimal scientific sampling required, embedding strict\necological protocols into every stage of their methodology.\nThree weeks into the voyage, their equipment captured footage of an entirely unknown species glowing\nin absolute darkness — a discovery that would eventually appear in one of the world's most respected\nmarine science journals and remind both men why curiosity, at any age, remains worth following."
+  },
+  {
+   "id": "2025-q41",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the word most similar in meaning to \"exploit\" as used",
+   "options": {
+    "A": "preserve",
+    "B": "protect",
+    "C": "study",
+    "D": "restore",
+    "E": "misuse"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nColonel Arvind Mehta had spent thirty-two years commanding men across mountain passes and desert\nfrontiers before the sea claimed his imagination entirely. Retirement, rather than slowing him down,\nhad redirected his disciplined energy toward an altogether different kind of mission. Within a year of\nhanging up his uniform, he had enrolled in an advanced oceanography programme at a coastal research\ninstitute, driven by a conviction that the world _________________ the ocean surface remained one of the\nlast genuinely unexplored frontiers available to a curious and determined mind.\nIt was during this programme that he met Dr. Samuel Okafor, a Nigerian marine scientist with a quiet\nbrilliance and an infectious enthusiasm for deep-sea ecosystems. The two men, separated by decades of\ndifferent life experiences yet united by a shared obsession with the unknown, formed an unlikely\nbut highly effective partnership. Their friendship deepened over shared meals, late-night research\ndiscussions, and a mutual frustration with how little attention policymakers paid to the health of the\nworld's oceans.\nTogether, they designed an ambitious experiment aimed at studying bioluminescent organisms living at\nextreme ocean depths — creatures that produce their own light in an environment where sunlight never\nreaches. Securing funding and institutional support took two exhausting years, but Colonel Mehta's\npersistence, sharpened by decades of military planning, eventually prevailed. The duo boarded a\nspecialised marine research vessel equipped with remotely operated underwater vehicles and a\npressure-resistant sampling chamber capable of descending four thousand metres below the surface.\nThe experiment was designed to enable scientists to collect living bioluminescent specimens without\nexposing them to pressure changes that would destroy their cellular structure — a technical challenge\nthat had defeated previous research attempts. Critically, the team was determined not to exploit the\nfragile deep-sea environment beyond what minimal scientific sampling required, embedding strict\necological protocols into every stage of their methodology.\nThree weeks into the voyage, their equipment captured footage of an entirely unknown species glowing\nin absolute darkness — a discovery that would eventually appear in one of the world's most respected\nmarine science journals and remind both men why curiosity, at any age, remains worth following."
+  },
+  {
+   "id": "2025-q42",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the word most similar in meaning to \"enable\" as used",
+   "options": {
+    "A": "restrict",
+    "B": "prevent",
+    "C": "allow",
+    "D": "delay",
+    "E": "discourage"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nColonel Arvind Mehta had spent thirty-two years commanding men across mountain passes and desert\nfrontiers before the sea claimed his imagination entirely. Retirement, rather than slowing him down,\nhad redirected his disciplined energy toward an altogether different kind of mission. Within a year of\nhanging up his uniform, he had enrolled in an advanced oceanography programme at a coastal research\ninstitute, driven by a conviction that the world _________________ the ocean surface remained one of the\nlast genuinely unexplored frontiers available to a curious and determined mind.\nIt was during this programme that he met Dr. Samuel Okafor, a Nigerian marine scientist with a quiet\nbrilliance and an infectious enthusiasm for deep-sea ecosystems. The two men, separated by decades of\ndifferent life experiences yet united by a shared obsession with the unknown, formed an unlikely\nbut highly effective partnership. Their friendship deepened over shared meals, late-night research\ndiscussions, and a mutual frustration with how little attention policymakers paid to the health of the\nworld's oceans.\nTogether, they designed an ambitious experiment aimed at studying bioluminescent organisms living at\nextreme ocean depths — creatures that produce their own light in an environment where sunlight never\nreaches. Securing funding and institutional support took two exhausting years, but Colonel Mehta's\npersistence, sharpened by decades of military planning, eventually prevailed. The duo boarded a\nspecialised marine research vessel equipped with remotely operated underwater vehicles and a\npressure-resistant sampling chamber capable of descending four thousand metres below the surface.\nThe experiment was designed to enable scientists to collect living bioluminescent specimens without\nexposing them to pressure changes that would destroy their cellular structure — a technical challenge\nthat had defeated previous research attempts. Critically, the team was determined not to exploit the\nfragile deep-sea environment beyond what minimal scientific sampling required, embedding strict\necological protocols into every stage of their methodology.\nThree weeks into the voyage, their equipment captured footage of an entirely unknown species glowing\nin absolute darkness — a discovery that would eventually appear in one of the world's most respected\nmarine science journals and remind both men why curiosity, at any age, remains worth following."
+  },
+  {
+   "id": "2025-q43",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following is incorrect according to the passage?",
+   "options": {
+    "A": "The footage captured during the voyage was later featured in\nmarine science journals",
+    "B": "The team deliberately embedded strict ecological protocols thro\nmethodology\nthe passage.\nin the passage.\nin the passage.\nin the passage.\none of the world's most respected\noughout every stage of their research",
+    "C": "Colonel Mehta's persistence shaped by decades of military planning eventually helped secure the\nnecessary funding",
+    "D": "Funding and institutional support for the experiment was secured within six months of the duo's\ninitial research proposal",
+    "E": "Dr. Okafor's enthusiasm for deep-sea ecosystems was described as infectious and his brilliance as\nquietly evident"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nColonel Arvind Mehta had spent thirty-two years commanding men across mountain passes and desert\nfrontiers before the sea claimed his imagination entirely. Retirement, rather than slowing him down,\nhad redirected his disciplined energy toward an altogether different kind of mission. Within a year of\nhanging up his uniform, he had enrolled in an advanced oceanography programme at a coastal research\ninstitute, driven by a conviction that the world _________________ the ocean surface remained one of the\nlast genuinely unexplored frontiers available to a curious and determined mind.\nIt was during this programme that he met Dr. Samuel Okafor, a Nigerian marine scientist with a quiet\nbrilliance and an infectious enthusiasm for deep-sea ecosystems. The two men, separated by decades of\ndifferent life experiences yet united by a shared obsession with the unknown, formed an unlikely\nbut highly effective partnership. Their friendship deepened over shared meals, late-night research\ndiscussions, and a mutual frustration with how little attention policymakers paid to the health of the\nworld's oceans.\nTogether, they designed an ambitious experiment aimed at studying bioluminescent organisms living at\nextreme ocean depths — creatures that produce their own light in an environment where sunlight never\nreaches. Securing funding and institutional support took two exhausting years, but Colonel Mehta's\npersistence, sharpened by decades of military planning, eventually prevailed. The duo boarded a\nspecialised marine research vessel equipped with remotely operated underwater vehicles and a\npressure-resistant sampling chamber capable of descending four thousand metres below the surface.\nThe experiment was designed to enable scientists to collect living bioluminescent specimens without\nexposing them to pressure changes that would destroy their cellular structure — a technical challenge\nthat had defeated previous research attempts. Critically, the team was determined not to exploit the\nfragile deep-sea environment beyond what minimal scientific sampling required, embedding strict\necological protocols into every stage of their methodology.\nThree weeks into the voyage, their equipment captured footage of an entirely unknown species glowing\nin absolute darkness — a discovery that would eventually appear in one of the world's most respected\nmarine science journals and remind both men why curiosity, at any age, remains worth following."
+  },
+  {
+   "id": "2025-q44",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What can be most reasonably inferred about the partnership between Colonel Mehta and Dr.\nOkafor?",
+   "options": {
+    "A": "Their collaboration was purely professional with no personal friendship developing during the\nresearch programme",
+    "B": "The two men had collaborated on previous marine research projects before meeting at the coastal\nresearch institute",
+    "C": "Dr. Okafor initially opposed Colonel Mehta's involvement believing military professionals lacked\nscientific credibility",
+    "D": "Their partnership succeeded primarily because Dr. Okafor managed all technical aspects while\nColonel Mehta handled only funding",
+    "E": "Despite contrasting life backgrounds their shared passion for unexplored oceanic knowledge made\nthem a complementary and effective team"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (36-44): Read the following passage and answer the given questions.\nColonel Arvind Mehta had spent thirty-two years commanding men across mountain passes and desert\nfrontiers before the sea claimed his imagination entirely. Retirement, rather than slowing him down,\nhad redirected his disciplined energy toward an altogether different kind of mission. Within a year of\nhanging up his uniform, he had enrolled in an advanced oceanography programme at a coastal research\ninstitute, driven by a conviction that the world _________________ the ocean surface remained one of the\nlast genuinely unexplored frontiers available to a curious and determined mind.\nIt was during this programme that he met Dr. Samuel Okafor, a Nigerian marine scientist with a quiet\nbrilliance and an infectious enthusiasm for deep-sea ecosystems. The two men, separated by decades of\ndifferent life experiences yet united by a shared obsession with the unknown, formed an unlikely\nbut highly effective partnership. Their friendship deepened over shared meals, late-night research\ndiscussions, and a mutual frustration with how little attention policymakers paid to the health of the\nworld's oceans.\nTogether, they designed an ambitious experiment aimed at studying bioluminescent organisms living at\nextreme ocean depths — creatures that produce their own light in an environment where sunlight never\nreaches. Securing funding and institutional support took two exhausting years, but Colonel Mehta's\npersistence, sharpened by decades of military planning, eventually prevailed. The duo boarded a\nspecialised marine research vessel equipped with remotely operated underwater vehicles and a\npressure-resistant sampling chamber capable of descending four thousand metres below the surface.\nThe experiment was designed to enable scientists to collect living bioluminescent specimens without\nexposing them to pressure changes that would destroy their cellular structure — a technical challenge\nthat had defeated previous research attempts. Critically, the team was determined not to exploit the\nfragile deep-sea environment beyond what minimal scientific sampling required, embedding strict\necological protocols into every stage of their methodology.\nThree weeks into the voyage, their equipment captured footage of an entirely unknown species glowing\nin absolute darkness — a discovery that would eventually appear in one of the world's most respected\nmarine science journals and remind both men why curiosity, at any age, remains worth following."
+  },
+  {
+   "id": "2025-q45",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The committee decided to ________ the implementation of the new policy until all stakeholders had\nbeen consulted.\nIn the question below, a part is omitted which is then replaced by a blank. Choose the word from the\ngiven options that will fit into the blank most appropriately.",
+   "options": {
+    "A": "postpone",
+    "B": "celebrate",
+    "C": "predicts",
+    "D": "admired",
+    "E": "believes"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q46",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "I don't ________ the committee will approve the proposal without reviewing the revised budget first.\nIn the question below, a part is omitted which is then replaced by a blank. Choose the word from the\ngiven options that will fit into the blank most appropriately.",
+   "options": {
+    "A": "assumes",
+    "B": "expects",
+    "C": "imagines",
+    "D": "felt",
+    "E": "think"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q47",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The museum took special measures to ________ the centuries-old manuscripts from moisture and\ninsects.\nIn the question below, a part is omitted which is then replaced by a blank. Choose the word from the\ngiven options that will fit into the blank most appropriately.",
+   "options": {
+    "A": "borrow",
+    "B": "disturb",
+    "C": "wander",
+    "D": "preserve",
+    "E": "entertain"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q48",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The sun's ________ reflected off the water, forcing the sailors to squint.\nIn the question below, a part is omitted which is then replaced by a blank. Choose the word from the\ngiven options that will fit into the blank most appropriately.",
+   "options": {
+    "A": "glare",
+    "B": "colour",
+    "C": "murmur",
+    "D": "texture",
+    "E": "silence"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q49",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Identify the sentence that is grammatically incorrect.",
+   "options": {
+    "A": "The summit delegates signed the non-proliferation declaration before departing.",
+    "B": "The border patrol intercepted a large smuggling vessel near the coastal checkpoint.",
+    "C": "The jury delivered its unanimous verdict after three days of careful deliberation.",
+    "D": "She don't require additional clearance to access the high-security archive wing.",
+    "E": "All are correct"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q50",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Identify the sentence that is grammatically incorrect.",
+   "options": {
+    "A": "Millions of pilgrims had already reached the holy city before the festival began.",
+    "B": "The wildfire destroyed several hectares of dry scrubland before it was contained.",
+    "C": "The opposition bloc and the ruling party has agreed to form a coalition government.",
+    "D": "The undersea cable was repaired after disrupting internet access across the region.",
+    "E": "All are correct"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q51",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Identify the sentence that is grammatically correct.",
+   "options": {
+    "A": "The stranded miners has been waiting for rescue since the tunnel collapsed Friday.",
+    "B": "The spacecraft don't carry any crew during its first autonomous test flight.",
+    "C": "The prime minister, along with senior advisors, were present at the crisis briefing.",
+    "D": "The drought had already devastated the harvest before any relief funds arrived.",
+    "E": "All are incorrect"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q52",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Identify the sentence that is grammatically incorrect.",
+   "options": {
+    "A": "The glacier has been retreating steadily since the last three decades.",
+    "B": "The naval fleet completed its patrol along the disputed maritime boundary.",
+    "C": "Neither the warden nor the guards were informed about the prison transfer.",
+    "D": "The lunar probe transmitted detailed surface data back to the ground station.",
+    "E": "All are correct"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q53",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Identify the sentence that is grammatically incorrect.",
+   "options": {
+    "A": "The hostage negotiators arrived at the location within minutes of the alert.",
+    "B": "Every one of the recruits have cleared the physical fitness examination successfully.",
+    "C": "The earthquake survivors were airlifted to the nearest medical facility overnight.",
+    "D": "The ambassador and the consul are attending the independence day reception tomorrow.",
+    "E": "All are correct"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q54",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the FIRST sentence after rearrangement?\nGiven sentences are not in their exact position. Rearrange them to make a coherent paragraph and\nanswer the questions based on the correct sequence.\n(A) The second boy picked up the other box and checked its contents to ensure that nothing had been\nmisplaced.\n(B) After confirming the label, the first boy carefully lifted his box and thanked the station staff for their\nassistance.\n(C) Inside the first boy's box were three essential items—a compass, a torch, and a first-aid kit—that he\nhad packed for the trekking camp.\n(D) Two boys reached the railway platform carrying similar-looking wooden boxes, which led to some\nconfusion among the passengers.\n(E) The first boy's box, containing these items, was kept next to the coach entrance so that he could\nidentify it easily before boarding.\n(F) Once both boys had collected the correct boxes, they boarded the train and settled into their\nrespective seats.",
+   "options": {
+    "A": "D",
+    "B": "C",
+    "C": "B",
+    "D": "F",
+    "E": "A"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q55",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the THIRD sentence after rearrangement?\nGiven sentences are not in their exact position. Rearrange them to make a coherent paragraph and\nanswer the questions based on the correct sequence.\n(A) The second boy picked up the other box and checked its contents to ensure that nothing had been\nmisplaced.\n(B) After confirming the label, the first boy carefully lifted his box and thanked the station staff for their\nassistance.\n(C) Inside the first boy's box were three essential items—a compass, a torch, and a first-aid kit—that he\nhad packed for the trekking camp.\n(D) Two boys reached the railway platform carrying similar-looking wooden boxes, which led to some\nconfusion among the passengers.\n(E) The first boy's box, containing these items, was kept next to the coach entrance so that he could\nidentify it easily before boarding.\n(F) Once both boys had collected the correct boxes, they boarded the train and settled into their\nrespective seats.",
+   "options": {
+    "A": "E",
+    "B": "A",
+    "C": "B",
+    "D": "D",
+    "E": "C"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q56",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the SIXTH sentence after rearrangement?\nGiven sentences are not in their exact position. Rearrange them to make a coherent paragraph and\nanswer the questions based on the correct sequence.\n(A) The second boy picked up the other box and checked its contents to ensure that nothing had been\nmisplaced.\n(B) After confirming the label, the first boy carefully lifted his box and thanked the station staff for their\nassistance.\n(C) Inside the first boy's box were three essential items—a compass, a torch, and a first-aid kit—that he\nhad packed for the trekking camp.\n(D) Two boys reached the railway platform carrying similar-looking wooden boxes, which led to some\nconfusion among the passengers.\n(E) The first boy's box, containing these items, was kept next to the coach entrance so that he could\nidentify it easily before boarding.\n(F) Once both boys had collected the correct boxes, they boarded the train and settled into their\nrespective seats.",
+   "options": {
+    "A": "F",
+    "B": "D",
+    "C": "A",
+    "D": "C",
+    "E": "E"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q57",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the FOURTH sentence after rearrangement?\nGiven sentences are not in their exact position. Rearrange them to make a coherent paragraph and\nanswer the questions based on the correct sequence.\n(A) The second boy picked up the other box and checked its contents to ensure that nothing had been\nmisplaced.\n(B) After confirming the label, the first boy carefully lifted his box and thanked the station staff for their\nassistance.\n(C) Inside the first boy's box were three essential items—a compass, a torch, and a first-aid kit—that he\nhad packed for the trekking camp.\n(D) Two boys reached the railway platform carrying similar-looking wooden boxes, which led to some\nconfusion among the passengers.\n(E) The first boy's box, containing these items, was kept next to the coach entrance so that he could\nidentify it easily before boarding.\n(F) Once both boys had collected the correct boxes, they boarded the train and settled into their\nrespective seats.",
+   "options": {
+    "A": "F",
+    "B": "C",
+    "C": "A",
+    "D": "E",
+    "E": "B"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q58",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": ". Which of the following should be the FIFTH sentence after rearrangement?\nGiven sentences are not in their exact position. Rearrange them to make a coherent paragraph and\nanswer the questions based on the correct sequence.\n(A) The second boy picked up the other box and checked its contents to ensure that nothing had been\nmisplaced.\n(B) After confirming the label, the first boy carefully lifted his box and thanked the station staff for their\nassistance.\n(C) Inside the first boy's box were three essential items—a compass, a torch, and a first-aid kit—that he\nhad packed for the trekking camp.\n(D) Two boys reached the railway platform carrying similar-looking wooden boxes, which led to some\nconfusion among the passengers.\n(E) The first boy's box, containing these items, was kept next to the coach entrance so that he could\nidentify it easily before boarding.\n(F) Once both boys had collected the correct boxes, they boarded the train and settled into their\nrespective seats.",
+   "options": {
+    "A": "C",
+    "B": "B",
+    "C": "F",
+    "D": "D",
+    "E": "A"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q59",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "WARE\n(I) The artisan displayed his handmade wares at the annual craft exhibition.\n(II) The hikers decided to ware their backpacks before beginning the steep climb.\n(III) The antique shop is known for selling rare silverware and other decorative wares.\nA word has been given in the question and used in the sentences below. Identify the statements where\nthe word has been used in a contextually and grammatically correct manner.",
+   "options": {
+    "A": "Only (I)",
+    "B": "Both (I) and (II)",
+    "C": "Only (III)",
+    "D": "Both (I) and (III)",
+    "E": "All of these"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q60",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The sudden policy change was expected t\nof contractual workers across the region.\nIn the following sentence, four words have been highlighted\ntheir usage. Mark the erroneous word as the answer and if\nand usage, then choose ‘All are correct’ as the answer.",
+   "options": {
+    "A": "policy",
+    "B": "effect",
+    "C": "wages",
+    "D": "contractual",
+    "E": "All are correct"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q61",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The officer was asked to immediatly verify the\na consolidated report to the branch head.\nIn the following sentence, four words have been highlighted\ntheir usage. Mark the erroneous word as the answer and if\nand usage, then choose ‘All are correct’ as the answer.",
+   "options": {
+    "A": "officer",
+    "B": "immediatly",
+    "C": "consolidated",
+    "D": "branch",
+    "E": "All are correct"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q62",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The cashier politely informed the customer that his\nthe current business day.\nIn the following sentence, four words have-been highlighted\ntheir usage. Mark the erroneous word as the answer and if\nand usage, then choose ‘All are correct’ as the answer.",
+   "options": {
+    "A": "cashier",
+    "B": "informed",
+    "C": "withdrawl",
+    "D": "current",
+    "E": "All are correct"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q63",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The newly appointed clerk carefully sorted the incomin\nthe designated cabinet.\nIn the following sentence, four words have been highlighted\ntheir usage. Mark the erroneous word as the answer and if\nand usage, then choose ‘All are correct’ as the answer.",
+   "options": {
+    "A": "newly\nto effect the daily wages of thousands\nwhich may be misspelt or inappropriate in\nall the words are correct in their spellings\ne pending applications and submit\nwhich may be misspelt or inappropriate in\nall the words are correct in their spellings\nwithdrawl limit had been exhausted for\nwhich may be misspelt or inappropriate in\nall the words are correct in their spellings\nng correspondance and placed every file in\nwhich may be misspelt or inappropriate in\nall the words are correct in their spellings",
+    "B": "carefully",
+    "C": "correspondance",
+    "D": "designated",
+    "E": "All are correct"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q64",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "COLUMN I\n(A) The company was willing to hire more people, but\n(B) The new government policy aimed at promoting\n(C) Despite having enough resources and potential,\nCOLUMN II\n(D) reducing unemployment rate in the country.\n(E) there were not enough qualified candidates available.\n(F) the project failed to take off as planned.\nIn the question below, two columns are given, each containing three phrases/sentences. Choose the\noption that will connect the phrases to form meaningful and correct sentences.",
+   "options": {
+    "A": "A-E",
+    "B": "B-D",
+    "C": "C-F & A-E",
+    "D": "A-F & B-D",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q65",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "COLUMN I\n(A) The research team presented\n(B) Despite being a popular tourist destination,\n(C) The company's social media campaign was successful,\nCOLUMN II\n(D) used has been criticized by some experts.\n(E) the town faces several environmental challenges.\n(F) leading to a sharp rise in customer engagement.\nIn the question below, two columns are given, each containing three phrases/sentences. Choose the\noption that will connect the phrases to form meaningful and correct sentences.",
+   "options": {
+    "A": "A-F & B-E",
+    "B": "A-F & C-D",
+    "C": "B-E & C-F",
+    "D": "A-E & B-D",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q66",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons live between A and E?\nStudy the following information carefully and answer the questions given below.\nEight persons- A, B, C, D, E, F, G and H live on different floors of the eight storey building (but not\nnecessarily in the same order) such that the bottom most floor is numbered as 1 and the floor\nimmediately above it is numbered as 2 and so on till the topmost floor is numbered as 8.\nD lives on an odd numbered floor. H lives three floors below D. Only three persons live between H and\nB. As many persons live below B as above E. G lives immediately above E. Only two persons live between\nG and C. F lives above C but below A.",
+   "options": {
+    "A": "Three",
+    "B": "Five",
+    "C": "Two",
+    "D": "Four",
+    "E": "One"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q67",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following statement(s) is/are true?\nI. F lives on the sixth floor\nII. No one lives below C\nIII. F lives immediately above B\nStudy the following information carefully and answer the questions given below.\nEight persons- A, B, C, D, E, F, G and H live on different floors of the eight storey building (but not\nnecessarily in the same order) such that the bottom most floor is numbered as 1 and the floor\nimmediately above it is numbered as 2 and so on till the topmost floor is numbered as 8.\nD lives on an odd numbered floor. H lives three floors below D. Only three persons live between H and\nB. As many persons live below B as above E. G lives immediately above E. Only two persons live between\nG and C. F lives above C but below A.",
+   "options": {
+    "A": "Only I",
+    "B": "Both II and III",
+    "C": "Only II",
+    "D": "Both I and II",
+    "E": "All I, II and III"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q68",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "On which among the following floor does H live?\nStudy the following information carefully and answer the questions given below.\nEight persons- A, B, C, D, E, F, G and H live on different floors of the eight storey building (but not\nnecessarily in the same order) such that the bottom most floor is numbered as 1 and the floor\nimmediately above it is numbered as 2 and so on till the topmost floor is numbered as 8.\nD lives on an odd numbered floor. H lives three floors below D. Only three persons live between H and\nB. As many persons live below B as above E. G lives immediately above E. Only two persons live between\nG and C. F lives above C but below A.",
+   "options": {
+    "A": "3rd floor",
+    "B": "5th floor",
+    "C": "2nd floor",
+    "D": "6th floor",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q69",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and thus form a group. Who among the\nfollowing does not belong to the group?\nStudy the following information carefully and answer the questions given below.\nEight persons- A, B, C, D, E, F, G and H live on different floors of the eight storey building (but not\nnecessarily in the same order) such that the bottom most floor is numbered as 1 and the floor\nimmediately above it is numbered as 2 and so on till the topmost floor is numbered as 8.\nD lives on an odd numbered floor. H lives three floors below D. Only three persons live between H and\nB. As many persons live below B as above E. G lives immediately above E. Only two persons live between\nG and C. F lives above C but below A.",
+   "options": {
+    "A": "A",
+    "B": "H",
+    "C": "G",
+    "D": "B",
+    "E": "C"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q70",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If all the persons live in alphabetical order from top to bottom floors, then the position of how\nmany persons changed?\nStudy the following information carefully and answer the questions given below.\nEight persons- A, B, C, D, E, F, G and H live on different floors of the eight storey building (but not\nnecessarily in the same order) such that the bottom most floor is numbered as 1 and the floor\nimmediately above it is numbered as 2 and so on till the topmost floor is numbered as 8.\nD lives on an odd numbered floor. H lives three floors below D. Only three persons live between H and\nB. As many persons live below B as above E. G lives immediately above E. Only two persons live between\nG and C. F lives above C but below A.",
+   "options": {
+    "A": "Two",
+    "B": "Three",
+    "C": "Six",
+    "D": "Seven",
+    "E": "Four"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q71",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such symbols are there in the above arrangement each of which is immediately\npreceded by a consonant and also immediately followed by a digit?\nThe following question is based on the alphanumeric-symbol series given below. Study it carefully and\nanswer the questions.\n3 G 6 @ B K 9 # T $ 2 E U Q € ★ 5 M F % L 8 R V © 7 W S 4 H A",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Two",
+    "D": "Three",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q72",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following is 3rd to the left of the 10th element from the right end of the given series?\nThe following question is based on the alphanumeric-symbol series given below. Study it carefully and\nanswer the questions.\n3 G 6 @ B K 9 # T $ 2 E U Q € ★ 5 M F % L 8 R V © 7 W S 4 H A",
+   "options": {
+    "A": "F",
+    "B": "5",
+    "C": "T",
+    "D": "%",
+    "E": "None of these"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q73",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following pairs of elements has the second elemen\nelement?\nThe following question is based on the alphanumeric-symbol series\nanswer the questions.\n3 G 6 @ B K 9 # T $ 2 E U Q € ★ 5 M F % L 8 R V © 7 W S 4 H A",
+   "options": {
+    "A": "6@",
+    "B": "LU",
+    "C": "B9",
+    "D": "RV",
+    "E": "Both [a] and [d]"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q74",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such letters are there in the above arrangement, each\nby a symbol and immediately preceded by a vowel?\nThe following question is based on the alphanumeric-symbol series\nanswer the questions.\n3 G 6 @ B K 9 # T $ 2 E U Q € ★ 5 M F % L 8 R V © 7 W S 4 H A",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Two",
+    "D": "Three",
+    "E": "None of these"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q75",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If we remove all the symbols from the given series then which\nof the 12th element from the left end?\nThe following question is based on the alphanumeric-symbol series\nanswer the questions.\n3 G 6 @ B K 9 # T $ 2 E U Q € ★ 5 M F % L 8 R V © 7 W S 4 H A",
+   "options": {
+    "A": "2",
+    "B": "H",
+    "C": "A",
+    "D": "R",
+    "E": "None of these"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q76",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following sits second to the right of the one wh\nnt immediately followed by the first\ngiven below. Study it carefully and\nh of which is immediately followed\ngiven below. Study it carefully and\nof the following is 5th to the right\ngiven below. Study it carefully and\nho sits opposite to P?\nStudy the following information carefully and answer the questions given below.\nEight persons – P, Q, R, S, T, U, V and W – are sitting around a square-shaped table in such a way that four\nof them sit at the four corners of the table while the remaining four sit in the middle of the four sides,\nbut not necessarily in the same order. The persons sitting at the corners face outside, whereas the\npersons sitting in the middle of the sides face the centre.\nS sits third to the left of V. Two persons between S and Q. P sits immediate left of Q. R sits two places\naway from P and is not immediate neighbour of V. T sits on the middle of the sides of the table. U is\nneither immediate neighbour of T nor immediate neighbour of S.",
+   "options": {
+    "A": "Q",
+    "B": "V",
+    "C": "S",
+    "D": "R",
+    "E": "U"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q77",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the position of R with respect to W?\nStudy the following information carefully and answer the questions given below.\nEight persons – P, Q, R, S, T, U, V and W – are sitting around a square-shaped table in such a way that four\nof them sit at the four corners of the table while the remaining four sit in the middle of the four sides,\nbut not necessarily in the same order. The persons sitting at the corners face outside, whereas the\npersons sitting in the middle of the sides face the centre.\nS sits third to the left of V. Two persons between S and Q. P sits immediate left of Q. R sits two places\naway from P and is not immediate neighbour of V. T sits on the middle of the sides of the table. U is\nneither immediate neighbour of T nor immediate neighbour of S.",
+   "options": {
+    "A": "Immediate left",
+    "B": "Third to the right",
+    "C": "Second to the right",
+    "D": "Opposite",
+    "E": "Third to the left"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q78",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit between Q and U when counted from the left of U?\nStudy the following information carefully and answer the questions given below.\nEight persons – P, Q, R, S, T, U, V and W – are sitting around a square-shaped table in such a way that four\nof them sit at the four corners of the table while the remaining four sit in the middle of the four sides,\nbut not necessarily in the same order. The persons sitting at the corners face outside, whereas the\npersons sitting in the middle of the sides face the centre.\nS sits third to the left of V. Two persons between S and Q. P sits immediate left of Q. R sits two places\naway from P and is not immediate neighbour of V. T sits on the middle of the sides of the table. U is\nneither immediate neighbour of T nor immediate neighbour of S.",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "Five"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q79",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and thus form a group. Find the one who does\nnot belong to the group.\nStudy the following information carefully and answer the questions given below.\nEight persons – P, Q, R, S, T, U, V and W – are sitting around a square-shaped table in such a way that four\nof them sit at the four corners of the table while the remaining four sit in the middle of the four sides,\nbut not necessarily in the same order. The persons sitting at the corners face outside, whereas the\npersons sitting in the middle of the sides face the centre.\nS sits third to the left of V. Two persons between S and Q. P sits immediate left of Q. R sits two places\naway from P and is not immediate neighbour of V. T sits on the middle of the sides of the table. U is\nneither immediate neighbour of T nor immediate neighbour of S.",
+   "options": {
+    "A": "P",
+    "B": "U",
+    "C": "S",
+    "D": "R",
+    "E": "Q"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q80",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following statement(s) is/are true?\nI. V sits immediately left of U.\nII. Q sits opposite to W.\nIII. R sits at one of the corners.\nStudy the following information carefully and answer the questions given below.\nEight persons – P, Q, R, S, T, U, V and W – are sitting around a square-shaped table in such a way that four\nof them sit at the four corners of the table while the remaining four sit in the middle of the four sides,\nbut not necessarily in the same order. The persons sitting at the corners face outside, whereas the\npersons sitting in the middle of the sides face the centre.\nS sits third to the left of V. Two persons between S and Q. P sits immediate left of Q. R sits two places\naway from P and is not immediate neighbour of V. T sits on the middle of the sides of the table. U is\nneither immediate neighbour of T nor immediate neighbour of S.",
+   "options": {
+    "A": "Only I",
+    "B": "Only II",
+    "C": "Both I and II",
+    "D": "Both II and III",
+    "E": "All I, II and III"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q81",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:All table is ocean.\nNo ocean is river.\nOnly a few river is story.\nConclusions:\nI. All table can be ocean.\nII. Some ocean is not story.\nIn the question below, three statements are given followed by two conclusions numbered I and II. You\nhave to assume all the statements to be true, even if they seem to be at variance from commonly known\nfacts. Then decide which of the given conclusions logically follows from the information given in the\nstatements.",
+   "options": {
+    "A": "If only conclusion I follows",
+    "B": "If only conclusion II follows",
+    "C": "If either conclusion I or II follows",
+    "D": "If neither conclusion I nor II follows",
+    "E": "If both conclusions I and II follow"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q82",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: Only tickets are reservation\nSome passengers are tickets\nOnly a few train is passengers\nConclusions:\nI. All tickets being passengers is a possibility\nII. No reservation is trainIn each question below some statements are given followed by two conclusions\nnumbered I and II. You have to take the given statements to be true even if they seem to be at variance\nwith commonly known facts. Read all the conclusions and then decide which of the given conclusions\nlogically follows from the given statements, disregarding commonly known facts. Give answer-",
+   "options": {
+    "A": "If only conclusion I follows",
+    "B": "If only conclusion II follows",
+    "C": "If either conclusion I or II follows",
+    "D": "If neither conclusion I nor II follows",
+    "E": "If both conclusions I and II follow"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q83",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: Only a few plant is green\nAll green is energy\nSome habitat is energy\nConclusions:\nI. All plant being habitat is a possibility\nII. No green is habitat\nIn each question below some statements are given followed by two conclusions numbered I and II. You\nhave to take the given statements to be true even if they seem to be at variance with commonly known\nfacts. Read all the conclusions and then decide which of the given conclusions logically follows from the\ngiven statements, disregarding commonly known facts. Give answer-",
+   "options": {
+    "A": "If only conclusion I follows",
+    "B": "If only conclusion II follows",
+    "C": "If either conclusion I or II follows",
+    "D": "If neither conclusion I nor II follows",
+    "E": "If both conclusions I and II follow"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q84",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who sits sixth to the right of N?\nStudy the following information carefully and answer the questions given below:\nA certain number of persons sit in a linear row and face north. C sits third to the right of G. Five persons\nsit between G and K. R sits second to the right of K. Two persons sit between R and M who sits second\nfrom one of the extreme ends of the row. The number of persons sit to the right of R is same as the\nnumber of persons sit to the left of O. O sits seventh to the left of M. One person sit between O and N.",
+   "options": {
+    "A": "M",
+    "B": "R",
+    "C": "K",
+    "D": "Unknown person",
+    "E": "G"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q85",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the position of G with respect to R?\nStudy the following information carefully and answer the questions given below:\nA certain number of persons sit in a linear row and face north. C sits third to the right of G. Five persons\nsit between G and K. R sits second to the right of K. Two persons sit between R and M who sits second\nfrom one of the extreme ends of the row. The number of persons sit to the right of R is same as the\nnumber of persons sit to the left of O. O sits seventh to the left of M. One person sit between O and N.",
+   "options": {
+    "A": "6th to the left",
+    "B": "6th to the right",
+    "C": "8th to the left",
+    "D": "5th to the right",
+    "E": "7th to the left"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q86",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": ". How many persons sit in this row?\nStudy the following information carefully and answer the questions given below:\nA certain number of persons sit in a linear row and face north. C sits third to the right of G. Five persons\nsit between G and K. R sits second to the right of K. Two persons sit between R and M who sits second\nfrom one of the extreme ends of the row. The number of persons sit to the right of R is same as the\nnumber of persons sit to the left of O. O sits seventh to the left of M. One person sit between O and N.",
+   "options": {
+    "A": "12",
+    "B": "11",
+    "C": "22",
+    "D": "13",
+    "E": "14"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q87",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: F ≥ G < H = I, J ≤ K = H > LConclusions:\nI. F > L\nII. I ≤ J\nThe statements given below establish the relationships among certain elements. They are followed by\ntwo conclusions, numbered I and II. Determine which conclusion(s) logically follow(s) and choose the\ncorrect answer.",
+   "options": {
+    "A": "If only conclusion I is true.",
+    "B": "If only conclusion II is true.",
+    "C": "If either conclusion I or II is true.",
+    "D": "If both conclusions I and II are true.",
+    "E": "If neither conclusion I nor II is true."
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q88",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "The following statements describe the relationships among certain elements. Read them carefully\nand identify which of the conclusions, I and II, logically follow(s).\nStatements: A = B > C < D, E ≥ F = C ≤ G\nConclusions:\nI. B > F\nII. E < D",
+   "options": {
+    "A": "If only conclusion I is true.",
+    "B": "If only conclusion II is true.",
+    "C": "If either conclusion I or II is true.",
+    "D": "If both conclusions I and II are true.",
+    "E": "If neither conclusion I nor II is true."
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q89",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "The statements given below establish the relationships among certain elements. They are followed\nby two conclusions, numbered I and II. Determine which conclusion(s) logically follow(s) and choose\nthe correct answer.\nStatements: H < K = L > M, N ≤ O > P = L\nConclusions:\nI. H < O\nII. M > N",
+   "options": {
+    "A": "If only conclusion I is true.",
+    "B": "If only conclusion II is true.",
+    "C": "If either conclusion I or II is true.",
+    "D": "If both conclusions I and II are true.",
+    "E": "If neither conclusion I nor II is true."
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q90",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If a four-letter meaningful word is formed by using the first, fifth, eighth and ninth letters from the\nleft end of the word \"CONDITION\", then what will be the second letter from the left end of that\nmeaningful word? If more than one meaningful word is formed, mark the answer as Y and if no\nmeaningful word is formed, mark the answer as Z.",
+   "options": {
+    "A": "C",
+    "B": "O",
+    "C": "Z",
+    "D": "I",
+    "E": "Y"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q91",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the shortest distance between W and M?\nStudy the following information carefully and answer the questions given below.\nS is 8m south of W. X is 5m east of S. N is 6m east of M which is 4m south of X. N is 9m north of V. G is 6m\nwest of V. O is 3m north of G. Q is 5m west of O. P is 6m north of Q.",
+   "options": {
+    "A": "16m",
+    "B": "18m",
+    "C": "14m",
+    "D": "13m",
+    "E": "10m"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q92",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In which direction is S with respect to V?\nStudy the following information carefully and answer the questions given below.\nS is 8m south of W. X is 5m east of S. N is 6m east of M which is 4m south of X. N is 9m north of V. G is 6m\nwest of V. O is 3m north of G. Q is 5m west of O. P is 6m north of Q.",
+   "options": {
+    "A": "North",
+    "B": "North-east",
+    "C": "South",
+    "D": "South-west",
+    "E": "North-west"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q93",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and hence form a group. Which among the\nfollowing does not belong to that group?\nStudy the following information carefully and answer the questions given below.\nS is 8m south of W. X is 5m east of S. N is 6m east of M which is 4m south of X. N is 9m north of V. G is 6m\nwest of V. O is 3m north of G. Q is 5m west of O. P is 6m north of Q.",
+   "options": {
+    "A": "W-N",
+    "B": "S-V",
+    "C": "P-G",
+    "D": "Q-V",
+    "E": "G-N"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q94",
+   "section": "Reasoning Ability",
+   "topic": "Number Series",
+   "question": "In the number ‘49583682’, how many pairs of the digits have the same number between them\n(both forward and backward direction) in the number series?",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Three",
+    "D": "Two",
+    "E": "More than three"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q95",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and hence form a group. Which one does not\nbelong to the group?\nRead the following information carefully and answer the questions given below.\nEight persons – A, B, C, D, E, F, G and H – live in a four-storey building. The ground floor is numbered 1,\nthe floor above it is 2, then 3, and the topmost floor is numbered 4. Each floor has two flats – Flat P and\nFlat Q. Flat P is to the west of Flat Q. Flat P of Floor 2 is immediately above Flat P of Floor 1 and\nimmediately below Flat P of Floor 3, and so on. Similarly, Flat Q of Floor 2 is immediately above Flat Q\nof Floor 1 and immediately below Flat Q of Floor 3.\nD lives on an odd number floor two floors above H. D and H live in the different named flat. F lives above\nD. C lives to the south west of F. One floor gap is there between C’s floor and A’s floor. C and A live in the\ndifferent named flat. C’s flat is immediately above E’s flat. B lives above G.",
+   "options": {
+    "A": "D",
+    "B": "C",
+    "C": "H",
+    "D": "E",
+    "E": "G"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q96",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following combination is/are correct?\nRead the following information carefully and answer the questions given below.\nEight persons – A, B, C, D, E, F, G and H – live in a four-storey building. The ground floor is numbered 1,\nthe floor above it is 2, then 3, and the topmost floor is numbered 4. Each floor has two flats – Flat P and\nFlat Q. Flat P is to the west of Flat Q. Flat P of Floor 2 is immediately above Flat P of Floor 1 and\nimmediately below Flat P of Floor 3, and so on. Similarly, Flat Q of Floor 2 is immediately above Flat Q\nof Floor 1 and immediately below Flat Q of Floor 3.\nD lives on an odd number floor two floors above H. D and H live in the different named flat. F lives above\nD. C lives to the south west of F. One floor gap is there between C’s floor and A’s floor. C and A live in the\ndifferent named flat. C’s flat is immediately above E’s flat. B lives above G.",
+   "options": {
+    "A": "C - Floor 1, Flat P",
+    "B": "E – Floor 2, Flat Q",
+    "C": "D - Floor 3, Flat P",
+    "D": "G – Floor 2, Flat Q",
+    "E": "H – Floor 1, Flat Q"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q97",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who lives in the same floor as E?\nRead the following information carefully and answer the questions given below.\nEight persons – A, B, C, D, E, F, G and H – live in a four-storey building. The ground floor is numbered 1,\nthe floor above it is 2, then 3, and the topmost floor is numbered 4. Each floor has two flats – Flat P and\nFlat Q. Flat P is to the west of Flat Q. Flat P of Floor 2 is immediately above Flat P of Floor 1 and\nimmediately below Flat P of Floor 3, and so on. Similarly, Flat Q of Floor 2 is immediately above Flat Q\nof Floor 1 and immediately below Flat Q of Floor 3.\nD lives on an odd number floor two floors above H. D and H live in the different named flat. F lives above\nD. C lives to the south west of F. One floor gap is there between C’s floor and A’s floor. C and A live in the\ndifferent named flat. C’s flat is immediately above E’s flat. B lives above G.",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "D",
+    "D": "F",
+    "E": "G"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2025-q98",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In which direction does F lives with respect to A?\nRead the following information carefully and answer the questions given below.\nEight persons – A, B, C, D, E, F, G and H – live in a four-storey building. The ground floor is numbered 1,\nthe floor above it is 2, then 3, and the topmost floor is numbered 4. Each floor has two flats – Flat P and\nFlat Q. Flat P is to the west of Flat Q. Flat P of Floor 2 is immediately above Flat P of Floor 1 and\nimmediately below Flat P of Floor 3, and so on. Similarly, Flat Q of Floor 2 is immediately above Flat Q\nof Floor 1 and immediately below Flat Q of Floor 3.\nD lives on an odd number floor two floors above H. D and H live in the different named flat. F lives above\nD. C lives to the south west of F. One floor gap is there between C’s floor and A’s floor. C and A live in the\ndifferent named flat. C’s flat is immediately above E’s flat. B lives above G.",
+   "options": {
+    "A": "North-East",
+    "B": "East",
+    "C": "North",
+    "D": "South-East",
+    "E": "North-West"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q99",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the sum of the floor numbers of C, G and H?\nRead the following information carefully and answer the questions given below.\nEight persons – A, B, C, D, E, F, G and H – live in a four-storey building. The ground floor is numbered 1,\nthe floor above it is 2, then 3, and the topmost floor is numbered 4. Each floor has two flats – Flat P and\nFlat Q. Flat P is to the west of Flat Q. Flat P of Floor 2 is immediately above Flat P of Floor 1 and\nimmediately below Flat P of Floor 3, and so on. Similarly, Flat Q of Floor 2 is immediately above Flat Q\nof Floor 1 and immediately below Flat Q of Floor 3.\nD lives on an odd number floor two floors above H. D and H live in the different named flat. F lives above\nD. C lives to the south west of F. One floor gap is there between C’s floor and A’s floor. C and A live in the\ndifferent named flat. C’s flat is immediately above E’s flat. B lives above G.",
+   "options": {
+    "A": "3",
+    "B": "6",
+    "C": "4",
+    "D": "5",
+    "E": "8"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q100",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the word \"BLUEBERRY\", all the letters that come before 'O' in the alphabetical series are\nreplaced with their immediate succeeding letter, while the remaining letters remain unchanged. After\nthat, all the letters are arranged in alphabetical order from left to right. Which letter is third from the\nright end in the new arrangement?",
+   "options": {
+    "A": "F",
+    "B": "M",
+    "C": "R",
+    "D": "C",
+    "E": "U"
+   },
+   "correctAnswer": "C"
+  }
+ ]
+}

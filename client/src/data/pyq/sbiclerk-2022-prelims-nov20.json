@@ -1,0 +1,1152 @@
+{
+ "id": "sbiclerk-2022-prelims-nov20",
+ "questions": [
+  {
+   "id": "2022-q1",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following sits third to the left of U?",
+   "options": {
+    "A": "S",
+    "B": "R",
+    "C": "Q",
+    "D": "W",
+    "E": "None of these"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q2",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five pairs are alike in a certain way and hence form a group. Which among\nthe following pair does not belong to that group?",
+   "options": {
+    "A": "R-S",
+    "B": "Q-U",
+    "C": "S-P",
+    "D": "W-T",
+    "E": "P-W"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q3",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit between R and U when counts to the left of R?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "None",
+    "E": "More than three"
+   },
+   "correctAnswer": "C",
+   "explanation": "be stirred up by emotional turmoil.\nSolutions"
+  },
+  {
+   "id": "2022-q4",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If all the persons sit in alphabetical order starts from P in\nanticlockwise direction, then the position of how many persons\nremain unchanged (excluding P)?",
+   "options": {
+    "A": "One",
+    "B": "None",
+    "C": "Two",
+    "D": "Three",
+    "E": "Four"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q5",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following statement is true?\nI. S sits adjacent to U\nII. R sits 4th to the right of P\nIII. No one sits between Q and T",
+   "options": {
+    "A": "Only I",
+    "B": "Both II and III",
+    "C": "All I, II and III",
+    "D": "Only II",
+    "E": "None is true"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q6",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nOnly a few shirt is trouser\nNo coat is trouser\nOnly a few pant is coat\nConclusions:\nI. Some pant is not trouser\nII. All shirt can never be trouser",
+   "options": {
+    "A": "If only conclusion II follows.",
+    "B": "If both conclusions I and II follow.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If only conclusion I follows.",
+    "E": "If neither conclusion I nor II follows."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (6-8): In each of the questions below,\nconclusions. You have to take the given statements\nwith commonly known facts. Read all the conclu\nconclusions logically follows from the given stateme"
+  },
+  {
+   "id": "2022-q7",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nAll park is ground\nOnly a few area is ground\nSome area is not garden\nConclusions:\nI. Some area is not park\nII. All area is park",
+   "options": {
+    "A": "If only conclusion II follows.",
+    "B": "If both conclusions I and II follow.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If only conclusion I follows.",
+    "E": "If neither conclusion I nor II follows."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-8): In each of the questions below,\nconclusions. You have to take the given statements\nwith commonly known facts. Read all the conclu\nconclusions logically follows from the given stateme"
+  },
+  {
+   "id": "2022-q8",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nOnly milk is cream\nOnly a few cheese is milk\nOnly a few butter is cheese\nConclusions:\nI. Some butter is not cheese\nsome statements are given followed by two\nto be true even if they seem to be at variance\nusions and then decide which of the given\nents disregarding commonly known facts.\nII. Some cream is cheese",
+   "options": {
+    "A": "If only conclusion II follows.",
+    "B": "If both conclusions I and II follow.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If only conclusion I follows.",
+    "E": "If neither conclusion I nor II follows."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-8): In each of the questions below,\nconclusions. You have to take the given statements\nwith commonly known facts. Read all the conclu\nconclusions logically follows from the given stateme"
+  },
+  {
+   "id": "2022-q9",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In a certain code “WDQF” is coded as “EXGR” and “BGTY” is coded as “HCZU”, then what will be\nthe code for the word “QDFK”?",
+   "options": {
+    "A": "FRLG",
+    "B": "ERGL",
+    "C": "ERLG",
+    "D": "GLER",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2022-q10",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons designated between G and C?",
+   "options": {
+    "A": "Three",
+    "B": "None",
+    "C": "Five",
+    "D": "Two",
+    "E": "One"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (10-14): Study the following information carefully and answer the questions given\nbelow:\nSeven persons have different designations i.e., MD, GM, DGM, AGM, Manager, PO and OA (Office assistant)\nin a bank. The order of seniority is the same as given above i.e., MD is the senior-most designation and OA\nis the junior-most designation.\nF is three posts senior to E but not senior to DGM. The number of persons senior to B is same as the number\nof persons junior to D. C is junior to B but not just junior. A is just senior to G."
+  },
+  {
+   "id": "2022-q11",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is DGM?",
+   "options": {
+    "A": "G",
+    "B": "D",
+    "C": "A",
+    "D": "B",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (10-14): Study the following information carefully and answer the questions given\nbelow:\nSeven persons have different designations i.e., MD, GM, DGM, AGM, Manager, PO and OA (Office assistant)\nin a bank. The order of seniority is the same as given above i.e., MD is the senior-most designation and OA\nis the junior-most designation.\nF is three posts senior to E but not senior to DGM. The number of persons senior to B is same as the number\nof persons junior to D. C is junior to B but not just junior. A is just senior to G."
+  },
+  {
+   "id": "2022-q12",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "The number of persons designated between B and E is same as the number of persons senior\nto _____.",
+   "options": {
+    "A": "A",
+    "B": "C",
+    "C": "D",
+    "D": "F",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (10-14): Study the following information carefully and answer the questions given\nbelow:\nSeven persons have different designations i.e., MD, GM, DGM, AGM, Manager, PO and OA (Office assistant)\nin a bank. The order of seniority is the same as given above i.e., MD is the senior-most designation and OA\nis the junior-most designation.\nF is three posts senior to E but not senior to DGM. The number of persons senior to B is same as the number\nof persons junior to D. C is junior to B but not just junior. A is just senior to G."
+  },
+  {
+   "id": "2022-q13",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike\nfollowing does not belong to that group?",
+   "options": {
+    "A": "GM - B",
+    "B": "AGM - D",
+    "C": "MD - A",
+    "D": "Manager - C",
+    "E": "PO – E"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (10-14): Study the following information carefully and answer the questions given\nbelow:\nSeven persons have different designations i.e., MD, GM, DGM, AGM, Manager, PO and OA (Office assistant)\nin a bank. The order of seniority is the same as given above i.e., MD is the senior-most designation and OA\nis the junior-most designation.\nF is three posts senior to E but not senior to DGM. The number of persons senior to B is same as the number\nof persons junior to D. C is junior to B but not just junior. A is just senior to G."
+  },
+  {
+   "id": "2022-q14",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If C is related to DGM and F is related\nfollowing one?",
+   "options": {
+    "A": "AGM",
+    "B": "Manager",
+    "C": "PO",
+    "D": "GM",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (10-14): Study the following information carefully and answer the questions given\nbelow:\nSeven persons have different designations i.e., MD, GM, DGM, AGM, Manager, PO and OA (Office assistant)\nin a bank. The order of seniority is the same as given above i.e., MD is the senior-most designation and OA\nis the junior-most designation.\nF is three posts senior to E but not senior to DGM. The number of persons senior to B is same as the number\nof persons junior to D. C is junior to B but not just junior. A is just senior to G."
+  },
+  {
+   "id": "2022-q17",
+   "section": "Reasoning Ability",
+   "topic": "Inequalities",
+   "question": "If T is the wife of L, then how is T related to Y?",
+   "options": {
+    "A": "Sister",
+    "B": "Mother-in-law",
+    "C": "Niece",
+    "D": "Mother",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (17-19): Study the following\nbelow:\nin a certain way and hence form a group. Which of the\nd to MD then in the similar way E is related to which of the\nrelationship between different elements is shown in the\nby two conclusions. Give answer\ninformation carefully and answer the questions given\nThere are eight members i.e. A, V, T, R, Q W, X, Y in a family of three generations. X is son of V who is married\nto A. Y is the sister-in-law of W. Q is the father of R. R is the granddaughter of T. A is the mother-in-law of\nW. V has only one son and one daughter. Y is married but not to X."
+  },
+  {
+   "id": "2022-q18",
+   "section": "Reasoning Ability",
+   "topic": "Inequalities",
+   "question": "How is X related to Q?",
+   "options": {
+    "A": "Father",
+    "B": "Father-in-law",
+    "C": "Brother-in law",
+    "D": "Brother",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (17-19): Study the following\nbelow:\nin a certain way and hence form a group. Which of the\nd to MD then in the similar way E is related to which of the\nrelationship between different elements is shown in the\nby two conclusions. Give answer\ninformation carefully and answer the questions given\nThere are eight members i.e. A, V, T, R, Q W, X, Y in a family of three generations. X is son of V who is married\nto A. Y is the sister-in-law of W. Q is the father of R. R is the granddaughter of T. A is the mother-in-law of\nW. V has only one son and one daughter. Y is married but not to X."
+  },
+  {
+   "id": "2022-q19",
+   "section": "Reasoning Ability",
+   "topic": "Inequalities",
+   "question": "How is V related to R?",
+   "options": {
+    "A": "Sister",
+    "B": "Grandmother",
+    "C": "Brother-in law",
+    "D": "Grandfather",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (17-19): Study the following\nbelow:\nin a certain way and hence form a group. Which of the\nd to MD then in the similar way E is related to which of the\nrelationship between different elements is shown in the\nby two conclusions. Give answer\ninformation carefully and answer the questions given\nThere are eight members i.e. A, V, T, R, Q W, X, Y in a family of three generations. X is son of V who is married\nto A. Y is the sister-in-law of W. Q is the father of R. R is the granddaughter of T. A is the mother-in-law of\nW. V has only one son and one daughter. Y is married but not to X."
+  },
+  {
+   "id": "2022-q20",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit to the right of Q?",
+   "options": {
+    "A": "Two",
+    "B": "Four",
+    "C": "One",
+    "D": "Three",
+    "E": "None"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (20-24): Study the following information carefully and answer the questions given\nbelow:\nTen people are sitting in two parallel rows containing five people each, in such a way that there is an equal\ndistance between adjacent persons. In row - 1 P, Q, R, S and T are seated and all of them are facing south. A,\nB, C, D and E are sitting in row-2 and facing north direction. All the information is not necessarily in the\nsame order. The persons sit in row 1 face the persons sit in row 2 and vice versa.\nR faces the one who sits 2nd to the left of C. Two persons sit between E and C. D and C are not immediate\nneighbours. Q sits immediate left of T but not sit at any extreme ends. A sits 2nd to the left of B. S does not\nface B."
+  },
+  {
+   "id": "2022-q21",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following faces to one of the immediate neighbors of C?",
+   "options": {
+    "A": "Q",
+    "B": "P",
+    "C": "R",
+    "D": "S",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (20-24): Study the following information carefully and answer the questions given\nbelow:\nTen people are sitting in two parallel rows containing five people each, in such a way that there is an equal\ndistance between adjacent persons. In row - 1 P, Q, R, S and T are seated and all of them are facing south. A,\nB, C, D and E are sitting in row-2 and facing north direction. All the information is not necessarily in the\nsame order. The persons sit in row 1 face the persons sit in row 2 and vice versa.\nR faces the one who sits 2nd to the left of C. Two persons sit between E and C. D and C are not immediate\nneighbours. Q sits immediate left of T but not sit at any extreme ends. A sits 2nd to the left of B. S does not\nface B."
+  },
+  {
+   "id": "2022-q22",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and hence form a group. Who of the following does\nnot belong to that group?",
+   "options": {
+    "A": "Q",
+    "B": "S",
+    "C": "P",
+    "D": "E",
+    "E": "B"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (20-24): Study the following information carefully and answer the questions given\nbelow:\nTen people are sitting in two parallel rows containing five people each, in such a way that there is an equal\ndistance between adjacent persons. In row - 1 P, Q, R, S and T are seated and all of them are facing south. A,\nB, C, D and E are sitting in row-2 and facing north direction. All the information is not necessarily in the\nsame order. The persons sit in row 1 face the persons sit in row 2 and vice versa.\nR faces the one who sits 2nd to the left of C. Two persons sit between E and C. D and C are not immediate\nneighbours. Q sits immediate left of T but not sit at any extreme ends. A sits 2nd to the left of B. S does not\nface B."
+  },
+  {
+   "id": "2022-q23",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who sits diagonally opposite to P?",
+   "options": {
+    "A": "B",
+    "B": "C",
+    "C": "E",
+    "D": "D",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (20-24): Study the following information carefully and answer the questions given\nbelow:\nTen people are sitting in two parallel rows containing five people each, in such a way that there is an equal\ndistance between adjacent persons. In row - 1 P, Q, R, S and T are seated and all of them are facing south. A,\nB, C, D and E are sitting in row-2 and facing north direction. All the information is not necessarily in the\nsame order. The persons sit in row 1 face the persons sit in row 2 and vice versa.\nR faces the one who sits 2nd to the left of C. Two persons sit between E and C. D and C are not immediate\nneighbours. Q sits immediate left of T but not sit at any extreme ends. A sits 2nd to the left of B. S does not\nface B."
+  },
+  {
+   "id": "2022-q24",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit between S and Q?",
+   "options": {
+    "A": "None",
+    "B": "Either None or Three",
+    "C": "One",
+    "D": "Three",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (20-24): Study the following information carefully and answer the questions given\nbelow:\nTen people are sitting in two parallel rows containing five people each, in such a way that there is an equal\ndistance between adjacent persons. In row - 1 P, Q, R, S and T are seated and all of them are facing south. A,\nB, C, D and E are sitting in row-2 and facing north direction. All the information is not necessarily in the\nsame order. The persons sit in row 1 face the persons sit in row 2 and vice versa.\nR faces the one who sits 2nd to the left of C. Two persons sit between E and C. D and C are not immediate\nneighbours. Q sits immediate left of T but not sit at any extreme ends. A sits 2nd to the left of B. S does not\nface B."
+  },
+  {
+   "id": "2022-q25",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many letters are there in between the first letter of the second word from the right end\nand the third letter of the second word from the left end (according to the English alphabet series)?",
+   "options": {
+    "A": "Three",
+    "B": "One",
+    "C": "Two",
+    "D": "Four",
+    "E": "None"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (25-27): Following questions are based on the five words given below, Study the following\nwords and answer the following questions:\nPACK WRAP BELL CAMP BULK",
+   "explanation": "There is only one letter in between C and A."
+  },
+  {
+   "id": "2022-q26",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If the given words are arranged in the order, as they appeared in the dictionary from right to\nleft, then which of the following word will be third from the left end?",
+   "options": {
+    "A": "Camp",
+    "B": "Bulk",
+    "C": "Pack",
+    "D": "Wrap",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (25-27): Following questions are based on the five words given below, Study the following\nwords and answer the following questions:\nPACK WRAP BELL CAMP BULK",
+   "explanation": "WRAP PACK CAMP BULK BELL"
+  },
+  {
+   "id": "2022-q27",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If in each of the given words, first letter of each word is replaced with its just previous letter\naccording to the English alphabet series, then how many words thus formed started with a vowel?",
+   "options": {
+    "A": "Two",
+    "B": "One",
+    "C": "Four",
+    "D": "Three",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (25-27): Following questions are based on the five words given below, Study the following\nwords and answer the following questions:\nPACK WRAP BELL CAMP BULK",
+   "explanation": "PACK WRAP BELL CAMP BULK\nOACK VRAP AELL BAMP AULK"
+  },
+  {
+   "id": "2022-q28",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is third heaviest?",
+   "options": {
+    "A": "C",
+    "B": "D",
+    "C": "E",
+    "D": "A",
+    "E": "B"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (28-30): Study the following information carefully and answer the questions given\nbelow:\nSix persons have different weight. Two persons have weight between C and B. The one who has 42 kg weight\nis just lighter than B. A is two persons heavier than F. Only one person has weight between A and C. D is\nheavier than E and has 30kg more weight than F. E’s weight is 4kg less than D.",
+   "explanation": "D(72kg) > C > E(68kg) > A > B > F(42kg)"
+  },
+  {
+   "id": "2022-q29",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons are heavier than F?",
+   "options": {
+    "A": "Three",
+    "B": "Two",
+    "C": "Four",
+    "D": "Five",
+    "E": "One"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (28-30): Study the following information carefully and answer the questions given\nbelow:\nSix persons have different weight. Two persons have weight between C and B. The one who has 42 kg weight\nis just lighter than B. A is two persons heavier than F. Only one person has weight between A and C. D is\nheavier than E and has 30kg more weight than F. E’s weight is 4kg less than D.",
+   "explanation": "D(72kg) > C > E(68kg) > A > B > F(42kg)"
+  },
+  {
+   "id": "2022-q30",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the sum of the weight of D, E and F?",
+   "options": {
+    "A": "122 Kg",
+    "B": "242 kg",
+    "C": "120 Kg",
+    "D": "142Kg",
+    "E": "182 Kg"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (28-30): Study the following information carefully and answer the questions given\nbelow:\nSix persons have different weight. Two persons have weight between C and B. The one who has 42 kg weight\nis just lighter than B. A is two persons heavier than F. Only one person has weight between A and C. D is\nheavier than E and has 30kg more weight than F. E’s weight is 4kg less than D.",
+   "explanation": "D(72kg) > C > E(68kg) > A > B > F(42kg)"
+  },
+  {
+   "id": "2022-q31",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many letters are immediately followed by even number?",
+   "options": {
+    "A": "One",
+    "B": "Three",
+    "C": "Five",
+    "D": "Four",
+    "E": "Six"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (31-35): Study the following alphanumeric series carefully and answer the questions\ngiven below:\nW 3 T 8 Y 6 7 P 9 X 7 5 K 8 L B 4 7 Z 3 9 K 5 L 2 M 7 9 4 E D 9 1 J K 5 X 7 Z"
+  },
+  {
+   "id": "2022-q32",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If we remove all the odd numbers then which among the fo\nof seventh element from the right end?",
+   "options": {
+    "A": "2",
+    "B": "L",
+    "C": "M",
+    "D": "8",
+    "E": "B"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (31-35): Study the following alphanumeric series carefully and answer the questions\ngiven below:\nW 3 T 8 Y 6 7 P 9 X 7 5 K 8 L B 4 7 Z 3 9 K 5 L 2 M 7 9 4 E D 9 1 J K 5 X 7 Z"
+  },
+  {
+   "id": "2022-q33",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many prime numbers are immediately preceded by a",
+   "options": {
+    "A": "Six",
+    "B": "Seven",
+    "C": "Nine",
+    "D": "Eight",
+    "E": "Ten"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (31-35): Study the following alphanumeric series carefully and answer the questions\ngiven below:\nW 3 T 8 Y 6 7 P 9 X 7 5 K 8 L B 4 7 Z 3 9 K 5 L 2 M 7 9 4 E D 9 1 J K 5 X 7 Z"
+  },
+  {
+   "id": "2022-q34",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the sum of the numbers which are 7th from the left",
+   "options": {
+    "A": "8",
+    "B": "9",
+    "C": "12",
+    "D": "11",
+    "E": "15"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (31-35): Study the following alphanumeric series carefully and answer the questions\ngiven below:\nW 3 T 8 Y 6 7 P 9 X 7 5 K 8 L B 4 7 Z 3 9 K 5 L 2 M 7 9 4 E D 9 1 J K 5 X 7 Z"
+  },
+  {
+   "id": "2022-q35",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many even numbers are immediately followed by a n\nby a letter?",
+   "options": {
+    "A": "None",
+    "B": "Three",
+    "C": "Four",
+    "D": "More than four",
+    "E": "Two"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (31-35): Study the following alphanumeric series carefully and answer the questions\ngiven below:\nW 3 T 8 Y 6 7 P 9 X 7 5 K 8 L B 4 7 Z 3 9 K 5 L 2 M 7 9 4 E D 9 1 J K 5 X 7 Z"
+  },
+  {
+   "id": "2022-q41",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "If total number of women visiting S is 10% more than total number of men visiting T, then find\nthe ratio of total number of men visiting P to total number of women visiting S?",
+   "options": {
+    "A": "55:27",
+    "B": "17:35",
+    "C": "27:55",
+    "D": "35:17",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (41-45): Table given below shows number of people (M\nfive different super markets and the percentage of men, women\nmarkets. Read the following table carefully and answer the quest\nNote – A few values are missing in the table. A candidate is expected\nrequired to answer the given question on the basis of the given data.\nMen + Women + children) visiting\nand children visiting these super\ntions given below.\nto calculate the missing value, if it is"
+  },
+  {
+   "id": "2022-q42",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "If total number of children visiting R is 60% less than the total number of women visiting in\nthat super market, then find the number of men visiting R?",
+   "options": {
+    "A": "16",
+    "B": "24",
+    "C": "18",
+    "D": "20",
+    "E": "12"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (41-45): Table given below shows number of people (M\nfive different super markets and the percentage of men, women\nmarkets. Read the following table carefully and answer the quest\nNote – A few values are missing in the table. A candidate is expected\nrequired to answer the given question on the basis of the given data.\nMen + Women + children) visiting\nand children visiting these super\ntions given below.\nto calculate the missing value, if it is"
+  },
+  {
+   "id": "2022-q43",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "If total number of children visiting S is equal to total number of children Q, then find the\ndifference between number of children visiting S to and total number children visiting T?",
+   "options": {
+    "A": "5",
+    "B": "8",
+    "C": "10",
+    "D": "11",
+    "E": "14"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (41-45): Table given below shows number of people (M\nfive different super markets and the percentage of men, women\nmarkets. Read the following table carefully and answer the quest\nNote – A few values are missing in the table. A candidate is expected\nrequired to answer the given question on the basis of the given data.\nMen + Women + children) visiting\nand children visiting these super\ntions given below.\nto calculate the missing value, if it is"
+  },
+  {
+   "id": "2022-q62",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Raju spent Rs.5000 on his mother’s medicine,\ntotal amount he had as cash with him. What was th\nof a rectangle is 9:5 respectively. If perimeter of\nRs.10000 on food and the remaining 40% of the\ne total amount?",
+   "options": {
+    "A": "Rs.25000",
+    "B": "Rs.20000",
+    "C": "Rs.22000",
+    "D": "Rs.18000",
+    "E": "Rs.35000"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q63",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A train covers a certain distance in 12\nof a bus, which travels a distance of 240 km",
+   "options": {
+    "A": "120km/h",
+    "B": "110km/h",
+    "C": "210km/h",
+    "D": "140km/h",
+    "E": "125km/h"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q64",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "At present P is three times Q’s age and\nbe P age after 10 years?",
+   "options": {
+    "A": "20years",
+    "B": "25years",
+    "C": "22years",
+    "D": "35years",
+    "E": "30years"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q65",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Six girls can complete a piece of work\nsame piece of work. In how many days 3 gir\nwork?",
+   "options": {
+    "A": "4days",
+    "B": "5days",
+    "C": "6days",
+    "D": "7days",
+    "E": "8days"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q66",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Suraj sold an item for Rs.1600 and inc\nthe item to gained a profit of 30%?",
+   "options": {
+    "A": "Rs.2000",
+    "B": "Rs.1800",
+    "C": "Rs.2600",
+    "D": "Rs.2500",
+    "E": "Rs.3500"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2022-q67",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The average of 6 consecutive even nu\nnumbers among them?",
+   "options": {
+    "A": "144",
+    "B": "162",
+    "C": "126",
+    "D": "90",
+    "E": "108\nhours at the speed of 90 km/hr. Find the average speed\nmore than train in the same time?\nafter five years, P age will be twice of Q’S age. What will\nin 5 days, whereas 10 boys take 4 days to complete the\nrls and 6 boys together can complete the same piece of\ncurred a loss of 20%. At what price, should he have sold\numbers is 13. What is product of greatest and lowest"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q68",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The compound interest accrued on an amount at the end of 3 years at the rate of 20% per\nannum is Rs.5824. What is the amount?",
+   "options": {
+    "A": "Rs.8000",
+    "B": "Rs.9000",
+    "C": "Rs.7500",
+    "D": "Rs.10000",
+    "E": "Rs.15000"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q69",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "80 L of a mixture of milk and water contains 20% of water. How much water must be added to\nmake the water 50% in the mixture.",
+   "options": {
+    "A": "48L",
+    "B": "58L",
+    "C": "40L",
+    "D": "42L",
+    "E": "45L"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q70",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A, B and C agree to receive profit from their business each in proportion of his investment. If A\ninvests Rs.20000 for a year, B invests Rs.25000 for 6 months and C invests Rs.30000 for 8 months,\nthen find the share of profit of A and B respectively if the total profit is Rs.42000 at the end of one\nyear.",
+   "options": {
+    "A": "Rs.16000 and R.10000",
+    "B": "Rs.26000 and Rs.10000",
+    "C": "Rs.12000 and Rs.14000",
+    "D": "Rs.18000 and Rs.8000",
+    "E": "Rs.9000 and Rs.20000"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q71",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the passage, what does WHO’s revised estimate of global death toll from Covid-\n19 entail?",
+   "options": {
+    "A": "Proper and timely vaccination is necessary to prevent more deaths from Covid-19",
+    "B": "India had an insignificant number of deaths from Covid-19",
+    "C": "The global death toll from Covid-19 is approximately eighteen million",
+    "D": "In India, the main cause of deaths was lack of proper medical access",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (71-80): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nOver the last year, the World Health Organization (WHO) has been busy, in an _____________effort, to calculate\nthe global death toll from COVID-19. This effort, however, has India’s health establishment up in arms.\nGlobally from an estimated six million reported deaths, WHO now estimates these deaths to be closer to\nalmost triple the number. India, deeply affected by successive COVID-19 waves, is not delighted with this\nrevision.\nSeveral news reports have pointed at a significant gap in India’s COVID-19 story — significantly under-\nreported mortality figures. The unreleased WHO estimates have been\nprepared by leading global experts but have left India’s health\nestablishment perturbed, with its strong objections to these\nestimates. Why? Because as in these figures, India would have had\nclose to four times the COVID-19 deaths reported – a figure that varies\nhighly from India’s previously self-reported figures. This would make\nIndia’s tally of COVID-19 deaths amongst the highest globally. Not\nsurprisingly, India is in serious disagreement with the WHO-prepared\nCOVID-19 mortality estimates. In fact, its continued objections have\nbeen holding back the Global WHO Report. The argument being made\nby India’s health establishment through a public clarification is that\nthis is an overestimation, and the methodology employed is incorrect.\nThe new estimates also take into account formerly uncounted deaths, but also deaths resulting from the\nimpact of COVID-19. For example, millions who could not access care, i.e., diagnosis or treatment due to\nCOVID-19 restrictions or from COVID-19 cases overwhelming health services. The methodology for this\nestimation, led by global experts, is unlikely to be faulty. India’s disagreements with the methodology can\nbe easily addressed through consultation.",
+   "explanation": "Refer to the first paragraph which mentions, “Globally from an estimated six million reported deaths,\nWHO now estimates these deaths to be closer to almost triple the number.”"
+  },
+  {
+   "id": "2022-q72",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following is/are the inference(s) from WHO’s estimate of India’s Covid-19 death\ntoll?",
+   "options": {
+    "A": "Fast vaccination drive in India has saved many lives from Covid-19",
+    "B": "India is one of the nations having the highest number of Covid-19 death rate",
+    "C": "India could have saved many lives if the medical structure was robust",
+    "D": "All of these",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-80): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nOver the last year, the World Health Organization (WHO) has been busy, in an _____________effort, to calculate\nthe global death toll from COVID-19. This effort, however, has India’s health establishment up in arms.\nGlobally from an estimated six million reported deaths, WHO now estimates these deaths to be closer to\nalmost triple the number. India, deeply affected by successive COVID-19 waves, is not delighted with this\nrevision.\nSeveral news reports have pointed at a significant gap in India’s COVID-19 story — significantly under-\nreported mortality figures. The unreleased WHO estimates have been\nprepared by leading global experts but have left India’s health\nestablishment perturbed, with its strong objections to these\nestimates. Why? Because as in these figures, India would have had\nclose to four times the COVID-19 deaths reported – a figure that varies\nhighly from India’s previously self-reported figures. This would make\nIndia’s tally of COVID-19 deaths amongst the highest globally. Not\nsurprisingly, India is in serious disagreement with the WHO-prepared\nCOVID-19 mortality estimates. In fact, its continued objections have\nbeen holding back the Global WHO Report. The argument being made\nby India’s health establishment through a public clarification is that\nthis is an overestimation, and the methodology employed is incorrect.\nThe new estimates also take into account formerly uncounted deaths, but also deaths resulting from the\nimpact of COVID-19. For example, millions who could not access care, i.e., diagnosis or treatment due to\nCOVID-19 restrictions or from COVID-19 cases overwhelming health services. The methodology for this\nestimation, led by global experts, is unlikely to be faulty. India’s disagreements with the methodology can\nbe easily addressed through consultation.",
+   "explanation": "Refer to the second paragraph which mentions, “Because as in these figures, India would have had close\nto four times the COVID-19 deaths reported-a figure that varies highly from India’s previously self-reported\nfigures. This would make India’s tally of COVID-19 deaths amongst the highest globally.”"
+  },
+  {
+   "id": "2022-q73",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is India’s response to WHO after the revision of the death toll?",
+   "options": {
+    "A": "In its counteraction, India denied the Global WHO report",
+    "B": "India contends that WHO has exaggerated the Covid death toll",
+    "C": "India does not accede to WHO’s claim and says that the report is based on erroneous techniques",
+    "D": "All of these",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-80): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nOver the last year, the World Health Organization (WHO) has been busy, in an _____________effort, to calculate\nthe global death toll from COVID-19. This effort, however, has India’s health establishment up in arms.\nGlobally from an estimated six million reported deaths, WHO now estimates these deaths to be closer to\nalmost triple the number. India, deeply affected by successive COVID-19 waves, is not delighted with this\nrevision.\nSeveral news reports have pointed at a significant gap in India’s COVID-19 story — significantly under-\nreported mortality figures. The unreleased WHO estimates have been\nprepared by leading global experts but have left India’s health\nestablishment perturbed, with its strong objections to these\nestimates. Why? Because as in these figures, India would have had\nclose to four times the COVID-19 deaths reported – a figure that varies\nhighly from India’s previously self-reported figures. This would make\nIndia’s tally of COVID-19 deaths amongst the highest globally. Not\nsurprisingly, India is in serious disagreement with the WHO-prepared\nCOVID-19 mortality estimates. In fact, its continued objections have\nbeen holding back the Global WHO Report. The argument being made\nby India’s health establishment through a public clarification is that\nthis is an overestimation, and the methodology employed is incorrect.\nThe new estimates also take into account formerly uncounted deaths, but also deaths resulting from the\nimpact of COVID-19. For example, millions who could not access care, i.e., diagnosis or treatment due to\nCOVID-19 restrictions or from COVID-19 cases overwhelming health services. The methodology for this\nestimation, led by global experts, is unlikely to be faulty. India’s disagreements with the methodology can\nbe easily addressed through consultation.",
+   "explanation": "To validate the answer, refer to the second paragraph which mentions, “In fact, its continued objections\nhave been holding back the Global WHO Report. The argument being made by India’s health establishment\nthrough a public clarification is that this is an overestimation, and the methodology employed is incorrect.”"
+  },
+  {
+   "id": "2022-q74",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is the variation in the WHO new estimate of Covid-19 death in India?",
+   "options": {
+    "A": "The latest estimate is also considering deaths which are the results of Covid-19 impacts",
+    "B": "WHO has appointed new members of a panel to assess Covid-19 death toll",
+    "C": "This time WHO is taking into account those deaths which are only from Covid-19",
+    "D": "WHO has impeded powerful countries from interfering in death estimation",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-80): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nOver the last year, the World Health Organization (WHO) has been busy, in an _____________effort, to calculate\nthe global death toll from COVID-19. This effort, however, has India’s health establishment up in arms.\nGlobally from an estimated six million reported deaths, WHO now estimates these deaths to be closer to\nalmost triple the number. India, deeply affected by successive COVID-19 waves, is not delighted with this\nrevision.\nSeveral news reports have pointed at a significant gap in India’s COVID-19 story — significantly under-\nreported mortality figures. The unreleased WHO estimates have been\nprepared by leading global experts but have left India’s health\nestablishment perturbed, with its strong objections to these\nestimates. Why? Because as in these figures, India would have had\nclose to four times the COVID-19 deaths reported – a figure that varies\nhighly from India’s previously self-reported figures. This would make\nIndia’s tally of COVID-19 deaths amongst the highest globally. Not\nsurprisingly, India is in serious disagreement with the WHO-prepared\nCOVID-19 mortality estimates. In fact, its continued objections have\nbeen holding back the Global WHO Report. The argument being made\nby India’s health establishment through a public clarification is that\nthis is an overestimation, and the methodology employed is incorrect.\nThe new estimates also take into account formerly uncounted deaths, but also deaths resulting from the\nimpact of COVID-19. For example, millions who could not access care, i.e., diagnosis or treatment due to\nCOVID-19 restrictions or from COVID-19 cases overwhelming health services. The methodology for this\nestimation, led by global experts, is unlikely to be faulty. India’s disagreements with the methodology can\nbe easily addressed through consultation.",
+   "explanation": "To validate the answer, refer to the last paragraph which mentions, “The new estimates also take into\naccount formerly uncounted deaths, but also deaths resulting from the impact of COVID-19.”"
+  },
+  {
+   "id": "2022-q75",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following statements is/are NOT TRUE as per the passage?\n(i) Author is doubtful about the global experts led methodology’s reliability\n(ii) India agrees with the new methodology to estimate Covid-19 deaths\n(iii)According to news reports, there is a huge increase in the number of deaths due to Covid-19 in India",
+   "options": {
+    "A": "Both (i) & (ii)",
+    "B": "Both (ii) & (iii)",
+    "C": "Only (i)",
+    "D": "Only (ii)",
+    "E": "All of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-80): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nOver the last year, the World Health Organization (WHO) has been busy, in an _____________effort, to calculate\nthe global death toll from COVID-19. This effort, however, has India’s health establishment up in arms.\nGlobally from an estimated six million reported deaths, WHO now estimates these deaths to be closer to\nalmost triple the number. India, deeply affected by successive COVID-19 waves, is not delighted with this\nrevision.\nSeveral news reports have pointed at a significant gap in India’s COVID-19 story — significantly under-\nreported mortality figures. The unreleased WHO estimates have been\nprepared by leading global experts but have left India’s health\nestablishment perturbed, with its strong objections to these\nestimates. Why? Because as in these figures, India would have had\nclose to four times the COVID-19 deaths reported – a figure that varies\nhighly from India’s previously self-reported figures. This would make\nIndia’s tally of COVID-19 deaths amongst the highest globally. Not\nsurprisingly, India is in serious disagreement with the WHO-prepared\nCOVID-19 mortality estimates. In fact, its continued objections have\nbeen holding back the Global WHO Report. The argument being made\nby India’s health establishment through a public clarification is that\nthis is an overestimation, and the methodology employed is incorrect.\nThe new estimates also take into account formerly uncounted deaths, but also deaths resulting from the\nimpact of COVID-19. For example, millions who could not access care, i.e., diagnosis or treatment due to\nCOVID-19 restrictions or from COVID-19 cases overwhelming health services. The methodology for this\nestimation, led by global experts, is unlikely to be faulty. India’s disagreements with the methodology can\nbe easily addressed through consultation.",
+   "explanation": "Only statement (iii) is true as per the passage.\nFor statement (i), refer to the lines, “The methodology for this estimation, led by global experts, is unlikely\nto be faulty.”\nFor statement (ii), refer to the lines, “India’s disagreements with the methodology can be easily addressed\nthrough consultation.”\nFor statement (iii), refer to the lines, “Several news reports have pointed at a significant gap in India’s\nCOVID-19 story — significantly under-reported mortality figures.”"
+  },
+  {
+   "id": "2022-q76",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words depicts the meaning of idiom ‘up in arms’ given in the passage?",
+   "options": {
+    "A": "Diligent",
+    "B": "Rebellious",
+    "C": "Harmonious",
+    "D": "Annoyed",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-80): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nOver the last year, the World Health Organization (WHO) has been busy, in an _____________effort, to calculate\nthe global death toll from COVID-19. This effort, however, has India’s health establishment up in arms.\nGlobally from an estimated six million reported deaths, WHO now estimates these deaths to be closer to\nalmost triple the number. India, deeply affected by successive COVID-19 waves, is not delighted with this\nrevision.\nSeveral news reports have pointed at a significant gap in India’s COVID-19 story — significantly under-\nreported mortality figures. The unreleased WHO estimates have been\nprepared by leading global experts but have left India’s health\nestablishment perturbed, with its strong objections to these\nestimates. Why? Because as in these figures, India would have had\nclose to four times the COVID-19 deaths reported – a figure that varies\nhighly from India’s previously self-reported figures. This would make\nIndia’s tally of COVID-19 deaths amongst the highest globally. Not\nsurprisingly, India is in serious disagreement with the WHO-prepared\nCOVID-19 mortality estimates. In fact, its continued objections have\nbeen holding back the Global WHO Report. The argument being made\nby India’s health establishment through a public clarification is that\nthis is an overestimation, and the methodology employed is incorrect.\nThe new estimates also take into account formerly uncounted deaths, but also deaths resulting from the\nimpact of COVID-19. For example, millions who could not access care, i.e., diagnosis or treatment due to\nCOVID-19 restrictions or from COVID-19 cases overwhelming health services. The methodology for this\nestimation, led by global experts, is unlikely to be faulty. India’s disagreements with the methodology can\nbe easily addressed through consultation.",
+   "explanation": "‘Up in arms’ means ‘protesting vigorously about something’ therefore ‘rebellious’ is the word having\nsimilar meaning.\nDiligent means having or showing care and conscientiousness in one's work or duties.\nRebellious means showing a desire to resist authority, control, or convention.\nHarmonious means free from disagreement or dissent.\nAnnoyed means slightly angry; irritated."
+  },
+  {
+   "id": "2022-q77",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words is an antonym of ‘perturbed’ given in the passage?",
+   "options": {
+    "A": "inflate",
+    "B": "devise",
+    "C": "calm",
+    "D": "laggard",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (71-80): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nOver the last year, the World Health Organization (WHO) has been busy, in an _____________effort, to calculate\nthe global death toll from COVID-19. This effort, however, has India’s health establishment up in arms.\nGlobally from an estimated six million reported deaths, WHO now estimates these deaths to be closer to\nalmost triple the number. India, deeply affected by successive COVID-19 waves, is not delighted with this\nrevision.\nSeveral news reports have pointed at a significant gap in India’s COVID-19 story — significantly under-\nreported mortality figures. The unreleased WHO estimates have been\nprepared by leading global experts but have left India’s health\nestablishment perturbed, with its strong objections to these\nestimates. Why? Because as in these figures, India would have had\nclose to four times the COVID-19 deaths reported – a figure that varies\nhighly from India’s previously self-reported figures. This would make\nIndia’s tally of COVID-19 deaths amongst the highest globally. Not\nsurprisingly, India is in serious disagreement with the WHO-prepared\nCOVID-19 mortality estimates. In fact, its continued objections have\nbeen holding back the Global WHO Report. The argument being made\nby India’s health establishment through a public clarification is that\nthis is an overestimation, and the methodology employed is incorrect.\nThe new estimates also take into account formerly uncounted deaths, but also deaths resulting from the\nimpact of COVID-19. For example, millions who could not access care, i.e., diagnosis or treatment due to\nCOVID-19 restrictions or from COVID-19 cases overwhelming health services. The methodology for this\nestimation, led by global experts, is unlikely to be faulty. India’s disagreements with the methodology can\nbe easily addressed through consultation.",
+   "explanation": "‘Calm’ is an antonym of ‘perturbed’.\nPerturbed means feeling anxiety or concern; unsettled.\nCalm means not showing or feeling nervousness, anger, or other strong emotions.\nInflate means increase (something) by a large or excessive amount.\nDevise means plan or invent (a complex procedure, system, or mechanism) by careful thought.\nLaggard means a person who makes slow progress and falls behind others."
+  },
+  {
+   "id": "2022-q78",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words is the most suitable for the given blank in the passage?",
+   "options": {
+    "A": "prevalence",
+    "B": "instances",
+    "C": "unprecedented",
+    "D": "inexorable",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (71-80): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nOver the last year, the World Health Organization (WHO) has been busy, in an _____________effort, to calculate\nthe global death toll from COVID-19. This effort, however, has India’s health establishment up in arms.\nGlobally from an estimated six million reported deaths, WHO now estimates these deaths to be closer to\nalmost triple the number. India, deeply affected by successive COVID-19 waves, is not delighted with this\nrevision.\nSeveral news reports have pointed at a significant gap in India’s COVID-19 story — significantly under-\nreported mortality figures. The unreleased WHO estimates have been\nprepared by leading global experts but have left India’s health\nestablishment perturbed, with its strong objections to these\nestimates. Why? Because as in these figures, India would have had\nclose to four times the COVID-19 deaths reported – a figure that varies\nhighly from India’s previously self-reported figures. This would make\nIndia’s tally of COVID-19 deaths amongst the highest globally. Not\nsurprisingly, India is in serious disagreement with the WHO-prepared\nCOVID-19 mortality estimates. In fact, its continued objections have\nbeen holding back the Global WHO Report. The argument being made\nby India’s health establishment through a public clarification is that\nthis is an overestimation, and the methodology employed is incorrect.\nThe new estimates also take into account formerly uncounted deaths, but also deaths resulting from the\nimpact of COVID-19. For example, millions who could not access care, i.e., diagnosis or treatment due to\nCOVID-19 restrictions or from COVID-19 cases overwhelming health services. The methodology for this\nestimation, led by global experts, is unlikely to be faulty. India’s disagreements with the methodology can\nbe easily addressed through consultation.",
+   "explanation": "To make sentence grammatically correct and contextually meaningful the correct word is\n‘unprecedented’\n“prevalence” means the fact or condition of being prevalent; commonness.\n“instances” means an example or single occurrence of something.\n“unprecedented” means never done or known before.\n“inexorable” means impossible to stop or prevent."
+  },
+  {
+   "id": "2022-q79",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words is a synonym of ‘diagnosis’ given in the passage?",
+   "options": {
+    "A": "verdict",
+    "B": "halt",
+    "C": "deadlock",
+    "D": "oppose",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-80): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nOver the last year, the World Health Organization (WHO) has been busy, in an _____________effort, to calculate\nthe global death toll from COVID-19. This effort, however, has India’s health establishment up in arms.\nGlobally from an estimated six million reported deaths, WHO now estimates these deaths to be closer to\nalmost triple the number. India, deeply affected by successive COVID-19 waves, is not delighted with this\nrevision.\nSeveral news reports have pointed at a significant gap in India’s COVID-19 story — significantly under-\nreported mortality figures. The unreleased WHO estimates have been\nprepared by leading global experts but have left India’s health\nestablishment perturbed, with its strong objections to these\nestimates. Why? Because as in these figures, India would have had\nclose to four times the COVID-19 deaths reported – a figure that varies\nhighly from India’s previously self-reported figures. This would make\nIndia’s tally of COVID-19 deaths amongst the highest globally. Not\nsurprisingly, India is in serious disagreement with the WHO-prepared\nCOVID-19 mortality estimates. In fact, its continued objections have\nbeen holding back the Global WHO Report. The argument being made\nby India’s health establishment through a public clarification is that\nthis is an overestimation, and the methodology employed is incorrect.\nThe new estimates also take into account formerly uncounted deaths, but also deaths resulting from the\nimpact of COVID-19. For example, millions who could not access care, i.e., diagnosis or treatment due to\nCOVID-19 restrictions or from COVID-19 cases overwhelming health services. The methodology for this\nestimation, led by global experts, is unlikely to be faulty. India’s disagreements with the methodology can\nbe easily addressed through consultation.",
+   "explanation": "‘verdict’ is the synonym of “diagnosis”.\nDiagnosis- a position arrived at after consideration\n(a) Verdict: A verdict refers to the decision or judgment made by a jury or judge in a legal case.\n(b) Halt: Halt means to come to a stop or cease movement or activity.\n(c) Deadlock: Deadlock refers to a state of impasse or stalemate in which progress or resolution becomes\nimpossible due to opposing forces or conflicting interests.\n(d) Oppose: To oppose means to express disagreement or resistance to something or someone."
+  },
+  {
+   "id": "2022-q80",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words is an antonym of ‘global’ given in the passage?",
+   "options": {
+    "A": "generic",
+    "B": "universal",
+    "C": "common",
+    "D": "local",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-80): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nOver the last year, the World Health Organization (WHO) has been busy, in an _____________effort, to calculate\nthe global death toll from COVID-19. This effort, however, has India’s health establishment up in arms.\nGlobally from an estimated six million reported deaths, WHO now estimates these deaths to be closer to\nalmost triple the number. India, deeply affected by successive COVID-19 waves, is not delighted with this\nrevision.\nSeveral news reports have pointed at a significant gap in India’s COVID-19 story — significantly under-\nreported mortality figures. The unreleased WHO estimates have been\nprepared by leading global experts but have left India’s health\nestablishment perturbed, with its strong objections to these\nestimates. Why? Because as in these figures, India would have had\nclose to four times the COVID-19 deaths reported – a figure that varies\nhighly from India’s previously self-reported figures. This would make\nIndia’s tally of COVID-19 deaths amongst the highest globally. Not\nsurprisingly, India is in serious disagreement with the WHO-prepared\nCOVID-19 mortality estimates. In fact, its continued objections have\nbeen holding back the Global WHO Report. The argument being made\nby India’s health establishment through a public clarification is that\nthis is an overestimation, and the methodology employed is incorrect.\nThe new estimates also take into account formerly uncounted deaths, but also deaths resulting from the\nimpact of COVID-19. For example, millions who could not access care, i.e., diagnosis or treatment due to\nCOVID-19 restrictions or from COVID-19 cases overwhelming health services. The methodology for this\nestimation, led by global experts, is unlikely to be faulty. India’s disagreements with the methodology can\nbe easily addressed through consultation.",
+   "explanation": "‘local’ is the synonym of “global”.\nGlobal - belonging or relating to the whole\n(a) Generic: Generic refers to something that is general, common, or not specific to any particular individual\nor group.\n(b) Universal: Universal means applicable or common to all or most people, things, or situations.\n(c) Common: Common refers to something that is widely or generally known, seen, or experienced.\n(d) Local: Local pertains to a specific area, region, or locality."
+  },
+  {
+   "id": "2022-q81",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the FIRST sentence after rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "C",
+    "C": "D",
+    "D": "B",
+    "E": "E"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (81-83): Rearrange the following sentences in a meaningful paragraph and answer the\nfollowing questions.\n(A) Unsafe water kills more people each year than war and all other forms of violence combined.\n(B) Without action, the challenges will only increase by 2050, when global demand for freshwater is\nexpected to be one-third greater than it is now.\n(C) The widespread problem of water pollution is jeopardizing our health.\n(D) Meanwhile, our freshwater water sources are also finite.\n(E) Less than 1 percent of the earth’s freshwater is actually accessible to us.",
+   "explanation": "The passage given above discusses water pollution. Here, apart from statement (C), none of the given\nstatements is independent and will therefore be the first statement in the logical sequence that begins the\nparagraph and states the theme which is water pollution. Further, statement (A) will follow statement (C)\nwhich continues the paragraph by stating consequences of water pollution. The word ‘meanwhile’ indicates\nthat sentence (D) will follow statement (A) and gives information about the limited fresh water resources.\nFurther, statement (E) will be the appropriate statement to follow (D) as it states the percentage of fresh\nwater available. Statement (B) will be the last sentence of the passage. Therefore, the correct sequence of\nthe statements will be CADEB"
+  },
+  {
+   "id": "2022-q82",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the",
+   "options": {
+    "A": "E",
+    "B": "D",
+    "C": "C",
+    "D": "B",
+    "E": "A"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (81-83): Rearrange the following sentences in a meaningful paragraph and answer the\nfollowing questions.\n(A) Unsafe water kills more people each year than war and all other forms of violence combined.\n(B) Without action, the challenges will only increase by 2050, when global demand for freshwater is\nexpected to be one-third greater than it is now.\n(C) The widespread problem of water pollution is jeopardizing our health.\n(D) Meanwhile, our freshwater water sources are also finite.\n(E) Less than 1 percent of the earth’s freshwater is actually accessible to us.",
+   "explanation": "The passage given above discusses water pollution. Here, apart from statement (C), none of the given\nstatements is independent and will therefore be the first statement in the logical sequence that begins the\nparagraph and states the theme which is water pollution. Further, statement (A) will follow statement (C)\nwhich continues the paragraph by stating consequences of water pollution. The word ‘meanwhile’ indicates\nthat sentence (D) will follow statement (A) and gives information about the limited fresh water resources.\nFurther, statement (E) will be the appropriate statement to follow (D) as it states the percentage of fresh\nwater available. Statement (B) will be the last sentence of the passage. Therefore, the correct sequence of\nthe statements will be CADEB."
+  },
+  {
+   "id": "2022-q83",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the",
+   "options": {
+    "A": "E",
+    "B": "B",
+    "C": "D",
+    "D": "A",
+    "E": "C"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (81-83): Rearrange the following sentences in a meaningful paragraph and answer the\nfollowing questions.\n(A) Unsafe water kills more people each year than war and all other forms of violence combined.\n(B) Without action, the challenges will only increase by 2050, when global demand for freshwater is\nexpected to be one-third greater than it is now.\n(C) The widespread problem of water pollution is jeopardizing our health.\n(D) Meanwhile, our freshwater water sources are also finite.\n(E) Less than 1 percent of the earth’s freshwater is actually accessible to us.",
+   "explanation": "The passage given above discusses water pollution. Here, apart from statement (C), none of the given\nstatements is independent and will therefore be the first statement in the logical sequence that begins the\nparagraph and states the theme which is water pollution. Further, statement (A) will follow statement (C)\nwhich continues the paragraph by stating consequences of water pollution. The word ‘meanwhile’ indicates\nthat sentence (D) will follow statement (A) and gives information about the limited fresh water resources.\nFurther, statement (E) will be the appropriate statement to follow (D) as it states the percentage of fresh\nwater available. Statement (B) will be the last sentence of the passage. Therefore, the correct sequence of\nthe statements will be CADEB"
+  },
+  {
+   "id": "2022-q84",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Every afternoon, the teacher has to\nof place.",
+   "options": {
+    "A": "afar",
+    "B": "splay",
+    "C": "align",
+    "D": "lament",
+    "E": "abaft"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (84-88): In every sentence a\ngiven. Choose the correct word from th\naltering the meaning.",
+   "explanation": "The word best suited for the given blank is “align”.\nAfar: at or to a distance.\nSplay: thrust or spread (things, especially limbs or fingers) out and apart\nAlign: line up; straighten\nLament: a passionate expression of grief or sorrow.\nAbaft: in or behind the stern of a ship."
+  },
+  {
+   "id": "2022-q85",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Normally, people do not view police\nnice.",
+   "options": {
+    "A": "affable",
+    "B": "conspicuous",
+    "C": "cunning",
+    "D": "picky",
+    "E": "collegial"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (84-88): In every sentence a\ngiven. Choose the correct word from th\naltering the meaning.",
+   "explanation": "The word best suited for the given blank is “affable”.\nAffable: friendly, good-natured, or easy to talk to\nConspicuous: clearly visible.\nCunning: having or showing skill in achieving one's ends by deceit or evasion.\nPicky: fussy and hard to pleas\nCollegial: relating to or involving shared responsibility, as among a group of colleagues"
+  },
+  {
+   "id": "2022-q86",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The financial _________________________\nattend college.",
+   "options": {
+    "A": "mutability",
+    "B": "acclimation",
+    "C": "buffer",
+    "D": "stimulus",
+    "E": "suggestion\nSECOND sentence after rearrangement?\nTHIRD sentence after rearrangement?\na word is omitted and with respect to that, five options are\nhe given options that can fit into the given blank without\n__________________ the desks that her students have pushed out\ne officers as ________________ people, but Officer Jones was very\nis designed to make it possible for low-income students to"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (84-88): In every sentence a\ngiven. Choose the correct word from th\naltering the meaning.",
+   "explanation": "The word best suited for the given blank is “stimulus”\nMutability: the ability to move or be moved freely and easily.\nAcclimation: the process or result of becoming accustomed to a new climate or to new conditions.\nBuffer: lessen or moderate the impact of (something).\nStimulus: anything that triggers a change\nSuggestion: an idea or plan put forward for consideration"
+  },
+  {
+   "id": "2022-q87",
+   "section": "English Language",
+   "topic": "Puzzle",
+   "question": "Unpacking all these boxes is going to require a great deal of ___________________.",
+   "options": {
+    "A": "leniency",
+    "B": "reluctance",
+    "C": "assiduity",
+    "D": "scrupulosity",
+    "E": "tenacity"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (84-88): In every sentence a\ngiven. Choose the correct word from th\naltering the meaning.",
+   "explanation": "The word best suited for the given blank is “tenacity”\nLeniency: the fact or quality of being more merciful or tolerant than expected; clemency.\nReluctance: unwillingness or disinclination to do something.\nAssiduity: showing great care and perseverance.\nScrupulosity: pathological guilt/anxiety about moral or religious issues\nTenacity: the quality of being determined to do or achieve something"
+  },
+  {
+   "id": "2022-q88",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "According to the news, we will have a thunderstorm in the ____________________ of our\nneighborhood within a couple of hours.",
+   "options": {
+    "A": "vicinity",
+    "B": "vault",
+    "C": "span",
+    "D": "gateway",
+    "E": "venue"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (84-88): In every sentence a\ngiven. Choose the correct word from th\naltering the meaning.",
+   "explanation": "The word best suited for the given blank is “vicinity”\nVicinity: nearby area\nVault: a large room or chamber used for storage, especially an underground one\nSpan: an extent, stretch, reach, or spread between two limits\nGateway: an opening that can be closed by a gate.\nVenue: the place where something happens"
+  },
+  {
+   "id": "2022-q89",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Mobile phones ping signals to nearby (A)/ communications towers, allowing both\n(B)/Ukrainian or Russian soldiers to track (C)/ the movement of opposition forces (D)/ No Error",
+   "options": {
+    "A": "D",
+    "B": "B",
+    "C": "No Error",
+    "D": "A",
+    "E": "C"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (89-92): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The number of that part is the answer.\nIf there is no error the answer is ‘No Error’. (Ignore errors of punctuation, if any.)",
+   "explanation": "The error lies in part (C). Here ‘or’ should be replaced by ‘and’ because as a conjunction, 'both' should\nonly be used with 'and’."
+  },
+  {
+   "id": "2022-q90",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Chief Minister said that (A)/government would provide (B)/piped drinking water to (C)/every\nhouseholds in the state (D)/ No Error (E).",
+   "options": {
+    "A": "No Error",
+    "B": "B",
+    "C": "A",
+    "D": "C",
+    "E": "D"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (89-92): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The number of that part is the answer.\nIf there is no error the answer is ‘No Error’. (Ignore errors of punctuation, if any.)",
+   "explanation": "The error lies in part (D). Here ‘households’ should be in singular form because each/every is always\nused with a singular noun form."
+  },
+  {
+   "id": "2022-q91",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Evidence suggests that children who (A)/ engage in early and play-based (B)/ learning\nactivities have better developmental (C)/ outcomes than those who doesn’t (D)/No Error (E)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (89-92): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The number of that part is the answer.\nIf there is no error the answer is ‘No Error’. (Ignore errors of punctuation, if any.)",
+   "explanation": "The error lies in part (D). Here ‘doesn’t’ should be replaced with ‘don’t’ because it modifies noun\n‘children’ which is plural."
+  },
+  {
+   "id": "2022-q92",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "The opposition party said that (A)/ neither the army or a (B)/foreign country can safeguard\n(C)/ the country’s democracy (D)/ No Error (E)",
+   "options": {
+    "A": "A",
+    "B": "No Error",
+    "C": "D",
+    "D": "B",
+    "E": "C"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (89-92): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The number of that part is the answer.\nIf there is no error the answer is ‘No Error’. (Ignore errors of punctuation, if any.)",
+   "explanation": "The error lies in part (B). Here ‘or’ should be replaced with ‘nor’ because we use ‘neither’ as a\nconjunction with ‘nor’."
+  },
+  {
+   "id": "2022-q93",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "During the disaster, (A)price raising (B)was imposed to stop stores from control (C)the costs of\nwater and bread (D)too high.",
+   "options": {
+    "A": "Only (C)-(D)",
+    "B": "Only (A)-(C) and (B)-(D)",
+    "C": "Only (B)-(C)",
+    "D": "Only (A)-(D) and (B)-(C)",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (93-95): In each of the questions given below four words are given in bold. These four\nwords may or may not be in their correct position. The sentence is then followed by options with\nthe correct combination of words that should interchange with each other in order to make the\nsentence grammatically and contextually correct. Find the correct combination of the words that\nreplace each other. If the sentence is correct as it is then select ‘no interchange required’ as your\nchoice.",
+   "explanation": "The interchange that is needed to make the sentence grammatically and contextually correct is option\n(B)-(C). Hence the sentence will be “During the disaster, price control was imposed to stop stores from\nraising the costs of water and bread too high.”"
+  },
+  {
+   "id": "2022-q94",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "Not only in trade liberalization (A)but in every other aspect of globalization (B)even seemingly\n(C)well-intentioned efforts have often backfired (D).",
+   "options": {
+    "A": "Only (C)-(D)",
+    "B": "Only (A)-(C) and (B)-(D)",
+    "C": "Only (B)-(C)",
+    "D": "Only (A)-(D) and (B)-(C)",
+    "E": "No rearrangement needed"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (93-95): In each of the questions given below four words are given in bold. These four\nwords may or may not be in their correct position. The sentence is then followed by options with\nthe correct combination of words that should interchange with each other in order to make the\nsentence grammatically and contextually correct. Find the correct combination of the words that\nreplace each other. If the sentence is correct as it is then select ‘no interchange required’ as your\nchoice.",
+   "explanation": "All the words are correctly arranged in the sentence."
+  },
+  {
+   "id": "2022-q95",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "After a long pause, again (A)fuel prices have been inching (B)up over the past week and have crossed\n(C)the ₹100 liter-mark retail (D)in several parts of the country, while LPG cylinder prices have been hiked\nby ₹50.",
+   "options": {
+    "A": "Only (C)-(D)",
+    "B": "Only (A)-(C) and (B)-(D)",
+    "C": "Only (B)-(C)",
+    "D": "Only (A)-(D)",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (93-95): In each of the questions given below four words are given in bold. These four\nwords may or may not be in their correct position. The sentence is then followed by options with\nthe correct combination of words that should interchange with each other in order to make the\nsentence grammatically and contextually correct. Find the correct combination of the words that\nreplace each other. If the sentence is correct as it is then select ‘no interchange required’ as your\nchoice.",
+   "explanation": "The interchange that is needed to make the sentence grammatically and contextually correct is option\n(A)-(D). Hence the sentence will be “After a long pause, retail fuel prices have been inching up over the\npast week and have crossed the ₹100 liter-mark again in several parts of the country, while LPG cylinder\nprices have been hiked by ₹50”."
+  },
+  {
+   "id": "2022-q96",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "children in general, and little children in particular(A)/ and the extremely transmissive\nOmicron variant has shown that unlike adults, (B)/ do not suffer from severe disease(C)/ evidence\nfrom across the world after the deadly Delta variant (D)",
+   "options": {
+    "A": "DBAC",
+    "B": "BCAD",
+    "C": "DACB",
+    "D": "CBAD",
+    "E": "ABCD"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (96-98): Each question is divided into four parts, which are not meaningfully arranged.\nChoose the correct sequence from the given options, that can form a grammatically and contextually\ncorrect sentence.",
+   "explanation": "The correct rearrangement that is needed to make the sentence grammatically and contextually correct\nis DBAC. Thus, the sentence will be “Evidence from across the world after the deadly Delta variant and the\nextremely transmissive Omicron variant has shown that unlike adults, children in general, and little\nchildren in particular, do not suffer from severe disease.”"
+  },
+  {
+   "id": "2022-q97",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "a public-private partnership (PPP) model(A)/ privatizations of airports in India first began\n(B)/ a proposal to upgrade Mumbai and Delhi in(C)/ in 2003 after the government approved(D)",
+   "options": {
+    "A": "DBAC",
+    "B": "BCAD",
+    "C": "DACB",
+    "D": "BDCA",
+    "E": "ABCD"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (96-98): Each question is divided into four parts, which are not meaningfully arranged.\nChoose the correct sequence from the given options, that can form a grammatically and contextually\ncorrect sentence.",
+   "explanation": "The correct rearrangement that is needed to make the sentence grammatically and contextually correct\nis BDCA. Thus, the sentence will be, “Privatizations of airports in India first began in 2003 after the\ngovernment approved a proposal to upgrade Mumbai and Delhi in a public-private partnership (PPP)\nmodel.”"
+  },
+  {
+   "id": "2022-q98",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "when BBC America’s Killing (A)/Eve aired its first season, it (B)/quickly cemented itself as a\nfavorite (C)/ of both critics and the masses (D)",
+   "options": {
+    "A": "DBAC",
+    "B": "BCAD",
+    "C": "DACB",
+    "D": "BDCA",
+    "E": "ABCD"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (96-98): Each question is divided into four parts, which are not meaningfully arranged.\nChoose the correct sequence from the given options, that can form a grammatically and contextually\ncorrect sentence.",
+   "explanation": "The sentence is already correctly arranged and thus need no rearrangement."
+  },
+  {
+   "id": "2022-q99",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Staunch\n(A) Since the two countries are staunch allies, it is not surprising they will work together in the war to\ndefeat their shared enemy.\n(B) I don’t mean to come across as a staunch person, but I am certain I am correct on this issue!\n(C) The union has shown a staunch commitment to providing industrial workers with decent salaries and\nmedical insurance.",
+   "options": {
+    "A": "Only (A)",
+    "B": "Only (B)",
+    "C": "Only (A) and (C)",
+    "D": "only (B) and (C)",
+    "E": "All (A), (B) and (C)"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (99-100): In each question, a word is given and corresponding to that word three\nsentences are provided. Choose the correct combination of the sentences from the given options\nthat has the correct usage of the word.",
+   "explanation": "Staunch means loyal, trustworthy, reliable, outstanding. Thus, the sentences that have the correct\nmeaning of the given word are, option (A) and (C)."
+  },
+  {
+   "id": "2022-q100",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Bellicose\n(A) His bellicose behavior at the party ensured that he would not be invited again\n(B) After the ten years of a bad relationship between the step-mother and step-daughter, they finally put\ntheir differences aside and had a bellicose time together.\n(C)Strange how such bellicose moment could",
+   "options": {
+    "A": "Generic: Generic refers to something that is general, common, or not specific to any particular individual\nor group.",
+    "B": "Universal: Universal means applicable or common to all or most people, things, or situations.",
+    "C": "Common: Common refers to something that is widely or generally known, seen, or experienced.",
+    "D": "Local: Local pertains to a specific area, region, or locality.\nS81. Ans.(b)\nSol. The passage given above discusses water pollution. Here, apart from statement (C), none of the given\nstatements is independent and will therefore be the first statement in the logical sequence that begins the\nparagraph and states the theme which is water pollution. Further, statement (A) will follow statement (C)\nwhich continues the paragraph by stating consequences of water pollution. The word ‘meanwhile’ indicates\nthat sentence (D) will follow statement (A) and gives information about the limited fresh water resources.\nFurther, statement (E) will be the appropriate statement to follow (D) as it states the percentage of fresh\nwater available. Statement (B) will be the last sentence of the passage. Therefore, the correct sequence of\nthe statements will be CADEB\nS82. Ans.(e)\nSol. The passage given above discusses water pollution. Here, apart from statement (C), none of the given\nstatements is independent and will therefore be the first statement in the logical sequence that begins the\nparagraph and states the theme which is water pollution. Further, statement (A) will follow statement (C)\nwhich continues the paragraph by stating consequences of water pollution. The word ‘meanwhile’ indicates\nthat sentence (D) will follow statement (A) and gives information about the limited fresh water resources.\nFurther, statement (E) will be the appropriate statement to follow (D) as it states the percentage of fresh\nwater available. Statement (B) will be the last sentence of the passage. Therefore, the correct sequence of\nthe statements will be CADEB.\nS83. Ans.(c)\nSol. The passage given above discusses water pollution. Here, apart from statement (C), none of the given\nstatements is independent and will therefore be the first statement in the logical sequence that begins the\nparagraph and states the theme which is water pollution. Further, statement (A) will follow statement (C)\nwhich continues the paragraph by stating consequences of water pollution. The word ‘meanwhile’ indicates\nthat sentence (D) will follow statement (A) and gives information about the limited fresh water resources.\nFurther, statement (E) will be the appropriate statement to follow (D) as it states the percentage of fresh\nwater available. Statement (B) will be the last sentence of the passage. Therefore, the correct sequence of\nthe statements will be CADEB\nS84. Ans.(c)\nSol. The word best suited for the given blank is “align”.\nAfar: at or to a distance.\nSplay: thrust or spread (things, especially limbs or fingers) out and apart\nAlign: line up; straighten\nLament: a passionate expression of grief or sorrow.\nAbaft: in or behind the stern of a ship.\nS85. Ans.(a)\nSol. The word best suited for the given blank is “affable”.\nAffable: friendly, good-natured, or easy to talk to\nConspicuous: clearly visible.\nCunning: having or showing skill in achieving one's ends by deceit or evasion.\nPicky: fussy and hard to pleas\nCollegial: relating to or involving shared responsibility, as among a group of colleagues\nS86. Ans.(d)\nSol. The word best suited for the given blank is “stimulus”\nMutability: the ability to move or be moved freely and easily.\nAcclimation: the process or result of becoming accustomed to a new climate or to new conditions.\nBuffer: lessen or moderate the impact of (something).\nStimulus: anything that triggers a change\nSuggestion: an idea or plan put forward for consideration\nS87. Ans.(e)\nSol. The word best suited for the given blank is “tenacity”\nLeniency: the fact or quality of being more merciful or tolerant than expected; clemency.\nReluctance: unwillingness or disinclination to do something.\nAssiduity: showing great care and perseverance.\nScrupulosity: pathological guilt/anxiety about moral or religious issues\nTenacity: the quality of being determined to do or achieve something\nS88. Ans.(a)\nSol. The word best suited for the given blank is “vicinity”\nVicinity: nearby area\nVault: a large room or chamber used for storage, especially an underground one\nSpan: an extent, stretch, reach, or spread between two limits\nGateway: an opening that can be closed by a gate.\nVenue: the place where something happens\nS89. Ans.(e)\nSol. The error lies in part (C). Here ‘or’ should be replaced by ‘and’ because as a conjunction, 'both' should\nonly be used with 'and’.\nS90. Ans.(e)\nSol. The error lies in part (D). Here ‘households’ should be in singular form because each/every is always\nused with a singular noun form.\nS91. Ans.(d)\nSol. The error lies in part (D). Here ‘doesn’t’ should be replaced with ‘don’t’ because it modifies noun\n‘children’ which is plural.\nS92. Ans.(d)\nSol. The error lies in part (B). Here ‘or’ should be replaced with ‘nor’ because we use ‘neither’ as a\nconjunction with ‘nor’.\nS93. Ans.(c)\nSol. The interchange that is needed to make the sentence grammatically and contextually correct is option\n(B)-(C). Hence the sentence will be “During the disaster, price control was imposed to stop stores from\nraising the costs of water and bread too high.”\nS94. Ans.(e)\nSol. All the words are correctly arranged in the sentence.\nS95. Ans.(d)\nSol. The interchange that is needed to make the sentence grammatically and contextually correct is option\n(A)-(D). Hence the sentence will be “After a long pause, retail fuel prices have been inching up over the\npast week and have crossed the ₹100 liter-mark again in several parts of the country, while LPG cylinder\nprices have been hiked by ₹50”.\nS96. Ans.(a)\nSol. The correct rearrangement that is needed to make the sentence grammatically and contextually correct\nis DBAC. Thus, the sentence will be “Evidence from across the world after the deadly Delta variant and the\nextremely transmissive Omicron variant has shown that unlike adults, children in general, and little\nchildren in particular, do not suffer from severe disease.”\nS97. Ans.(d)\nSol. The correct rearrangement that is needed to make the sentence grammatically and contextually correct\nis BDCA. Thus, the sentence will be, “Privatizations of airports in India first began in 2003 after the\ngovernment approved a proposal to upgrade Mumbai and Delhi in a public-private partnership (PPP)\nmodel.”\nS98. Ans.(e)\nSol. The sentence is already correctly arranged and thus need no rearrangement.\nS99. Ans.(c)\nSol. Staunch means loyal, trustworthy, reliable, outstanding. Thus, the sentences that have the correct\nmeaning of the given word are, option (A) and (C).\nS100. Ans.(d)\nSol. “bellicose” means “demonstrating aggression and willingness to fight; eager for war”.\nThus, the sentences that have the correct usage of the given word are (A) and (C).",
+    "E": "All are correct\nS1. Ans.(b)\nSol.\nS2. Ans.(d)\nSol.\nS3. Ans.(c)\nSol.\nbe stirred up by emotional turmoil.\nSolutions\nS4. Ans.(b)\nSol.\nS5. Ans.(a)\nSol.\nS6. Ans.(b)\nSol.\nS7. Ans.(d)\nSol.\nS8. Ans.(d)\nSol.\n\nS9. Ans.(c)\nSol.\nS10. Ans.(a)\nSol.\nS11. Ans.(d)\nSol.\nS12. Ans.(d)\nSol.\nS13. Ans.(c)\nSol.\n\nS14. Ans.(a)\nSol.\nS15. Ans.(b)\nSol. I: R ≥ K (False)\nII: D < M (True)\nS16. Ans.(a)\nSol. I: L < M (True)\nII: H ≥ J (False)\nS17. Ans.(b)\nSol.\nS18. Ans.(c)\nSol.\n\nS19. Ans.(d)\nSol.\nS20. Ans.(d)\nSol.\nS21. Ans.(b)\nSol.\nS22. Ans.(a)\nSol.\nS23. Ans.(c)\nSol.\n\nS24. Ans.(e)\nSol.\nS25. Ans.(b)\nSol. There is only one letter in between C and A.\nS26. Ans.(a)\nSol. WRAP PACK CAMP BULK BELL\nS27. Ans.(d)\nSol. PACK WRAP BELL CAMP BULK\nOACK VRAP AELL BAMP AULK\nS28. Ans.(c)\nSol. D(72kg) > C > E(68kg) > A > B > F(42kg)\nS29. Ans.(d)\nSol. D(72kg) > C > E(68kg) > A > B > F(42kg)\nS30. Ans.(e)\nSol. D(72kg) > C > E(68kg) > A > B > F(42kg)\nS31. Ans.(c)\nS32. Ans.(b)\nS33. Ans.(d)\nS34. Ans.(b)\nS35. Ans.(e)\nS36. Ans.(e)\nSol.\n\nS37. Ans.(e)\nSol.\nS38. Ans.(c)\nSol.\nS39. Ans.(a)\nSol.\n\nS40. Ans.(d)\nSol.\nS41. Ans.(c)\nSol.\nS42. Ans.(a)\nSol.\nS43. Ans.(c)\nSol.\nS44. Ans.(d)\nSol.\n\nS45. Ans.(b)\nSol.\nS46. Ans.(c)\nSol.\nS47. Ans.(d)\nSol.\nS48. Ans.(a)\nSol.\nS49. Ans.(b)\nSol.\nS50. Ans.(e)\nSol.\n\nS51. Ans.(a)\nSol.\nS52. Ans.(c)\nSol.\nS53. Ans.(b)\nSol.\nS54. Ans.(e)\nSol.\nS55. Ans.(e)\nSol.\nS56. Ans.(b)\nSol.\nS57. Ans.(d)\nSol.\n\nS58. Ans.(a)\nSol.\nS59. Ans.(c)\nSol.\nS60. Ans.(c)\nSol.\nS61. Ans.(a)\nSol.\nS62. Ans.(a)\nSol.\nS63. Ans.(b)\nSol.\n\nS64. Ans.(b)\nSol.\nS65. Ans.(a)\nSol.\nS66. Ans.(c)\nSol.\n\nS67. Ans.(a)\nSol.\nS68. Ans.(a)\nSol.\nS69. Ans.(a)\nSol.\n\nS70. Ans.(a)\nSol.\nS71. Ans.(c)\nSol. Refer to the first paragraph which mentions, “Globally from an estimated six million reported deaths,\nWHO now estimates these deaths to be closer to almost triple the number.”\nS72. Ans.(b)\nSol. Refer to the second paragraph which mentions, “Because as in these figures, India would have had close\nto four times the COVID-19 deaths reported-a figure that varies highly from India’s previously self-reported\nfigures. This would make India’s tally of COVID-19 deaths amongst the highest globally.”\nS73. Ans.(d)\nSol. To validate the answer, refer to the second paragraph which mentions, “In fact, its continued objections\nhave been holding back the Global WHO Report. The argument being made by India’s health establishment\nthrough a public clarification is that this is an overestimation, and the methodology employed is incorrect.”\nS74. Ans.(a)\nSol. To validate the answer, refer to the last paragraph which mentions, “The new estimates also take into\naccount formerly uncounted deaths, but also deaths resulting from the impact of COVID-19.”\nS75. Ans.(a)\nSol. Only statement (iii) is true as per the passage.\nFor statement (i), refer to the lines, “The methodology for this estimation, led by global experts, is unlikely\nto be faulty.”\nFor statement (ii), refer to the lines, “India’s disagreements with the methodology can be easily addressed\nthrough consultation.”\nFor statement (iii), refer to the lines, “Several news reports have pointed at a significant gap in India’s\nCOVID-19 story — significantly under-reported mortality figures.”\nS76. Ans.(b)\nSol. ‘Up in arms’ means ‘protesting vigorously about something’ therefore ‘rebellious’ is the word having\nsimilar meaning.\nDiligent means having or showing care and conscientiousness in one's work or duties.\nRebellious means showing a desire to resist authority, control, or convention.\nHarmonious means free from disagreement or dissent.\nAnnoyed means slightly angry; irritated.\nS77. Ans.(c)\nSol. ‘Calm’ is an antonym of ‘perturbed’.\nPerturbed means feeling anxiety or concern; unsettled.\nCalm means not showing or feeling nervousness, anger, or other strong emotions.\nInflate means increase (something) by a large or excessive amount.\nDevise means plan or invent (a complex procedure, system, or mechanism) by careful thought.\nLaggard means a person who makes slow progress and falls behind others.\nS78. Ans.(c)\nSol. To make sentence grammatically correct and contextually meaningful the correct word is\n‘unprecedented’\n“prevalence” means the fact or condition of being prevalent; commonness.\n“instances” means an example or single occurrence of something.\n“unprecedented” means never done or known before.\n“inexorable” means impossible to stop or prevent.\nS79. Ans.(a)\nSol. ‘verdict’ is the synonym of “diagnosis”.\nDiagnosis- a position arrived at after consideration"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (99-100): In each question, a word is given and corresponding to that word three\nsentences are provided. Choose the correct combination of the sentences from the given options\nthat has the correct usage of the word.",
+   "explanation": "“bellicose” means “demonstrating aggression and willingness to fight; eager for war”.\nThus, the sentences that have the correct usage of the given word are (A) and (C)."
+  }
+ ]
+}

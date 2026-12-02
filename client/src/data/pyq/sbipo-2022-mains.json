@@ -1,0 +1,1423 @@
+{
+ "id": "sbipo-2022-mains",
+ "questions": [
+  {
+   "id": "2022-q1",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the difference between the lowest and the highest number in step II?",
+   "options": {
+    "A": "45322",
+    "B": "31052",
+    "C": "50890",
+    "D": "50908",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2022-q2",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following number is 2nd to the left of the number which is 3rd from the right end\nin step III?",
+   "options": {
+    "A": "121",
+    "B": "25",
+    "C": "81",
+    "D": "36",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "explanation": "which can have a significant impact on\nin the field of medicine, where accurate"
+  },
+  {
+   "id": "2022-q3",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the product of the digits of 1st and last digit of the highest number in the final step?",
+   "options": {
+    "A": "54",
+    "B": "12",
+    "C": "36",
+    "D": "8",
+    "E": "9"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q4",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following is the penultimate step?",
+   "options": {
+    "A": "128 16 122 09 117",
+    "B": "7135 6632 310 160 127",
+    "C": "128 106 122 90 117",
+    "D": "351532 312 164 127",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2022-q5",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many flats are there in the building?",
+   "options": {
+    "A": "26",
+    "B": "24",
+    "C": "22",
+    "D": "20",
+    "E": "18"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (5-9): Study the following information carefully and answer the given questions.\nIn a building there are certain number of floors each floor has two flats i.e.; flat A is to the west of flat B. U\nlives on an odd numbered floor but below 7th floor. T lives two floors below U. X lives to the south west of\nT but not just south west. Three floors gap between S and T. X and S lives in the same named flat. The\nnumber of floors between S and X is two more than the numbers of floor between S and R. No one lives to\nthe east of R. J lives to the immediate north west of R. The number of floors below X is same as the\nnumber of floors above O who lives just above R floors. K lives two floors below O’s flat. Only one floor\ngap between W and Q. W lives exactly between the S and U’s floor. S and T didn’t live on the adjacent floor.\nP lives to the north west of Q and lives on an even numbered floor. P and W live in different named flats. Q\nlives above S. W and U live in different named flat."
+  },
+  {
+   "id": "2022-q6",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and thus forms a group, then who among\nthe following doesn’t belong to that group?",
+   "options": {
+    "A": "J",
+    "B": "P",
+    "C": "U",
+    "D": "S",
+    "E": "W"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (5-9): Study the following information carefully and answer the given questions.\nIn a building there are certain number of floors each floor has two flats i.e.; flat A is to the west of flat B. U\nlives on an odd numbered floor but below 7th floor. T lives two floors below U. X lives to the south west of\nT but not just south west. Three floors gap between S and T. X and S lives in the same named flat. The\nnumber of floors between S and X is two more than the numbers of floor between S and R. No one lives to\nthe east of R. J lives to the immediate north west of R. The number of floors below X is same as the\nnumber of floors above O who lives just above R floors. K lives two floors below O’s flat. Only one floor\ngap between W and Q. W lives exactly between the S and U’s floor. S and T didn’t live on the adjacent floor.\nP lives to the north west of Q and lives on an even numbered floor. P and W live in different named flats. Q\nlives above S. W and U live in different named flat.",
+   "explanation": "Except W, all live on same named flat."
+  },
+  {
+   "id": "2022-q7",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which among the following statement(s) is/are true?\nI. J lives on the topmost floor\nII. 12 floors are there in the building\nIII. Even number of floors are between K and T",
+   "options": {
+    "A": "Only I",
+    "B": "Only II",
+    "C": "Both I and II",
+    "D": "Both II and III",
+    "E": "All I, II and III"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (5-9): Study the following information carefully and answer the given questions.\nIn a building there are certain number of floors each floor has two flats i.e.; flat A is to the west of flat B. U\nlives on an odd numbered floor but below 7th floor. T lives two floors below U. X lives to the south west of\nT but not just south west. Three floors gap between S and T. X and S lives in the same named flat. The\nnumber of floors between S and X is two more than the numbers of floor between S and R. No one lives to\nthe east of R. J lives to the immediate north west of R. The number of floors below X is same as the\nnumber of floors above O who lives just above R floors. K lives two floors below O’s flat. Only one floor\ngap between W and Q. W lives exactly between the S and U’s floor. S and T didn’t live on the adjacent floor.\nP lives to the north west of Q and lives on an even numbered floor. P and W live in different named flats. Q\nlives above S. W and U live in different named flat."
+  },
+  {
+   "id": "2022-q8",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "On which of the following floor does J live?",
+   "options": {
+    "A": "12th",
+    "B": "10th",
+    "C": "9th",
+    "D": "7th",
+    "E": "11th"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (5-9): Study the following information carefully and answer the given questions.\nIn a building there are certain number of floors each floor has two flats i.e.; flat A is to the west of flat B. U\nlives on an odd numbered floor but below 7th floor. T lives two floors below U. X lives to the south west of\nT but not just south west. Three floors gap between S and T. X and S lives in the same named flat. The\nnumber of floors between S and X is two more than the numbers of floor between S and R. No one lives to\nthe east of R. J lives to the immediate north west of R. The number of floors below X is same as the\nnumber of floors above O who lives just above R floors. K lives two floors below O’s flat. Only one floor\ngap between W and Q. W lives exactly between the S and U’s floor. S and T didn’t live on the adjacent floor.\nP lives to the north west of Q and lives on an even numbered floor. P and W live in different named flats. Q\nlives above S. W and U live in different named flat."
+  },
+  {
+   "id": "2022-q9",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following persons live to the south east of P?",
+   "options": {
+    "A": "T",
+    "B": "U",
+    "C": "S",
+    "D": "W",
+    "E": "Both T and W"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (5-9): Study the following information carefully and answer the given questions.\nIn a building there are certain number of floors each floor has two flats i.e.; flat A is to the west of flat B. U\nlives on an odd numbered floor but below 7th floor. T lives two floors below U. X lives to the south west of\nT but not just south west. Three floors gap between S and T. X and S lives in the same named flat. The\nnumber of floors between S and X is two more than the numbers of floor between S and R. No one lives to\nthe east of R. J lives to the immediate north west of R. The number of floors below X is same as the\nnumber of floors above O who lives just above R floors. K lives two floors below O’s flat. Only one floor\ngap between W and Q. W lives exactly between the S and U’s floor. S and T didn’t live on the adjacent floor.\nP lives to the north west of Q and lives on an even numbered floor. P and W live in different named flats. Q\nlives above S. W and U live in different named flat."
+  },
+  {
+   "id": "2022-q10",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following can be hypothesized from the above statement?\n(I) People will follow the rules to wear mask even they are alone in car.\n(II) Awareness among people will be spread as court has termed “Suraksha Kavach” to mask.\n(III) Less car will be seen on the roads of Delhi after verdict of High Court.",
+   "options": {
+    "A": "Only III",
+    "B": "Only I and II",
+    "C": "Only II and III",
+    "D": "Only II",
+    "E": "All I, II & III"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (10-10): Dismissing four petitions challenging the collection of fine in cars when the\ndrivers were found without a mask, the Delhi high court said it is mandatory to wear a mask in a\nprivate car even when the driver is alone in the car, as a vehicle is considered a public place. The\nhigh court said a mask acts as Suraksha Kavach, which would prevent the spread of the deadly\nvirus.",
+   "explanation": "Option (I)-True-Reason: High court is giving\nassuming that all will follow the rules.\nOption (II)-True-Reason: High court is giving imp\nKavach”. Surely, people will get aware.\nOption (III)-False-Reason: Appeal to wear mask has\nroad. As there is not any lockdown or curfew."
+  },
+  {
+   "id": "2022-q11",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "If ‘K*B, N$K, M#N’, then how is B’s brother-in-law is related to V’s son-in-law?",
+   "options": {
+    "A": "Brother",
+    "B": "Son-in-law",
+    "C": "Grandson",
+    "D": "Father",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (11-13): Each of these questions is based on the given information:\nX@Y means X is son of Y\nX#Y means X is mother of Y\nX$Y means X is spouse of Y\nX%Y means X is daughter-in-law of Y\nX*Y means X is sister of Y\nX&Y means X is father of Y\nX+Y means X is grandmother of Y\nStatement: V$A+B, E&T, C#S*T, B@H%C$E",
+   "explanation": "B’s brother-in-law i.e., N is son-in-law of T who"
+  },
+  {
+   "id": "2022-q12",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "If R is niece of S, then what will come in blanks respectively?\nR__W@P__Q*W",
+   "options": {
+    "A": "+, %",
+    "B": "$, +",
+    "C": "$, #",
+    "D": "@, &",
+    "E": "%, #"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (11-13): Each of these questions is based on the given information:\nX@Y means X is son of Y\nX#Y means X is mother of Y\nX$Y means X is spouse of Y\nX%Y means X is daughter-in-law of Y\nX*Y means X is sister of Y\nX&Y means X is father of Y\nX+Y means X is grandmother of Y\nStatement: V$A+B, E&T, C#S*T, B@H%C$E",
+   "explanation": "verdict about the people in Delhi, it means they are\nportance to mask, they are terming it as “Suraksha\ns been done, but due to this car will not be less on the\nis V’s son-in-law."
+  },
+  {
+   "id": "2022-q13",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "If ‘Z*H’, then who among the following is sister-in-law of Z?",
+   "options": {
+    "A": "T",
+    "B": "None of these",
+    "C": "S",
+    "D": "H",
+    "E": "B"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (11-13): Each of these questions is based on the given information:\nX@Y means X is son of Y\nX#Y means X is mother of Y\nX$Y means X is spouse of Y\nX%Y means X is daughter-in-law of Y\nX*Y means X is sister of Y\nX&Y means X is father of Y\nX+Y means X is grandmother of Y\nStatement: V$A+B, E&T, C#S*T, B@H%C$E",
+   "explanation": "S is sister-in-law of Z."
+  },
+  {
+   "id": "2022-q14",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "What is the sum of the numbers of pencils of box E and box F?",
+   "options": {
+    "A": "54 pencils",
+    "B": "48 pencils",
+    "C": "42 pencils",
+    "D": "60 pencils",
+    "E": "72 pencils"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (14-15): Study the information carefully and answer the questions given below.\nFive boxes are placed one above the other in a stack. Box A is placed adjacent to box D. Box E is placed\nabove box C but not on the topmost position. Box D is not placed adjacent to box B. If box F is added to the\nstack, then the box F is placed below the box B. All the boxes contain different numbers of pencils in a\nconsecutive multiple of 6 from bottom to top. Box A contains 36 pencils and does not place at odd\nnumbered position when counts from the top. More than two boxes are placed above the box D. Total\nnumber of pencils is not more than 198. Neither box E nor box F is kept adjacent to box D."
+  },
+  {
+   "id": "2022-q15",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "How many boxes are placed between box D and box B?",
+   "options": {
+    "A": "One",
+    "B": "Three",
+    "C": "Four",
+    "D": "Can’t be determined",
+    "E": "Two"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (14-15): Study the information carefully and answer the questions given below.\nFive boxes are placed one above the other in a stack. Box A is placed adjacent to box D. Box E is placed\nabove box C but not on the topmost position. Box D is not placed adjacent to box B. If box F is added to the\nstack, then the box F is placed below the box B. All the boxes contain different numbers of pencils in a\nconsecutive multiple of 6 from bottom to top. Box A contains 36 pencils and does not place at odd\nnumbered position when counts from the top. More than two boxes are placed above the box D. Total\nnumber of pencils is not more than 198. Neither box E nor box F is kept adjacent to box D."
+  },
+  {
+   "id": "2022-q16",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following can be inferred from the given statement?\n(I) Government of New Zealand is aware and cautious for coronavirus cases.\n(II) Huge vaccination drive has been launched by Government of India.\n(III) India is among top 3 countries in world for positive cases of coronavirus.",
+   "options": {
+    "A": "Only II and III",
+    "B": "Only I and III",
+    "C": "Only II",
+    "D": "Only I",
+    "E": "All I, II and III"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (16-17): New Zealand on Thursday temporarily suspended entry for all travellers from\nIndia, including its own citizens, for about two weeks following a high number of positive\ncoronavirus cases arriving from the South Asian country. The move comes after New Zealand\nrecorded 23 new positive coronavirus cases at its border on Thursday, of which 17 were from\nIndia.",
+   "explanation": "Statement (I)-True-Reason: As mentioned in the above statement, after just 17 cases from India, New\nZealand has suspended flights. It clearly means they are aware and cautious too.\nStatement (II)-False-Reason: Vaccination is one of the most preventive measures against Coronavirus, but\nnothing has been mentioned in above statement. So, it can’t infer.\nStatement (III)-False-Reason: In Above statement, only thing is mentioned about India is New Zealand\ntemporarily suspended flight from India following a high number of positive coronavirus cases arriving\nfrom the South Asian country. It means cases in India is increasing but we can’t infer that India is among\ntop 3 countries."
+  },
+  {
+   "id": "2022-q17",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What may be the repercussions after precautionary step of New Zealand?\n(I) India will also suspend the flights coming from New Zealand on temporary basis.\n(II) India will ban the export and import from New Zealand.\n(III) New Zealand will feel safe after temporary suspension.",
+   "options": {
+    "A": "Only I and II",
+    "B": "Only III",
+    "C": "Only II and III",
+    "D": "Only I and III",
+    "E": "All I, II and III"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (16-17): New Zealand on Thursday temporarily suspended entry for all travellers from\nIndia, including its own citizens, for about two weeks following a high number of positive\ncoronavirus cases arriving from the South Asian country. The move comes after New Zealand\nrecorded 23 new positive coronavirus cases at its border on Thursday, of which 17 were from\nIndia.",
+   "explanation": "Statement (I)-False-Reason: New Zealand has taken the action in surge of increasing cases of\ncoronavirus in India. It’s not a cold war or tit for tat situation.\nStatement (II)-False-Reason: New Zealand has just taken a precautionary measure to control covid-19. So,\nIndia will not take this extreme course of action.\nStatement (III)-True-Reason: As at border out of 23 positive 17 are from India. So, if after this temporary\nsuspension New Zealand will obviously feel safe."
+  },
+  {
+   "id": "2022-q18",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Find the direction of D’s final position with respect to A’s final position.",
+   "options": {
+    "A": "North-east",
+    "B": "North",
+    "C": "South-west",
+    "D": "None of these",
+    "E": "South-east"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (18-21): Read the given information carefully and answer the related questions:\nSix persons A, B, C, D, E and F stand in a row in the same order from right to left. Three of them face south\nand three face north direction. Consecutive distance between any two persons is 8m. They all start\nwalking either in north or south direction, covering some certain distances, then reach their final\npositions.\nA walks 14m in a certain direction and then turns right and walks 20m to reach his final position. C walks\n10m in certain direction and then turns left and walks 6m to reach his final destination. E walks 6m in a\ncertain direction and then turns left and walks 8m to reach his final position. F walks 8m in certain\ndirection and then turns left and walks 22m to reach his final position. D walks 16m in a certain direction\nand then turns right and walks 6m to reach his final position. B walks 12m north and then turns left and\nwalks certain meter to reach his final position which is in the south of D’s final position. C’s final\ndestination is not in south-east of F’s final destination."
+  },
+  {
+   "id": "2022-q19",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who walks 2nd highest distance among all persons?",
+   "options": {
+    "A": "A",
+    "B": "C",
+    "C": "B",
+    "D": "None of these",
+    "E": "F"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (18-21): Read the given information carefully and answer the related questions:\nSix persons A, B, C, D, E and F stand in a row in the same order from right to left. Three of them face south\nand three face north direction. Consecutive distance between any two persons is 8m. They all start\nwalking either in north or south direction, covering some certain distances, then reach their final\npositions.\nA walks 14m in a certain direction and then turns right and walks 20m to reach his final position. C walks\n10m in certain direction and then turns left and walks 6m to reach his final destination. E walks 6m in a\ncertain direction and then turns left and walks 8m to reach his final position. F walks 8m in certain\ndirection and then turns left and walks 22m to reach his final position. D walks 16m in a certain direction\nand then turns right and walks 6m to reach his final position. B walks 12m north and then turns left and\nwalks certain meter to reach his final position which is in the south of D’s final position. C’s final\ndestination is not in south-east of F’s final destination."
+  },
+  {
+   "id": "2022-q20",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "E’s initial position is in which direction of B’s final position?",
+   "options": {
+    "A": "North-east",
+    "B": "South",
+    "C": "South-west",
+    "D": "None of these",
+    "E": "South-east"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (18-21): Read the given information carefully and answer the related questions:\nSix persons A, B, C, D, E and F stand in a row in the same order from right to left. Three of them face south\nand three face north direction. Consecutive distance between any two persons is 8m. They all start\nwalking either in north or south direction, covering some certain distances, then reach their final\npositions.\nA walks 14m in a certain direction and then turns right and walks 20m to reach his final position. C walks\n10m in certain direction and then turns left and walks 6m to reach his final destination. E walks 6m in a\ncertain direction and then turns left and walks 8m to reach his final position. F walks 8m in certain\ndirection and then turns left and walks 22m to reach his final position. D walks 16m in a certain direction\nand then turns right and walks 6m to reach his final position. B walks 12m north and then turns left and\nwalks certain meter to reach his final position which is in the south of D’s final position. C’s final\ndestination is not in south-east of F’s final destination."
+  },
+  {
+   "id": "2022-q21",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Find the difference between the distance walked by C and F.",
+   "options": {
+    "A": "10m",
+    "B": "12m",
+    "C": "None of these",
+    "D": "14m",
+    "E": "8m"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (18-21): Read the given information carefully and answer the related questions:\nSix persons A, B, C, D, E and F stand in a row in the same order from right to left. Three of them face south\nand three face north direction. Consecutive distance between any two persons is 8m. They all start\nwalking either in north or south direction, covering some certain distances, then reach their final\npositions.\nA walks 14m in a certain direction and then turns right and walks 20m to reach his final position. C walks\n10m in certain direction and then turns left and walks 6m to reach his final destination. E walks 6m in a\ncertain direction and then turns left and walks 8m to reach his final position. F walks 8m in certain\ndirection and then turns left and walks 22m to reach his final position. D walks 16m in a certain direction\nand then turns right and walks 6m to reach his final position. B walks 12m north and then turns left and\nwalks certain meter to reach his final position which is in the south of D’s final position. C’s final\ndestination is not in south-east of F’s final destination."
+  },
+  {
+   "id": "2022-q22",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "A certain number of persons sit in line facing north. Then, how many persons sit between P\nand C?\nStatement I: K sits second to the right of B. Two persons sit between K and P. Only one person sits\nbetween B and T.\nStatement II: N is the only person sits to the right of P. The number of persons sits between K and N is one\nmore than the number of persons sits between D and T.\nStatement III: F sits adjacent to D who sits fourth to the right of C.",
+   "options": {
+    "A": "If the data in statement I and II together are sufficient to answer the question, while the data in\nstatement III are not required to answer the question.",
+    "B": "If the data in all the statements, I, II and III even together are not sufficient to answer the question.",
+    "C": "If the data in statement II and III are sufficient to answer the question, while the data in statement I\nare not required to answer the question.",
+    "D": "If the data in all three statements I, II and III together are necessary to answer the question.",
+    "E": "If the data in statement I and III together are sufficient to answer the question, while the data in\nstatement II are not required to answer the question"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (22-24): Each of the questions below, consist of a question and three statements\nnumbered I, II and III. You have to decide whether the data provided in the statements are\nsufficient to answer the question. Read the three statements and Give answer"
+  },
+  {
+   "id": "2022-q23",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Eight cars are parked at different directions with respect to each other. At which direction is\ncar F is parked with respect to car C?\nStatement I: Car A is parked in the north of car B which is parked in the south of car C. Car E is parked in\nthe east of car C.\nStatement II: Car D is parked in the south west of car A which is parked in the north west of car G. Car F is\nin the north east of car E.\nStatement III: Car G is parked in the north of car E and to the west of car F. Car C is parked in the south of\ncar A.",
+   "options": {
+    "A": "If the data in statement I and II together are sufficient to answer the question, while the data in\nstatement III are not required to answer the question.",
+    "B": "If the data in all the statements, I, II and III even together are not sufficient to answer the question.",
+    "C": "If the data in statement II and III are sufficient to answer the question, while the data in statement I\nare not required to answer the question.",
+    "D": "If the data in all three statements I, II and III together are necessary to answer the question.",
+    "E": "If the data in statement I and III together are sufficient to answer the question, while the data in\nstatement II are not required to answer the question"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (22-24): Each of the questions below, consist of a question and three statements\nnumbered I, II and III. You have to decide whether the data provided in the statements are\nsufficient to answer the question. Read the three statements and Give answer"
+  },
+  {
+   "id": "2022-q24",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "In a family of nine members. How N is related to J?\nStatement I: P is spouse of J who has only two children. K is grandchild of P. V is the sister-in-law of B.\nStatement II: B is the only son of J. L has no siblings. K is nephew of R and brother-in-law of V\nStatement III: L is sister-in-law of R. R is the only sibling of B. C is brother-in-law of B. N is niece of R.",
+   "options": {
+    "A": "If the data in statement I and II together are sufficient to answer the question, while the data in\nstatement III are not required to answer the question.",
+    "B": "If the data in all the statements, I, II and III even together are not sufficient to answer the question.",
+    "C": "If the data in statement II and III are sufficient to answer the question, while the data in statement I\nare not required to answer the question.",
+    "D": "If the data in all three statements I, II and III together are necessary to answer the question.",
+    "E": "If the data in statement I and III together are sufficient to answer the question, while the data in\nstatement II are not required to answer the question"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (22-24): Each of the questions below, consist of a question and three statements\nnumbered I, II and III. You have to decide whether the data provided in the statements are\nsufficient to answer the question. Read the three statements and Give answer"
+  },
+  {
+   "id": "2022-q25",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who attended the cooking class on Thursday?",
+   "options": {
+    "A": "P",
+    "B": "U",
+    "C": "R",
+    "D": "S",
+    "E": "T"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (25-29): Study the information carefully and answer the questions given below.\nSeven friends - P, Q, R, S, T, U, and V - went to attend a cooking class for a week from Monday to Sunday,\nnot necessarily in the same order. Each person prepared a different number of dishes during these\nclasses.\nQ prepared the most dishes. The person who prepared the least dishes attended immediately after R.S\nprepared the 2ndmost dishes and attended on Sunday. T and the person who prepared the second-most\ndishes attended on consecutive days. Q prepared 5 dishes more than T who prepared 6 dishes more than\nP. P attended the classes immediately after the person who prepared 9 dishes. The person who prepared\n10 dishes attended immediately before the person who prepared 8 dishes. Q attended on Wednesday,\nwhile V attended on Friday. There were 2 people between R and the person who prepared 6 dishes. Only\nOne person prepared half number of dishes than the other one."
+  },
+  {
+   "id": "2022-q26",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who prepared the least number of dishes?",
+   "options": {
+    "A": "P",
+    "B": "V",
+    "C": "R",
+    "D": "None of these",
+    "E": "T"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (25-29): Study the information carefully and answer the questions given below.\nSeven friends - P, Q, R, S, T, U, and V - went to attend a cooking class for a week from Monday to Sunday,\nnot necessarily in the same order. Each person prepared a different number of dishes during these\nclasses.\nQ prepared the most dishes. The person who prepared the least dishes attended immediately after R.S\nprepared the 2ndmost dishes and attended on Sunday. T and the person who prepared the second-most\ndishes attended on consecutive days. Q prepared 5 dishes more than T who prepared 6 dishes more than\nP. P attended the classes immediately after the person who prepared 9 dishes. The person who prepared\n10 dishes attended immediately before the person who prepared 8 dishes. Q attended on Wednesday,\nwhile V attended on Friday. There were 2 people between R and the person who prepared 6 dishes. Only\nOne person prepared half number of dishes than the other one."
+  },
+  {
+   "id": "2022-q27",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who attended the cooking class on two days after P?",
+   "options": {
+    "A": "S",
+    "B": "Q",
+    "C": "R",
+    "D": "U",
+    "E": "T"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (25-29): Study the information carefully and answer the questions given below.\nSeven friends - P, Q, R, S, T, U, and V - went to attend a cooking class for a week from Monday to Sunday,\nnot necessarily in the same order. Each person prepared a different number of dishes during these\nclasses.\nQ prepared the most dishes. The person who prepared the least dishes attended immediately after R.S\nprepared the 2ndmost dishes and attended on Sunday. T and the person who prepared the second-most\ndishes attended on consecutive days. Q prepared 5 dishes more than T who prepared 6 dishes more than\nP. P attended the classes immediately after the person who prepared 9 dishes. The person who prepared\n10 dishes attended immediately before the person who prepared 8 dishes. Q attended on Wednesday,\nwhile V attended on Friday. There were 2 people between R and the person who prepared 6 dishes. Only\nOne person prepared half number of dishes than the other one."
+  },
+  {
+   "id": "2022-q28",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a\nfollowing does not belong to that group?",
+   "options": {
+    "A": "S",
+    "B": "P",
+    "C": "T",
+    "D": "V",
+    "E": "R"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (25-29): Study the information carefully and answer the questions given below.\nSeven friends - P, Q, R, S, T, U, and V - went to attend a cooking class for a week from Monday to Sunday,\nnot necessarily in the same order. Each person prepared a different number of dishes during these\nclasses.\nQ prepared the most dishes. The person who prepared the least dishes attended immediately after R.S\nprepared the 2ndmost dishes and attended on Sunday. T and the person who prepared the second-most\ndishes attended on consecutive days. Q prepared 5 dishes more than T who prepared 6 dishes more than\nP. P attended the classes immediately after the person who prepared 9 dishes. The person who prepared\n10 dishes attended immediately before the person who prepared 8 dishes. Q attended on Wednesday,\nwhile V attended on Friday. There were 2 people between R and the person who prepared 6 dishes. Only\nOne person prepared half number of dishes than the other one.",
+   "explanation": "Except R all of them prepared dishes in even number."
+  },
+  {
+   "id": "2022-q29",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many persons attend class between",
+   "options": {
+    "A": "4",
+    "B": "2",
+    "C": "3",
+    "D": "1",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (25-29): Study the information carefully and answer the questions given below.\nSeven friends - P, Q, R, S, T, U, and V - went to attend a cooking class for a week from Monday to Sunday,\nnot necessarily in the same order. Each person prepared a different number of dishes during these\nclasses.\nQ prepared the most dishes. The person who prepared the least dishes attended immediately after R.S\nprepared the 2ndmost dishes and attended on Sunday. T and the person who prepared the second-most\ndishes attended on consecutive days. Q prepared 5 dishes more than T who prepared 6 dishes more than\nP. P attended the classes immediately after the person who prepared 9 dishes. The person who prepared\n10 dishes attended immediately before the person who prepared 8 dishes. Q attended on Wednesday,\nwhile V attended on Friday. There were 2 people between R and the person who prepared 6 dishes. Only\nOne person prepared half number of dishes than the other one."
+  },
+  {
+   "id": "2022-q31",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "certain way and hence form a group. Which of the\nP and the one who prepared the 2nd most dishes?\nns, the symbols- &, @, % and $ are used with the\neach of the questions given below statements are\nke the given statements to be true even if they seem\ns. Read all the conclusions and then decide which of\nthe given statements regarding commonly known",
+   "options": {
+    "A": "Both I and II",
+    "B": "Only I",
+    "C": "Both II and III",
+    "D": "Only IV",
+    "E": "Only III"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (30-32): In the following question\nfollowing meanings as illustrated below. In\nfollowed by some conclusions. You have to tak\nto be at variance from commonly known facts\nthe given conclusions logically follows from\nfacts.\nA@B means “All A are B”\nA&B means “Only a few A are B”\nA$B means “No A is B”\nA%B means “Some A is B”"
+  },
+  {
+   "id": "2022-q33",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "What is the total number of pencils in the boxes which are placed 3rd from bottom in each\nstack?",
+   "options": {
+    "A": "78",
+    "B": "60",
+    "C": "53",
+    "D": "71",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (33-37): Read the given information carefully and answer the questions based on it:\nSome boxes are placed one above other in three stacks C, K and T (west to east in same order). None of\nthe stack contains more than six boxes. Two boxes are placed below box D. Box Y is not in the same stack\nof box D. Box W is in the west of box Y but not in stack K. Box L is placed three places above box W. Same\nnumber of boxes are placed above and below box D and box L respectively. Total number of boxes in the\nstack in which box R is placed is half the number of boxes placed in the stack in which box G is placed.\nOnly box J is placed just above box R. Box U is in immediate north-east of box F which is in the west of box\nJ. Number of boxes in stack C is equal to the number of boxes placed between box G and box S.\nThe boxes in each stack contains some number of pencils. The number of pencils is the consecutive\nmultiple of 5, 6 and 7 from bottom to top. Now, some new boxes are entered in these stacks. Box M is in\nthe south-west of box P and contains 21 pencils. The number of pencils in topmost box of stack C is 7/3 of\nthe number of pencils in lowermost box of stack T. Box A is not adjacent to box G but its number of pencils\nis one less than the total number of boxes in all the stack together."
+  },
+  {
+   "id": "2022-q34",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "Which of the following box contains 6th highest number of pencils and placed in which stack?",
+   "options": {
+    "A": "Box J, stack T",
+    "B": "Box F, stack C",
+    "C": "Box U, stack T",
+    "D": "Box P, stack K",
+    "E": "Box U, stack K"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (33-37): Read the given information carefully and answer the questions based on it:\nSome boxes are placed one above other in three stacks C, K and T (west to east in same order). None of\nthe stack contains more than six boxes. Two boxes are placed below box D. Box Y is not in the same stack\nof box D. Box W is in the west of box Y but not in stack K. Box L is placed three places above box W. Same\nnumber of boxes are placed above and below box D and box L respectively. Total number of boxes in the\nstack in which box R is placed is half the number of boxes placed in the stack in which box G is placed.\nOnly box J is placed just above box R. Box U is in immediate north-east of box F which is in the west of box\nJ. Number of boxes in stack C is equal to the number of boxes placed between box G and box S.\nThe boxes in each stack contains some number of pencils. The number of pencils is the consecutive\nmultiple of 5, 6 and 7 from bottom to top. Now, some new boxes are entered in these stacks. Box M is in\nthe south-west of box P and contains 21 pencils. The number of pencils in topmost box of stack C is 7/3 of\nthe number of pencils in lowermost box of stack T. Box A is not adjacent to box G but its number of pencils\nis one less than the total number of boxes in all the stack together."
+  },
+  {
+   "id": "2022-q35",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "How many boxes are placed in the stack where the number of pencils in each box is multiple\nof 6?",
+   "options": {
+    "A": "Six",
+    "B": "Five",
+    "C": "Four",
+    "D": "Three",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (33-37): Read the given information carefully and answer the questions based on it:\nSome boxes are placed one above other in three stacks C, K and T (west to east in same order). None of\nthe stack contains more than six boxes. Two boxes are placed below box D. Box Y is not in the same stack\nof box D. Box W is in the west of box Y but not in stack K. Box L is placed three places above box W. Same\nnumber of boxes are placed above and below box D and box L respectively. Total number of boxes in the\nstack in which box R is placed is half the number of boxes placed in the stack in which box G is placed.\nOnly box J is placed just above box R. Box U is in immediate north-east of box F which is in the west of box\nJ. Number of boxes in stack C is equal to the number of boxes placed between box G and box S.\nThe boxes in each stack contains some number of pencils. The number of pencils is the consecutive\nmultiple of 5, 6 and 7 from bottom to top. Now, some new boxes are entered in these stacks. Box M is in\nthe south-west of box P and contains 21 pencils. The number of pencils in topmost box of stack C is 7/3 of\nthe number of pencils in lowermost box of stack T. Box A is not adjacent to box G but its number of pencils\nis one less than the total number of boxes in all the stack together."
+  },
+  {
+   "id": "2022-q36",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "Which of the following statement is true?",
+   "options": {
+    "A": "Box A and box D are not in the same stack",
+    "B": "The box placed immediate below box R contains more pencils than box F",
+    "C": "No box is placed in east of box P",
+    "D": "Five boxes are placed in stack C",
+    "E": "Box U is placed above box Y in same stack"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (33-37): Read the given information carefully and answer the questions based on it:\nSome boxes are placed one above other in three stacks C, K and T (west to east in same order). None of\nthe stack contains more than six boxes. Two boxes are placed below box D. Box Y is not in the same stack\nof box D. Box W is in the west of box Y but not in stack K. Box L is placed three places above box W. Same\nnumber of boxes are placed above and below box D and box L respectively. Total number of boxes in the\nstack in which box R is placed is half the number of boxes placed in the stack in which box G is placed.\nOnly box J is placed just above box R. Box U is in immediate north-east of box F which is in the west of box\nJ. Number of boxes in stack C is equal to the number of boxes placed between box G and box S.\nThe boxes in each stack contains some number of pencils. The number of pencils is the consecutive\nmultiple of 5, 6 and 7 from bottom to top. Now, some new boxes are entered in these stacks. Box M is in\nthe south-west of box P and contains 21 pencils. The number of pencils in topmost box of stack C is 7/3 of\nthe number of pencils in lowermost box of stack T. Box A is not adjacent to box G but its number of pencils\nis one less than the total number of boxes in all the stack together."
+  },
+  {
+   "id": "2022-q37",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "Which of the following box is not placed in the same stack of box M?",
+   "options": {
+    "A": "The box contains 14 pencils",
+    "B": "The box which is north-west of box D",
+    "C": "The box which is two boxes below box F",
+    "D": "The box which is placed in the stack containing least number of boxes",
+    "E": "The box which is 4th from bottom but in the stack of box U"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (33-37): Read the given information carefully and answer the questions based on it:\nSome boxes are placed one above other in three stacks C, K and T (west to east in same order). None of\nthe stack contains more than six boxes. Two boxes are placed below box D. Box Y is not in the same stack\nof box D. Box W is in the west of box Y but not in stack K. Box L is placed three places above box W. Same\nnumber of boxes are placed above and below box D and box L respectively. Total number of boxes in the\nstack in which box R is placed is half the number of boxes placed in the stack in which box G is placed.\nOnly box J is placed just above box R. Box U is in immediate north-east of box F which is in the west of box\nJ. Number of boxes in stack C is equal to the number of boxes placed between box G and box S.\nThe boxes in each stack contains some number of pencils. The number of pencils is the consecutive\nmultiple of 5, 6 and 7 from bottom to top. Now, some new boxes are entered in these stacks. Box M is in\nthe south-west of box P and contains 21 pencils. The number of pencils in topmost box of stack C is 7/3 of\nthe number of pencils in lowermost box of stack T. Box A is not adjacent to box G but its number of pencils\nis one less than the total number of boxes in all the stack together."
+  },
+  {
+   "id": "2022-q38",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the total distance Rohit needs to travel from point A to point G?",
+   "options": {
+    "A": "29 km",
+    "B": "31 km",
+    "C": "34 km",
+    "D": "36 km",
+    "E": "38 km"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (38-40): Study the information carefully and answer the questions given below.\nRohit is standing at point A and wants to reach point E. He can only move in a straight line, but there are\nobstacles in his path. Rohit first moves 4 km towards the north and reaches point B. From there, he turns\nleft and moves 3 km towards the west and reaches point C. He then turns left again and moves 5 km\ntowards the south and reaches point D. Finally, he turns right and moves 8 km and reaches point E. Sonia\nwants to travel from point E to point A, but there is an additional obstacle in her path. There is a\nmountain between points E and A, which she cannot cross. Sonia first moves 5 km towards the south\nfrom point E and reaches point F. From there, she turns right and moves 6 km and reaches point G. She\nthen turns left and moves 7 km towards the south and reaches point H. Finally, she turns right and moves\n3 km and reaches point I. From point I, Sonia needs to reach point A, with shortest distance."
+  },
+  {
+   "id": "2022-q39",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the shortest distance between point A and point I?",
+   "options": {
+    "A": "26km",
+    "B": "√469km",
+    "C": "24km",
+    "D": "√569km",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (38-40): Study the information carefully and answer the questions given below.\nRohit is standing at point A and wants to reach point E. He can only move in a straight line, but there are\nobstacles in his path. Rohit first moves 4 km towards the north and reaches point B. From there, he turns\nleft and moves 3 km towards the west and reaches point C. He then turns left again and moves 5 km\ntowards the south and reaches point D. Finally, he turns right and moves 8 km and reaches point E. Sonia\nwants to travel from point E to point A, but there is an additional obstacle in her path. There is a\nmountain between points E and A, which she cannot cross. Sonia first moves 5 km towards the south\nfrom point E and reaches point F. From there, she turns right and moves 6 km and reaches point G. She\nthen turns left and moves 7 km towards the south and reaches point H. Finally, she turns right and moves\n3 km and reaches point I. From point I, Sonia needs to reach point A, with shortest distance."
+  },
+  {
+   "id": "2022-q40",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "If Kavita is in north of point G and west of point A then in\nto point D?",
+   "options": {
+    "A": "North-east",
+    "B": "South",
+    "C": "North-west",
+    "D": "South-east",
+    "E": "South-west"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (38-40): Study the information carefully and answer the questions given below.\nRohit is standing at point A and wants to reach point E. He can only move in a straight line, but there are\nobstacles in his path. Rohit first moves 4 km towards the north and reaches point B. From there, he turns\nleft and moves 3 km towards the west and reaches point C. He then turns left again and moves 5 km\ntowards the south and reaches point D. Finally, he turns right and moves 8 km and reaches point E. Sonia\nwants to travel from point E to point A, but there is an additional obstacle in her path. There is a\nmountain between points E and A, which she cannot cross. Sonia first moves 5 km towards the south\nfrom point E and reaches point F. From there, she turns right and moves 6 km and reaches point G. She\nthen turns left and moves 7 km towards the south and reaches point H. Finally, she turns right and moves\n3 km and reaches point I. From point I, Sonia needs to reach point A, with shortest distance."
+  },
+  {
+   "id": "2022-q41",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Number Series",
+   "question": "Subsequent terms in all the given three number series\nthan the square of consecutive odd numbers”.\nWhich of the following series does not follow the pattern?",
+   "options": {
+    "A": "Only C",
+    "B": "Only A",
+    "C": "Both A and C",
+    "D": "Both B and C",
+    "E": "None of these"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q44",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If we multiply equation 2 by 3z and add 1\nthen find the resultant number?",
+   "options": {
+    "A": "4",
+    "B": "3",
+    "C": "2",
+    "D": "0",
+    "E": "None of the above"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (44-45): Read the following quadric\nbelow.\nNote: Roots of the equation 1 are ‘x’ and ‘y’ and the"
+  },
+  {
+   "id": "2022-q46",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the value of ‘a’.",
+   "options": {
+    "A": "13",
+    "B": "14",
+    "C": "12",
+    "D": "10",
+    "E": "15"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (46-47): Read the following quadric\nbelow.\nEquation 1: ax² + bx + c = 0\nEquation 2: dy² + ey + c = 0\nNote:\n(i) c is a single digit prime number greater than 2\n(ii) d and b are two digits prime number less than 2\n(iii) d is greater than 11\n(iv) b is greater than d\n(v) Smallest roots of both the equation are same\n(vi) No root is irrational\n(vii) e = b + 1\n(viii) 3c is greater than b"
+  },
+  {
+   "id": "2022-q47",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the value of ‘d× e’.",
+   "options": {
+    "A": "190",
+    "B": "196",
+    "C": "225",
+    "D": "250",
+    "E": "260\nequation carefully and answer the questions given\nroots of equation 2 are ‘x’ and ‘y – x’.\nin the smallest root of the equation newly formed,\nequation carefully and answer the questions given"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (46-47): Read the following quadric\nbelow.\nEquation 1: ax² + bx + c = 0\nEquation 2: dy² + ey + c = 0\nNote:\n(i) c is a single digit prime number greater than 2\n(ii) d and b are two digits prime number less than 2\n(iii) d is greater than 11\n(iv) b is greater than d\n(v) Smallest roots of both the equation are same\n(vi) No root is irrational\n(vii) e = b + 1\n(viii) 3c is greater than b"
+  },
+  {
+   "id": "2022-q49",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If the number of girls in class P is 25% of the number o\ndifference between the total students in class P and Q.",
+   "options": {
+    "A": "15",
+    "B": "25",
+    "C": "20",
+    "D": "10",
+    "E": "5\nnumber of boys on (Y – axis) and\nty of selecting a girl from R would be\ns in class R. If the number of boys in\nof girls are same as that of Q, then\nof boys in the class P, then find the"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (48-51): The scatter chart given below shows the\nnumber of girls (X – axis) in three different class of P, Q and R.\nNOTE: If there were 10 more girls in class R then the probabilit\n40%"
+  },
+  {
+   "id": "2022-q50",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If 11 % of students in class R opt science stream and the ratio of boys and girls is 7:3 and the\n𝟗\n𝟐\ngirls who opt science stream in class R is 16 % of total girls in Q, then find the total number of\n𝟑\nstudent in class Q.",
+   "options": {
+    "A": "27",
+    "B": "30",
+    "C": "25",
+    "D": "38",
+    "E": "35"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (48-51): The scatter chart given below shows the\nnumber of girls (X – axis) in three different class of P, Q and R.\nNOTE: If there were 10 more girls in class R then the probabilit\n40%"
+  },
+  {
+   "id": "2022-q51",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Number of girls in class P is 40% of the number of girls in R. If a teacher wants to make a two\ngroups (A and B) from class R and P respectively such that in group A two girls and one boy are\nselected and in group B two girls and one boy are slected. Find the difference between the number\nof ways he can make such group from each class.",
+   "options": {
+    "A": "20760",
+    "B": "22350",
+    "C": "21350",
+    "D": "22560",
+    "E": "23460"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (48-51): The scatter chart given below shows the\nnumber of girls (X – axis) in three different class of P, Q and R.\nNOTE: If there were 10 more girls in class R then the probabilit\n40%"
+  },
+  {
+   "id": "2022-q52",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Number of plastic toys sold by both is what percentage more/less than the wooden toys sold\nby both.",
+   "options": {
+    "A": "45%",
+    "B": "38%",
+    "C": "40%",
+    "D": "50%",
+    "E": "48%"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (52-54): Read the paragraph carefully and answer the questions given below :\nRahul and Ram have sold some wooden and plastic toys. Selling price of each wooden toy sold by Rahul\nand Ram is equal and total number of toys sold by Ram is 100. Selling price of each plastic toy sold by ram\nand rahul is equal and the selling price of each wooden toy is two times the selling price of each plastic\ntoy. Number of plastic toys sold by Rahul is 37.5% of the wooden toys sold by him. Number of wooden\n2\ntoys sold by Rahul is 66 % that of toys sold by Ram. Number of plastic toys sold by Ram is equal to the\n3\nnumber of wooden toys sold by Rahul."
+  },
+  {
+   "id": "2022-q53",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If the selling price of each wooden toys sold is Rs 120, then find the difference between the\nrevenue of Rahul to the revenue of Ram by selling both types of toys (Note: Ram & Rahul sold all\nthe plastic & wooden toys).",
+   "options": {
+    "A": "Rs. 3500",
+    "B": "Rs. 4900",
+    "C": "Rs. 3900",
+    "D": "Rs. 3000",
+    "E": "Rs. 5000"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (52-54): Read the paragraph carefully and answer the questions given below :\nRahul and Ram have sold some wooden and plastic toys. Selling price of each wooden toy sold by Rahul\nand Ram is equal and total number of toys sold by Ram is 100. Selling price of each plastic toy sold by ram\nand rahul is equal and the selling price of each wooden toy is two times the selling price of each plastic\ntoy. Number of plastic toys sold by Rahul is 37.5% of the wooden toys sold by him. Number of wooden\n2\ntoys sold by Rahul is 66 % that of toys sold by Ram. Number of plastic toys sold by Ram is equal to the\n3\nnumber of wooden toys sold by Rahul."
+  },
+  {
+   "id": "2022-q54",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the ratio of the wooden toys sold by Rahul",
+   "options": {
+    "A": "3:2",
+    "B": "5:3",
+    "C": "1:1",
+    "D": "2:5",
+    "E": "2:3"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (52-54): Read the paragraph carefully and answer the questions given below :\nRahul and Ram have sold some wooden and plastic toys. Selling price of each wooden toy sold by Rahul\nand Ram is equal and total number of toys sold by Ram is 100. Selling price of each plastic toy sold by ram\nand rahul is equal and the selling price of each wooden toy is two times the selling price of each plastic\ntoy. Number of plastic toys sold by Rahul is 37.5% of the wooden toys sold by him. Number of wooden\n2\ntoys sold by Rahul is 66 % that of toys sold by Ram. Number of plastic toys sold by Ram is equal to the\n3\nnumber of wooden toys sold by Rahul."
+  },
+  {
+   "id": "2022-q55",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If the series\nof P.",
+   "options": {
+    "A": "3.5",
+    "B": "3.75",
+    "C": "4",
+    "D": "5",
+    "E": "2.75"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (55-57): Read the following table carefully\nIn the table some numbers are given and the probability"
+  },
+  {
+   "id": "2022-q56",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If R = 5Q – 20, then find the value of R.",
+   "options": {
+    "A": "3",
+    "B": "8",
+    "C": "4",
+    "D": "5",
+    "E": "2"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (55-57): Read the following table carefully\nIn the table some numbers are given and the probability"
+  },
+  {
+   "id": "2022-q58",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If 3x ml mixture was sold and of milk & 2x ml of water is added in the vessel, then how\nmuch volume of vessel is filled in cm cube?",
+   "options": {
+    "A": "113",
+    "B": "111",
+    "C": "130",
+    "D": "125",
+    "E": "120"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (58-60): Read the information carefully and answer the following question given below.\nA right circular cylindrical vessel was filled with milk and water in the ratio 4: 5. If x ml of mixture was\nsold and replaced with x ml of pure milk , then the ratio of milk to water in the final mixture becomes 57:\n60. The quantity of mixture sold is 108 ml less than the initial quantity of mixture in the vessel."
+  },
+  {
+   "id": "2022-q59",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the quantity of milk in the final mixture.",
+   "options": {
+    "A": "59 ml",
+    "B": "36 ml",
+    "C": "57 ml",
+    "D": "67 ml",
+    "E": "89 ml"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (58-60): Read the information carefully and answer the following question given below.\nA right circular cylindrical vessel was filled with milk and water in the ratio 4: 5. If x ml of mixture was\nsold and replaced with x ml of pure milk , then the ratio of milk to water in the final mixture becomes 57:\n60. The quantity of mixture sold is 108 ml less than the initial quantity of mixture in the vessel."
+  },
+  {
+   "id": "2022-q60",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If the radius of vessel is 0.7 cm and 37 cm³ of the vessel is empty, then find the height of the\nvessel.",
+   "options": {
+    "A": "150 cm",
+    "B": "200 cm",
+    "C": "100 cm",
+    "D": "130 cm",
+    "E": "195 cm"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (58-60): Read the information carefully and answer the following question given below.\nA right circular cylindrical vessel was filled with milk and water in the ratio 4: 5. If x ml of mixture was\nsold and replaced with x ml of pure milk , then the ratio of milk to water in the final mixture becomes 57:\n60. The quantity of mixture sold is 108 ml less than the initial quantity of mixture in the vessel."
+  },
+  {
+   "id": "2022-q61",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Rahul invested in a bank at a rate of R% compound annually for t years. Find the value of t?\nStatement (I): Raj invested Rs. 10,000 in scheme A at a rate of R% at a simple interest for 3 years then he\ngets Rs. 3000 as an interest.\nStatement (II): If Rahul invested certain amount at a compound interest for t years at the rate of X%,\nthen he gets Rs.1900 less interest than the interest he got when he invested same amount at simple\ninterest at same rate for 4 years.",
+   "options": {
+    "A": "Neither statement (I) nor statement (II) by itself is sufficient to answer the question.",
+    "B": "Statement (II) alone is sufficient to answer the question but statement (I) alone is not sufficient to\nanswer the question.",
+    "C": "Either statement (I) or statement (II) by itself is sufficient to answer the question.",
+    "D": "Both the statements taken together are necessary to answer the questions, but neither of the\nstatements alone is sufficient to answer the question.",
+    "E": "Statement (I) alone is sufficient to answer the question but statement (II) alone is not sufficient to\nanswer the questions"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (61-63): The following questions are accompanied by two statements i.e. statement (I)\nand statement (II). You have to determine which statement (s) is/are sufficient/necessary to\nanswer the questions."
+  },
+  {
+   "id": "2022-q62",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "The ratio of the efficiency of A to B to do a certain work is 5: 2 respectively. A takes X hour to\ncomplete the work and C destroys the work in X + 5 hour. If all them started doing the work at 7\na.m. and completed the work at 1 p.m. & C works only for A hours, then find the time taken by C\nalone to destroy the completed work completely.\nStatement (I): A can do the 8/9th of the work in 16 hrs.\nStatement (II): Efficiency of B to C is 5:1.",
+   "options": {
+    "A": "Neither statement (I) nor statement (II) by itself is sufficient to answer the question.",
+    "B": "Statement (II) alone is sufficient to answer the question but statement (I) alone is not sufficient to\nanswer the question.",
+    "C": "Either statement (I) or statement (II) by itself is sufficient to answer the question.",
+    "D": "Both the statements taken together are necessary to answer the questions, but neither of the\nstatements alone is sufficient to answer the question.",
+    "E": "Statement (I) alone is sufficient to answer the question but statement (II) alone is not sufficient to\nanswer the questions"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (61-63): The following questions are accompanied by two statements i.e. statement (I)\nand statement (II). You have to determine which statement (s) is/are sufficient/necessary to\nanswer the questions."
+  },
+  {
+   "id": "2022-q63",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Quadratic Equations",
+   "question": "Two equations are given below\nFind the sum of A, X and Y\nStatement (I) : Roots of the equation Xm³ + Ym² – 2m – 3 = 0 are (m-1) and (m+1)\nStatement (II) : A = Y + 5, 3X + A = 14",
+   "options": {
+    "A": "Neither statement (I) nor statement (II) by itself is sufficient to answer the question.",
+    "B": "Statement (II) alone is sufficient to answer the question but statement (I) alone is not sufficient to\nanswer the question.",
+    "C": "Either statement (I) or statement (II) by itself is sufficient to answer the question.",
+    "D": "Both the statements taken together are necessary to answer the questions, but neither of the\nstatements alone is sufficient to answer the question.",
+    "E": "Statement (I) alone is sufficient to answer the question but statement (II) alone is not sufficient to\nanswer the questions"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (61-63): The following questions are accompanied by two statements i.e. statement (I)\nand statement (II). You have to determine which statement (s) is/are sufficient/necessary to\nanswer the questions."
+  },
+  {
+   "id": "2022-q70",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Three trains T1, T2 and T3 leaves station X for station Y in equal time intervals, when three\ntrains reach station Y simultaneously and then they leave for station Z, which is 480 km away from\nstation Y. T1 reach station Z two hours after T2 and T3 turns back immediately towards station Y\nafter reaching station Z. T1 and T3 meet a point O, which is 160 km away from station Z and the\ndifference between speed of T1 & T3 is V km/hr. Find the time (in minutes) taken by T3 to reach\npoint O from station Y.",
+   "options": {
+    "A": "144",
+    "B": "240",
+    "C": "120",
+    "D": "180",
+    "E": "160"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2022-q71",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What are some of the concerns regarding the impact of IT on the economy and jobs?\n(i) IT may create a wider income gap between skilled and unskilled workers.\n(ii) IT may lead to the displacement of jobs due to automation and artificial intelligence.\n(iii) IT may create a skills gap and a demand for digital skills.",
+   "options": {
+    "A": "Only (i) and (ii)",
+    "B": "Only (iii)",
+    "C": "Only (i) and (iii)",
+    "D": "All of these",
+    "E": "Only (ii) and (iii)"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-78): Read the passage given below and answer the following questions.\nInformation technology has revolutionized the modern world, transforming how individuals and\norganizations communicate, learn, work, and entertain themselves. From the internet and mobile devices\nto cloud computing and artificial intelligence, IT has transformed virtually every aspect of human activity.\nAs such, it has created new opportunities and challenges, raising questions about privacy, security,\nintellectual property, and the digital divide. One of the most significant implications of IT is its impact on\nthe way we communicate and access information. With the advent of the internet and social media,\nindividuals can now connect with others, share their ideas, and access vast amounts of information from\nanywhere in the world. This has empowered individuals, democratized knowledge, and enabled new\nforms of collaboration and innovation. However, it has also created new risks, such as the spread of\nmisinformation, cyberbullying, and online harassment.\nAnother key implication of IT is its impact on the economy and the nature of work. With the rise of\nautomation and artificial intelligence, many jobs are becoming redundant, while new ones are emerging.\nThis has led to a widening skills gap and increased demand for digital skills. Moreover, the growing use of\nfreelancers and remote work has blurred the boundaries of traditional employment, raising questions\nabout labor rights and the gig economy. As such, policymakers and businesses must work together to\nensure that IT creates inclusive, equitable, and sustainable economic opportunities for all. With the\ninternet and various software tools, we can now access and process vast amounts of data quickly and\nefficiently. This has led to improvements in areas such as healthcare, education, and business. For\nexample, doctors can now access patient data remotely and collaborate with specialists from around the\nworld, while businesses can use data analytics to optimize their operations and reach new customers.\nHowever, with the benefits come concerns. One of the biggest challenges is data privacy and security. As\nmore and more personal information is stored and shared online, the risk of data breaches and identity\ntheft also increases. In addition, there are concerns about the impact of technology on jobs and the\neconomy. As automation and artificial intelligence become more prevalent, there is a risk of job\ndisplacement and a widening income gap between those who possess the necessary skills and those who\ndo not. In addition to its impact on communication and information access, information technology has\nalso transformed the business landscape. From e-commerce to supply chain management, digital\ntechnology has revolutionized how companies operate and interact with customers. By leveraging data\nanalytics and machine learning algorithms, businesses can now make data-driven decisions, personalize\ncustomer experiences, and optimize their operations for maximum efficiency.",
+   "explanation": "All statements (i), (ii) and (iii) are correct as they all reflect\nthe economy and jobs mentioned in the passage."
+  },
+  {
+   "id": "2022-q72",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is/are the potential benefit(s) of IT in healthcare?",
+   "options": {
+    "A": "Doctors can now access patient data remotely and collaborate with specialists.",
+    "B": "It has led to the spread of information and clinic installations in cities.",
+    "C": "It has created new economic opportunities for individuals and organizations.",
+    "D": "It has aggravated the need for digital skills in the healthcare sector.",
+    "E": "All of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-78): Read the passage given below and answer the following questions.\nInformation technology has revolutionized the modern world, transforming how individuals and\norganizations communicate, learn, work, and entertain themselves. From the internet and mobile devices\nto cloud computing and artificial intelligence, IT has transformed virtually every aspect of human activity.\nAs such, it has created new opportunities and challenges, raising questions about privacy, security,\nintellectual property, and the digital divide. One of the most significant implications of IT is its impact on\nthe way we communicate and access information. With the advent of the internet and social media,\nindividuals can now connect with others, share their ideas, and access vast amounts of information from\nanywhere in the world. This has empowered individuals, democratized knowledge, and enabled new\nforms of collaboration and innovation. However, it has also created new risks, such as the spread of\nmisinformation, cyberbullying, and online harassment.\nAnother key implication of IT is its impact on the economy and the nature of work. With the rise of\nautomation and artificial intelligence, many jobs are becoming redundant, while new ones are emerging.\nThis has led to a widening skills gap and increased demand for digital skills. Moreover, the growing use of\nfreelancers and remote work has blurred the boundaries of traditional employment, raising questions\nabout labor rights and the gig economy. As such, policymakers and businesses must work together to\nensure that IT creates inclusive, equitable, and sustainable economic opportunities for all. With the\ninternet and various software tools, we can now access and process vast amounts of data quickly and\nefficiently. This has led to improvements in areas such as healthcare, education, and business. For\nexample, doctors can now access patient data remotely and collaborate with specialists from around the\nworld, while businesses can use data analytics to optimize their operations and reach new customers.\nHowever, with the benefits come concerns. One of the biggest challenges is data privacy and security. As\nmore and more personal information is stored and shared online, the risk of data breaches and identity\ntheft also increases. In addition, there are concerns about the impact of technology on jobs and the\neconomy. As automation and artificial intelligence become more prevalent, there is a risk of job\ndisplacement and a widening income gap between those who possess the necessary skills and those who\ndo not. In addition to its impact on communication and information access, information technology has\nalso transformed the business landscape. From e-commerce to supply chain management, digital\ntechnology has revolutionized how companies operate and interact with customers. By leveraging data\nanalytics and machine learning algorithms, businesses can now make data-driven decisions, personalize\ncustomer experiences, and optimize their operations for maximum efficiency.",
+   "explanation": "Among the given alternatives, only option (a) is correct.\nincoherent with reference to the information provided. Refer\nparagraph for more clarity. Doctors can now access patient data r\nfrom around the world.\nconcerns regarding the impact of IT on\nWhile the rest of the statements are\nto the concluding lines of the second\nremotely and collaborate with specialists"
+  },
+  {
+   "id": "2022-q73",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How has the nature of work been affected by information technology?",
+   "options": {
+    "A": "Information technology has had a negligible impact on the nature of work, as most jobs still require\nhuman labor and cannot be automated.",
+    "B": "Information technology has had a largely positive impact on the nature of work, as it has enabled\ngreater productivity and the emergence of new jobs.",
+    "C": "The impact of information technology on the nature of work is difficult to assess, as it varies\ndepending on the sector and region.",
+    "D": "All of these",
+    "E": "Only (a) and (c)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-78): Read the passage given below and answer the following questions.\nInformation technology has revolutionized the modern world, transforming how individuals and\norganizations communicate, learn, work, and entertain themselves. From the internet and mobile devices\nto cloud computing and artificial intelligence, IT has transformed virtually every aspect of human activity.\nAs such, it has created new opportunities and challenges, raising questions about privacy, security,\nintellectual property, and the digital divide. One of the most significant implications of IT is its impact on\nthe way we communicate and access information. With the advent of the internet and social media,\nindividuals can now connect with others, share their ideas, and access vast amounts of information from\nanywhere in the world. This has empowered individuals, democratized knowledge, and enabled new\nforms of collaboration and innovation. However, it has also created new risks, such as the spread of\nmisinformation, cyberbullying, and online harassment.\nAnother key implication of IT is its impact on the economy and the nature of work. With the rise of\nautomation and artificial intelligence, many jobs are becoming redundant, while new ones are emerging.\nThis has led to a widening skills gap and increased demand for digital skills. Moreover, the growing use of\nfreelancers and remote work has blurred the boundaries of traditional employment, raising questions\nabout labor rights and the gig economy. As such, policymakers and businesses must work together to\nensure that IT creates inclusive, equitable, and sustainable economic opportunities for all. With the\ninternet and various software tools, we can now access and process vast amounts of data quickly and\nefficiently. This has led to improvements in areas such as healthcare, education, and business. For\nexample, doctors can now access patient data remotely and collaborate with specialists from around the\nworld, while businesses can use data analytics to optimize their operations and reach new customers.\nHowever, with the benefits come concerns. One of the biggest challenges is data privacy and security. As\nmore and more personal information is stored and shared online, the risk of data breaches and identity\ntheft also increases. In addition, there are concerns about the impact of technology on jobs and the\neconomy. As automation and artificial intelligence become more prevalent, there is a risk of job\ndisplacement and a widening income gap between those who possess the necessary skills and those who\ndo not. In addition to its impact on communication and information access, information technology has\nalso transformed the business landscape. From e-commerce to supply chain management, digital\ntechnology has revolutionized how companies operate and interact with customers. By leveraging data\nanalytics and machine learning algorithms, businesses can now make data-driven decisions, personalize\ncustomer experiences, and optimize their operations for maximum efficiency.",
+   "explanation": "By referring to the information given in the second paragraph, we can infer that information\ntechnology has had a largely positive impact on the nature of work, as it has enabled greater productivity\nand the emergence of new jobs. While some jobs may become obsolete, IT has created new opportunities\nand transformed how people work, communicate, and collaborate."
+  },
+  {
+   "id": "2022-q74",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is one of the benefits of IT in the business landscape?",
+   "options": {
+    "A": "It has led to the widening of the income gap between different skill sets.",
+    "B": "It has revolutionized how companies operate and interact with customers.",
+    "C": "It has created new forms of international collaboration and innovation.",
+    "D": "It has reduced the demand for digital skills in the job market.",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-78): Read the passage given below and answer the following questions.\nInformation technology has revolutionized the modern world, transforming how individuals and\norganizations communicate, learn, work, and entertain themselves. From the internet and mobile devices\nto cloud computing and artificial intelligence, IT has transformed virtually every aspect of human activity.\nAs such, it has created new opportunities and challenges, raising questions about privacy, security,\nintellectual property, and the digital divide. One of the most significant implications of IT is its impact on\nthe way we communicate and access information. With the advent of the internet and social media,\nindividuals can now connect with others, share their ideas, and access vast amounts of information from\nanywhere in the world. This has empowered individuals, democratized knowledge, and enabled new\nforms of collaboration and innovation. However, it has also created new risks, such as the spread of\nmisinformation, cyberbullying, and online harassment.\nAnother key implication of IT is its impact on the economy and the nature of work. With the rise of\nautomation and artificial intelligence, many jobs are becoming redundant, while new ones are emerging.\nThis has led to a widening skills gap and increased demand for digital skills. Moreover, the growing use of\nfreelancers and remote work has blurred the boundaries of traditional employment, raising questions\nabout labor rights and the gig economy. As such, policymakers and businesses must work together to\nensure that IT creates inclusive, equitable, and sustainable economic opportunities for all. With the\ninternet and various software tools, we can now access and process vast amounts of data quickly and\nefficiently. This has led to improvements in areas such as healthcare, education, and business. For\nexample, doctors can now access patient data remotely and collaborate with specialists from around the\nworld, while businesses can use data analytics to optimize their operations and reach new customers.\nHowever, with the benefits come concerns. One of the biggest challenges is data privacy and security. As\nmore and more personal information is stored and shared online, the risk of data breaches and identity\ntheft also increases. In addition, there are concerns about the impact of technology on jobs and the\neconomy. As automation and artificial intelligence become more prevalent, there is a risk of job\ndisplacement and a widening income gap between those who possess the necessary skills and those who\ndo not. In addition to its impact on communication and information access, information technology has\nalso transformed the business landscape. From e-commerce to supply chain management, digital\ntechnology has revolutionized how companies operate and interact with customers. By leveraging data\nanalytics and machine learning algorithms, businesses can now make data-driven decisions, personalize\ncustomer experiences, and optimize their operations for maximum efficiency.",
+   "explanation": "Among the given alternatives, only option (b) is correct. While the rest of the statements are\nincoherent with reference to the information provided. Refer to the seventh line of the third paragraph for\nmore clarity."
+  },
+  {
+   "id": "2022-q75",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is one of the biggest challenges posed by information technology?",
+   "options": {
+    "A": "Cyberbullying and online harassment with the advent of the internet and information technology.",
+    "B": "The widening income gap between those who possess the necessary skills and those who do not.",
+    "C": "Data privacy and security risks associated with storing and sharing personal information online.",
+    "D": "The risk of manual labor becoming redundant due to automation and artificial intelligence.",
+    "E": "IT professionals have become some of the most in-demand members of today's labor force."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (71-78): Read the passage given below and answer the following questions.\nInformation technology has revolutionized the modern world, transforming how individuals and\norganizations communicate, learn, work, and entertain themselves. From the internet and mobile devices\nto cloud computing and artificial intelligence, IT has transformed virtually every aspect of human activity.\nAs such, it has created new opportunities and challenges, raising questions about privacy, security,\nintellectual property, and the digital divide. One of the most significant implications of IT is its impact on\nthe way we communicate and access information. With the advent of the internet and social media,\nindividuals can now connect with others, share their ideas, and access vast amounts of information from\nanywhere in the world. This has empowered individuals, democratized knowledge, and enabled new\nforms of collaboration and innovation. However, it has also created new risks, such as the spread of\nmisinformation, cyberbullying, and online harassment.\nAnother key implication of IT is its impact on the economy and the nature of work. With the rise of\nautomation and artificial intelligence, many jobs are becoming redundant, while new ones are emerging.\nThis has led to a widening skills gap and increased demand for digital skills. Moreover, the growing use of\nfreelancers and remote work has blurred the boundaries of traditional employment, raising questions\nabout labor rights and the gig economy. As such, policymakers and businesses must work together to\nensure that IT creates inclusive, equitable, and sustainable economic opportunities for all. With the\ninternet and various software tools, we can now access and process vast amounts of data quickly and\nefficiently. This has led to improvements in areas such as healthcare, education, and business. For\nexample, doctors can now access patient data remotely and collaborate with specialists from around the\nworld, while businesses can use data analytics to optimize their operations and reach new customers.\nHowever, with the benefits come concerns. One of the biggest challenges is data privacy and security. As\nmore and more personal information is stored and shared online, the risk of data breaches and identity\ntheft also increases. In addition, there are concerns about the impact of technology on jobs and the\neconomy. As automation and artificial intelligence become more prevalent, there is a risk of job\ndisplacement and a widening income gap between those who possess the necessary skills and those who\ndo not. In addition to its impact on communication and information access, information technology has\nalso transformed the business landscape. From e-commerce to supply chain management, digital\ntechnology has revolutionized how companies operate and interact with customers. By leveraging data\nanalytics and machine learning algorithms, businesses can now make data-driven decisions, personalize\ncustomer experiences, and optimize their operations for maximum efficiency.",
+   "explanation": "Among the given alternatives, only option (c) is correct. Refer to the starting lines of the third\nparagraph, “One of the biggest challenges is data privacy and security. As more and more personal\ninformation is stored and shared online, the risk of data breaches and identity theft also increases.\""
+  },
+  {
+   "id": "2022-q76",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is the most significant implication of information technology on communication and\ninformation access?",
+   "options": {
+    "A": "It has led to the spread of misinformation and online harassment.",
+    "B": "It has enabled individuals to connect with others and share their ideas.",
+    "C": "It has created new economic opportunities for individuals and organizations.",
+    "D": "It has widened the skills gap and increased the demand for manual labor.",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-78): Read the passage given below and answer the following questions.\nInformation technology has revolutionized the modern world, transforming how individuals and\norganizations communicate, learn, work, and entertain themselves. From the internet and mobile devices\nto cloud computing and artificial intelligence, IT has transformed virtually every aspect of human activity.\nAs such, it has created new opportunities and challenges, raising questions about privacy, security,\nintellectual property, and the digital divide. One of the most significant implications of IT is its impact on\nthe way we communicate and access information. With the advent of the internet and social media,\nindividuals can now connect with others, share their ideas, and access vast amounts of information from\nanywhere in the world. This has empowered individuals, democratized knowledge, and enabled new\nforms of collaboration and innovation. However, it has also created new risks, such as the spread of\nmisinformation, cyberbullying, and online harassment.\nAnother key implication of IT is its impact on the economy and the nature of work. With the rise of\nautomation and artificial intelligence, many jobs are becoming redundant, while new ones are emerging.\nThis has led to a widening skills gap and increased demand for digital skills. Moreover, the growing use of\nfreelancers and remote work has blurred the boundaries of traditional employment, raising questions\nabout labor rights and the gig economy. As such, policymakers and businesses must work together to\nensure that IT creates inclusive, equitable, and sustainable economic opportunities for all. With the\ninternet and various software tools, we can now access and process vast amounts of data quickly and\nefficiently. This has led to improvements in areas such as healthcare, education, and business. For\nexample, doctors can now access patient data remotely and collaborate with specialists from around the\nworld, while businesses can use data analytics to optimize their operations and reach new customers.\nHowever, with the benefits come concerns. One of the biggest challenges is data privacy and security. As\nmore and more personal information is stored and shared online, the risk of data breaches and identity\ntheft also increases. In addition, there are concerns about the impact of technology on jobs and the\neconomy. As automation and artificial intelligence become more prevalent, there is a risk of job\ndisplacement and a widening income gap between those who possess the necessary skills and those who\ndo not. In addition to its impact on communication and information access, information technology has\nalso transformed the business landscape. From e-commerce to supply chain management, digital\ntechnology has revolutionized how companies operate and interact with customers. By leveraging data\nanalytics and machine learning algorithms, businesses can now make data-driven decisions, personalize\ncustomer experiences, and optimize their operations for maximum efficiency.",
+   "explanation": "Among the given alternatives, only option (b) is correct. Refer to the mid-lines of the first paragraph\nfor more clarity. One of the most significant implications of IT is its impact on the way we communicate\nand access information. Information technology has enabled individuals to connect with others, share\ntheir ideas, and access vast amounts of information from anywhere in the world."
+  },
+  {
+   "id": "2022-q77",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What changes has IT brought about in the world of business?\n(i) Companies may now tailor customer experiences by using data analytics.\n(ii) Technology has changed how businesses run and engage with their customers.\n(iii) Digital technology has facilitated e-commerce and supply chain management",
+   "options": {
+    "A": "Only (i) and (ii)",
+    "B": "Only (iii)",
+    "C": "Only (i) and (iii)",
+    "D": "All of these",
+    "E": "Only (ii) and (iii)"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-78): Read the passage given below and answer the following questions.\nInformation technology has revolutionized the modern world, transforming how individuals and\norganizations communicate, learn, work, and entertain themselves. From the internet and mobile devices\nto cloud computing and artificial intelligence, IT has transformed virtually every aspect of human activity.\nAs such, it has created new opportunities and challenges, raising questions about privacy, security,\nintellectual property, and the digital divide. One of the most significant implications of IT is its impact on\nthe way we communicate and access information. With the advent of the internet and social media,\nindividuals can now connect with others, share their ideas, and access vast amounts of information from\nanywhere in the world. This has empowered individuals, democratized knowledge, and enabled new\nforms of collaboration and innovation. However, it has also created new risks, such as the spread of\nmisinformation, cyberbullying, and online harassment.\nAnother key implication of IT is its impact on the economy and the nature of work. With the rise of\nautomation and artificial intelligence, many jobs are becoming redundant, while new ones are emerging.\nThis has led to a widening skills gap and increased demand for digital skills. Moreover, the growing use of\nfreelancers and remote work has blurred the boundaries of traditional employment, raising questions\nabout labor rights and the gig economy. As such, policymakers and businesses must work together to\nensure that IT creates inclusive, equitable, and sustainable economic opportunities for all. With the\ninternet and various software tools, we can now access and process vast amounts of data quickly and\nefficiently. This has led to improvements in areas such as healthcare, education, and business. For\nexample, doctors can now access patient data remotely and collaborate with specialists from around the\nworld, while businesses can use data analytics to optimize their operations and reach new customers.\nHowever, with the benefits come concerns. One of the biggest challenges is data privacy and security. As\nmore and more personal information is stored and shared online, the risk of data breaches and identity\ntheft also increases. In addition, there are concerns about the impact of technology on jobs and the\neconomy. As automation and artificial intelligence become more prevalent, there is a risk of job\ndisplacement and a widening income gap between those who possess the necessary skills and those who\ndo not. In addition to its impact on communication and information access, information technology has\nalso transformed the business landscape. From e-commerce to supply chain management, digital\ntechnology has revolutionized how companies operate and interact with customers. By leveraging data\nanalytics and machine learning algorithms, businesses can now make data-driven decisions, personalize\ncustomer experiences, and optimize their operations for maximum efficiency.",
+   "explanation": "The correct answer is (d) All of these. Information technology has brought about significant changes\nin the world of business. It has enabled companies to streamline operations, reach new customers, and\ntailor their products and services to meet individual needs. Refer to the concluding lines of the third\nparagraph for more clarity."
+  },
+  {
+   "id": "2022-q78",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words is most similar in meaning to the word \"blurred,\" as highlighted in\nthe given passage?",
+   "options": {
+    "A": "inflated",
+    "B": "obscured",
+    "C": "abridged",
+    "D": "curtailed",
+    "E": "dilated"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-78): Read the passage given below and answer the following questions.\nInformation technology has revolutionized the modern world, transforming how individuals and\norganizations communicate, learn, work, and entertain themselves. From the internet and mobile devices\nto cloud computing and artificial intelligence, IT has transformed virtually every aspect of human activity.\nAs such, it has created new opportunities and challenges, raising questions about privacy, security,\nintellectual property, and the digital divide. One of the most significant implications of IT is its impact on\nthe way we communicate and access information. With the advent of the internet and social media,\nindividuals can now connect with others, share their ideas, and access vast amounts of information from\nanywhere in the world. This has empowered individuals, democratized knowledge, and enabled new\nforms of collaboration and innovation. However, it has also created new risks, such as the spread of\nmisinformation, cyberbullying, and online harassment.\nAnother key implication of IT is its impact on the economy and the nature of work. With the rise of\nautomation and artificial intelligence, many jobs are becoming redundant, while new ones are emerging.\nThis has led to a widening skills gap and increased demand for digital skills. Moreover, the growing use of\nfreelancers and remote work has blurred the boundaries of traditional employment, raising questions\nabout labor rights and the gig economy. As such, policymakers and businesses must work together to\nensure that IT creates inclusive, equitable, and sustainable economic opportunities for all. With the\ninternet and various software tools, we can now access and process vast amounts of data quickly and\nefficiently. This has led to improvements in areas such as healthcare, education, and business. For\nexample, doctors can now access patient data remotely and collaborate with specialists from around the\nworld, while businesses can use data analytics to optimize their operations and reach new customers.\nHowever, with the benefits come concerns. One of the biggest challenges is data privacy and security. As\nmore and more personal information is stored and shared online, the risk of data breaches and identity\ntheft also increases. In addition, there are concerns about the impact of technology on jobs and the\neconomy. As automation and artificial intelligence become more prevalent, there is a risk of job\ndisplacement and a widening income gap between those who possess the necessary skills and those who\ndo not. In addition to its impact on communication and information access, information technology has\nalso transformed the business landscape. From e-commerce to supply chain management, digital\ntechnology has revolutionized how companies operate and interact with customers. By leveraging data\nanalytics and machine learning algorithms, businesses can now make data-driven decisions, personalize\ncustomer experiences, and optimize their operations for maximum efficiency.",
+   "explanation": "The most similar word in meaning to \"blurred\" is (b) obscured, as both words suggest a lack of clarity\nor definition.\n(a) Inflated: enlarged or increased beyond what is reasonable or normal; exaggerated or overblown.\n(c) Abridged: shortened or condensed by leaving out some parts or details; summarized.\n(d) Curtailed: reduced or limited in quantity, extent, or scope; shortened or cut back.\n(e) Dilated: expanded or widened, often referring to pupils of the eyes that have become larger in\nresponse to light or other stimuli."
+  },
+  {
+   "id": "2022-q79",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Mindfulness meditation is a practice that involves focus one's attention on the present moment and\ncultivating a non-judgmental awareness of one's thoughts, feelings, and bodily sensations. Studies shown\nthat regular practice of mindfulness meditation can reduce stress, improve mood, boost immune function,\nand enhance cognitive performance.",
+   "options": {
+    "A": "Only one error",
+    "B": "Two errors",
+    "C": "Three errors",
+    "D": "Four errors",
+    "E": "Five errors"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (79-83): Each of the following questions consists of a paragraph, which may contain\none or more grammatical errors. Read the given paragraphs carefully, and then decide how many\nerrors each paragraph contains.",
+   "explanation": "The paragraph contains two errors:\nThe first sentence should be \"involves focusing one's attention\" instead of \"involves focus one's attention.\"\nThis is because the verb \"involve\" requires the gerund form (-ing form) of the verb to follow it. In this\ncase, the gerund form of \"focus\" is \"focusing.\"\nThe second sentence should be \"Studies have shown\" instead of \"Studies shown.\" This is because the\npresent perfect tense (\"have shown\") is needed to show that the action began in the past and has\ncontinued up to the present. Without the auxiliary verb \"have,\" the sentence is incomplete and\ngrammatically incorrect."
+  },
+  {
+   "id": "2022-q80",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "A diverse workforce brings a variety of perspectives, experiences, and ideas to the table, which can\nlead to the more innovation, creativity, and problem-solving. In addition, a diverse workplace can help to\neliminate biases and promote fairness and equality for all employees. Companies that prioritize diversity\nand inclusion tends to have higher employee satisfaction, better customer relations, and greater financial\nsuccess.",
+   "options": {
+    "A": "Only one error",
+    "B": "Two errors",
+    "C": "Three errors",
+    "D": "Four errors",
+    "E": "Five errors"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (79-83): Each of the following questions consists of a paragraph, which may contain\none or more grammatical errors. Read the given paragraphs carefully, and then decide how many\nerrors each paragraph contains.",
+   "explanation": "The paragraph contains three errors:\n\"Which can lead to the more innovation and creativity\" should be \"which can lead to more innovation and\ncreativity.\" The use of \"the\" before \"more\" is incorrect, as \"more\" is being used as an adverb.\n\"Help to eliminate biases\" should be \"help eliminate biases.\" The infinitive verb \"to\" is not needed in this\nsentence, as the verb \"help\" is already being used to convey the intended meaning.\n\"Companies that prioritize diversity and inclusion tends\" should be \"Companies that prioritize diversity\nand inclusion tend.\" The subject \"companies\" is plural, and so it requires the plural form of the verb\n\"tend.\""
+  },
+  {
+   "id": "2022-q81",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Online learning has become increasingly popular in recent years, offering students the flexibility to\nlearn at there own pace and as per their own schedule. With a wide range from courses and programs\navailable, online learning can help individuals gain new skills, advance their careers, and pursue there\ninterests from anywhere in the world. Online learning can also be more cost effective then traditional\nclassroom-based education, as it eliminates the need for commuting and provides access to a wealth of\nfree or low-cost resources.",
+   "options": {
+    "A": "Only one error",
+    "B": "Two errors",
+    "C": "Three errors",
+    "D": "Four errors",
+    "E": "Five errors"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (79-83): Each of the following questions consists of a paragraph, which may contain\none or more grammatical errors. Read the given paragraphs carefully, and then decide how many\nerrors each paragraph contains.",
+   "explanation": "The paragraph contains four errors:\n\"there own pace\" should be \"their own pace\" - \"there\" is used to indicate a place, while \"their\" is a\npossessive pronoun indicating ownership.\n\"from courses and programs\" should be \"of courses and programs\" - \"with a wide range of courses and\nprograms available\" is the correct phrase.\n\"and pursue there interests\" should be \"and pursue their interests\" - \"there\" is incorrect, and it should be\n\"their\" as it indicates ownership.\n\"cost effective then\" should be \"more cost-effective than\" - \"then\" should be replaced with \"than\" to\nproperly indicate a comparison."
+  },
+  {
+   "id": "2022-q82",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Regular exercise has shown to have numerous physical and mental health benefits, including\nreducing the risk of chronic diseases such as heart disease, diabetes, and cancer. Exercise can also help to\nimprove mood, reduce stress and anxiety, and promote better sleep. By incorporating regular physical\nactivity into our daily routines, we can improve our overall health and well-being.",
+   "options": {
+    "A": "Only one error",
+    "B": "Two errors",
+    "C": "Three errors",
+    "D": "Four errors",
+    "E": "Five errors"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (79-83): Each of the following questions consists of a paragraph, which may contain\none or more grammatical errors. Read the given paragraphs carefully, and then decide how many\nerrors each paragraph contains.",
+   "explanation": "This paragraph contains one error. \"has shown\" in the first line should be replaced with \"has been\nshown\" to form a complete verb phrase in the passive voice."
+  },
+  {
+   "id": "2022-q83",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Technology has revolutionized the way we live, work, and communicate in the modern world. From\nsmartphones and social media to artificial intelligence and robotics, technology has transformed virtually\nevery aspect of our lives. While technology have brought many benefits, it has also created new\nchallenges and concerns. As technology continues to evolve, it is important for individuals and society as\na whole to consider the ethical and social implications of their use.",
+   "options": {
+    "A": "Only one error",
+    "B": "Two errors",
+    "C": "Three errors",
+    "D": "Four errors",
+    "E": "Five errors"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (79-83): Each of the following questions consists of a paragraph, which may contain\none or more grammatical errors. Read the given paragraphs carefully, and then decide how many\nerrors each paragraph contains.",
+   "explanation": "There are two errors in this paragraph:\n\"While technology have brought many benefits\" should be \"While technology has brought many benefits\",\nsince \"technology\" is a singular noun and requires the singular verb \"has\".\n\"Consider the ethical and social implications of their use\" should be \"Consider the ethical and social\nimplications of its use\", since \"technology\" is a singular noun and requires the singular pronoun \"its\"."
+  },
+  {
+   "id": "2022-q84",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following would be the THIRD sentence after rearrangement?",
+   "options": {
+    "A": "E",
+    "B": "D",
+    "C": "F",
+    "D": "B",
+    "E": "A"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (84-89): There are six sentences given below in the jumbled form. You have to\nrearrange the given sentences to make a contextually meaningful paragraph and answer the\nfollowing questions:\n(A) As he grew older, John's dedication to learning foreign languages in school and on his own became\nmore apparent, and he continued to expand his knowledge of different tongues and cultures.\n(B) Growing up in a household where his parents spoke different languages provided John with a rare\nopportunity to immerse himself in different linguistic cultures.\n(C) Driven by his unwavering commitment to language learning, John went on to become proficient in\nseveral languages and pursued a career as a highly-skilled translator.\n(D) John's experience with learning foreign languages is unlike any other, as he has had a unique\nupbringing that allowed him to develop a deep appreciation and fascination for languages.\n(E) With his innate talent for language acquisition, John was able to quickly assimilate new vocabulary\nand grammar rules, and he relished the challenge of mastering complex linguistic concepts.\n(F) The exposure to multiple languages at an early age sparked John's interest in language learning and\ninstilled in him a lifelong passion for exploring different dialects and linguistic systems.",
+   "explanation": "Sentence (D) provides an introduction to the topic, explaining that John has had a unique experience\nwith language learning. Sentence (B) then provides more information about his upbringing in a\nmultilingual household, which sparked his interest in language learning. Sentence (F) builds on this,\nexplaining that exposure to multiple languages at an early age ignited John's passion for exploring\ndifferent linguistic cultures. Sentence (A) then describes how John's interest in foreign languages\ncontinued as he grew older, and he studied languages in school and on his own. Sentence (E) elaborates\non John's natural talent for language learning, explaining that he was able to quickly pick up new\nvocabulary and grammar rules. Finally, sentence (C) describes how John's passion and hard work led to\nhim becoming fluent in several languages and even pursuing a career as a translator. The sentences are\nlinked together in a logical and chronological sequence, with each sentence building on the previous one\nto provide a comprehensive overview of John's experience with learning foreign languages. Thus, the\ncorrect rearrangement of the given sentences would be DBFAEC."
+  },
+  {
+   "id": "2022-q85",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following would be the FIRST sentence after\nrearrangement?",
+   "options": {
+    "A": "F",
+    "B": "C",
+    "C": "B",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (84-89): There are six sentences given below in the jumbled form. You have to\nrearrange the given sentences to make a contextually meaningful paragraph and answer the\nfollowing questions:\n(A) As he grew older, John's dedication to learning foreign languages in school and on his own became\nmore apparent, and he continued to expand his knowledge of different tongues and cultures.\n(B) Growing up in a household where his parents spoke different languages provided John with a rare\nopportunity to immerse himself in different linguistic cultures.\n(C) Driven by his unwavering commitment to language learning, John went on to become proficient in\nseveral languages and pursued a career as a highly-skilled translator.\n(D) John's experience with learning foreign languages is unlike any other, as he has had a unique\nupbringing that allowed him to develop a deep appreciation and fascination for languages.\n(E) With his innate talent for language acquisition, John was able to quickly assimilate new vocabulary\nand grammar rules, and he relished the challenge of mastering complex linguistic concepts.\n(F) The exposure to multiple languages at an early age sparked John's interest in language learning and\ninstilled in him a lifelong passion for exploring different dialects and linguistic systems.",
+   "explanation": "Sentence (D) provides an introduction to the topic, explaining that John has had a unique experience\nwith language learning. Sentence (B) then provides more information about his upbringing in a\nmultilingual household, which sparked his interest in language learning. Sentence (F) builds on this,\nexplaining that exposure to multiple languages at an early age ignited John's passion for exploring\ndifferent linguistic cultures. Sentence (A) then describes how John's interest in foreign languages\ncontinued as he grew older, and he studied languages in school and on his own. Sentence (E) elaborates\non John's natural talent for language learning, explaining that he was able to quickly pick up new\nvocabulary and grammar rules. Finally, sentence (C) describes how John's passion and hard work led to\nhim becoming fluent in several languages and even pursuing a career as a translator. The sentences are\nlinked together in a logical and chronological sequence, with each sentence building on the previous one\nto provide a comprehensive overview of John's experience with learning foreign languages. Thus, the\ncorrect rearrangement of the given sentences would be DBFAEC."
+  },
+  {
+   "id": "2022-q86",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following would be the FIFTH sentence after rearrangement?",
+   "options": {
+    "A": "C",
+    "B": "A",
+    "C": "D",
+    "D": "B",
+    "E": "E"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (84-89): There are six sentences given below in the jumbled form. You have to\nrearrange the given sentences to make a contextually meaningful paragraph and answer the\nfollowing questions:\n(A) As he grew older, John's dedication to learning foreign languages in school and on his own became\nmore apparent, and he continued to expand his knowledge of different tongues and cultures.\n(B) Growing up in a household where his parents spoke different languages provided John with a rare\nopportunity to immerse himself in different linguistic cultures.\n(C) Driven by his unwavering commitment to language learning, John went on to become proficient in\nseveral languages and pursued a career as a highly-skilled translator.\n(D) John's experience with learning foreign languages is unlike any other, as he has had a unique\nupbringing that allowed him to develop a deep appreciation and fascination for languages.\n(E) With his innate talent for language acquisition, John was able to quickly assimilate new vocabulary\nand grammar rules, and he relished the challenge of mastering complex linguistic concepts.\n(F) The exposure to multiple languages at an early age sparked John's interest in language learning and\ninstilled in him a lifelong passion for exploring different dialects and linguistic systems.",
+   "explanation": "Sentence (D) provides an introduction to the topic, explaining that John has had a unique experience\nwith language learning. Sentence (B) then provides more information about his upbringing in a\nmultilingual household, which sparked his interest in language learning. Sentence (F) builds on this,\nexplaining that exposure to multiple languages at an early age ignited John's passion for exploring\ndifferent linguistic cultures. Sentence (A) then describes how John's interest in foreign languages\ncontinued as he grew older, and he studied languages in school and on his own. Sentence (E) elaborates\non John's natural talent for language learning, explaining that he was able to quickly pick up new\nvocabulary and grammar rules. Finally, sentence (C) describes how John's passion and hard work led to\nhim becoming fluent in several languages and even pursuing a career as a translator. The sentences are\nlinked together in a logical and chronological sequence, with each sentence building on the previous one\nto provide a comprehensive overview of John's experience with learning foreign languages. Thus, the\ncorrect rearrangement of the given sentences would be DBFAEC."
+  },
+  {
+   "id": "2022-q87",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following would be the SECOND sentence after rearrangement?",
+   "options": {
+    "A": "D",
+    "B": "F",
+    "C": "C",
+    "D": "A",
+    "E": "B"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (84-89): There are six sentences given below in the jumbled form. You have to\nrearrange the given sentences to make a contextually meaningful paragraph and answer the\nfollowing questions:\n(A) As he grew older, John's dedication to learning foreign languages in school and on his own became\nmore apparent, and he continued to expand his knowledge of different tongues and cultures.\n(B) Growing up in a household where his parents spoke different languages provided John with a rare\nopportunity to immerse himself in different linguistic cultures.\n(C) Driven by his unwavering commitment to language learning, John went on to become proficient in\nseveral languages and pursued a career as a highly-skilled translator.\n(D) John's experience with learning foreign languages is unlike any other, as he has had a unique\nupbringing that allowed him to develop a deep appreciation and fascination for languages.\n(E) With his innate talent for language acquisition, John was able to quickly assimilate new vocabulary\nand grammar rules, and he relished the challenge of mastering complex linguistic concepts.\n(F) The exposure to multiple languages at an early age sparked John's interest in language learning and\ninstilled in him a lifelong passion for exploring different dialects and linguistic systems.",
+   "explanation": "Sentence (D) provides an introduction to the topic, explaining that John has had a unique experience\nwith language learning. Sentence (B) then provides more information about his upbringing in a\nmultilingual household, which sparked his interest in language learning. Sentence (F) builds on this,\nexplaining that exposure to multiple languages at an early age ignited John's passion for exploring\ndifferent linguistic cultures. Sentence (A) then describes how John's interest in foreign languages\ncontinued as he grew older, and he studied languages in school and on his own. Sentence (E) elaborates\non John's natural talent for language learning, explaining that he was able to quickly pick up new\nvocabulary and grammar rules. Finally, sentence (C) describes how John's passion and hard work led to\nhim becoming fluent in several languages and even pursuing a career as a translator. The sentences are\nlinked together in a logical and chronological sequence, with each sentence building on the previous one\nto provide a comprehensive overview of John's experience with learning foreign languages. Thus, the\ncorrect rearrangement of the given sentences would be DBFAEC."
+  },
+  {
+   "id": "2022-q88",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following would be the LAST sentence after rearrangement?",
+   "options": {
+    "A": "F",
+    "B": "E",
+    "C": "D",
+    "D": "C",
+    "E": "B"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (84-89): There are six sentences given below in the jumbled form. You have to\nrearrange the given sentences to make a contextually meaningful paragraph and answer the\nfollowing questions:\n(A) As he grew older, John's dedication to learning foreign languages in school and on his own became\nmore apparent, and he continued to expand his knowledge of different tongues and cultures.\n(B) Growing up in a household where his parents spoke different languages provided John with a rare\nopportunity to immerse himself in different linguistic cultures.\n(C) Driven by his unwavering commitment to language learning, John went on to become proficient in\nseveral languages and pursued a career as a highly-skilled translator.\n(D) John's experience with learning foreign languages is unlike any other, as he has had a unique\nupbringing that allowed him to develop a deep appreciation and fascination for languages.\n(E) With his innate talent for language acquisition, John was able to quickly assimilate new vocabulary\nand grammar rules, and he relished the challenge of mastering complex linguistic concepts.\n(F) The exposure to multiple languages at an early age sparked John's interest in language learning and\ninstilled in him a lifelong passion for exploring different dialects and linguistic systems.",
+   "explanation": "Sentence (D) provides an introduction to the topic, explaining that John has had a unique experience\nwith language learning. Sentence (B) then provides more information about his upbringing in a\nmultilingual household, which sparked his interest in language learning. Sentence (F) builds on this,\nexplaining that exposure to multiple languages at an early age ignited John's passion for exploring\ndifferent linguistic cultures. Sentence (A) then describes how John's interest in foreign languages\ncontinued as he grew older, and he studied languages in school and on his own. Sentence (E) elaborates\non John's natural talent for language learning, explaining that he was able to quickly pick up new\nvocabulary and grammar rules. Finally, sentence (C) describes how John's passion and hard work led to\nhim becoming fluent in several languages and even pursuing a career as a translator. The sentences are\nlinked together in a logical and chronological sequence, with each sentence building on the previous one\nto provide a comprehensive overview of John's experience with learning foreign languages. Thus, the\ncorrect rearrangement of the given sentences would be DBFAEC."
+  },
+  {
+   "id": "2022-q89",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following would be the correct rearrangement of the given sentences?",
+   "options": {
+    "A": "AEDFBC",
+    "B": "DBFAEC",
+    "C": "BFDECA",
+    "D": "DCEABF",
+    "E": "FAEBCD"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (84-89): There are six sentences given below in the jumbled form. You have to\nrearrange the given sentences to make a contextually meaningful paragraph and answer the\nfollowing questions:\n(A) As he grew older, John's dedication to learning foreign languages in school and on his own became\nmore apparent, and he continued to expand his knowledge of different tongues and cultures.\n(B) Growing up in a household where his parents spoke different languages provided John with a rare\nopportunity to immerse himself in different linguistic cultures.\n(C) Driven by his unwavering commitment to language learning, John went on to become proficient in\nseveral languages and pursued a career as a highly-skilled translator.\n(D) John's experience with learning foreign languages is unlike any other, as he has had a unique\nupbringing that allowed him to develop a deep appreciation and fascination for languages.\n(E) With his innate talent for language acquisition, John was able to quickly assimilate new vocabulary\nand grammar rules, and he relished the challenge of mastering complex linguistic concepts.\n(F) The exposure to multiple languages at an early age sparked John's interest in language learning and\ninstilled in him a lifelong passion for exploring different dialects and linguistic systems.",
+   "explanation": "Sentence (D) provides an introduction to the topic, explaining that John has had a unique experience\nwith language learning. Sentence (B) then provides more information about his upbringing in a\nmultilingual household, which sparked his interest in language learning. Sentence (F) builds on this,\nexplaining that exposure to multiple languages at an early age ignited John's passion for exploring\ndifferent linguistic cultures. Sentence (A) then describes how John's interest in foreign languages\ncontinued as he grew older, and he studied languages in school and on his own. Sentence (E) elaborates\non John's natural talent for language learning, explaining that he was able to quickly pick up new\nvocabulary and grammar rules. Finally, sentence (C) describes how John's passion and hard work led to\nhim becoming fluent in several languages and even pursuing a career as a translator. The sentences are\nlinked together in a logical and chronological sequence, with each sentence building on the previous one\nto provide a comprehensive overview of John's experience with learning foreign languages. Thus, the\ncorrect rearrangement of the given sentences would be DBFAEC."
+  },
+  {
+   "id": "2022-q90",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Find the correct combination of the words that should replace each other to make both sentences\ncontextually meaningful.\n(I) The concert (A) was sold out, so we had to obtain (B) tickets from a scalper (C),\n(II) the tickets turned (D) out to be spurious (E), so we had to find a way (F) to get our money back.",
+   "options": {
+    "A": "(D)- (B)",
+    "B": "(B) - (E) and (C)- (F)",
+    "C": "(C)- (D)",
+    "D": "(A)- (C) and (B)- (D)",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (90-93): In each of the following questions, there are given two independent sentences\ncontaining six words highlighted in bold. These words may or may not be in their correct position.\nThe sentences are then followed by certain instructions. Read the given instructions and answer\nthe following questions:",
+   "explanation": "All the highlighted words are placed in their correct positions. Thus, no replacement is required.\nConcert means a public musical performance or a formal agreement between two or more parties.\nScalper means a person who buys and sells tickets for events, especially sports or music events, at a\nhigher price than the face value.\nSpurious means false or fake, not genuine or authentic."
+  },
+  {
+   "id": "2022-q91",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Find the correct option to connect the two sentences given above without changing the intended\nmeaning.",
+   "options": {
+    "A": "and",
+    "B": "but",
+    "C": "even",
+    "D": "also",
+    "E": "when"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (90-93): In each of the following questions, there are given two independent sentences\ncontaining six words highlighted in bold. These words may or may not be in their correct position.\nThe sentences are then followed by certain instructions. Read the given instructions and answer\nthe following questions:",
+   "explanation": "The correct option to connect the two sentences without changing the intended meaning is (b) \"but\".\nThe first sentence talks about obtaining tickets from a scalper because the concert was sold out. The\nconjunction \"but\" in the second sentence introduces a contrasting idea that the tickets turned out to be\nspurious, and they had to find a way to get their money back. While the rest options are grammatically\nand contextually incorrect.\nThe sentence thus formed would be: “The concert was sold out, so we had to obtain tickets from a scalper,\nbut the tickets turned out to be spurious, so we had to find a way to get our money back.”"
+  },
+  {
+   "id": "2022-q92",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Find the correct combination of the words that should replace each other to make both sentences\ncontextually meaningful.\n(I) The park was dismayed (A), and we adored (B) walking around and taking in the reparation(C);\n(II) we were sublime (D) to find out that the main attraction (E) was closed for scenery (F).",
+   "options": {
+    "A": "(A)- (D)",
+    "B": "(A)- (D) and (C)- (F)",
+    "C": "(B)- (E)",
+    "D": "(A)- (C) and (B) - (E)",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (90-93): In each of the following questions, there are given two independent sentences\ncontaining six words highlighted in bold. These words may or may not be in their correct position.\nThe sentences are then followed by certain instructions. Read the given instructions and answer\nthe following questions:",
+   "explanation": "Among the given options, “(A)- (D) and (C)- (F)” should replace each other to make both sentences\ncontextually correct.\nDismayed: It means to feel distressed, disappointed, or discouraged by something that has happened, or\nto lose confidence or hope in a situation.\nAdored: It means to love or worship someone or something deeply and affectionately.\nReparation: It means the act of making amends for a wrong or injury, or the action of repairing something.\nSublime: It means something of outstanding beauty or excellence, inspiring awe or admiration."
+  },
+  {
+   "id": "2022-q93",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Find the correct option to connect the two sentences given above without changing the intended\nmeaning.",
+   "options": {
+    "A": "however",
+    "B": "as well as",
+    "C": "although",
+    "D": "even after",
+    "E": "because"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (90-93): In each of the following questions, there are given two independent sentences\ncontaining six words highlighted in bold. These words may or may not be in their correct position.\nThe sentences are then followed by certain instructions. Read the given instructions and answer\nthe following questions:",
+   "explanation": "The correct option to connect the two sentences without changing the intended meaning is (a)\n\"however\". The first sentence describes the park as sublime and enjoyable, while the second sentence\nintroduces a contrasting idea that the main attraction was closed for reparation and they were dismayed.\nThe use of \"however\" shows the contradiction between the positive experience of the park and the\ndisappointment of the closed attraction. While the rest options are grammatically and contextually\nincorrect.\nThe sentence thus formed would be: “The park was sublime, and we adored walking around and taking in\nthe scenery; however, we were dismayed to find out that the main attraction was closed for reparation.”"
+  },
+  {
+   "id": "2022-q94",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What was the most memorable day of the author's life according to the passage?",
+   "options": {
+    "A": "The day he graduated from college, feeling a sense of accomplishment and relief.",
+    "B": "The day he got married, surrounded by friends and family.",
+    "C": "The day he became a parent, holding his newborn child for the first time.",
+    "D": "The day he lost his job during a period of economic recession.",
+    "E": "All of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (94-100): Read the passage given below and answer the following questions.\nAs I sit down to write my memoir, my mind takes me back to some of the most memorable days of my life.\nI remember the day I graduated from college, feeling a sense of accomplishment and relief that four years\nof hard work had finally paid off. It was a day of celebration, surrounded by family and friends who had\nsupported me throughout my academic journey. Another day that stands out in my memory is the day I\ngot married. I can still feel the warmth of the sun on my face and the excitement in my heart as I watched\nmy bride walk down the aisle. It was a day filled with joy and love, surrounded by our closest friends and\nfamily. It marked the beginning of a new chapter in my life, one that would bring me countless moments\nof happiness and fulfillment.\nBut perhaps the most memorable day of my life was the day I became a parent. Holding my newborn child\nin my arms for the first time, I felt a sense of awe and wonder at the miracle of life. As I looked into my\nchild's eyes, I knew that my life would never be the same again. Being a parent has brought me more joy,\nlove, and fulfillment than I ever could have imagined, and that day marked the beginning of a new and\nwonderful adventure. While there have been many memorable and happy moments in my life, there have\nalso been challenges and struggles along the way. One of the biggest challenges I faced was when I lost my\njob during a period of economic recession. I remember feeling overwhelmed and uncertain about my\nfuture, wondering how I would support myself and my family. It was a difficult time, but I was able to\npersevere by leaning on my loved ones and eventually finding a new job.\nAnother challenge I faced was when a close family member became ill. It was a time of worry and stress\nas we navigated the healthcare system and tried to support our loved ones in the best way possible. It was\na reminder of how fragile life can be and how important it is to cherish the time we have with the people\nwe love. In addition to these challenges, there have been smaller obstacles and setbacks along the way,\nsuch as financial struggles and personal disagreements. However, I have learned that each challenge\nprovides an opportunity for growth and resilience. By facing these challenges head-on and learning from\nthem, I have become a stronger and more compassionate person.",
+   "explanation": "Among the given alternatives, only sentence (c) is correct with reference to the context of the given\nquestion. Refer to the starting line of the second paragraph which states that the author's most\nmemorable day was the day he became a parent, holding his newborn child in his arms for the first time."
+  },
+  {
+   "id": "2022-q95",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What did the author realize after a close family member became ill?",
+   "options": {
+    "A": "How important it is to enjoy the time with the people we love",
+    "B": "How important family and friends are in our lives",
+    "C": "How important it is to ignore and neglect the healthcare system",
+    "D": "How important it is to support our loved ones",
+    "E": "How important it is to improve the existing infrastructure"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (94-100): Read the passage given below and answer the following questions.\nAs I sit down to write my memoir, my mind takes me back to some of the most memorable days of my life.\nI remember the day I graduated from college, feeling a sense of accomplishment and relief that four years\nof hard work had finally paid off. It was a day of celebration, surrounded by family and friends who had\nsupported me throughout my academic journey. Another day that stands out in my memory is the day I\ngot married. I can still feel the warmth of the sun on my face and the excitement in my heart as I watched\nmy bride walk down the aisle. It was a day filled with joy and love, surrounded by our closest friends and\nfamily. It marked the beginning of a new chapter in my life, one that would bring me countless moments\nof happiness and fulfillment.\nBut perhaps the most memorable day of my life was the day I became a parent. Holding my newborn child\nin my arms for the first time, I felt a sense of awe and wonder at the miracle of life. As I looked into my\nchild's eyes, I knew that my life would never be the same again. Being a parent has brought me more joy,\nlove, and fulfillment than I ever could have imagined, and that day marked the beginning of a new and\nwonderful adventure. While there have been many memorable and happy moments in my life, there have\nalso been challenges and struggles along the way. One of the biggest challenges I faced was when I lost my\njob during a period of economic recession. I remember feeling overwhelmed and uncertain about my\nfuture, wondering how I would support myself and my family. It was a difficult time, but I was able to\npersevere by leaning on my loved ones and eventually finding a new job.\nAnother challenge I faced was when a close family member became ill. It was a time of worry and stress\nas we navigated the healthcare system and tried to support our loved ones in the best way possible. It was\na reminder of how fragile life can be and how important it is to cherish the time we have with the people\nwe love. In addition to these challenges, there have been smaller obstacles and setbacks along the way,\nsuch as financial struggles and personal disagreements. However, I have learned that each challenge\nprovides an opportunity for growth and resilience. By facing these challenges head-on and learning from\nthem, I have become a stronger and more compassionate person.",
+   "explanation": "Among the given alternatives, only sentence (a) is correct with reference to the context of the given\nquestion. Refer to the third line of the third paragraph, “It was a reminder of how fragile life can be and\nhow important it is to cherish the time we have with the people we love.”"
+  },
+  {
+   "id": "2022-q96",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What lesson did the author learn from the challenges he faced?",
+   "options": {
+    "A": "Challenges are to be avoided at all costs",
+    "B": "Challenges provide opportunities for growth and resilience",
+    "C": "Challenges are an indication of failure",
+    "D": "Challenges are insurmountable obstacles",
+    "E": "Both (a) and (b)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (94-100): Read the passage given below and answer the following questions.\nAs I sit down to write my memoir, my mind takes me back to some of the most memorable days of my life.\nI remember the day I graduated from college, feeling a sense of accomplishment and relief that four years\nof hard work had finally paid off. It was a day of celebration, surrounded by family and friends who had\nsupported me throughout my academic journey. Another day that stands out in my memory is the day I\ngot married. I can still feel the warmth of the sun on my face and the excitement in my heart as I watched\nmy bride walk down the aisle. It was a day filled with joy and love, surrounded by our closest friends and\nfamily. It marked the beginning of a new chapter in my life, one that would bring me countless moments\nof happiness and fulfillment.\nBut perhaps the most memorable day of my life was the day I became a parent. Holding my newborn child\nin my arms for the first time, I felt a sense of awe and wonder at the miracle of life. As I looked into my\nchild's eyes, I knew that my life would never be the same again. Being a parent has brought me more joy,\nlove, and fulfillment than I ever could have imagined, and that day marked the beginning of a new and\nwonderful adventure. While there have been many memorable and happy moments in my life, there have\nalso been challenges and struggles along the way. One of the biggest challenges I faced was when I lost my\njob during a period of economic recession. I remember feeling overwhelmed and uncertain about my\nfuture, wondering how I would support myself and my family. It was a difficult time, but I was able to\npersevere by leaning on my loved ones and eventually finding a new job.\nAnother challenge I faced was when a close family member became ill. It was a time of worry and stress\nas we navigated the healthcare system and tried to support our loved ones in the best way possible. It was\na reminder of how fragile life can be and how important it is to cherish the time we have with the people\nwe love. In addition to these challenges, there have been smaller obstacles and setbacks along the way,\nsuch as financial struggles and personal disagreements. However, I have learned that each challenge\nprovides an opportunity for growth and resilience. By facing these challenges head-on and learning from\nthem, I have become a stronger and more compassionate person.",
+   "explanation": "Among the given alternatives, only sentence (b) is correct with reference to the context of the given\nquestion. Refer to the fifth line of the third paragraph, \"However, I have learned that each challenge\nprovides an opportunity for growth and resilience.\""
+  },
+  {
+   "id": "2022-q97",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What was the author's experience on the day he got married?",
+   "options": {
+    "A": "A day of celebration surrounded by family and friends",
+    "B": "Overwhelmed and uncertain about the future",
+    "C": "A reminder of how fragile and bad life can be",
+    "D": "A time of worry and stress about the future",
+    "E": "All of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (94-100): Read the passage given below and answer the following questions.\nAs I sit down to write my memoir, my mind takes me back to some of the most memorable days of my life.\nI remember the day I graduated from college, feeling a sense of accomplishment and relief that four years\nof hard work had finally paid off. It was a day of celebration, surrounded by family and friends who had\nsupported me throughout my academic journey. Another day that stands out in my memory is the day I\ngot married. I can still feel the warmth of the sun on my face and the excitement in my heart as I watched\nmy bride walk down the aisle. It was a day filled with joy and love, surrounded by our closest friends and\nfamily. It marked the beginning of a new chapter in my life, one that would bring me countless moments\nof happiness and fulfillment.\nBut perhaps the most memorable day of my life was the day I became a parent. Holding my newborn child\nin my arms for the first time, I felt a sense of awe and wonder at the miracle of life. As I looked into my\nchild's eyes, I knew that my life would never be the same again. Being a parent has brought me more joy,\nlove, and fulfillment than I ever could have imagined, and that day marked the beginning of a new and\nwonderful adventure. While there have been many memorable and happy moments in my life, there have\nalso been challenges and struggles along the way. One of the biggest challenges I faced was when I lost my\njob during a period of economic recession. I remember feeling overwhelmed and uncertain about my\nfuture, wondering how I would support myself and my family. It was a difficult time, but I was able to\npersevere by leaning on my loved ones and eventually finding a new job.\nAnother challenge I faced was when a close family member became ill. It was a time of worry and stress\nas we navigated the healthcare system and tried to support our loved ones in the best way possible. It was\na reminder of how fragile life can be and how important it is to cherish the time we have with the people\nwe love. In addition to these challenges, there have been smaller obstacles and setbacks along the way,\nsuch as financial struggles and personal disagreements. However, I have learned that each challenge\nprovides an opportunity for growth and resilience. By facing these challenges head-on and learning from\nthem, I have become a stronger and more compassionate person.",
+   "explanation": "Among the given alternatives, only sentence (a) is correct with reference to the context of the given\nquestion. Refer to the third line of the first paragraph which states that the author's experience on the day\nhe got married was a day of celebration surrounded by family and friends."
+  },
+  {
+   "id": "2022-q98",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What was the biggest challenge the author faced, and how did he cope with it?",
+   "options": {
+    "A": "Facing financial struggles and learning to be more resilient and compassionate.",
+    "B": "Losing his job during an economic recession and persevering with the help of loved ones.",
+    "C": "Overcoming personal disagreements and growing as a person by facing challenges head-on.",
+    "D": "Navigating the healthcare system when a family member became ill and realizing the fragility of life.",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (94-100): Read the passage given below and answer the following questions.\nAs I sit down to write my memoir, my mind takes me back to some of the most memorable days of my life.\nI remember the day I graduated from college, feeling a sense of accomplishment and relief that four years\nof hard work had finally paid off. It was a day of celebration, surrounded by family and friends who had\nsupported me throughout my academic journey. Another day that stands out in my memory is the day I\ngot married. I can still feel the warmth of the sun on my face and the excitement in my heart as I watched\nmy bride walk down the aisle. It was a day filled with joy and love, surrounded by our closest friends and\nfamily. It marked the beginning of a new chapter in my life, one that would bring me countless moments\nof happiness and fulfillment.\nBut perhaps the most memorable day of my life was the day I became a parent. Holding my newborn child\nin my arms for the first time, I felt a sense of awe and wonder at the miracle of life. As I looked into my\nchild's eyes, I knew that my life would never be the same again. Being a parent has brought me more joy,\nlove, and fulfillment than I ever could have imagined, and that day marked the beginning of a new and\nwonderful adventure. While there have been many memorable and happy moments in my life, there have\nalso been challenges and struggles along the way. One of the biggest challenges I faced was when I lost my\njob during a period of economic recession. I remember feeling overwhelmed and uncertain about my\nfuture, wondering how I would support myself and my family. It was a difficult time, but I was able to\npersevere by leaning on my loved ones and eventually finding a new job.\nAnother challenge I faced was when a close family member became ill. It was a time of worry and stress\nas we navigated the healthcare system and tried to support our loved ones in the best way possible. It was\na reminder of how fragile life can be and how important it is to cherish the time we have with the people\nwe love. In addition to these challenges, there have been smaller obstacles and setbacks along the way,\nsuch as financial struggles and personal disagreements. However, I have learned that each challenge\nprovides an opportunity for growth and resilience. By facing these challenges head-on and learning from\nthem, I have become a stronger and more compassionate person.",
+   "explanation": "Among the given alternatives, only sentence (b) is correct with reference to the context of the given\nquestion. Refer to the sixth line of the second paragraph, “One of the biggest challenges I faced was when I\nlost my job during a period of economic recession.”"
+  },
+  {
+   "id": "2022-q99",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What does the highlighted phrase \"by leaning on\" stand for as highlighted in the given passage?",
+   "options": {
+    "A": "The speaker had a difficult time because he relied too much on his loved ones.",
+    "B": "The speaker did not have a difficult time but pretended to have one to gain sympathy.",
+    "C": "The speaker had a difficult time but did not seek help from his loved ones.",
+    "D": "The speaker had an easy time and only leaned on his loved ones for fun.",
+    "E": "The speaker had a tough time but he received support from his family and friends."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (94-100): Read the passage given below and answer the following questions.\nAs I sit down to write my memoir, my mind takes me back to some of the most memorable days of my life.\nI remember the day I graduated from college, feeling a sense of accomplishment and relief that four years\nof hard work had finally paid off. It was a day of celebration, surrounded by family and friends who had\nsupported me throughout my academic journey. Another day that stands out in my memory is the day I\ngot married. I can still feel the warmth of the sun on my face and the excitement in my heart as I watched\nmy bride walk down the aisle. It was a day filled with joy and love, surrounded by our closest friends and\nfamily. It marked the beginning of a new chapter in my life, one that would bring me countless moments\nof happiness and fulfillment.\nBut perhaps the most memorable day of my life was the day I became a parent. Holding my newborn child\nin my arms for the first time, I felt a sense of awe and wonder at the miracle of life. As I looked into my\nchild's eyes, I knew that my life would never be the same again. Being a parent has brought me more joy,\nlove, and fulfillment than I ever could have imagined, and that day marked the beginning of a new and\nwonderful adventure. While there have been many memorable and happy moments in my life, there have\nalso been challenges and struggles along the way. One of the biggest challenges I faced was when I lost my\njob during a period of economic recession. I remember feeling overwhelmed and uncertain about my\nfuture, wondering how I would support myself and my family. It was a difficult time, but I was able to\npersevere by leaning on my loved ones and eventually finding a new job.\nAnother challenge I faced was when a close family member became ill. It was a time of worry and stress\nas we navigated the healthcare system and tried to support our loved ones in the best way possible. It was\na reminder of how fragile life can be and how important it is to cherish the time we have with the people\nwe love. In addition to these challenges, there have been smaller obstacles and setbacks along the way,\nsuch as financial struggles and personal disagreements. However, I have learned that each challenge\nprovides an opportunity for growth and resilience. By facing these challenges head-on and learning from\nthem, I have become a stronger and more compassionate person.",
+   "explanation": "The phrase means that during a challenging period, the speaker received support and\nencouragement from his family and friends, which helped him to keep going and overcome the\ndifficulties."
+  },
+  {
+   "id": "2022-q100",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the word from the following options which is the most similar in meaning to the word\n“FRAGILE”, as highlighted in the given passage.",
+   "options": {
+    "A": "vindictive",
+    "B": "pungent",
+    "C": "gossamer",
+    "D": "persistent",
+    "E": "splenetic"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (94-100): Read the passage given below and answer the following questions.\nAs I sit down to write my memoir, my mind takes me back to some of the most memorable days of my life.\nI remember the day I graduated from college, feeling a sense of accomplishment and relief that four years\nof hard work had finally paid off. It was a day of celebration, surrounded by family and friends who had\nsupported me throughout my academic journey. Another day that stands out in my memory is the day I\ngot married. I can still feel the warmth of the sun on my face and the excitement in my heart as I watched\nmy bride walk down the aisle. It was a day filled with joy and love, surrounded by our closest friends and\nfamily. It marked the beginning of a new chapter in my life, one that would bring me countless moments\nof happiness and fulfillment.\nBut perhaps the most memorable day of my life was the day I became a parent. Holding my newborn child\nin my arms for the first time, I felt a sense of awe and wonder at the miracle of life. As I looked into my\nchild's eyes, I knew that my life would never be the same again. Being a parent has brought me more joy,\nlove, and fulfillment than I ever could have imagined, and that day marked the beginning of a new and\nwonderful adventure. While there have been many memorable and happy moments in my life, there have\nalso been challenges and struggles along the way. One of the biggest challenges I faced was when I lost my\njob during a period of economic recession. I remember feeling overwhelmed and uncertain about my\nfuture, wondering how I would support myself and my family. It was a difficult time, but I was able to\npersevere by leaning on my loved ones and eventually finding a new job.\nAnother challenge I faced was when a close family member became ill. It was a time of worry and stress\nas we navigated the healthcare system and tried to support our loved ones in the best way possible. It was\na reminder of how fragile life can be and how important it is to cherish the time we have with the people\nwe love. In addition to these challenges, there have been smaller obstacles and setbacks along the way,\nsuch as financial struggles and personal disagreements. However, I have learned that each challenge\nprovides an opportunity for growth and resilience. By facing these challenges head-on and learning from\nthem, I have become a stronger and more compassionate person.",
+   "explanation": "The option that is most similar in meaning to the word \"fragile\" is (c) \"gossamer\". The word \"fragile\"\nmeans easily broken or delicate, while \"gossamer\" means something that is light, delicate, and filmy in\ntexture or substance. Both words describe something that is delicate and easily damaged.\nOption (a) \"vindictive\" means having or showing a strong or unreasoning desire for revenge, which is not\nsimilar in meaning to \"fragile\".\nOption (b) \"pungent\" means having a sharply strong taste or smell, which is not related in meaning to\n\"fragile\".\nOption (d) \"persistent\" means continuing to exist or endure over a prolonged period, which is not similar\nin meaning to \"fragile\".\nOption (e) \"splenetic\" means irritable or bad-tempered, which is not related in meaning to \"fragile\"."
+  },
+  {
+   "id": "2022-q101",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "shaped the world we live in today and (A)/ triumphs and tragedies, all of which have (B)/ the\nhistory of humanity is a story of (C)/ offer valuable lessons for the future (D)",
+   "options": {
+    "A": "ACDB",
+    "B": "CBDA",
+    "C": "BCDA",
+    "D": "CBAD",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (101-102): In each of the following questions, a sentence has been divided into four\nphrases. These phrases may or may not have been placed in their correct positions. Identify the\ncorrect rearrangement of the phrases to make the sentence grammatically correct and\ncontextually meaningful, and mark that option as your answer.",
+   "explanation": "The correct rearrangement of the phrases to make the sentence grammatically correct and\ncontextually meaningful would be CBAD. The sentence thus formed would be: “The history of humanity is\na story of triumphs and tragedies, all of which have shaped the world we live in today and offer valuable\nlessons for the future.”"
+  },
+  {
+   "id": "2022-q102",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "mystery and wonder, with billions of (A)/ a burning beacon of light in the vastness of space (B)/\nthe universe is an endless expanse of (C)/ galaxies and trillions of stars, each one (D)",
+   "options": {
+    "A": "CABD",
+    "B": "BDAC",
+    "C": "DBCA",
+    "D": "CADB",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (101-102): In each of the following questions, a sentence has been divided into four\nphrases. These phrases may or may not have been placed in their correct positions. Identify the\ncorrect rearrangement of the phrases to make the sentence grammatically correct and\ncontextually meaningful, and mark that option as your answer.",
+   "explanation": "The correct rearrangement of the phrases to make the sentence grammatically correct and\ncontextually meaningful would be CADB. The sentence thus formed would be: “The universe is an endless\nexpanse of mystery and wonder, with billions of galaxies and trillions of stars, each one a burning beacon\nof light in the vastness of space.”"
+  },
+  {
+   "id": "2022-q103",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Understanding the ___________ is crucial for making informed decisions about how to allocate\nresources and address global challenges such as climate change.",
+   "options": {
+    "A": "biological mechanisms of human memory",
+    "B": "construction techniques used in ancient civilizations",
+    "C": "geologic processes that shape the Earth's surface",
+    "D": "economic theories of supply and demand",
+    "E": "historical events leading up to the monetary crisis"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (103-105): Each of the following questions consists of a sentence with a blank. Choose\nthe most appropriate phrase from the given options that must fill in the blank to form a\ngrammatically correct and contextually meaningful sentence.",
+   "explanation": "Among the given alternatives, option (d) is the contextual option that correctly fills the blank and\nrelates to the topic of making informed decisions about resource allocation and global challenges."
+  },
+  {
+   "id": "2022-q104",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "A good night's sleep is critical for maintaining ___________,\noverall health and well-being.",
+   "options": {
+    "A": "the ability to select and coordinate with accessories",
+    "B": "the internal process that regulates sleep-wake cycles",
+    "C": "the ability to diagnose and fix mechanical problems",
+    "D": "the ability to write and execute computer code fastly",
+    "E": "the ability to prepare complex and flavorful dishes"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (103-105): Each of the following questions consists of a sentence with a blank. Choose\nthe most appropriate phrase from the given options that must fill in the blank to form a\ngrammatically correct and contextually meaningful sentence.",
+   "explanation": "Among the given alternatives, option (b) is the contextual option\nthat correctly fills the blank and relates to the topic of the\nimportance of sleep."
+  },
+  {
+   "id": "2022-q105",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "A deep understanding of ___________ is essential for success\ndiagnosis and treatment rely on careful observation and analysis.",
+   "options": {
+    "A": "Inflated: enlarged or increased beyond what is reasonable or normal; exaggerated or overblown.",
+    "B": "the structure and function of the human body",
+    "C": "Abridged: shortened or condensed by leaving out some parts or details; summarized.",
+    "D": "Curtailed: reduced or limited in quantity, extent, or scope; shortened or cut back.",
+    "E": "Dilated: expanded or widened, often referring to pupils of the eyes that have become larger in\nresponse to light or other stimuli.\nS79. Ans.(b)\nSol. The paragraph contains two errors:\nThe first sentence should be \"involves focusing one's attention\" instead of \"involves focus one's attention.\"\nThis is because the verb \"involve\" requires the gerund form (-ing form) of the verb to follow it. In this\ncase, the gerund form of \"focus\" is \"focusing.\"\nThe second sentence should be \"Studies have shown\" instead of \"Studies shown.\" This is because the\npresent perfect tense (\"have shown\") is needed to show that the action began in the past and has\ncontinued up to the present. Without the auxiliary verb \"have,\" the sentence is incomplete and\ngrammatically incorrect.\nS80. Ans.(c)\nSol. The paragraph contains three errors:\n\"Which can lead to the more innovation and creativity\" should be \"which can lead to more innovation and\ncreativity.\" The use of \"the\" before \"more\" is incorrect, as \"more\" is being used as an adverb.\n\"Help to eliminate biases\" should be \"help eliminate biases.\" The infinitive verb \"to\" is not needed in this\nsentence, as the verb \"help\" is already being used to convey the intended meaning.\n\"Companies that prioritize diversity and inclusion tends\" should be \"Companies that prioritize diversity\nand inclusion tend.\" The subject \"companies\" is plural, and so it requires the plural form of the verb\n\"tend.\"\nS81. Ans.(d)\nSol. The paragraph contains four errors:\n\"there own pace\" should be \"their own pace\" - \"there\" is used to indicate a place, while \"their\" is a\npossessive pronoun indicating ownership.\n\"from courses and programs\" should be \"of courses and programs\" - \"with a wide range of courses and\nprograms available\" is the correct phrase.\n\"and pursue there interests\" should be \"and pursue their interests\" - \"there\" is incorrect, and it should be\n\"their\" as it indicates ownership.\n\"cost effective then\" should be \"more cost-effective than\" - \"then\" should be replaced with \"than\" to\nproperly indicate a comparison.\nS82. Ans.(a)\nSol. This paragraph contains one error. \"has shown\" in the first line should be replaced with \"has been\nshown\" to form a complete verb phrase in the passive voice.\nS83. Ans.(b)\nSol. There are two errors in this paragraph:\n\"While technology have brought many benefits\" should be \"While technology has brought many benefits\",\nsince \"technology\" is a singular noun and requires the singular verb \"has\".\n\"Consider the ethical and social implications of their use\" should be \"Consider the ethical and social\nimplications of its use\", since \"technology\" is a singular noun and requires the singular pronoun \"its\".\nS84. Ans.(c)\nSol. Sentence (D) provides an introduction to the topic, explaining that John has had a unique experience\nwith language learning. Sentence (B) then provides more information about his upbringing in a\nmultilingual household, which sparked his interest in language learning. Sentence (F) builds on this,\nexplaining that exposure to multiple languages at an early age ignited John's passion for exploring\ndifferent linguistic cultures. Sentence (A) then describes how John's interest in foreign languages\ncontinued as he grew older, and he studied languages in school and on his own. Sentence (E) elaborates\non John's natural talent for language learning, explaining that he was able to quickly pick up new\nvocabulary and grammar rules. Finally, sentence (C) describes how John's passion and hard work led to\nhim becoming fluent in several languages and even pursuing a career as a translator. The sentences are\nlinked together in a logical and chronological sequence, with each sentence building on the previous one\nto provide a comprehensive overview of John's experience with learning foreign languages. Thus, the\ncorrect rearrangement of the given sentences would be DBFAEC.\nS85. Ans.(d)\nSol. Sentence (D) provides an introduction to the topic, explaining that John has had a unique experience\nwith language learning. Sentence (B) then provides more information about his upbringing in a\nmultilingual household, which sparked his interest in language learning. Sentence (F) builds on this,\nexplaining that exposure to multiple languages at an early age ignited John's passion for exploring\ndifferent linguistic cultures. Sentence (A) then describes how John's interest in foreign languages\ncontinued as he grew older, and he studied languages in school and on his own. Sentence (E) elaborates\non John's natural talent for language learning, explaining that he was able to quickly pick up new\nvocabulary and grammar rules. Finally, sentence (C) describes how John's passion and hard work led to\nhim becoming fluent in several languages and even pursuing a career as a translator. The sentences are\nlinked together in a logical and chronological sequence, with each sentence building on the previous one\nto provide a comprehensive overview of John's experience with learning foreign languages. Thus, the\ncorrect rearrangement of the given sentences would be DBFAEC.\nS86. Ans.(e)\nSol. Sentence (D) provides an introduction to the topic, explaining that John has had a unique experience\nwith language learning. Sentence (B) then provides more information about his upbringing in a\nmultilingual household, which sparked his interest in language learning. Sentence (F) builds on this,\nexplaining that exposure to multiple languages at an early age ignited John's passion for exploring\ndifferent linguistic cultures. Sentence (A) then describes how John's interest in foreign languages\ncontinued as he grew older, and he studied languages in school and on his own. Sentence (E) elaborates\non John's natural talent for language learning, explaining that he was able to quickly pick up new\nvocabulary and grammar rules. Finally, sentence (C) describes how John's passion and hard work led to\nhim becoming fluent in several languages and even pursuing a career as a translator. The sentences are\nlinked together in a logical and chronological sequence, with each sentence building on the previous one\nto provide a comprehensive overview of John's experience with learning foreign languages. Thus, the\ncorrect rearrangement of the given sentences would be DBFAEC.\nS87. Ans.(e)\nSol. Sentence (D) provides an introduction to the topic, explaining that John has had a unique experience\nwith language learning. Sentence (B) then provides more information about his upbringing in a\nmultilingual household, which sparked his interest in language learning. Sentence (F) builds on this,\nexplaining that exposure to multiple languages at an early age ignited John's passion for exploring\ndifferent linguistic cultures. Sentence (A) then describes how John's interest in foreign languages\ncontinued as he grew older, and he studied languages in school and on his own. Sentence (E) elaborates\non John's natural talent for language learning, explaining that he was able to quickly pick up new\nvocabulary and grammar rules. Finally, sentence (C) describes how John's passion and hard work led to\nhim becoming fluent in several languages and even pursuing a career as a translator. The sentences are\nlinked together in a logical and chronological sequence, with each sentence building on the previous one\nto provide a comprehensive overview of John's experience with learning foreign languages. Thus, the\ncorrect rearrangement of the given sentences would be DBFAEC.\nS88. Ans.(d)\nSol. Sentence (D) provides an introduction to the topic, explaining that John has had a unique experience\nwith language learning. Sentence (B) then provides more information about his upbringing in a\nmultilingual household, which sparked his interest in language learning. Sentence (F) builds on this,\nexplaining that exposure to multiple languages at an early age ignited John's passion for exploring\ndifferent linguistic cultures. Sentence (A) then describes how John's interest in foreign languages\ncontinued as he grew older, and he studied languages in school and on his own. Sentence (E) elaborates\non John's natural talent for language learning, explaining that he was able to quickly pick up new\nvocabulary and grammar rules. Finally, sentence (C) describes how John's passion and hard work led to\nhim becoming fluent in several languages and even pursuing a career as a translator. The sentences are\nlinked together in a logical and chronological sequence, with each sentence building on the previous one\nto provide a comprehensive overview of John's experience with learning foreign languages. Thus, the\ncorrect rearrangement of the given sentences would be DBFAEC.\nS89. Ans.(b)\nSol. Sentence (D) provides an introduction to the topic, explaining that John has had a unique experience\nwith language learning. Sentence (B) then provides more information about his upbringing in a\nmultilingual household, which sparked his interest in language learning. Sentence (F) builds on this,\nexplaining that exposure to multiple languages at an early age ignited John's passion for exploring\ndifferent linguistic cultures. Sentence (A) then describes how John's interest in foreign languages\ncontinued as he grew older, and he studied languages in school and on his own. Sentence (E) elaborates\non John's natural talent for language learning, explaining that he was able to quickly pick up new\nvocabulary and grammar rules. Finally, sentence (C) describes how John's passion and hard work led to\nhim becoming fluent in several languages and even pursuing a career as a translator. The sentences are\nlinked together in a logical and chronological sequence, with each sentence building on the previous one\nto provide a comprehensive overview of John's experience with learning foreign languages. Thus, the\ncorrect rearrangement of the given sentences would be DBFAEC.\nS90. Ans.(e)\nSol. All the highlighted words are placed in their correct positions. Thus, no replacement is required.\nConcert means a public musical performance or a formal agreement between two or more parties.\nScalper means a person who buys and sells tickets for events, especially sports or music events, at a\nhigher price than the face value.\nSpurious means false or fake, not genuine or authentic.\nS91. Ans.(b)\nSol. The correct option to connect the two sentences without changing the intended meaning is (b) \"but\".\nThe first sentence talks about obtaining tickets from a scalper because the concert was sold out. The\nconjunction \"but\" in the second sentence introduces a contrasting idea that the tickets turned out to be\nspurious, and they had to find a way to get their money back. While the rest options are grammatically\nand contextually incorrect.\nThe sentence thus formed would be: “The concert was sold out, so we had to obtain tickets from a scalper,\nbut the tickets turned out to be spurious, so we had to find a way to get our money back.”\nS92. Ans.(b)\nSol. Among the given options, “(A)- (D) and (C)- (F)” should replace each other to make both sentences\ncontextually correct.\nDismayed: It means to feel distressed, disappointed, or discouraged by something that has happened, or\nto lose confidence or hope in a situation.\nAdored: It means to love or worship someone or something deeply and affectionately.\nReparation: It means the act of making amends for a wrong or injury, or the action of repairing something.\nSublime: It means something of outstanding beauty or excellence, inspiring awe or admiration.\nS93. Ans.(a)\nSol. The correct option to connect the two sentences without changing the intended meaning is (a)\n\"however\". The first sentence describes the park as sublime and enjoyable, while the second sentence\nintroduces a contrasting idea that the main attraction was closed for reparation and they were dismayed.\nThe use of \"however\" shows the contradiction between the positive experience of the park and the\ndisappointment of the closed attraction. While the rest options are grammatically and contextually\nincorrect.\nThe sentence thus formed would be: “The park was sublime, and we adored walking around and taking in\nthe scenery; however, we were dismayed to find out that the main attraction was closed for reparation.”\nS94. Ans.(c)\nSol. Among the given alternatives, only sentence (c) is correct with reference to the context of the given\nquestion. Refer to the starting line of the second paragraph which states that the author's most\nmemorable day was the day he became a parent, holding his newborn child in his arms for the first time.\nS95. Ans.(a)\nSol. Among the given alternatives, only sentence (a) is correct with reference to the context of the given\nquestion. Refer to the third line of the third paragraph, “It was a reminder of how fragile life can be and\nhow important it is to cherish the time we have with the people we love.”\nS96. Ans.(b)\nSol. Among the given alternatives, only sentence (b) is correct with reference to the context of the given\nquestion. Refer to the fifth line of the third paragraph, \"However, I have learned that each challenge\nprovides an opportunity for growth and resilience.\"\nS97. Ans.(a)\nSol. Among the given alternatives, only sentence (a) is correct with reference to the context of the given\nquestion. Refer to the third line of the first paragraph which states that the author's experience on the day\nhe got married was a day of celebration surrounded by family and friends.\nS98. Ans.(b)\nSol. Among the given alternatives, only sentence (b) is correct with reference to the context of the given\nquestion. Refer to the sixth line of the second paragraph, “One of the biggest challenges I faced was when I\nlost my job during a period of economic recession.”\nS99. Ans.(e)\nSol. The phrase means that during a challenging period, the speaker received support and\nencouragement from his family and friends, which helped him to keep going and overcome the\ndifficulties.\nS100. Ans.(c)\nSol. The option that is most similar in meaning to the word \"fragile\" is (c) \"gossamer\". The word \"fragile\"\nmeans easily broken or delicate, while \"gossamer\" means something that is light, delicate, and filmy in\ntexture or substance. Both words describe something that is delicate and easily damaged.\nOption (a) \"vindictive\" means having or showing a strong or unreasoning desire for revenge, which is not\nsimilar in meaning to \"fragile\".\nOption (b) \"pungent\" means having a sharply strong taste or smell, which is not related in meaning to\n\"fragile\".\nOption (d) \"persistent\" means continuing to exist or endure over a prolonged period, which is not similar\nin meaning to \"fragile\".\nOption (e) \"splenetic\" means irritable or bad-tempered, which is not related in meaning to \"fragile\".\nS101. Ans.(d)\nSol. The correct rearrangement of the phrases to make the sentence grammatically correct and\ncontextually meaningful would be CBAD. The sentence thus formed would be: “The history of humanity is\na story of triumphs and tragedies, all of which have shaped the world we live in today and offer valuable\nlessons for the future.”\nS102. Ans.(d)\nSol. The correct rearrangement of the phrases to make the sentence grammatically correct and\ncontextually meaningful would be CADB. The sentence thus formed would be: “The universe is an endless\nexpanse of mystery and wonder, with billions of galaxies and trillions of stars, each one a burning beacon\nof light in the vastness of space.”\nS103. Ans.(d)\nSol. Among the given alternatives, option (d) is the contextual option that correctly fills the blank and\nrelates to the topic of making informed decisions about resource allocation and global challenges.\nS104. Ans.(b)\nSol. Among the given alternatives, option (b) is the contextual option\nthat correctly fills the blank and relates to the topic of the\nimportance of sleep.\nS105. Ans.(b)\nSol. Among the given alternatives, option (b) is the contextual option\nthat correctly fills the blank and relates to the topic of success in the\nfield of medicine."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (103-105): Each of the following questions consists of a sentence with a blank. Choose\nthe most appropriate phrase from the given options that must fill in the blank to form a\ngrammatically correct and contextually meaningful sentence.",
+   "explanation": "Among the given alternatives, option (b) is the contextual option\nthat correctly fills the blank and relates to the topic of success in the\nfield of medicine."
+  }
+ ]
+}

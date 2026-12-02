@@ -1,0 +1,1559 @@
+{
+ "id": "ibpspo-2023-mains",
+ "questions": [
+  {
+   "id": "2023-q1",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which alphabet will come in (III, III) to make the meaningful word of row III and column III?",
+   "options": {
+    "A": "U",
+    "B": "I",
+    "C": "O",
+    "D": "R",
+    "E": "None of the above"
+   },
+   "correctAnswer": "C",
+   "explanation": "the following questions.\nween A to B is (P2+100) km and that of between\ncontinues travel to D via station B to C. Total\ntable given below shows the time to cross the\nis (Q+6) second and length of platform = 400\nand Y, then find M."
+  },
+  {
+   "id": "2023-q2",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the difference between the total value of column III and total value of row 1?",
+   "options": {
+    "A": "1",
+    "B": "3",
+    "C": "4",
+    "D": "2",
+    "E": "None of the above"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2023-q3",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which meaningful word is formed in column III?",
+   "options": {
+    "A": "AREA",
+    "B": "None of these",
+    "C": "DRUM",
+    "D": "CRUX",
+    "E": "IRON"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2023-q4",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the sum of the positional value of the letter in (I, IV)\nand (III, II), where the bracket represents (row, column)?",
+   "options": {
+    "A": "6",
+    "B": "8",
+    "C": "5",
+    "D": "7",
+    "E": "None of the above"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q5",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the code of town?\nI. “town is clean” is coded as “mp wy hz”, “small area city” is coded as “rt mh ap” and “town is good” is coded\nas “hz aw wy”\nII. “town is authentic” is coded as “wy ap hz”, “every city worth” is coded as “mt rt ng” and “no best city” is\ncoded as “ax nr rt”\nIII. “town is best” is coded as “wy nf hz”, “best small city” is coded as “rt sk ax” and “level in city” is coded as\n“wr rt uc”",
+   "options": {
+    "A": "If data in statement I alone is sufficient",
+    "B": "If data in statement III alone is sufficient",
+    "C": "If data either in statement I alone or in statement III alone is sufficient",
+    "D": "If data in all statements i.e., I, II and III even together is not sufficient",
+    "E": "If data in all statements i.e., I, II and III together is sufficient"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (5-5): The question below, consist of a question and three statements numbered as I, II\nand III given below it. You have to decide whether the data given in the statements are sufficient to\nanswer the question or not. Read all statements and choose the most appropriate option."
+  },
+  {
+   "id": "2023-q6",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "In which among the following flats minimum persons live?",
+   "options": {
+    "A": "Flat J",
+    "B": "Flat K",
+    "C": "Flat L",
+    "D": "Flat M",
+    "E": "Either flat K or flat L"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (6-9): Study the following information carefully and answer the questions given below:\nTwelve persons live in a five-floor building such that the bottommost floor is numbered as 1, the floor just\nabove it is numbered as 2 and so on till the topmost floor is numbered as 5. Each floor has four flats – J, K,\nL and M from west to east respectively. Flat K is to the east of flat J and to the west of flat L which is to the\nwest of flat M. 8 flats are vacant.\nNote: 1) At least two but not more than three persons live on each floor. The adjacent flats are not vacant.\nAdjacent flats are immediate left, immediate right, immediately above and immediately below.\n2) If it is given that A lives immediately above/immediately below B’s flat then either a vacant flat is\nbetween A and B or there is no vacant flat (no floor) between A and B.\nU lives on an even number floor below the 3rd floor. W lives to the east of U but neither in flat K nor in flat\nM. Only one floor gap is between W and P who lives to the west of S but not just west. U and P live in different\nnamed flats. R lives above S and adjacent to one of the vacant flats. R and W live in different named flats. O\nlives to the west of R and east of V. Q lives immediately below O’s flat. T lives to the east of Q. Only one floor\ngap between T and Y. T lives immediately above Y’s flat. Z lives just northwest of X."
+  },
+  {
+   "id": "2023-q7",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following lives in flat M on floor 3?",
+   "options": {
+    "A": "R",
+    "B": "T",
+    "C": "Z",
+    "D": "Y",
+    "E": "X"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (6-9): Study the following information carefully and answer the questions given below:\nTwelve persons live in a five-floor building such that the bottommost floor is numbered as 1, the floor just\nabove it is numbered as 2 and so on till the topmost floor is numbered as 5. Each floor has four flats – J, K,\nL and M from west to east respectively. Flat K is to the east of flat J and to the west of flat L which is to the\nwest of flat M. 8 flats are vacant.\nNote: 1) At least two but not more than three persons live on each floor. The adjacent flats are not vacant.\nAdjacent flats are immediate left, immediate right, immediately above and immediately below.\n2) If it is given that A lives immediately above/immediately below B’s flat then either a vacant flat is\nbetween A and B or there is no vacant flat (no floor) between A and B.\nU lives on an even number floor below the 3rd floor. W lives to the east of U but neither in flat K nor in flat\nM. Only one floor gap is between W and P who lives to the west of S but not just west. U and P live in different\nnamed flats. R lives above S and adjacent to one of the vacant flats. R and W live in different named flats. O\nlives to the west of R and east of V. Q lives immediately below O’s flat. T lives to the east of Q. Only one floor\ngap between T and Y. T lives immediately above Y’s flat. Z lives just northwest of X."
+  },
+  {
+   "id": "2023-q8",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which among the following statements is not true?",
+   "options": {
+    "A": "Z and P live in the same named flat",
+    "B": "Only one flat is vacant on floor 2",
+    "C": "P lives on an even-numbered floor",
+    "D": "On floor 2, even number of persons live",
+    "E": "None is true"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-9): Study the following information carefully and answer the questions given below:\nTwelve persons live in a five-floor building such that the bottommost floor is numbered as 1, the floor just\nabove it is numbered as 2 and so on till the topmost floor is numbered as 5. Each floor has four flats – J, K,\nL and M from west to east respectively. Flat K is to the east of flat J and to the west of flat L which is to the\nwest of flat M. 8 flats are vacant.\nNote: 1) At least two but not more than three persons live on each floor. The adjacent flats are not vacant.\nAdjacent flats are immediate left, immediate right, immediately above and immediately below.\n2) If it is given that A lives immediately above/immediately below B’s flat then either a vacant flat is\nbetween A and B or there is no vacant flat (no floor) between A and B.\nU lives on an even number floor below the 3rd floor. W lives to the east of U but neither in flat K nor in flat\nM. Only one floor gap is between W and P who lives to the west of S but not just west. U and P live in different\nnamed flats. R lives above S and adjacent to one of the vacant flats. R and W live in different named flats. O\nlives to the west of R and east of V. Q lives immediately below O’s flat. T lives to the east of Q. Only one floor\ngap between T and Y. T lives immediately above Y’s flat. Z lives just northwest of X."
+  },
+  {
+   "id": "2023-q9",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and thus form a group, then who among the\nfollowing doesn’t belong to that group?",
+   "options": {
+    "A": "O",
+    "B": "Q",
+    "C": "U",
+    "D": "X",
+    "E": "P"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (6-9): Study the following information carefully and answer the questions given below:\nTwelve persons live in a five-floor building such that the bottommost floor is numbered as 1, the floor just\nabove it is numbered as 2 and so on till the topmost floor is numbered as 5. Each floor has four flats – J, K,\nL and M from west to east respectively. Flat K is to the east of flat J and to the west of flat L which is to the\nwest of flat M. 8 flats are vacant.\nNote: 1) At least two but not more than three persons live on each floor. The adjacent flats are not vacant.\nAdjacent flats are immediate left, immediate right, immediately above and immediately below.\n2) If it is given that A lives immediately above/immediately below B’s flat then either a vacant flat is\nbetween A and B or there is no vacant flat (no floor) between A and B.\nU lives on an even number floor below the 3rd floor. W lives to the east of U but neither in flat K nor in flat\nM. Only one floor gap is between W and P who lives to the west of S but not just west. U and P live in different\nnamed flats. R lives above S and adjacent to one of the vacant flats. R and W live in different named flats. O\nlives to the west of R and east of V. Q lives immediately below O’s flat. T lives to the east of Q. Only one floor\ngap between T and Y. T lives immediately above Y’s flat. Z lives just northwest of X."
+  },
+  {
+   "id": "2023-q10",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "If we use the following alphabets from the words which are given in the options below: first\nvowel from the left end in the first word, the consonant which has the highest place value in the\nsecond word, the consonant which is second from the right end in the third word and immediately\npreceding consonant (in the fourth word) of the second vowel from the left end. Then which of the\nfollowing options does not give a meaningful word?",
+   "options": {
+    "A": "Fire, Hand, Port, Atom",
+    "B": "Read, Song, City, Hope",
+    "C": "Open, Work, Wind, Time",
+    "D": "Hear, Star, Fish, Life",
+    "E": "None of these"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2023-q11",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Para Jumbles",
+   "question": "Which among the following statement(s) is/are correct?\nI. Three words start with the letter which comes after “M” in alphabetical series in step III\nII. More than two odd numbers are found in step V\nIII. More than two even numbers are found in Step IV",
+   "options": {
+    "A": "Both I and II",
+    "B": "Both II and III",
+    "C": "Both I and III",
+    "D": "Only I",
+    "E": "All I, II and III"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (11-14): A word and number arrangement machine when given an input line of numbers\nand words rearranges them following a particular rule in each step. The following is an illustration\nof input and rearrangement:"
+  },
+  {
+   "id": "2023-q12",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Para Jumbles",
+   "question": "What is the difference between the third-highest number in Step II and the third-lowest\nnumber in Step IV?",
+   "options": {
+    "A": "46540",
+    "B": "46527",
+    "C": "46590",
+    "D": "46630",
+    "E": "46780"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (11-14): A word and number arrangement machine when given an input line of numbers\nand words rearranges them following a particular rule in each step. The following is an illustration\nof input and rearrangement:"
+  },
+  {
+   "id": "2023-q13",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Para Jumbles",
+   "question": "What is the sum of the numbers found in step V?",
+   "options": {
+    "A": "898",
+    "B": "768",
+    "C": "548",
+    "D": "914",
+    "E": "998"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (11-14): A word and number arrangement machine when given an input line of numbers\nand words rearranges them following a particular rule in each step. The following is an illustration\nof input and rearrangement:"
+  },
+  {
+   "id": "2023-q14",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Para Jumbles",
+   "question": "Which among the following element is third to the left of the element which is fourth from the\nright end in step III?",
+   "options": {
+    "A": "QBLF",
+    "B": "14",
+    "C": "VMJSX",
+    "D": "12",
+    "E": "MS"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (11-14): A word and number arrangement machine when given an input line of numbers\nand words rearranges them following a particular rule in each step. The following is an illustration\nof input and rearrangement:"
+  },
+  {
+   "id": "2023-q15",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "How many boxes are kept above box M in the same stack?",
+   "options": {
+    "A": "Two",
+    "B": "One",
+    "C": "Three",
+    "D": "Four",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (15-18): Study the following information carefully and answer the questions given\nbelow:\nThirteen boxes are kept in two stacks i.e., Stack 1 and Stack 2 where Stack 1 is in west of Stack 2. Each stack\nhas seven shelves and one box is placed in each shelf. Stack 1 contains more boxes than Stack 2. Different\nnumbers are printed on each of the boxes. If a box is kept between two boxes, then these boxes are kept in\nthe same stack, unless stated otherwise. If a box is immediately above or below another box then they are\nin the same stack unless stated otherwise. One of the shelves is vacant in any of the stack. Adjacent shelf\nmeans just above, just below shelf of same stack and immediate left/right shelf of another stack.\nBox M is kept two shelves above the box which has number 51 on it. More than one odd number of boxes\nare kept below the box which has number 51 on it. Box M and the box which has number 21 on it is not\nkept in the topmost shelf. Two boxes are kept between Box L and the box which has the number 11 on it.\nBox M and Box L are kept in the adjacent shelf of different stacks. Box O’s shelf is below box M’s shelf and\nabove the shelf of the box which has number 11 on it. Two boxes are kept between Box O and the box which\nhas number 21 on it (no vacant shelf between them). Box M and Box O are not kept in the same stack. Box\nO and Box X do not have number 51 and number 21 on it respectively. Two boxes are kept between Box X\nand the box which has number 27 on it (no vacant shelf between them). Box M and the box which has\nnumber 27 on it, are neither kept in the adjacent shelf nor in the same shelf. Neither the topmost shelf is\nvacant nor the shelf just below box O is vacant. Box X and the box which has number 21 on it are not kept\nin the adjacent shelf of Box L. Neither Box X and Box M are kept in the adjacent shelf nor the box which has\nnumber 27 on it is kept in the topmost shelf. The box which has number 58 on it is kept just above Box U\nand these boxes are kept below box M. Box U neither has number 11 on it nor it is placed in the adjacent\nshelf of Box O. Box U is kept below Box L (in different stack) but not on the bottommost shelf. One box is\nkept between Box T and Box Y. Box X and Box T are not kept in the adjacent shelf but kept in the same stack.\nBox U neither have number 51 on it nor it is kept just above Box X. Box T is neither kept in the topmost\nshelf nor has number 21 on it. Two boxes are kept between the Box Q and the box which has number 33 on\nit. Box L and Box O don’t have the number of multiple of 3 on it. Box Q is not placed just above Box X. Box Q\nis placed below the vacant shelf in same stack but not just below. Box R is kept below Box N but not just\nbelow. Box N and Box T are not placed in the same stack. One box is placed between Box R and the box\nwhich has number 29 on it. The box which has number 29 on it is neither kept in the east of Box Y nor\nbelow box Y. The number on Box L is two more than the number on Box R. The number on Box U is 5 less\nthan the number on Box T. One box is placed between the box which has number 17 on it and Box C. One\nbox is kept between the Box S and the box which has number 38 on it. Box C and Box R are not placed in\nthe same stack. Box C is not placed in the topmost shelf. One Box is placed between the Box A and the box\nwhich has number 39 on it. The number on Box M is 8 more than the number on Box C."
+  },
+  {
+   "id": "2023-q16",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "Which of the following numbers is printed on Box X?",
+   "options": {
+    "A": "51",
+    "B": "58",
+    "C": "39",
+    "D": "27",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (15-18): Study the following information carefully and answer the questions given\nbelow:\nThirteen boxes are kept in two stacks i.e., Stack 1 and Stack 2 where Stack 1 is in west of Stack 2. Each stack\nhas seven shelves and one box is placed in each shelf. Stack 1 contains more boxes than Stack 2. Different\nnumbers are printed on each of the boxes. If a box is kept between two boxes, then these boxes are kept in\nthe same stack, unless stated otherwise. If a box is immediately above or below another box then they are\nin the same stack unless stated otherwise. One of the shelves is vacant in any of the stack. Adjacent shelf\nmeans just above, just below shelf of same stack and immediate left/right shelf of another stack.\nBox M is kept two shelves above the box which has number 51 on it. More than one odd number of boxes\nare kept below the box which has number 51 on it. Box M and the box which has number 21 on it is not\nkept in the topmost shelf. Two boxes are kept between Box L and the box which has the number 11 on it.\nBox M and Box L are kept in the adjacent shelf of different stacks. Box O’s shelf is below box M’s shelf and\nabove the shelf of the box which has number 11 on it. Two boxes are kept between Box O and the box which\nhas number 21 on it (no vacant shelf between them). Box M and Box O are not kept in the same stack. Box\nO and Box X do not have number 51 and number 21 on it respectively. Two boxes are kept between Box X\nand the box which has number 27 on it (no vacant shelf between them). Box M and the box which has\nnumber 27 on it, are neither kept in the adjacent shelf nor in the same shelf. Neither the topmost shelf is\nvacant nor the shelf just below box O is vacant. Box X and the box which has number 21 on it are not kept\nin the adjacent shelf of Box L. Neither Box X and Box M are kept in the adjacent shelf nor the box which has\nnumber 27 on it is kept in the topmost shelf. The box which has number 58 on it is kept just above Box U\nand these boxes are kept below box M. Box U neither has number 11 on it nor it is placed in the adjacent\nshelf of Box O. Box U is kept below Box L (in different stack) but not on the bottommost shelf. One box is\nkept between Box T and Box Y. Box X and Box T are not kept in the adjacent shelf but kept in the same stack.\nBox U neither have number 51 on it nor it is kept just above Box X. Box T is neither kept in the topmost\nshelf nor has number 21 on it. Two boxes are kept between the Box Q and the box which has number 33 on\nit. Box L and Box O don’t have the number of multiple of 3 on it. Box Q is not placed just above Box X. Box Q\nis placed below the vacant shelf in same stack but not just below. Box R is kept below Box N but not just\nbelow. Box N and Box T are not placed in the same stack. One box is placed between Box R and the box\nwhich has number 29 on it. The box which has number 29 on it is neither kept in the east of Box Y nor\nbelow box Y. The number on Box L is two more than the number on Box R. The number on Box U is 5 less\nthan the number on Box T. One box is placed between the box which has number 17 on it and Box C. One\nbox is kept between the Box S and the box which has number 38 on it. Box C and Box R are not placed in\nthe same stack. Box C is not placed in the topmost shelf. One Box is placed between the Box A and the box\nwhich has number 39 on it. The number on Box M is 8 more than the number on Box C."
+  },
+  {
+   "id": "2023-q17",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "How many boxes are kept between Box T and Box C?",
+   "options": {
+    "A": "Two",
+    "B": "Four",
+    "C": "Three",
+    "D": "One",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (15-18): Study the following information carefully and answer the questions given\nbelow:\nThirteen boxes are kept in two stacks i.e., Stack 1 and Stack 2 where Stack 1 is in west of Stack 2. Each stack\nhas seven shelves and one box is placed in each shelf. Stack 1 contains more boxes than Stack 2. Different\nnumbers are printed on each of the boxes. If a box is kept between two boxes, then these boxes are kept in\nthe same stack, unless stated otherwise. If a box is immediately above or below another box then they are\nin the same stack unless stated otherwise. One of the shelves is vacant in any of the stack. Adjacent shelf\nmeans just above, just below shelf of same stack and immediate left/right shelf of another stack.\nBox M is kept two shelves above the box which has number 51 on it. More than one odd number of boxes\nare kept below the box which has number 51 on it. Box M and the box which has number 21 on it is not\nkept in the topmost shelf. Two boxes are kept between Box L and the box which has the number 11 on it.\nBox M and Box L are kept in the adjacent shelf of different stacks. Box O’s shelf is below box M’s shelf and\nabove the shelf of the box which has number 11 on it. Two boxes are kept between Box O and the box which\nhas number 21 on it (no vacant shelf between them). Box M and Box O are not kept in the same stack. Box\nO and Box X do not have number 51 and number 21 on it respectively. Two boxes are kept between Box X\nand the box which has number 27 on it (no vacant shelf between them). Box M and the box which has\nnumber 27 on it, are neither kept in the adjacent shelf nor in the same shelf. Neither the topmost shelf is\nvacant nor the shelf just below box O is vacant. Box X and the box which has number 21 on it are not kept\nin the adjacent shelf of Box L. Neither Box X and Box M are kept in the adjacent shelf nor the box which has\nnumber 27 on it is kept in the topmost shelf. The box which has number 58 on it is kept just above Box U\nand these boxes are kept below box M. Box U neither has number 11 on it nor it is placed in the adjacent\nshelf of Box O. Box U is kept below Box L (in different stack) but not on the bottommost shelf. One box is\nkept between Box T and Box Y. Box X and Box T are not kept in the adjacent shelf but kept in the same stack.\nBox U neither have number 51 on it nor it is kept just above Box X. Box T is neither kept in the topmost\nshelf nor has number 21 on it. Two boxes are kept between the Box Q and the box which has number 33 on\nit. Box L and Box O don’t have the number of multiple of 3 on it. Box Q is not placed just above Box X. Box Q\nis placed below the vacant shelf in same stack but not just below. Box R is kept below Box N but not just\nbelow. Box N and Box T are not placed in the same stack. One box is placed between Box R and the box\nwhich has number 29 on it. The box which has number 29 on it is neither kept in the east of Box Y nor\nbelow box Y. The number on Box L is two more than the number on Box R. The number on Box U is 5 less\nthan the number on Box T. One box is placed between the box which has number 17 on it and Box C. One\nbox is kept between the Box S and the box which has number 38 on it. Box C and Box R are not placed in\nthe same stack. Box C is not placed in the topmost shelf. One Box is placed between the Box A and the box\nwhich has number 39 on it. The number on Box M is 8 more than the number on Box C."
+  },
+  {
+   "id": "2023-q18",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "What is the sum of the numbers printed on Box Y and Box L?",
+   "options": {
+    "A": "70",
+    "B": "72",
+    "C": "71",
+    "D": "75",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (15-18): Study the following information carefully and answer the questions given\nbelow:\nThirteen boxes are kept in two stacks i.e., Stack 1 and Stack 2 where Stack 1 is in west of Stack 2. Each stack\nhas seven shelves and one box is placed in each shelf. Stack 1 contains more boxes than Stack 2. Different\nnumbers are printed on each of the boxes. If a box is kept between two boxes, then these boxes are kept in\nthe same stack, unless stated otherwise. If a box is immediately above or below another box then they are\nin the same stack unless stated otherwise. One of the shelves is vacant in any of the stack. Adjacent shelf\nmeans just above, just below shelf of same stack and immediate left/right shelf of another stack.\nBox M is kept two shelves above the box which has number 51 on it. More than one odd number of boxes\nare kept below the box which has number 51 on it. Box M and the box which has number 21 on it is not\nkept in the topmost shelf. Two boxes are kept between Box L and the box which has the number 11 on it.\nBox M and Box L are kept in the adjacent shelf of different stacks. Box O’s shelf is below box M’s shelf and\nabove the shelf of the box which has number 11 on it. Two boxes are kept between Box O and the box which\nhas number 21 on it (no vacant shelf between them). Box M and Box O are not kept in the same stack. Box\nO and Box X do not have number 51 and number 21 on it respectively. Two boxes are kept between Box X\nand the box which has number 27 on it (no vacant shelf between them). Box M and the box which has\nnumber 27 on it, are neither kept in the adjacent shelf nor in the same shelf. Neither the topmost shelf is\nvacant nor the shelf just below box O is vacant. Box X and the box which has number 21 on it are not kept\nin the adjacent shelf of Box L. Neither Box X and Box M are kept in the adjacent shelf nor the box which has\nnumber 27 on it is kept in the topmost shelf. The box which has number 58 on it is kept just above Box U\nand these boxes are kept below box M. Box U neither has number 11 on it nor it is placed in the adjacent\nshelf of Box O. Box U is kept below Box L (in different stack) but not on the bottommost shelf. One box is\nkept between Box T and Box Y. Box X and Box T are not kept in the adjacent shelf but kept in the same stack.\nBox U neither have number 51 on it nor it is kept just above Box X. Box T is neither kept in the topmost\nshelf nor has number 21 on it. Two boxes are kept between the Box Q and the box which has number 33 on\nit. Box L and Box O don’t have the number of multiple of 3 on it. Box Q is not placed just above Box X. Box Q\nis placed below the vacant shelf in same stack but not just below. Box R is kept below Box N but not just\nbelow. Box N and Box T are not placed in the same stack. One box is placed between Box R and the box\nwhich has number 29 on it. The box which has number 29 on it is neither kept in the east of Box Y nor\nbelow box Y. The number on Box L is two more than the number on Box R. The number on Box U is 5 less\nthan the number on Box T. One box is placed between the box which has number 17 on it and Box C. One\nbox is kept between the Box S and the box which has number 38 on it. Box C and Box R are not placed in\nthe same stack. Box C is not placed in the topmost shelf. One Box is placed between the Box A and the box\nwhich has number 39 on it. The number on Box M is 8 more than the number on Box C."
+  },
+  {
+   "id": "2023-q19",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following substantiates the demand raised by Opposition leaders?\n(I) Several crowded markets in many states have been closed after Covid-19 guidelines.\n(II) Many state governments have postponed the state board exams for X and XII classes as cases of Covid-\n19 continue to rise.\n(III) Cases has been rising but elections in many states are conducted.",
+   "options": {
+    "A": "Only II and III",
+    "B": "Only III",
+    "C": "Only I and II",
+    "D": "Only I and III",
+    "E": "All of three"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (19-20): Amid mounting pressure over the Centre to postpone the CBSE Board exams\nscheduled for next month, Prime Minister will hold a meeting with Education Minister and other\nimportant officials at 12 pm to discuss the issue. The government is likely to consider postponing\nthe exams as Covid-19 cases continue to rise across states. Several state governments and\nOpposition leaders such as Arvind Kejriwal and Rahul Gandhi have been appealing to the Centre to\npostpone board exams.",
+   "explanation": "Statement (I)-True-Reason: If exam will be\ndemanding to postpone the exam to avoid crowd\nsupporting the demand as crowded markets has be\nStatement (II)-True-Reason: As state governments\nfor demand by opposition.\nStatement (III)-False-Reason: It’s not a supporting\nconducted due to which crowd cannot be avoided.\ne conducted, crowd will be there. So, opposition are\nas it may result to more rise in case. And statement I is\neen closed.\nhas postponed the exams, so it’s a supporting statement\nstatement because as case is rising, but election is being"
+  },
+  {
+   "id": "2023-q20",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following can be inferred from the above statement?\n(I) Arvind Kejriwal is considered as opposition leader for central government.\n(II) If Board exam will be conducted, it may act as catalyst in rising number of cases for Covid-19.\n(III) Only Central government has the right to postpone state government exam.",
+   "options": {
+    "A": "Only III",
+    "B": "Only II and III",
+    "C": "Only I and II",
+    "D": "Only II",
+    "E": "None of them"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (19-20): Amid mounting pressure over the Centre to postpone the CBSE Board exams\nscheduled for next month, Prime Minister will hold a meeting with Education Minister and other\nimportant officials at 12 pm to discuss the issue. The government is likely to consider postponing\nthe exams as Covid-19 cases continue to rise across states. Several state governments and\nOpposition leaders such as Arvind Kejriwal and Rahul Gandhi have been appealing to the Centre to\npostpone board exams.",
+   "explanation": "Statement (I)-True-Reason: Yes, it can be\nstatement Arvind Kejriwal as opposition leader.\nStatement (II)-True-Reason: Opposition and stat\nexam will be happened, there will be gathering\nincrease in case of Covid-19.\nStatement (III)-False-Reason: Nowhere given\nresponsible for postponement of state exams."
+  },
+  {
+   "id": "2023-q21",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "If J and H change their novels then who sits 3rd to the left of the one who sits immediate right\nof B?",
+   "options": {
+    "A": "The person who likes Thriller novel",
+    "B": "The person who likes Romance novel",
+    "C": "The person who likes Horror",
+    "D": "The person who likes either horror or thriller novel",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (21-24): Study the following information carefully and answer the questions given\nbelow-\nTen persons A, B, C, D, E, F, G, H, I and J sit in two rectangular tables X and Y. Three of them like horror novel,\nthree likes thriller and four of them likes romance novel.\nFour persons sit in table X and remaining sits in table Y. The person sits in middle faces outside the centre\nand the person sit in corner face inside the centre. Persons sits in table X sit in middle and in Table Y four\nseats are placed in middle and four seats are placed in the corner. Two seats are vacant in Table Y.\nD sits in table X. J does not sit in table Y. G sits immediate left of J and neither of them like thriller. The one\nwho likes romance does not sit in the middle of table Y. D likes romance and sits opposite to G. E likes\nromance and sit on table Y. Both the immediate neighbours of E like thriller. More than three seats between\nthe persons who likes thriller. A sits immediate left of the one who likes thriller. F sits third to the left of A.\nC sits in table X. Two persons sits between D and J. B does not like thriller and romance. Two persons sit\nbetween D and the one who likes thriller. The persons who likes thriller does not sit in the corner. I sits 2nd\nto the left of a vacant seat. Both the vacant seats are not adjacent two each other. The one who likes horror\nsits immediate right of the one who likes romance in table Y. A doesn’t like Horror."
+  },
+  {
+   "id": "2023-q22",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following statements is true?",
+   "options": {
+    "A": "G sits in the corner of Table X.",
+    "B": "E sits immediate left of the one who likes horror novels.",
+    "C": "B likes romance novels.",
+    "D": "I sits immediate right of F.",
+    "E": "F sits in the middle of Table Y."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (21-24): Study the following information carefully and answer the questions given\nbelow-\nTen persons A, B, C, D, E, F, G, H, I and J sit in two rectangular tables X and Y. Three of them like horror novel,\nthree likes thriller and four of them likes romance novel.\nFour persons sit in table X and remaining sits in table Y. The person sits in middle faces outside the centre\nand the person sit in corner face inside the centre. Persons sits in table X sit in middle and in Table Y four\nseats are placed in middle and four seats are placed in the corner. Two seats are vacant in Table Y.\nD sits in table X. J does not sit in table Y. G sits immediate left of J and neither of them like thriller. The one\nwho likes romance does not sit in the middle of table Y. D likes romance and sits opposite to G. E likes\nromance and sit on table Y. Both the immediate neighbours of E like thriller. More than three seats between\nthe persons who likes thriller. A sits immediate left of the one who likes thriller. F sits third to the left of A.\nC sits in table X. Two persons sits between D and J. B does not like thriller and romance. Two persons sit\nbetween D and the one who likes thriller. The persons who likes thriller does not sit in the corner. I sits 2nd\nto the left of a vacant seat. Both the vacant seats are not adjacent two each other. The one who likes horror\nsits immediate right of the one who likes romance in table Y. A doesn’t like Horror.",
+   "explanation": "inferred as it has already been mentioned in the given\nte government too are demanding to postpone because if\nof crowd. And crowd means there will be full chance of\nor indicated in statement that Central government is"
+  },
+  {
+   "id": "2023-q23",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and hence form a group. Who among the\nfollowing does not belong to that group?",
+   "options": {
+    "A": "H",
+    "B": "J",
+    "C": "I",
+    "D": "F",
+    "E": "C"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (21-24): Study the following information carefully and answer the questions given\nbelow-\nTen persons A, B, C, D, E, F, G, H, I and J sit in two rectangular tables X and Y. Three of them like horror novel,\nthree likes thriller and four of them likes romance novel.\nFour persons sit in table X and remaining sits in table Y. The person sits in middle faces outside the centre\nand the person sit in corner face inside the centre. Persons sits in table X sit in middle and in Table Y four\nseats are placed in middle and four seats are placed in the corner. Two seats are vacant in Table Y.\nD sits in table X. J does not sit in table Y. G sits immediate left of J and neither of them like thriller. The one\nwho likes romance does not sit in the middle of table Y. D likes romance and sits opposite to G. E likes\nromance and sit on table Y. Both the immediate neighbours of E like thriller. More than three seats between\nthe persons who likes thriller. A sits immediate left of the one who likes thriller. F sits third to the left of A.\nC sits in table X. Two persons sits between D and J. B does not like thriller and romance. Two persons sit\nbetween D and the one who likes thriller. The persons who likes thriller does not sit in the corner. I sits 2nd\nto the left of a vacant seat. Both the vacant seats are not adjacent two each other. The one who likes horror\nsits immediate right of the one who likes romance in table Y. A doesn’t like Horror."
+  },
+  {
+   "id": "2023-q24",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which among the following pair of persons sits near to the vacant seats in Table Y?",
+   "options": {
+    "A": "H and G",
+    "B": "F and I",
+    "C": "I and C",
+    "D": "C and H",
+    "E": "F and H"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (21-24): Study the following information carefully and answer the questions given\nbelow-\nTen persons A, B, C, D, E, F, G, H, I and J sit in two rectangular tables X and Y. Three of them like horror novel,\nthree likes thriller and four of them likes romance novel.\nFour persons sit in table X and remaining sits in table Y. The person sits in middle faces outside the centre\nand the person sit in corner face inside the centre. Persons sits in table X sit in middle and in Table Y four\nseats are placed in middle and four seats are placed in the corner. Two seats are vacant in Table Y.\nD sits in table X. J does not sit in table Y. G sits immediate left of J and neither of them like thriller. The one\nwho likes romance does not sit in the middle of table Y. D likes romance and sits opposite to G. E likes\nromance and sit on table Y. Both the immediate neighbours of E like thriller. More than three seats between\nthe persons who likes thriller. A sits immediate left of the one who likes thriller. F sits third to the left of A.\nC sits in table X. Two persons sits between D and J. B does not like thriller and romance. Two persons sit\nbetween D and the one who likes thriller. The persons who likes thriller does not sit in the corner. I sits 2nd\nto the left of a vacant seat. Both the vacant seats are not adjacent two each other. The one who likes horror\nsits immediate right of the one who likes romance in table Y. A doesn’t like Horror."
+  },
+  {
+   "id": "2023-q25",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Rather getting support from most of the industry, what would have been the reason that some\nof them declared it as a draconian scheme?\n(I) It was declared without giving time to people to withdraw ample cash for their use.\n(II) It had caused certain hardships in daily activities.\n(III) It stopped the earning of black money for majority of the people.",
+   "options": {
+    "A": "Only II and III",
+    "B": "Only III",
+    "C": "Only I and II",
+    "D": "Only I and III",
+    "E": "All of three"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (25-27): In one of the historical reforms of the economy of India, Rs 500 and Rs 1,000\nnotes were banned. This was one of the boldest movements by the Government of India announced\nover a 40-minute speech. Most of the industry and commoners alike reacted to this decision to curb\ncorruption with overwhelming support. Whereas some sections are of the opinion that it is a\ndraconian scheme causing hardships to people. A recent study had pegged India’s black-market\neconomy at over Rs 30 lakh crore or about 20 percent of total GDP. This is even bigger than the GDP\nof countries like Thailand and Argentina.",
+   "explanation": "Statement (I)-True-Reason: Ban was declared just after giving a 40-minute speech. So, people had not\nproper time to collect appropriate cash of the notes which was in use either it be Rs, 10, 50 or 100 notes.\nStatement (II) Statement (II)-True-Reason: Calling a decision of government, a draconian scheme it means\nthey had certainly faced many hardships in their daily activities.\nStatement (III) Statement (III)-True-Reason: In question it has been asked, what would have been the\nreason to call it a draconian scheme, it might be one of the reasons that the one who was earning black\nmoney in huge amount, their earning stopped suddenly."
+  },
+  {
+   "id": "2023-q26",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following can be assumed from the above statement?\n(I) After this historical decision, corruption rate would have been gone down in India.\n(II) India is ranked among top 5 big economic country.\n(III) Many of the countrymen wanted to corruption and black marketing should be reduced.",
+   "options": {
+    "A": "Only I and III",
+    "B": "Only II",
+    "C": "All of three",
+    "D": "Only II and III",
+    "E": "None"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (25-27): In one of the historical reforms of the economy of India, Rs 500 and Rs 1,000\nnotes were banned. This was one of the boldest movements by the Government of India announced\nover a 40-minute speech. Most of the industry and commoners alike reacted to this decision to curb\ncorruption with overwhelming support. Whereas some sections are of the opinion that it is a\ndraconian scheme causing hardships to people. A recent study had pegged India’s black-market\neconomy at over Rs 30 lakh crore or about 20 percent of total GDP. This is even bigger than the GDP\nof countries like Thailand and Argentina.",
+   "explanation": "Statement (I)-True-Reason: If Government had taken decision by keeping in mind to curb the\ncorruption, then we can assume that corruption would have been go down.\nStatement (II)-False-Reason: From the given statement we can assume that India is a big economical having\nhigher GDP than many countries, but we can’t hypothesize that India among top5.\nStatement (III)-True-Reason: As most of the countrymen has supported the decision, then we can assume\nthat they wanted to stop the corruption."
+  },
+  {
+   "id": "2023-q27",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following negates the motive behind the decision taken by Government of India?\n(I) In recent survey, India falls with 25 rank in terms of corruption among world.\n(II) Mr X, the former CEO of a reputed company has been arrested in corruption charge of Rs. 15 thousand\ncrores.\n(III) CBI has raided the house of top businessmen of different states and has seized a total of 2 lakh crores\nof black money.",
+   "options": {
+    "A": "Only I",
+    "B": "Only I and III",
+    "C": "Only II",
+    "D": "Only II and III",
+    "E": "All of three"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (25-27): In one of the historical reforms of the economy of India, Rs 500 and Rs 1,000\nnotes were banned. This was one of the boldest movements by the Government of India announced\nover a 40-minute speech. Most of the industry and commoners alike reacted to this decision to curb\ncorruption with overwhelming support. Whereas some sections are of the opinion that it is a\ndraconian scheme causing hardships to people. A recent study had pegged India’s black-market\neconomy at over Rs 30 lakh crore or about 20 percent of total GDP. This is even bigger than the GDP\nof countries like Thailand and Argentina.",
+   "explanation": "Statement (I)-False-Reason: It supports the motive of Central Government to curb the corruption.\nStatement (II)-True-Reason: It negates the motive as a former CEO has been arrested with heavy corruption\ncharges.\nStatement (III)-True-Reason: It negates the motive as a heavy amount of black money has been seized from\nthe top businessmen of different states."
+  },
+  {
+   "id": "2023-q28",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and thus form a group then who among the\nfollowing doesn’t belong to the group?",
+   "options": {
+    "A": "A- HR",
+    "B": "B-Diploma",
+    "C": "D-HR",
+    "D": "F-Diploma",
+    "E": "H-Diploma"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (28-30): Study the following information carefully and answer the questions given\nbelow:\nEight persons work in two different departments i.e., Research and Agriculture and all of them get different\nmarks in the Research and Agriculture sessions organized by organization. Each of them has different years\nof experience (in whole number) in their departments. They have qualification in either HR or diploma. No\none has more experience than 11 years. Equal number of persons work in both departments.\nA and D have same qualification. B gets twice marks as the experience of F and doesn’t qualification in HR.\nF has twice experience than E who has more experience than A. F did Diploma same as C. A’s marks is two\nmore than B’s marks but not multiple of 7. C and D have different qualification. The one who gets marks in\nmultiple of 8 works in agriculture department. G’s experience is equivalent to smallest two digits prime\nnumber. F have 4 marks less than E. G’s experience and C’s Mark are not equal. G gets the marks which is\n3/2 of the marks get by A. C’s experience is five times of A’s experience. The marks get by D is twice of C’s\nexperience. A and D work in the same department but not as B. A gets marks which is twice of C marks. C\nand F work in same department but not as A’s department. A has even number of experiences. B has more\nexperience than H but less than D and all have prime number experience. E and H work in same department.\nE, G and H have same qualification but different than B. H marks is 9 more than E and just less than D."
+  },
+  {
+   "id": "2023-q29",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the sum of the experience of A, C, F and H?",
+   "options": {
+    "A": "33 years",
+    "B": "28 years",
+    "C": "23 years",
+    "D": "39 years",
+    "E": "26 years"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (28-30): Study the following information carefully and answer the questions given\nbelow:\nEight persons work in two different departments i.e., Research and Agriculture and all of them get different\nmarks in the Research and Agriculture sessions organized by organization. Each of them has different years\nof experience (in whole number) in their departments. They have qualification in either HR or diploma. No\none has more experience than 11 years. Equal number of persons work in both departments.\nA and D have same qualification. B gets twice marks as the experience of F and doesn’t qualification in HR.\nF has twice experience than E who has more experience than A. F did Diploma same as C. A’s marks is two\nmore than B’s marks but not multiple of 7. C and D have different qualification. The one who gets marks in\nmultiple of 8 works in agriculture department. G’s experience is equivalent to smallest two digits prime\nnumber. F have 4 marks less than E. G’s experience and C’s Mark are not equal. G gets the marks which is\n3/2 of the marks get by A. C’s experience is five times of A’s experience. The marks get by D is twice of C’s\nexperience. A and D work in the same department but not as B. A gets marks which is twice of C marks. C\nand F work in same department but not as A’s department. A has even number of experiences. B has more\nexperience than H but less than D and all have prime number experience. E and H work in same department.\nE, G and H have same qualification but different than B. H marks is 9 more than E and just less than D."
+  },
+  {
+   "id": "2023-q30",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which among the following statement is not true?",
+   "options": {
+    "A": "G has maximum years of experience among all",
+    "B": "Only three persons are qualified in Diploma",
+    "C": "A gets the fourth highest marks",
+    "D": "More than three persons have more experience than D",
+    "E": "None is true"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (28-30): Study the following information carefully and answer the questions given\nbelow:\nEight persons work in two different departments i.e., Research and Agriculture and all of them get different\nmarks in the Research and Agriculture sessions organized by organization. Each of them has different years\nof experience (in whole number) in their departments. They have qualification in either HR or diploma. No\none has more experience than 11 years. Equal number of persons work in both departments.\nA and D have same qualification. B gets twice marks as the experience of F and doesn’t qualification in HR.\nF has twice experience than E who has more experience than A. F did Diploma same as C. A’s marks is two\nmore than B’s marks but not multiple of 7. C and D have different qualification. The one who gets marks in\nmultiple of 8 works in agriculture department. G’s experience is equivalent to smallest two digits prime\nnumber. F have 4 marks less than E. G’s experience and C’s Mark are not equal. G gets the marks which is\n3/2 of the marks get by A. C’s experience is five times of A’s experience. The marks get by D is twice of C’s\nexperience. A and D work in the same department but not as B. A gets marks which is twice of C marks. C\nand F work in same department but not as A’s department. A has even number of experiences. B has more\nexperience than H but less than D and all have prime number experience. E and H work in same department.\nE, G and H have same qualification but different than B. H marks is 9 more than E and just less than D."
+  },
+  {
+   "id": "2023-q31",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many trains arrive on all the platforms (consider a train only once)?",
+   "options": {
+    "A": "Six",
+    "B": "Seven",
+    "C": "Nine",
+    "D": "Eight",
+    "E": "None of the above"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (31-34): Read the given information and answer the questions based on it:\nThere are four platforms in a railway station. The platforms open at different time one after the other such\nthat platform 1 opens at 5am, platform 2 opens at 6am, platform 3 opens at 7am and platform 8 opens at\n8am. Some trains arrive at these platforms one by one at a gap of 1 hour i.e., if train X arrived at platform 1\nat 5am, then train Y will arrive at platform 1 at 6am. Multiple trains can arrive at single platform but having\n1 hour gap in their arrival.\nRead the following statements to get the desired output:\n1. Train M is not the single train to arrive on a platform.\n2. Train D arrives just before train B on the same platform.\n3. One hour arrival gap between train G and train H on the same platform.\n4. No train arrives after train C which also arrives on one of the platforms at 6am.\n5. Arrival time of train G and train B is same where train B arrives on platform 1.\n6. The train which first arrives at 5am on platform 1, next arrives at 7am on platform 3.\n7. Train K arrives at platform 1 before train S, on platform 2.\n8. Train H arrives at platform 2 at 7am."
+  },
+  {
+   "id": "2023-q32",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following combination is correct for the train which arrives just before M on same\nplatform?",
+   "options": {
+    "A": "Platform 1, 7am",
+    "B": "Platform 3, 7am",
+    "C": "Platform 1, 5am",
+    "D": "Platform 2, 6am",
+    "E": "Platform 2, 7am"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (31-34): Read the given information and answer the questions based on it:\nThere are four platforms in a railway station. The platforms open at different time one after the other such\nthat platform 1 opens at 5am, platform 2 opens at 6am, platform 3 opens at 7am and platform 8 opens at\n8am. Some trains arrive at these platforms one by one at a gap of 1 hour i.e., if train X arrived at platform 1\nat 5am, then train Y will arrive at platform 1 at 6am. Multiple trains can arrive at single platform but having\n1 hour gap in their arrival.\nRead the following statements to get the desired output:\n1. Train M is not the single train to arrive on a platform.\n2. Train D arrives just before train B on the same platform.\n3. One hour arrival gap between train G and train H on the same platform.\n4. No train arrives after train C which also arrives on one of the platforms at 6am.\n5. Arrival time of train G and train B is same where train B arrives on platform 1.\n6. The train which first arrives at 5am on platform 1, next arrives at 7am on platform 3.\n7. Train K arrives at platform 1 before train S, on platform 2.\n8. Train H arrives at platform 2 at 7am."
+  },
+  {
+   "id": "2023-q33",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following train arrives at last on platform 1?",
+   "options": {
+    "A": "The train which arrives just after train D",
+    "B": "The train which arrives at same time with train S on different platform",
+    "C": "The train which arrives two hours after train K",
+    "D": "The train which also stops on platform 2 at 7am",
+    "E": "None of the above"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (31-34): Read the given information and answer the questions based on it:\nThere are four platforms in a railway station. The platforms open at different time one after the other such\nthat platform 1 opens at 5am, platform 2 opens at 6am, platform 3 opens at 7am and platform 8 opens at\n8am. Some trains arrive at these platforms one by one at a gap of 1 hour i.e., if train X arrived at platform 1\nat 5am, then train Y will arrive at platform 1 at 6am. Multiple trains can arrive at single platform but having\n1 hour gap in their arrival.\nRead the following statements to get the desired output:\n1. Train M is not the single train to arrive on a platform.\n2. Train D arrives just before train B on the same platform.\n3. One hour arrival gap between train G and train H on the same platform.\n4. No train arrives after train C which also arrives on one of the platforms at 6am.\n5. Arrival time of train G and train B is same where train B arrives on platform 1.\n6. The train which first arrives at 5am on platform 1, next arrives at 7am on platform 3.\n7. Train K arrives at platform 1 before train S, on platform 2.\n8. Train H arrives at platform 2 at 7am."
+  },
+  {
+   "id": "2023-q34",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following statement is not true?\nI. Train S arrives at last on one of the platforms\nII. Train K arrives after train B on same platform\nIII. Only two train arrives on more than one platform",
+   "options": {
+    "A": "Only I is true",
+    "B": "None is true",
+    "C": "Only II and III is true",
+    "D": "Only I and II is true",
+    "E": "Only III is true"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (31-34): Read the given information and answer the questions based on it:\nThere are four platforms in a railway station. The platforms open at different time one after the other such\nthat platform 1 opens at 5am, platform 2 opens at 6am, platform 3 opens at 7am and platform 8 opens at\n8am. Some trains arrive at these platforms one by one at a gap of 1 hour i.e., if train X arrived at platform 1\nat 5am, then train Y will arrive at platform 1 at 6am. Multiple trains can arrive at single platform but having\n1 hour gap in their arrival.\nRead the following statements to get the desired output:\n1. Train M is not the single train to arrive on a platform.\n2. Train D arrives just before train B on the same platform.\n3. One hour arrival gap between train G and train H on the same platform.\n4. No train arrives after train C which also arrives on one of the platforms at 6am.\n5. Arrival time of train G and train B is same where train B arrives on platform 1.\n6. The train which first arrives at 5am on platform 1, next arrives at 7am on platform 3.\n7. Train K arrives at platform 1 before train S, on platform 2.\n8. Train H arrives at platform 2 at 7am."
+  },
+  {
+   "id": "2023-q35",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "I. The central government has started to build 500 beds with the help of DRDO in Mumbai after 5000\ncovid cases come in a single day.\nII. Amid surge in covid cases two players of RCB have withdrawn their name form ongoing IPL cricket\nmatch.",
+   "options": {
+    "A": "If Statement I is the cause and Statement II is its effect.",
+    "B": "If Statement II is the cause and Statement, I is its effect.",
+    "C": "If both the Statements I and II are independent causes.",
+    "D": "If both the Statements I and II are effects of independent causes.",
+    "E": "If both the Statement I and II are effects of some common causes."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (35-35): Below in each question are given two Statement I and II. These statements may\nbe either independent causes or may be effects of independent causes or a common cause. One of\nthese statements may be the effect of the other statement. Read both the statements and decide\nwhich of the following answer choice correctly depicts the relationship between these two\nstatements. Give answer",
+   "explanation": "Both the Statement I and II are effects of some common\n19. Central government has been trying to increase medical\ntheir name due to fear."
+  },
+  {
+   "id": "2023-q36",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "Which among the following statement(s) is/are true?\nI. More than 20 persons sit in the row\nII. J likes Boston city\nIII. Even number of persons sit between the one who likes Tokyo and the one who likes Houston",
+   "options": {
+    "A": "Both II and III",
+    "B": "Only I",
+    "C": "Only III",
+    "D": "Both I and II",
+    "E": "All I, II and III"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (36-39): Study the following information carefully and answer the questions given\nbelow:\nA certain number of persons sit in a linear row such that some of them face north while some of them face\nsouth. Some of them like different cities.\nB sits at the fourth position from one of the extreme ends. The one who likes Hamilton sits fourth to the left\nof B. The number of persons sit between B and the one who likes Hamilton is one more than the number of\npersons sit between E and the one who likes Hamilton. Only two persons sit between E and F. F neither\nlikes Hamilton nor sits to the right of B. The one who likes Tokyo sits third to the left of F. B and F face\nopposite directions. K sits adjacent to both H and F. The immediate neighbours of K face the opposite\ndirection as K faces. The number of persons sit between K and the one who likes Tokyo is multiple of 3. The\nnumber of persons sits between H and J is thrice of the persons sit to the right of H. J sits to the left of F.\nOnly one person sits between H and I. Only three persons sit between D and J. Only one person sits to the\nright of D. The one who likes Boston sits fourth to the left of D. One person sits between J and the one who\nlikes Houston who faces north. G sits second to the left of J and both face same direction. The one who likes\nMadrid sits third to the left of E. The one who likes Toronto sits second to the left of I."
+  },
+  {
+   "id": "2023-q37",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "How many persons sit between I and the one who likes Hamilton?",
+   "options": {
+    "A": "Ten",
+    "B": "Nine",
+    "C": "Twelve",
+    "D": "Eleven",
+    "E": "Eight"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (36-39): Study the following information carefully and answer the questions given\nbelow:\nA certain number of persons sit in a linear row such that some of them face north while some of them face\nsouth. Some of them like different cities.\nB sits at the fourth position from one of the extreme ends. The one who likes Hamilton sits fourth to the left\nof B. The number of persons sit between B and the one who likes Hamilton is one more than the number of\npersons sit between E and the one who likes Hamilton. Only two persons sit between E and F. F neither\nlikes Hamilton nor sits to the right of B. The one who likes Tokyo sits third to the left of F. B and F face\nopposite directions. K sits adjacent to both H and F. The immediate neighbours of K face the opposite\ndirection as K faces. The number of persons sit between K and the one who likes Tokyo is multiple of 3. The\nnumber of persons sits between H and J is thrice of the persons sit to the right of H. J sits to the left of F.\nOnly one person sits between H and I. Only three persons sit between D and J. Only one person sits to the\nright of D. The one who likes Boston sits fourth to the left of D. One person sits between J and the one who\nlikes Houston who faces north. G sits second to the left of J and both face same direction. The one who likes\nMadrid sits third to the left of E. The one who likes Toronto sits second to the left of I."
+  },
+  {
+   "id": "2023-q38",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "What is the position of the one who likes Toronto with respect to G?",
+   "options": {
+    "A": "Eighth to the right",
+    "B": "Sixth to the left",
+    "C": "Eighth to the left",
+    "D": "Tenth to the right",
+    "E": "Ninth to the left"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-39): Study the following information carefully and answer the questions given\nbelow:\nA certain number of persons sit in a linear row such that some of them face north while some of them face\nsouth. Some of them like different cities.\nB sits at the fourth position from one of the extreme ends. The one who likes Hamilton sits fourth to the left\nof B. The number of persons sit between B and the one who likes Hamilton is one more than the number of\npersons sit between E and the one who likes Hamilton. Only two persons sit between E and F. F neither\nlikes Hamilton nor sits to the right of B. The one who likes Tokyo sits third to the left of F. B and F face\nopposite directions. K sits adjacent to both H and F. The immediate neighbours of K face the opposite\ndirection as K faces. The number of persons sit between K and the one who likes Tokyo is multiple of 3. The\nnumber of persons sits between H and J is thrice of the persons sit to the right of H. J sits to the left of F.\nOnly one person sits between H and I. Only three persons sit between D and J. Only one person sits to the\nright of D. The one who likes Boston sits fourth to the left of D. One person sits between J and the one who\nlikes Houston who faces north. G sits second to the left of J and both face same direction. The one who likes\nMadrid sits third to the left of E. The one who likes Toronto sits second to the left of I."
+  },
+  {
+   "id": "2023-q39",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "The number of persons sit to the right of I is two less than the number of persons sit to the ____.",
+   "options": {
+    "A": "Right of the person who likes Madrid",
+    "B": "Right of E",
+    "C": "Right of J",
+    "D": "Right of the person who likes Houston",
+    "E": "Right of D"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (36-39): Study the following information carefully and answer the questions given\nbelow:\nA certain number of persons sit in a linear row such that some of them face north while some of them face\nsouth. Some of them like different cities.\nB sits at the fourth position from one of the extreme ends. The one who likes Hamilton sits fourth to the left\nof B. The number of persons sit between B and the one who likes Hamilton is one more than the number of\npersons sit between E and the one who likes Hamilton. Only two persons sit between E and F. F neither\nlikes Hamilton nor sits to the right of B. The one who likes Tokyo sits third to the left of F. B and F face\nopposite directions. K sits adjacent to both H and F. The immediate neighbours of K face the opposite\ndirection as K faces. The number of persons sit between K and the one who likes Tokyo is multiple of 3. The\nnumber of persons sits between H and J is thrice of the persons sit to the right of H. J sits to the left of F.\nOnly one person sits between H and I. Only three persons sit between D and J. Only one person sits to the\nright of D. The one who likes Boston sits fourth to the left of D. One person sits between J and the one who\nlikes Houston who faces north. G sits second to the left of J and both face same direction. The one who likes\nMadrid sits third to the left of E. The one who likes Toronto sits second to the left of I.",
+   "explanation": "causes. And cause is increasing case of covid\ninfrastructure. And players have withdrawn"
+  },
+  {
+   "id": "2023-q40",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Twelve persons sit in two parallel rows such that six persons sit in each row. In row 1- O, K, L,\nM, N and Q sit and face the south direction while in row 2 – A, B, C, D, E and F sit and face the north\ndirection but not necessarily in the same order. The persons sit in row 1 face the persons sit in row\n2 and vice versa. Which person faces Q?\nI. One person sits between D and the person who faces K. Two persons sit between N and L. One person sits\nbetween B and A. F sits to the left of E. M neither faces E nor sits to the left of O.\nII. N neither faces D nor sits adjacent to the person who faces D. More than two persons sit to the right of F.\nK and B don’t sit at the end. O doesn’t sit adjacent to N and L.\nIII. L and K do not sit adjacent to each other. B neither faces N nor sits adjacent to the person who faces N.\nMore than one person sits to the right of D who does not sit adjacent to E. E and F don’t sit at the end.",
+   "options": {
+    "A": "If data in statement I alone is sufficient",
+    "B": "If data in statement II alone is sufficient",
+    "C": "If data either in statement I alone or in statement III alone is sufficient",
+    "D": "If data in all statements i.e., I, II and III even together is not sufficient",
+    "E": "If data in all statements i.e., I, II and III together is sufficient"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (40-41): The questions below, consist of a question and three statements numbered as I,\nII and III given below it. You have to decide whether the data given in the statements are sufficient\nto answer the question or not. Read all statements and choose the most appropriate option.",
+   "explanation": "From all statements I, II and III, we get that E faces"
+  },
+  {
+   "id": "2023-q41",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "Eight persons i.e., A, B, C, D, M, N, O and P attend a function in eight different months viz.\nJanuary, March, April, May, July, August, November and December of the same year. Who will attend\nthe function in May?\nI. One person attends the function between M and N. P attends the function two persons after O but not\nafter A. One person attends the function between A and C. N and P do not attend the function in the adjacent\nmonths.\nII. O and N do not attend the function in the adjacent months. Two persons attend the function between N\nand D who does not attend the function just before O. C does not attend the function in the month having a\nminimum number of days.\nIII. A is neither the first person nor the last person to attend the function. D and M do not attend the function\nadjacent to each other. A does not attend the function just before M. B neither attend the function just after\nN nor just before O.",
+   "options": {
+    "A": "If data in statement I alone is sufficient",
+    "B": "If data in statement II alone is sufficient",
+    "C": "If data either in statement I alone or in statement III alone is sufficient",
+    "D": "If data in all statements i.e., I, II and III even together is not sufficient",
+    "E": "If data in all statements i.e., I, II and III together is sufficient"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (40-41): The questions below, consist of a question and three statements numbered as I,\nII and III given below it. You have to decide whether the data given in the statements are sufficient\nto answer the question or not. Read all statements and choose the most appropriate option.",
+   "explanation": "A will attend the function in May."
+  },
+  {
+   "id": "2023-q42",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "What is the age of M's uncle?",
+   "options": {
+    "A": "36 years",
+    "B": "42 years",
+    "C": "39 years",
+    "D": "67 years",
+    "E": "71 years"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (42-44): Study the following information carefully and answer the questions given\nbelow-\nEight persons D, M, P, B, R, S, T and N are related to each other and they were born (but not necessarily in\nthe same order) in 1952, 1956, 1962, 1981, 1984, 1987, 2014 and 2017. Age is calculated as on base year\n2023.\nN is the nephew of M's spouse. Difference between the ages of N and N's mother is a multiple of 10. M's\nuncle's age was prime numbered but he was not the oldest. Difference between the ages of D and D's son is\na prime number but less than 30. Difference between the ages of B and B's mother-in-law is a multiple of\n5. Difference between the ages of B and B's spouse is twice than the difference between the ages of M and\nS. Difference between the ages of B and B's only sibling is 1/3 of the age of N. M has a son and no sibling.\nM's uncle is not D. S is not married to B. M has a father. D had no sibling. P is paternal grandmother of M's\nonly son. P is grandmother of T. M's father has no sibling. Gender of M and N is same but not same as S."
+  },
+  {
+   "id": "2023-q43",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "Who is B's mother-in-law?",
+   "options": {
+    "A": "The one who is youngest among all",
+    "B": "The one who is 39 years old",
+    "C": "The one who is 71 years old",
+    "D": "The one who is 9 years old",
+    "E": "The one who is 67 years old"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (42-44): Study the following information carefully and answer the questions given\nbelow-\nEight persons D, M, P, B, R, S, T and N are related to each other and they were born (but not necessarily in\nthe same order) in 1952, 1956, 1962, 1981, 1984, 1987, 2014 and 2017. Age is calculated as on base year\n2023.\nN is the nephew of M's spouse. Difference between the ages of N and N's mother is a multiple of 10. M's\nuncle's age was prime numbered but he was not the oldest. Difference between the ages of D and D's son is\na prime number but less than 30. Difference between the ages of B and B's mother-in-law is a multiple of\n5. Difference between the ages of B and B's spouse is twice than the difference between the ages of M and\nS. Difference between the ages of B and B's only sibling is 1/3 of the age of N. M has a son and no sibling.\nM's uncle is not D. S is not married to B. M has a father. D had no sibling. P is paternal grandmother of M's\nonly son. P is grandmother of T. M's father has no sibling. Gender of M and N is same but not same as S.",
+   "explanation": "Q."
+  },
+  {
+   "id": "2023-q44",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "What is the average age of B, D, T and N?",
+   "options": {
+    "A": "32 years",
+    "B": "28 years",
+    "C": "30 years",
+    "D": "24 years",
+    "E": "18 years"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (42-44): Study the following information carefully and answer the questions given\nbelow-\nEight persons D, M, P, B, R, S, T and N are related to each other and they were born (but not necessarily in\nthe same order) in 1952, 1956, 1962, 1981, 1984, 1987, 2014 and 2017. Age is calculated as on base year\n2023.\nN is the nephew of M's spouse. Difference between the ages of N and N's mother is a multiple of 10. M's\nuncle's age was prime numbered but he was not the oldest. Difference between the ages of D and D's son is\na prime number but less than 30. Difference between the ages of B and B's mother-in-law is a multiple of\n5. Difference between the ages of B and B's spouse is twice than the difference between the ages of M and\nS. Difference between the ages of B and B's only sibling is 1/3 of the age of N. M has a son and no sibling.\nM's uncle is not D. S is not married to B. M has a father. D had no sibling. P is paternal grandmother of M's\nonly son. P is grandmother of T. M's father has no sibling. Gender of M and N is same but not same as S."
+  },
+  {
+   "id": "2023-q45",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Seating Arrangement",
+   "question": "Nine persons- A, B, C, D, E, F, G, H and I sit around a circular table (but not necessarily in the\nsame order) in such a way that some are facing the center whereas others are facing away from the\ncenter. Not more than two persons sit together are facing in the same direction. No two persons in\nalphabetical order are sitting together. A sits third to the left of E both face in opposite directions.\nThe person sits immediate left of A sits fourth to the right of D who faces the center. F sits third to\nthe left of C and both face in the same direction. Neither G nor A sits adjacent to C. F sits immediate\nleft of H who faces away from the center. Neither H nor B sits adjacent to E. B sits immediate left of\nG and faces away from the center. Find how many persons sit between E and B when counted from\nthe right of B?",
+   "options": {
+    "A": "Three",
+    "B": "Six",
+    "C": "Four",
+    "D": "One",
+    "E": "Five"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q46",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The scientist's obfuscated (A) on quantum physics was filled with technical terms that presentation\n(B) the topic for most of the audience, leaving them bewildered (C) and struggling to grasp the concepts.",
+   "options": {
+    "A": "BAC",
+    "B": "ACB",
+    "C": "BCA",
+    "D": "Both (A) and (C)",
+    "E": "All (A), (B) and (C)"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (46-50): In each of the questions given below three words are given in bold. These words\nmay or may not be in their correct position. Following each sentence few sequences are provided.\nSelect the sequence of the words which will make the given sentence contextually meaningful.",
+   "explanation": "The correct rearrangement of the words is BAC/BCA.\nThe scientist's presentation (B) on quantum physics was filled\nthe topic for most of the audience, leaving them bewildered (C)\nThe scientist's presentation (B) on quantum physics was filled\nthe topic for most of the audience, leaving them obfuscated (A)\nObfuscated: Rendered unclear or unintelligible, often deliberate\nBewildered: Confused, perplexed, or deeply puzzled.\nwith technical terms that obfuscated (A)\n) and struggling to grasp the concepts.\nwith technical terms that bewildered (C)\nand struggling to grasp the concepts.\nely."
+  },
+  {
+   "id": "2023-q47",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The company's management team was divided into two factions (A), with one group overtly (B)\nadvocating for a new product launch, while the other group covertly (C) worked to undermine the project\nbehind the scenes.",
+   "options": {
+    "A": "BAC",
+    "B": "ABC",
+    "C": "ACB",
+    "D": "Both (B) and (C)",
+    "E": "All (A), (B) and (C)"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (46-50): In each of the questions given below three words are given in bold. These words\nmay or may not be in their correct position. Following each sentence few sequences are provided.\nSelect the sequence of the words which will make the given sentence contextually meaningful.",
+   "explanation": "The correct rearrangement of the words is ABC/ACB.\nThe company's management team was divided into two factions (A), with one group overtly (B)\nadvocating for a new product launch, while the other group covertly (C) worked to undermine the project\nbehind the scenes.\nThe company's management team was divided into two factions (A), with one group covertly (C)\nadvocating for a new product launch, while the other group overtly (B) worked to undermine the project\nbehind the scenes.\nFactions: Small, organized groups within a larger organization or body, often with conflicting interests.\nOvertly: Openly, without concealment or secrecy.\nCovertly: Secretly or in a way that is not openly acknowledged."
+  },
+  {
+   "id": "2023-q48",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The scientist, known for his methodical (A) and deliberate (B) research approach, embarked on a\nponderous (C) study, carefully collecting and analyzing data over the course of several years to arrive at\nhis groundbreaking discoveries.",
+   "options": {
+    "A": "ABC",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "Both (B) and (C)",
+    "E": "All (A), (B) and (C)"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (46-50): In each of the questions given below three words are given in bold. These words\nmay or may not be in their correct position. Following each sentence few sequences are provided.\nSelect the sequence of the words which will make the given sentence contextually meaningful.",
+   "explanation": "The correct rearrangement is ABC/BAC/CAB\nThe scientist, known for his methodical (A) and deliberate (B) research approach, embarked on a\nponderous (C) study, carefully collecting and analyzing data over the course of several years to arrive at\nhis groundbreaking discoveries.\nThe scientist, known for his deliberate (B) and methodical (A) research approach, embarked on a\nponderous (C) study, carefully collecting and analyzing data over the course of several years to arrive at\nhis groundbreaking discoveries.\nThe scientist, known for his ponderous (C) and methodical (A) research approach, embarked on a\ndeliberate (B) study, carefully collecting and analyzing data over the course of several years to arrive at\nhis groundbreaking discoveries.\nMethodical: Performed or arranged in a systematic way; characterized by careful and orderly planning.\nDeliberate: Done consciously and intentionally; carefully considered.\nPonderous: Having great weight"
+  },
+  {
+   "id": "2023-q49",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "As the young musician carefully plucked (A) the strings of his guitar, he struck (B) a chord that\nresonated through the room, poking (C) the audience's attention with the deliberate and melodious\nrhythm.",
+   "options": {
+    "A": "ABC",
+    "B": "Both (A) and (C)",
+    "C": "BAC",
+    "D": "ACB",
+    "E": "All (A), (B) and (C)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (46-50): In each of the questions given below three words are given in bold. These words\nmay or may not be in their correct position. Following each sentence few sequences are provided.\nSelect the sequence of the words which will make the given sentence contextually meaningful.",
+   "explanation": "The correct rearrangement is ABC/BAC.\nAs the young musician carefully plucked (A) the strings of his guitar, he struck (B) a chord that resonated\nthrough the room, poking (C) the audience's attention with the deliberate and melodious rhythm.\nAs the young musician carefully struck (B) the strings of his guitar, he plucked (A) a chord that resonated\nthrough the room, poking (C) the audience's attention with the deliberate and melodious rhythm."
+  },
+  {
+   "id": "2023-q50",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "In the world of modern technology (A), the inner workings of cutting-edge quantum computers may\nseem esoteric (B) to most, but the smartphones we use daily have become utterly ubiquitous (C), altering\nthe way we live and connect with the world.",
+   "options": {
+    "A": "BCA",
+    "B": "Both (C) and (D)",
+    "C": "ABC",
+    "D": "ACB",
+    "E": "All (A), (B) and (C)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (46-50): In each of the questions given below three words are given in bold. These words\nmay or may not be in their correct position. Following each sentence few sequences are provided.\nSelect the sequence of the words which will make the given sentence contextually meaningful.",
+   "explanation": "The correct rearrangement of the words is ABC/ACB.\nIn the world of modern technology (A), the inner workings of cutting-edge quantum computers may seem\nesoteric (B) to most, but the smartphones we use daily have become utterly ubiquitous (C), altering the\nway we live and connect with the world.\nIn the world of modern technology (A), the inner workings of cutting-edge quantum computers may seem\nubiquitous (C) to most, but the smartphones we use daily have become utterly esoteric (B), altering the\nway we live and connect with the world.\nEsoteric: Intended for or understood by only a small number of people with special knowledge; obscure\nor mysterious.\nUbiquitous: Present, appearing, or found everywhere; widespread."
+  },
+  {
+   "id": "2023-q51",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(I) Good afternoon, thank you for coming in today. Can you please let me know when you'd be available\nto start if you were to join our company and is there anything else you'd like to discuss or any questions\nyou have about the company or the role?\n(II) _____________________________\n(III) Certainly, our team is composed of highly skilled professionals who value collaboration. As for projects,\nwe're currently working on several exciting initiatives, including a major product launch.",
+   "options": {
+    "A": "I'm ready to start as soon as possible, and there are no specific questions or concerns I have about the\nrole or the company.",
+    "B": "Yes, I do have a question. I'd like to know more about the team I'll be working with and the main projects\nI'd be involved in.",
+    "C": "I'm curious about the work culture here. Can you describe the values and principles that define the\ncompany?",
+    "D": "I'm interested in the overall work environment. Could you tell me more about the organization's welfare\npolicies for its employees?",
+    "E": "None of the above"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (51-55): Two paragraphs with a blank space are provided in each of the following\nquestions. Fill in the blank space with the most appropriate one out of the four options given below,\ntaking into consideration the consistency and compatibility of the two paragraphs. If none of the\ngiven options seems appropriate to fill in the blank space, choose option (e) as your answer choice.",
+   "explanation": "In this case, the appropriate option to fill in the blank space is:\n(b) Yes, I do have a question. I'd like to know more about the team I'll be working with and the main projects\nI'd be involved in.\nThis option maintains the flow of the conversation and aligns with the content in paragraphs I and III,\nwhere the interviewee is asking about the team and projects."
+  },
+  {
+   "id": "2023-q52",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(I) In recent years, our country's economy has flourished, driven by strong domestic demand, strategic\ninvestments in key sectors, and a focus on innovation, resulting in a steady increase in our GDP and regional\neconomic leadership.\n(II) ______________________________________\n(III) Despite significant economic progress, we acknowledge challenges like income inequality and\nsustainability. Our commitment is to build an inclusive, sustainable economy, sharing growth benefits and\nmitigating environmental impact, for a better quality of life for all.",
+   "options": {
+    "A": "Economic downturns can result from various factors, including financial crises, recessions, global\neconomic issues, and overreliance on a single sector.",
+    "B": "Our recent economic growth has been primarily driven by foreign investments, overshadowing the\nsignificance of domestic demand and innovation.",
+    "C": "In contrast, our economic achievements have been primarily due to political stability, with minimal\nfocus on technological advancements or diversification.",
+    "D": "Economic success thrives on diversification, expanding beyond traditional sectors to invest in\ntechnology and services, enhancing resilience, and job market dynamism.",
+    "E": "None of the above"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (51-55): Two paragraphs with a blank space are provided in each of the following\nquestions. Fill in the blank space with the most appropriate one out of the four options given below,\ntaking into consideration the consistency and compatibility of the two paragraphs. If none of the\ngiven options seems appropriate to fill in the blank space, choose option (e) as your answer choice.",
+   "explanation": "The correct option to fill in the blank space is:\n(d) Economic success thrives on diversification, expanding beyond traditional sectors to invest in\ntechnology and services, enhancing resilience, and job market dynamism.\nThe chosen option (d) complements paragraph (I), where it is discussed that the country's economic\ngrowth has been driven by factors like domestic demand, strategic investments in key sectors, and\ninnovation. Option (d) reinforces the idea that economic success thrives on diversification, emphasizing\nthe importance of moving beyond traditional economic sectors and investing in technology and services to\nenhance economic resilience and create a dynamic job market. It aligns well with the theme of economic\ngrowth and diversification presented in paragraph (I)."
+  },
+  {
+   "id": "2023-q53",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(I) Education forms the bedrock of individual and societal progress, providing the knowledge and\ncompetencies needed for personal development, economic well-being, and active citizenship, whether\nthrough formal or lifelong learning.\n(II) Furthermore, education fosters critical thinking, problem-solving, and creativity. It empowers\nindividuals to make informed decisions, contributes to economic competitiveness, and promotes social\ncohesion.\n(III) _______________________________",
+   "options": {
+    "A": "In today's globalized world, access to quality education is essential for reducing inequality and\nachieving sustainable development.",
+    "B": "Education can perpetuate social inequalities by favoring privileged groups, and the pressure to conform\nto standardized testing can stifle creativity and critical thinking.",
+    "C": "Despite its significance, education is solely focused on academic achievements, neglecting the\ndevelopment of essential life skills and practical knowledge.",
+    "D": "Educational systems universally prioritize memorization over critical thinking, undermining the ability\nto adapt to real-world challenges and stifling creativity.",
+    "E": "None of the above"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (51-55): Two paragraphs with a blank space are provided in each of the following\nquestions. Fill in the blank space with the most appropriate one out of the four options given below,\ntaking into consideration the consistency and compatibility of the two paragraphs. If none of the\ngiven options seems appropriate to fill in the blank space, choose option (e) as your answer choice.",
+   "explanation": "The most appropriate option to fill in the blank space is:\n(a) In today's globalized world, access to quality education is essential for reducing inequality and\nachieving sustainable development.\nOption (a) introduces the topic of access to quality education in the context of reducing inequality and\npromoting sustainable development, aligning well with the themes presented in the previous paragraphs."
+  },
+  {
+   "id": "2023-q54",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(I) ___________________\n(II) As the demand for freshwater resources rises due to population growth and industrialization,\nagriculture finds itself in a precarious position.\n(III) In the face of this challenge, the agricultural sector's resilience and productivity rely on the\nimplementation of inventive solutions and sustainable practices.",
+   "options": {
+    "A": "Crops like rice, which require substantial amounts of water, are particularly vulnerable.",
+    "B": "Water scarcity may prompt farmers to change their crop choices, favoring more drought-resistant\nvarieties.",
+    "C": "Water, the lifeblood of agriculture, has always played a pivotal role in the success of farming practices.\nHowever, the world is facing a growing challenge: water scarcity",
+    "D": "Implementing water-efficient techniques like drip irrigation, mulching, and precision agriculture can\nsignificantly reduce water usage while maintaining crop productivity.",
+    "E": "None of the above"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (51-55): Two paragraphs with a blank space are provided in each of the following\nquestions. Fill in the blank space with the most appropriate one out of the four options given below,\ntaking into consideration the consistency and compatibility of the two paragraphs. If none of the\ngiven options seems appropriate to fill in the blank space, choose option (e) as your answer choice.",
+   "explanation": "The most appropriate option to start the paragraph is:\n(c) Water, the lifeblood of agriculture, has always played a pivotal role in the success of farming practices.\nHowever, the world is facing a growing challenge: water scarcity.\nThis option introduces the theme of water scarcity and its impact on agriculture."
+  },
+  {
+   "id": "2023-q55",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(I) Baking, an age-old culinary art, has transcended its primary purpose of providing sustenance to\nbecome a source of joy, creativity, and a powerful stress-reliever for many.\n(II) __________________________\n(III) Baking brings happiness into our lives for a scientific reason. When we bake, our brains release\nendorphins, the \"feel-good\" chemicals that alleviate stress and boost joy.",
+   "options": {
+    "A": "In recent years, the popularity of communities marketing positive emotional and therapeutic aspects\nhas surged.",
+    "B": "Baking is often perceived as a melancholy process that only involves following precise instructions to\nachieve the desired results.",
+    "C": "So, the next time you're feeling overwhelmed, why not head to the kitchen, don your apron, and immerse\nyourself in cooking?",
+    "D": "The process of mixing flour, sugar, and eggs to create delicious treats not only satiates our taste buds\nbut also brings happiness and nourishes our soul.",
+    "E": "None of the above"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (51-55): Two paragraphs with a blank space are provided in each of the following\nquestions. Fill in the blank space with the most appropriate one out of the four options given below,\ntaking into consideration the consistency and compatibility of the two paragraphs. If none of the\ngiven options seems appropriate to fill in the blank space, choose option (e) as your answer choice.",
+   "explanation": "The most suitable sentence to complete the passage is:\n(d) The process of mixing flour, sugar, and eggs to create delicious treats not only satiates our taste buds\nbut also brings happiness and nourishes our soul.\nThis sentence reinforces the idea that baking is not just about satisfying taste buds but also about bringing\nhappiness and nourishing the soul, aligning with the passage's theme."
+  },
+  {
+   "id": "2023-q56",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Scientists has discovered that environmental (A)/ factors play a greater role / than genetic variants\nin determining (B)/ the height of children (C)/ in low- and middle-income countries (LMICs). (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (56-61): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. In the following sentences, a part is highlighted in each sentence which is error-free, the\nerror, if any, will be in any other part of the sentence. The letter of that part is the answer. If there is\n‘No error’, the answer is (e). (Ignore errors of punctuation, if any).",
+   "explanation": "The error lies in the Part (A). The error in the sentence is related to subject-verb agreement. The subject\n\"Scientists\" is a plural noun, and the verb \"has\" is in the singular form, which is incorrect. The verb should\nagree in number with the plural subject. Thus, the verb “has” should be replaced with “have”."
+  },
+  {
+   "id": "2023-q57",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Cybersecurity firms are turning (A)/ to integrated platforms to offer (B)/ comprehensive online\nsecurity for both/ B2B and end-users, as standalone tools (C)/ struggle to meet enterprise security needs.\n(D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (56-61): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. In the following sentences, a part is highlighted in each sentence which is error-free, the\nerror, if any, will be in any other part of the sentence. The letter of that part is the answer. If there is\n‘No error’, the answer is (e). (Ignore errors of punctuation, if any).",
+   "explanation": "The given sentence is grammatically correct."
+  },
+  {
+   "id": "2023-q58",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "One of the student in the (A)/ advanced mathematics class consistently (B)/ outperforms their\npeers,/ showcasing exceptional (C)/ problem-solving skills.(D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (56-61): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. In the following sentences, a part is highlighted in each sentence which is error-free, the\nerror, if any, will be in any other part of the sentence. The letter of that part is the answer. If there is\n‘No error’, the answer is (e). (Ignore errors of punctuation, if any).",
+   "explanation": "The error in the sentence is in part (A). To maintain consistency, the correct form should be \"One of the\nstudents\" in part (A) so that it aligns with the rest of the sentence."
+  },
+  {
+   "id": "2023-q59",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Two studies published in (A)/ international journals have /found a worrying link among (B)/ air\npollution levels and (C)/ the incidence of type 2 diabetes in Chennai and Delhi. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (56-61): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. In the following sentences, a part is highlighted in each sentence which is error-free, the\nerror, if any, will be in any other part of the sentence. The letter of that part is the answer. If there is\n‘No error’, the answer is (e). (Ignore errors of punctuation, if any).",
+   "explanation": "The error lies in Part (B). The error in using \"among\" instead of \"between\" lies in the context of\nconnecting two distinct entities. The phrase \"between\" is typically used to establish a relationship or\nconnection between two specific objects, individuals, or concepts. In this case, the sentence intends to\nhighlight the association between air pollution levels (one entity) and the incidence of type 2 diabetes\n(another entity).\nUsing \"among\" suggests a connection among multiple entities, implying that air pollution levels are\nsomehow linked to a group of factors related to type 2 diabetes. However, the sentence only focuses on the\ndirect relationship between these two entities."
+  },
+  {
+   "id": "2023-q60",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "The global carbon (A)/ budget for a given temperature / limit is a global resource, common (B)/ to\nthe entire world, but (C)/ is exhaustible and limited. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (56-61): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. In the following sentences, a part is highlighted in each sentence which is error-free, the\nerror, if any, will be in any other part of the sentence. The letter of that part is the answer. If there is\n‘No error’, the answer is (e). (Ignore errors of punctuation, if any).",
+   "explanation": "The given sentence is grammatically correct."
+  },
+  {
+   "id": "2023-q61",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "The upgrade to the latest smartphone / offers a bigger and better (A)/ display, enhancing the user's\n(B)/ experience for watching (C)/ videos and browse websites. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (56-61): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. In the following sentences, a part is highlighted in each sentence which is error-free, the\nerror, if any, will be in any other part of the sentence. The letter of that part is the answer. If there is\n‘No error’, the answer is (e). (Ignore errors of punctuation, if any).",
+   "explanation": "The error lies in the Part (D). The error in the sentence is related to parallelism. Parallelism is the\nbalanced structure of a sentence, ensuring that similar elements are presented in a consistent form.\nIn this case, the sentence includes a list of activities (\"watching videos\" and \"browsing websites\"), and for\nparallelism, both items in the list should follow the same structure. The verb \"browse\" does not match the\nform of \"watching.\" To correct the parallel structure, both activities should be in the gerund form (the -ing\nform):"
+  },
+  {
+   "id": "2023-q62",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The investigator, with ___________________ attention to detail, proceeded to ___________________ every piece\nof evidence, hoping to uncover the elusive truth behind the ___________________ case.",
+   "options": {
+    "A": "meticulous, scrutinize, complex",
+    "B": "scandalous, ratify, complicated",
+    "C": "trivial, foresee, veiled",
+    "D": "virtuous, qualify, obvious",
+    "E": "vivid, ridicule, intricate"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (62-67): In each of the following questions there are three blank spaces. Below each\nquestion there are some options and each option consist of three words which can be filled up in\nthe blanks of the statement(s) to make the statement grammatically correct. Choose the correct\nalternative among the options given below.",
+   "explanation": "The correct option to complete the sentence is: (a) meticulous, scrutinize, complex\nSo, the sentence would be:\nThe investigator, with meticulous attention to detail, proceeded to scrutinize every piece of evidence,\nhoping to uncover the elusive truth behind the complex case.\nMeticulous: Showing great attention to detail; extremely careful and precise in work or tasks.\nScrutinize: To examine or inspect closely and thoroughly, often with critical attention to details.\nComplex: Having many interconnected parts; intricate or complicated in structure.\nThe other options are not relevant to the sentence's context:\n\"Scandalous\" means disgraceful or shocking in a negative way.\n\"Ratify\" means to approve or confirm formally.\n\"Complicated\" means having many parts or being intricate.\n\"Trivial\" means of little importance or significance.\n\"Foresee\" means to predict or anticipate.\n\"Veiled\" means concealed or disguised.\n\"Virtuous\" means having high moral standards or qualities.\n\"Qualify\" means to meet the necessary requirements.\n\"Obvious\" means clear and easily understood.\n\"Vivid\" means highly detailed or colorful.\n\"Ridicule\" means to mock or make fun of.\n\"Intricate\" means very detailed and complex"
+  },
+  {
+   "id": "2023-q63",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "In the face of the challenging situation, she took a _______________ approach, focusing on _____________\nsolutions rather than getting lost in _______________ theories.",
+   "options": {
+    "A": "opportunistic, pragmatic, viable",
+    "B": "delusional, durable, historic",
+    "C": "pragmatic, practical, idealistic",
+    "D": "feasible, realistic, implemented",
+    "E": "obstruse, inevitable, probable"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (62-67): In each of the following questions there are three blank spaces. Below each\nquestion there are some options and each option consist of three words which can be filled up in\nthe blanks of the statement(s) to make the statement grammatically correct. Choose the correct\nalternative among the options given below.",
+   "explanation": "The correct option to complete the sentence is: (c) pragmatic, practical, idealistic\nSo, the sentence would be:\nIn the face of the challenging situation, she took a pragmatic approach, focusing on practical solutions\nrather than getting lost in idealistic theories.\nPragmatic: Dealing with problems or situations in a practical and realistic way, rather than being guided by\ntheory or dogma.\nPractical: Concerned with the actual implementation or application of ideas or solutions in a real-world\ncontext.\nIdealistic: Characterized by pursuing high or noble ideals, often without regard to practical considerations,\nand often having a vision of perfection.\nThe other options are not relevant to the sentence's context:\n\"Opportunistic\" refers to taking advantage of opportunities for personal gain.\n\"Delusional\" means having false or irrational beliefs or perceptions.\n\"Durable\" means able to withstand wear, pressure, or damage over time.\n\"Historic\" refers to something significant in history.\n\"Feasible\" means capable of being accomplished.\n\"Realistic\" means practical or achievable within the constraints of reality.\n\"Implemented\" means put into action or carried out.\n\"Obstruse\" means difficult to"
+  },
+  {
+   "id": "2023-q64",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "His _____________ speech at the conference _____________ the audience and _____________ his deep knowledge\non the subject.",
+   "options": {
+    "A": "vocal, intimidated, perplexed",
+    "B": "exquisite, incapacitated, delivered",
+    "C": "radical, repelled, illustrated",
+    "D": "eloquent, captivated, conveyed",
+    "E": "verbal, strengthen, intrigued"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (62-67): In each of the following questions there are three blank spaces. Below each\nquestion there are some options and each option consist of three words which can be filled up in\nthe blanks of the statement(s) to make the statement grammatically correct. Choose the correct\nalternative among the options given below.",
+   "explanation": "The correct option to complete the sentence is: (d) eloquent, captivated, conveyed\nSo, the sentence would be:\nHis eloquent speech at the conference captivated the audience and conveyed his deep knowledge on the\nsubject.\nEloquent: Fluent or persuasive in speaking or writing; able to express thoughts and ideas clearly and\neffectively.\nCaptivated: Attracting and holding the interest and attention of someone, often because of being fascinating\nor emotionally engaging.\nConveyed: Communicated or expressed a message or information to others, often through words, actions,\nor gestures.\nThe other options are not relevant to the sentence's context:\n\"Vocal\" refers to relating to the voice or speech.\n\"Intimidated\" means feeling frightened or threatened.\n\"Perplexed\" means confused or puzzled.\n\"Exquisite\" means extremely beautiful, delicate, or finely made.\n\"Incapacitated\" means disabled or unable to function effectively.\n\"Radical\" refers to being far-reaching or extreme in nature.\n\"Repelled\" means to be driven away or disgusted by something.\n\"Illustrated\" means to have made something clear or explained through examples or visual aids.\n\"Verbal\" relates to spoken language or communication.\n\"Streng"
+  },
+  {
+   "id": "2023-q65",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "His _______________ pursuit of the truth led to the _______________ that _______________ solved the long-\nstanding mystery.",
+   "options": {
+    "A": "preserving, dimension, apologetically",
+    "B": "tenacious, breakthrough, ultimately",
+    "C": "conundrum, hesitation, eventually",
+    "D": "indifferent, breach, gradually",
+    "E": "apathetic, zenith, mistakenly"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (62-67): In each of the following questions there are three blank spaces. Below each\nquestion there are some options and each option consist of three words which can be filled up in\nthe blanks of the statement(s) to make the statement grammatically correct. Choose the correct\nalternative among the options given below.",
+   "explanation": "The correct option to complete the sentence is: (b) tenacious, breakthrough, ultimately\nSo, the sentence would be:\nHis tenacious pursuit of the truth led to the breakthrough that ultimately solved the long-standing\nmystery.\nTenacious: Holding fast or firm, characterized by persistence and determination in pursuing a goal or\nobjective.\nBreakthrough: A significant advancement, discovery, or achievement, often implying a notable and positive\ndevelopment.\nUltimately: Refers to something happening or being resolved in the end or eventually.\nThe other options are not relevant to the sentence's context:\n\"Preserving\" means protecting or maintaining something in its original state.\n\"Dimension\" refers to a measurement or aspect of an object.\n\"Apologetically\" means with an apology or expression of regret.\n\"Conundrum\" is a confusing or difficult problem or puzzle.\n\"Hesitation\" is a pause or delay in taking action or making a decision.\n\"Indifferent\" means showing no interest or concern.\n\"Breach\" is a violation or gap in something that should be whole or complete.\n\"Gradually\" means occurring or developing slowly over time.\n\"Apathetic\" refers to a lack of interest or enthusiasm.\n\"Zenith\" is the h"
+  },
+  {
+   "id": "2023-q66",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The ______________ of how to allocate the _________________ resources\namong competing projects required careful ___________________.",
+   "options": {
+    "A": "candor, restricted, analysis",
+    "B": "procedure, inexhaustible, judgement",
+    "C": "conundrum, limited, consideration",
+    "D": "zealous, futuristic, admiration",
+    "E": "mechanism, vicarious, precautions"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (62-67): In each of the following questions there are three blank spaces. Below each\nquestion there are some options and each option consist of three words which can be filled up in\nthe blanks of the statement(s) to make the statement grammatically correct. Choose the correct\nalternative among the options given below.",
+   "explanation": "The correct option to complete the sentence is: (c) conundrum, limited, consideration\nSo, the sentence would be:\nThe conundrum of how to allocate the limited resources among competing projects required careful\nconsideration.\nConundrum: A confusing or difficult problem or puzzle, often one that requires careful thought to solve.\nLimited: Restricted in quantity, quality, or extent, indicating that there is not an abundant supply or\navailable resources are constrained.\nConsideration: The process of thinking carefully about something, or the act of taking various factors or\naspects into account when making a decision or forming a judgment.\nThe other options are not relevant to the sentence's context:\n\"Candor\" means honesty or frankness in expressing one's thoughts or feelings.\n\"Restricted\" refers to being limited or confined in some way.\n\"Analysis\" is the process of examining something closely or in detail.\n\"Procedure\" is a series of steps or actions to accomplish a particular task.\n\"Inexhaustible\" means incapable of being used up or depleted.\n\"Judgment\" is the ability to make considered decisions or form opinions.\n\"Zealous\" refers to having a strong and enthusiastic commitment to a ca"
+  },
+  {
+   "id": "2023-q67",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The charity's mission to ___________________ poverty was a ___________________ endeavour, but their\ndedication never ___________________.",
+   "options": {
+    "A": "elevate, reckless, wandered",
+    "B": "prosecute, serendipity, capitulate",
+    "C": "prolific, sycophant, blurred",
+    "D": "reduce, malfeasance, distorted",
+    "E": "alleviate, quixotic, wavered"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (62-67): In each of the following questions there are three blank spaces. Below each\nquestion there are some options and each option consist of three words which can be filled up in\nthe blanks of the statement(s) to make the statement grammatically correct. Choose the correct\nalternative among the options given below.",
+   "explanation": "The correct option to complete the sentence is: (e) alleviate, quixotic, wavered\nSo, the sentence would be:\nThe charity's mission to alleviate poverty was a quixotic endeavour, but their dedication never wavered.\nAlleviate: To make suffering or a problem less severe or more bearable.\nQuixotic: Extremely idealistic, unrealistic, and impractical, often to the point of being foolish.\nWavered: To show hesitation or uncertainty in one's commitment or determination.\nThe other options do not fit the sentence's context:\n\"Elevate\" means to lift up or raise to a higher position.\n\"Prosecute\" means to initiate legal proceedings against someone.\n\"Prolific\" means producing many works, results, or offspring.\n\"Sycophant\" is a person who acts obsequiously toward someone important to gain an advantage.\n\"Malfeasance\" is wrongdoing, especially by a public official.\n\"Serendipity\" refers to the occurrence of events by chance in a happy or beneficial way.\n\"Capitulate\" means to surrender or yield to an opponent or demand.\n\"Reckless\" means showing a lack of caution or consideration.\n\"Blurred\" means made unclear or indistinct."
+  },
+  {
+   "id": "2023-q68",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What aspect contribute to the potential for unauthorized access?",
+   "options": {
+    "A": "Utilizing data security systems exclusively for the primary device.",
+    "B": "The continuous generation and utilization of data across diverse devices and applications.",
+    "C": "The continuous creation and technological advancement of devices.",
+    "D": "Collaborating with cyber malefactors, exposing all devices to vulnerabilities.",
+    "E": "Corporations compromising consequential data within the digital milieu."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (68-74): Read the following passage and answer the given questions.\nA data breach may be analogously construed as an intramural foray transpiring under the shroud of\nnocturnal stillness, where an infiltrator, akin to a digital brigand, subtly _________________ with invaluable\nassets, leaving the homeowner oblivious until the irrevocable damage manifests. In congruence, corporate\nentities find themselves ensnared in the surreptitious siphoning or compromise of consequential data\nwithin the digital milieu. This pervasive quandary casts its ominous pall across a myriad of global\nenterprises, with an astounding 83% of scrutinized organizations contending with recurrent incursions, as\ndelineated in the comprehensive 2022 Cost of Data Breach analysis proffered by IBM.\nOperationally, data breaches epitomize security conundrums culminating in the unauthorized\nmanipulation, disclosure, access, or obliteration of personal data, opportunely exploiting systemic\nsusceptibilities or misconfigurations. Cyber malefactors, be they individual agents or collective entities,\ndeploy an eclectic array of stratagems—ranging from malware incursions to the subterfuge of phishing\nemails—enabling their ingress into corporate networks. In an epoch characterized by the ceaseless\ngeneration and utilization of data across sundry devices, systems, and applications, the peril of clandestine\ndata access is exponentially exacerbated.\nThe repercussions of data breaches transcend mere pecuniary ramifications, precipitating deleterious\neffects on an organization's reputational standing and instigating punitive measures from regulatory\nbodies. International jurisdictions, attuned to the burgeoning threat matrix, have responded by\npromulgating stringent data protection and privacy statutes, thereby endowing individuals with autonomy\nover their data and obligating corporate entities to assume augmented responsibilities. Consequently,\norganizational prioritization of preventative and responsive stratagems becomes imperative, cognizant of\nthe exigency of compliance with dynamically evolving regulatory paradigms amidst the contemporaneous\nmilieu of data proliferation and cyber-security vicissitudes.",
+   "explanation": "Refer to the lines, “In an epoch characterized by the ceaseless generation and utilization of data across\nsundry devices, systems, and applications, the peril of clandestine data access is exponentially\nexacerbated.”\nOption (b) emphasizes that the continuous generation and utilization of data across various devices and\napplications contribute to the potential for unauthorized access. In an era marked by extensive data\ncreation and usage across diverse technological platforms, the increased prevalence of information\nprovides more opportunities for unauthorized entities to access and exploit sensitive data. The\ninterconnectedness and constant flow of data across different devices and applications create a heightened\nrisk of unauthorized access, making it imperative for organizations to address security challenges\nassociated with this pervasive data landscape."
+  },
+  {
+   "id": "2023-q69",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Considering the prevalence of data across diverse domains, what are the potential\nconsequences of failing to mitigate the risk of unauthorized access for businesses?\n(I) Businesses may suffer reputational damage due to breaches of trust and the perception that they cannot\nadequately protect sensitive data\n(II) Financial losses through theft, fraud, or the compromise of sensitive financial information.\n(III) A diminution in customer satisfaction resulting from the dissemination of data pertaining to a\ncompany's product.",
+   "options": {
+    "A": "Only (I)",
+    "B": "Only (II)",
+    "C": "Both (I) and (II)",
+    "D": "Both (I) and (III)",
+    "E": "All (I), (II) and (III)"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (68-74): Read the following passage and answer the given questions.\nA data breach may be analogously construed as an intramural foray transpiring under the shroud of\nnocturnal stillness, where an infiltrator, akin to a digital brigand, subtly _________________ with invaluable\nassets, leaving the homeowner oblivious until the irrevocable damage manifests. In congruence, corporate\nentities find themselves ensnared in the surreptitious siphoning or compromise of consequential data\nwithin the digital milieu. This pervasive quandary casts its ominous pall across a myriad of global\nenterprises, with an astounding 83% of scrutinized organizations contending with recurrent incursions, as\ndelineated in the comprehensive 2022 Cost of Data Breach analysis proffered by IBM.\nOperationally, data breaches epitomize security conundrums culminating in the unauthorized\nmanipulation, disclosure, access, or obliteration of personal data, opportunely exploiting systemic\nsusceptibilities or misconfigurations. Cyber malefactors, be they individual agents or collective entities,\ndeploy an eclectic array of stratagems—ranging from malware incursions to the subterfuge of phishing\nemails—enabling their ingress into corporate networks. In an epoch characterized by the ceaseless\ngeneration and utilization of data across sundry devices, systems, and applications, the peril of clandestine\ndata access is exponentially exacerbated.\nThe repercussions of data breaches transcend mere pecuniary ramifications, precipitating deleterious\neffects on an organization's reputational standing and instigating punitive measures from regulatory\nbodies. International jurisdictions, attuned to the burgeoning threat matrix, have responded by\npromulgating stringent data protection and privacy statutes, thereby endowing individuals with autonomy\nover their data and obligating corporate entities to assume augmented responsibilities. Consequently,\norganizational prioritization of preventative and responsive stratagems becomes imperative, cognizant of\nthe exigency of compliance with dynamically evolving regulatory paradigms amidst the contemporaneous\nmilieu of data proliferation and cyber-security vicissitudes.",
+   "explanation": "Refer to the lines, “The repercussions of data breaches transcend mere pecuniary ramifications,\nprecipitating deleterious effects on an organization's reputational standing and instigating punitive\nmeasures from regulatory bodies.”\nThe correct answer is (c) Both (I) and (II).\nExplanation:\n(I) “Businesses may suffer reputational damage due to breaches of trust and the perception that they\ncannot adequately protect sensitive data”: This statement reflects the potential consequence of a data\nbreach on the reputation of a business. When customers perceive that a company has failed to protect their\nsensitive data, it can lead to a decline in trust and a negative impact on the company's reputation.\n(II) “Financial losses through theft, fraud, or the compromise of sensitive financial information”: This\nstatement highlights another potential consequence of failing to mitigate the risk of unauthorized access.\nA data breach can result in financial losses for businesses, as sensitive financial information may be stolen\nor compromised, leading to fraud or other financial liabilities.\n(III) “A diminution in customer satisfaction resulting from the dissemination of data pertaining to a\ncompany's"
+  },
+  {
+   "id": "2023-q70",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following cannot be considered as a data breach in the realm of cyber threats?",
+   "options": {
+    "A": "Phishing attacks that trick individuals into revealing sensitive information.",
+    "B": "Malware infections exploiting vulnerabilities to compromise computer systems.",
+    "C": "Utilizing standard network monitoring tools to detect and address typical network issues.",
+    "D": "Insider threats involving malicious actions or negligence from within an organization.",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (68-74): Read the following passage and answer the given questions.\nA data breach may be analogously construed as an intramural foray transpiring under the shroud of\nnocturnal stillness, where an infiltrator, akin to a digital brigand, subtly _________________ with invaluable\nassets, leaving the homeowner oblivious until the irrevocable damage manifests. In congruence, corporate\nentities find themselves ensnared in the surreptitious siphoning or compromise of consequential data\nwithin the digital milieu. This pervasive quandary casts its ominous pall across a myriad of global\nenterprises, with an astounding 83% of scrutinized organizations contending with recurrent incursions, as\ndelineated in the comprehensive 2022 Cost of Data Breach analysis proffered by IBM.\nOperationally, data breaches epitomize security conundrums culminating in the unauthorized\nmanipulation, disclosure, access, or obliteration of personal data, opportunely exploiting systemic\nsusceptibilities or misconfigurations. Cyber malefactors, be they individual agents or collective entities,\ndeploy an eclectic array of stratagems—ranging from malware incursions to the subterfuge of phishing\nemails—enabling their ingress into corporate networks. In an epoch characterized by the ceaseless\ngeneration and utilization of data across sundry devices, systems, and applications, the peril of clandestine\ndata access is exponentially exacerbated.\nThe repercussions of data breaches transcend mere pecuniary ramifications, precipitating deleterious\neffects on an organization's reputational standing and instigating punitive measures from regulatory\nbodies. International jurisdictions, attuned to the burgeoning threat matrix, have responded by\npromulgating stringent data protection and privacy statutes, thereby endowing individuals with autonomy\nover their data and obligating corporate entities to assume augmented responsibilities. Consequently,\norganizational prioritization of preventative and responsive stratagems becomes imperative, cognizant of\nthe exigency of compliance with dynamically evolving regulatory paradigms amidst the contemporaneous\nmilieu of data proliferation and cyber-security vicissitudes.",
+   "explanation": "Refer to the lines, “Cyber threat actors, whether individuals or groups, employ various methods, such\nas malware or phishing emails, to breach corporate networks.”\nOption (c) \"Utilizing standard network monitoring tools to detect and address typical network issues\":\ncannot be considered as a data breach in the realm of cyber threats because standard network monitoring\nis a legitimate and essential cybersecurity practice. It involves using tools to oversee network activities,\nidentify performance issues, and address routine network concerns. This activity is not associated with\nunauthorized access, manipulation, or compromise of sensitive data, which are characteristic elements of\na data breach.\nIn contrast, options (a), (b), and (d) describe actions or events that could potentially result in a data breach:\n(a) Tricking individuals into revealing sensitive data refers to phishing or social engineering attacks, which\ncan lead to unauthorized disclosure of information.\n(b) Malware infections exploiting vulnerabilities to compromise computer systems involve unauthorized\naccess or manipulation of data through the deployment of malicious software.\n(d) Insider threats involving malicious "
+  },
+  {
+   "id": "2023-q71",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How do businesses navigate compliance with stringent data protection regulations?",
+   "options": {
+    "A": "Assessing and ensuring the data protection regulations formulated by their cartel.",
+    "B": "Designating a Data Protection Officer (DPO) can facilitate compliance efforts",
+    "C": "Conducting a thorough data mapping and inventory helps identify what personal data is collected and\nprocessed",
+    "D": "Both (a) and (c)",
+    "E": "The passage does not provide enough information"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (68-74): Read the following passage and answer the given questions.\nA data breach may be analogously construed as an intramural foray transpiring under the shroud of\nnocturnal stillness, where an infiltrator, akin to a digital brigand, subtly _________________ with invaluable\nassets, leaving the homeowner oblivious until the irrevocable damage manifests. In congruence, corporate\nentities find themselves ensnared in the surreptitious siphoning or compromise of consequential data\nwithin the digital milieu. This pervasive quandary casts its ominous pall across a myriad of global\nenterprises, with an astounding 83% of scrutinized organizations contending with recurrent incursions, as\ndelineated in the comprehensive 2022 Cost of Data Breach analysis proffered by IBM.\nOperationally, data breaches epitomize security conundrums culminating in the unauthorized\nmanipulation, disclosure, access, or obliteration of personal data, opportunely exploiting systemic\nsusceptibilities or misconfigurations. Cyber malefactors, be they individual agents or collective entities,\ndeploy an eclectic array of stratagems—ranging from malware incursions to the subterfuge of phishing\nemails—enabling their ingress into corporate networks. In an epoch characterized by the ceaseless\ngeneration and utilization of data across sundry devices, systems, and applications, the peril of clandestine\ndata access is exponentially exacerbated.\nThe repercussions of data breaches transcend mere pecuniary ramifications, precipitating deleterious\neffects on an organization's reputational standing and instigating punitive measures from regulatory\nbodies. International jurisdictions, attuned to the burgeoning threat matrix, have responded by\npromulgating stringent data protection and privacy statutes, thereby endowing individuals with autonomy\nover their data and obligating corporate entities to assume augmented responsibilities. Consequently,\norganizational prioritization of preventative and responsive stratagems becomes imperative, cognizant of\nthe exigency of compliance with dynamically evolving regulatory paradigms amidst the contemporaneous\nmilieu of data proliferation and cyber-security vicissitudes.",
+   "explanation": "The passage does not explicitly provide information on the specific strategies or methods that\nbusinesses employ to navigate compliance with stringent data protection regulations. While it mentions\nthe pervasive nature of data breaches, the need for organizational prioritization of preventative and\nresponsive strategies, and the response of international jurisdictions through data protection and privacy\nstatutes, it does not delve into the detailed actions or approaches taken by businesses to ensure compliance.\nAs a result, option (e) \"The passage does not provide enough information\" is the most accurate choice, as\nthe passage does not explicitly address the specific tactics or steps businesses take in navigating\ncompliance with stringent data protection regulations."
+  },
+  {
+   "id": "2023-q72",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most suitable word to fill in the blank.",
+   "options": {
+    "A": "elucidates",
+    "B": "absconds",
+    "C": "vilifies",
+    "D": "exacerbates",
+    "E": "ruptured"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (68-74): Read the following passage and answer the given questions.\nA data breach may be analogously construed as an intramural foray transpiring under the shroud of\nnocturnal stillness, where an infiltrator, akin to a digital brigand, subtly _________________ with invaluable\nassets, leaving the homeowner oblivious until the irrevocable damage manifests. In congruence, corporate\nentities find themselves ensnared in the surreptitious siphoning or compromise of consequential data\nwithin the digital milieu. This pervasive quandary casts its ominous pall across a myriad of global\nenterprises, with an astounding 83% of scrutinized organizations contending with recurrent incursions, as\ndelineated in the comprehensive 2022 Cost of Data Breach analysis proffered by IBM.\nOperationally, data breaches epitomize security conundrums culminating in the unauthorized\nmanipulation, disclosure, access, or obliteration of personal data, opportunely exploiting systemic\nsusceptibilities or misconfigurations. Cyber malefactors, be they individual agents or collective entities,\ndeploy an eclectic array of stratagems—ranging from malware incursions to the subterfuge of phishing\nemails—enabling their ingress into corporate networks. In an epoch characterized by the ceaseless\ngeneration and utilization of data across sundry devices, systems, and applications, the peril of clandestine\ndata access is exponentially exacerbated.\nThe repercussions of data breaches transcend mere pecuniary ramifications, precipitating deleterious\neffects on an organization's reputational standing and instigating punitive measures from regulatory\nbodies. International jurisdictions, attuned to the burgeoning threat matrix, have responded by\npromulgating stringent data protection and privacy statutes, thereby endowing individuals with autonomy\nover their data and obligating corporate entities to assume augmented responsibilities. Consequently,\norganizational prioritization of preventative and responsive stratagems becomes imperative, cognizant of\nthe exigency of compliance with dynamically evolving regulatory paradigms amidst the contemporaneous\nmilieu of data proliferation and cyber-security vicissitudes.",
+   "explanation": "The most suitable word to fill in the blank is “absconds”\nHere are the meanings of the provided words:\n(a) Elucidates: To make something clear or explain it in a way that is easy to understand; to clarify or\nilluminate.\n(b) Absconds: To leave hurriedly and secretly, typically to avoid detection or arrest; to depart suddenly and\ncovertly.\n(c) Vilifies: To speak or write about someone in an abusive or defamatory manner; to slander or criticize\nharshly.\n(d) Exacerbates: To make a situation, problem, or negative feeling more intense, severe, or worse; to worsen\nor aggravate.\n(e) Ruptured: To break or burst open, especially in a forceful or violent way; to tear apart or rupture."
+  },
+  {
+   "id": "2023-q73",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is the tone of the passage?",
+   "options": {
+    "A": "Pessimistic",
+    "B": "Informative",
+    "C": "Sarcastic",
+    "D": "Didactic",
+    "E": "Analytical"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (68-74): Read the following passage and answer the given questions.\nA data breach may be analogously construed as an intramural foray transpiring under the shroud of\nnocturnal stillness, where an infiltrator, akin to a digital brigand, subtly _________________ with invaluable\nassets, leaving the homeowner oblivious until the irrevocable damage manifests. In congruence, corporate\nentities find themselves ensnared in the surreptitious siphoning or compromise of consequential data\nwithin the digital milieu. This pervasive quandary casts its ominous pall across a myriad of global\nenterprises, with an astounding 83% of scrutinized organizations contending with recurrent incursions, as\ndelineated in the comprehensive 2022 Cost of Data Breach analysis proffered by IBM.\nOperationally, data breaches epitomize security conundrums culminating in the unauthorized\nmanipulation, disclosure, access, or obliteration of personal data, opportunely exploiting systemic\nsusceptibilities or misconfigurations. Cyber malefactors, be they individual agents or collective entities,\ndeploy an eclectic array of stratagems—ranging from malware incursions to the subterfuge of phishing\nemails—enabling their ingress into corporate networks. In an epoch characterized by the ceaseless\ngeneration and utilization of data across sundry devices, systems, and applications, the peril of clandestine\ndata access is exponentially exacerbated.\nThe repercussions of data breaches transcend mere pecuniary ramifications, precipitating deleterious\neffects on an organization's reputational standing and instigating punitive measures from regulatory\nbodies. International jurisdictions, attuned to the burgeoning threat matrix, have responded by\npromulgating stringent data protection and privacy statutes, thereby endowing individuals with autonomy\nover their data and obligating corporate entities to assume augmented responsibilities. Consequently,\norganizational prioritization of preventative and responsive stratagems becomes imperative, cognizant of\nthe exigency of compliance with dynamically evolving regulatory paradigms amidst the contemporaneous\nmilieu of data proliferation and cyber-security vicissitudes.",
+   "explanation": "The tone of the passage is “Informative”.\nThe passage provides information and analysis about data breaches, discussing their nature, methods\nemployed by cyber threat actors, and the broader implications for organizations. It lacks the sarcastic or\ndidactic tone and doesn't convey an overtly pessimistic or analytical stance."
+  },
+  {
+   "id": "2023-q74",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the passage, choose the most suitable word that has a similar meaning as “Ominous”.",
+   "options": {
+    "A": "propitious",
+    "B": "threatening",
+    "C": "cacophony",
+    "D": "ubiquitous",
+    "E": "disparate"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (68-74): Read the following passage and answer the given questions.\nA data breach may be analogously construed as an intramural foray transpiring under the shroud of\nnocturnal stillness, where an infiltrator, akin to a digital brigand, subtly _________________ with invaluable\nassets, leaving the homeowner oblivious until the irrevocable damage manifests. In congruence, corporate\nentities find themselves ensnared in the surreptitious siphoning or compromise of consequential data\nwithin the digital milieu. This pervasive quandary casts its ominous pall across a myriad of global\nenterprises, with an astounding 83% of scrutinized organizations contending with recurrent incursions, as\ndelineated in the comprehensive 2022 Cost of Data Breach analysis proffered by IBM.\nOperationally, data breaches epitomize security conundrums culminating in the unauthorized\nmanipulation, disclosure, access, or obliteration of personal data, opportunely exploiting systemic\nsusceptibilities or misconfigurations. Cyber malefactors, be they individual agents or collective entities,\ndeploy an eclectic array of stratagems—ranging from malware incursions to the subterfuge of phishing\nemails—enabling their ingress into corporate networks. In an epoch characterized by the ceaseless\ngeneration and utilization of data across sundry devices, systems, and applications, the peril of clandestine\ndata access is exponentially exacerbated.\nThe repercussions of data breaches transcend mere pecuniary ramifications, precipitating deleterious\neffects on an organization's reputational standing and instigating punitive measures from regulatory\nbodies. International jurisdictions, attuned to the burgeoning threat matrix, have responded by\npromulgating stringent data protection and privacy statutes, thereby endowing individuals with autonomy\nover their data and obligating corporate entities to assume augmented responsibilities. Consequently,\norganizational prioritization of preventative and responsive stratagems becomes imperative, cognizant of\nthe exigency of compliance with dynamically evolving regulatory paradigms amidst the contemporaneous\nmilieu of data proliferation and cyber-security vicissitudes.",
+   "explanation": "The most suitable word with a similar meaning to \"Ominous\" is: (b) threatening\nHere are the meanings of the provided words:\n(a) Propitious: Giving or indicating a good chance of success; favourable.\n(b) Threatening: Expressing an intention to cause harm or danger; indicating a potential danger or harm.\n(c) Cacophony: A harsh, discordant mixture of sounds; a jarring, unpleasant noise.\n(d) Ubiquitous: Present, appearing, or found everywhere; being or seeming to be everywhere at the same\ntime.\n(e) Disparate: Essentially different in kind; distinct in quality or character; markedly distinct or different."
+  },
+  {
+   "id": "2023-q75",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is the specific focus of voice recognition in comparison to speech recognition?",
+   "options": {
+    "A": "Voice recognition predominantly centers on discerning the speaker's identity rather than appraising\nthe uttered content.",
+    "B": "Voice recognition deciphers the speaker's words and then correlates them with nearby speakers.",
+    "C": "Speech recognition primarily concentrates on the speaker's tone, whereas voice recognition identifies\nthe speaker's voice modulations.",
+    "D": "The terms voice recognition and speech recognition are frequently used interchangeably, as they serve\na similar purpose.",
+    "E": "Voice recognition entails discerning the distinct acoustic modulations of the speaker, whereas speech\nrecognition proffers lexical conjectures to the speaker."
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (75-80): Read the following passage and answer the questions.\nVoice or speaker recognition refers to a machine or program's ability to interpret dictation or understand\nand execute spoken commands. This technology has become increasingly prominent with the _____________\nof artificial intelligence (AI) and intelligent assistants like Amazon's Alexa and Apple's Siri. Offering hands-\nfree interactions, voice recognition systems enable users to make requests, set reminders, and perform\nvarious tasks simply by speaking.\nThe process involves automatic speech recognition (ASR) programs that can identify and differentiate\nvoices. Some ASR programs necessitate users to train the system for improved accuracy in converting\nspeech to text. Evaluation of a voice's frequency, accent, and speech flow is integral to voice recognition\nsystems.\nWhile voice recognition and speech recognition are often used interchangeably, they have distinct\nmeanings. Voice recognition identifies the speaker, whereas speech recognition assesses the content of\nwhat is said.\nIn practice, voice recognition software on computers converts analog audio into digital signals through\nanalog-to-digital (A/D) conversion. This digital database of words or syllables is then compared to signals\nduring pattern recognition. The size of the program's effective vocabulary depends on the computer's RAM\ncapacity, with faster processing speeds enhancing search capabilities.\nVoice recognition involves analyzing speech through models like the hidden Markov model or recurrent\nneural networks. The former breaks down spoken words into phonemes, while the latter uses previous\noutputs to influence current inputs, improving capabilities and accuracy with increased data.\nThe integration of voice recognition into smartphones and home devices like Google Home and Amazon\nEcho has made this technology ubiquitous. As more users engage with voice recognition, the wealth of data\ngenerated enhances the capabilities and accuracy of these systems, indicating a promising trajectory for\nthe technology's future.",
+   "explanation": "Refer to the lines, “While voice recognition and speech recognition are often used interchangeably, they\nhave distinct meanings. Voice recognition identifies the speaker, whereas speech recognition assesses the\ncontent of what is said.”\nThe accurate representation of the specific focus of voice recognition in comparison to speech recognition\nis best encapsulated by option (a): \"Voice recognition predominantly centers on discerning the speaker's\nidentity rather than appraising the uttered content.\""
+  },
+  {
+   "id": "2023-q76",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is the function of pattern recognition as described in the passage in the context of voice\nrecognition software?",
+   "options": {
+    "A": "Translating analog audio into digital signals",
+    "B": "Recognizing the digital signals and subsequently converting them into analog signals for the system to\ncomprehend the language.",
+    "C": "Analyzing and comparing a digital repository of words derived from converting analog audio into digital\nsignals",
+    "D": "Evaluating the computer's RAM capacity to expedite the search for an effective vocabulary.",
+    "E": "Both (a) and (c)"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (75-80): Read the following passage and answer the questions.\nVoice or speaker recognition refers to a machine or program's ability to interpret dictation or understand\nand execute spoken commands. This technology has become increasingly prominent with the _____________\nof artificial intelligence (AI) and intelligent assistants like Amazon's Alexa and Apple's Siri. Offering hands-\nfree interactions, voice recognition systems enable users to make requests, set reminders, and perform\nvarious tasks simply by speaking.\nThe process involves automatic speech recognition (ASR) programs that can identify and differentiate\nvoices. Some ASR programs necessitate users to train the system for improved accuracy in converting\nspeech to text. Evaluation of a voice's frequency, accent, and speech flow is integral to voice recognition\nsystems.\nWhile voice recognition and speech recognition are often used interchangeably, they have distinct\nmeanings. Voice recognition identifies the speaker, whereas speech recognition assesses the content of\nwhat is said.\nIn practice, voice recognition software on computers converts analog audio into digital signals through\nanalog-to-digital (A/D) conversion. This digital database of words or syllables is then compared to signals\nduring pattern recognition. The size of the program's effective vocabulary depends on the computer's RAM\ncapacity, with faster processing speeds enhancing search capabilities.\nVoice recognition involves analyzing speech through models like the hidden Markov model or recurrent\nneural networks. The former breaks down spoken words into phonemes, while the latter uses previous\noutputs to influence current inputs, improving capabilities and accuracy with increased data.\nThe integration of voice recognition into smartphones and home devices like Google Home and Amazon\nEcho has made this technology ubiquitous. As more users engage with voice recognition, the wealth of data\ngenerated enhances the capabilities and accuracy of these systems, indicating a promising trajectory for\nthe technology's future.",
+   "explanation": "Refer to the lines, “This digital database of words or syllables is then compared to signals during\npattern recognition.”\nThe correct answer is (c) Analyzing a digital repository of words or syllables, derived from converting\nanalog audio into digital signals, and comparing it to incoming signals.\nExplanation:\nPattern recognition, as described in the passage, involves comparing the digital database of words or\nsyllables to incoming signals during the processing phase. This comparison is crucial for the system to\nrecognize and interpret spoken words."
+  },
+  {
+   "id": "2023-q77",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How does Markov model contribute to the overall improvement of voice recognition\ncapabilities?",
+   "options": {
+    "A": "Incorporating and neglecting the preceding output to impact the input of the subsequent stage in voice\nrecognition.",
+    "B": "Utilizing phonemes for coarse identification of the origin of words and their association with the correct\nmeaning.",
+    "C": "Aggregating words into components to generate the output for the voice recognition process.",
+    "D": "Dissection of words into phonetic components allows for a more granular analysis of voice recognition.",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (75-80): Read the following passage and answer the questions.\nVoice or speaker recognition refers to a machine or program's ability to interpret dictation or understand\nand execute spoken commands. This technology has become increasingly prominent with the _____________\nof artificial intelligence (AI) and intelligent assistants like Amazon's Alexa and Apple's Siri. Offering hands-\nfree interactions, voice recognition systems enable users to make requests, set reminders, and perform\nvarious tasks simply by speaking.\nThe process involves automatic speech recognition (ASR) programs that can identify and differentiate\nvoices. Some ASR programs necessitate users to train the system for improved accuracy in converting\nspeech to text. Evaluation of a voice's frequency, accent, and speech flow is integral to voice recognition\nsystems.\nWhile voice recognition and speech recognition are often used interchangeably, they have distinct\nmeanings. Voice recognition identifies the speaker, whereas speech recognition assesses the content of\nwhat is said.\nIn practice, voice recognition software on computers converts analog audio into digital signals through\nanalog-to-digital (A/D) conversion. This digital database of words or syllables is then compared to signals\nduring pattern recognition. The size of the program's effective vocabulary depends on the computer's RAM\ncapacity, with faster processing speeds enhancing search capabilities.\nVoice recognition involves analyzing speech through models like the hidden Markov model or recurrent\nneural networks. The former breaks down spoken words into phonemes, while the latter uses previous\noutputs to influence current inputs, improving capabilities and accuracy with increased data.\nThe integration of voice recognition into smartphones and home devices like Google Home and Amazon\nEcho has made this technology ubiquitous. As more users engage with voice recognition, the wealth of data\ngenerated enhances the capabilities and accuracy of these systems, indicating a promising trajectory for\nthe technology's future.",
+   "explanation": "Refer to the lines, “Voice recognition involves analyzing speech through models like the hidden Markov\nmodel or recurrent neural networks. The former breaks down spoken words into phonemes, while the\nlatter uses previous outputs to influence current inputs, improving capabilities and accuracy with\nincreased data.”\nExplanation:\nThe hidden Markov model breaks down spoken words into smaller units called phonetic components or\nphonemes. This detailed analysis helps the voice recognition system better understand and recognize the\nunique patterns in the way people speak, making the overall voice recognition capabilities more accurate\nand effective."
+  },
+  {
+   "id": "2023-q78",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why does the passage suggest that the wealth of data is a crucial factor in determining the\npositive course of development for voice recognition technology?",
+   "options": {
+    "A": "The substantial amount of data will allow users to obtain authentic results of their search requests.",
+    "B": "It will provide a diverse and extensive range of speech patterns, accents, and variations, enriching the\nsystem's database.",
+    "C": "More users will be engaged to contribute to the wealth of data",
+    "D": "It enhances the capabilities of voice recognition systems to accurately interpret and respond to a wide\narray of voices and linguistic nuances",
+    "E": "Both (b) and (d)"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (75-80): Read the following passage and answer the questions.\nVoice or speaker recognition refers to a machine or program's ability to interpret dictation or understand\nand execute spoken commands. This technology has become increasingly prominent with the _____________\nof artificial intelligence (AI) and intelligent assistants like Amazon's Alexa and Apple's Siri. Offering hands-\nfree interactions, voice recognition systems enable users to make requests, set reminders, and perform\nvarious tasks simply by speaking.\nThe process involves automatic speech recognition (ASR) programs that can identify and differentiate\nvoices. Some ASR programs necessitate users to train the system for improved accuracy in converting\nspeech to text. Evaluation of a voice's frequency, accent, and speech flow is integral to voice recognition\nsystems.\nWhile voice recognition and speech recognition are often used interchangeably, they have distinct\nmeanings. Voice recognition identifies the speaker, whereas speech recognition assesses the content of\nwhat is said.\nIn practice, voice recognition software on computers converts analog audio into digital signals through\nanalog-to-digital (A/D) conversion. This digital database of words or syllables is then compared to signals\nduring pattern recognition. The size of the program's effective vocabulary depends on the computer's RAM\ncapacity, with faster processing speeds enhancing search capabilities.\nVoice recognition involves analyzing speech through models like the hidden Markov model or recurrent\nneural networks. The former breaks down spoken words into phonemes, while the latter uses previous\noutputs to influence current inputs, improving capabilities and accuracy with increased data.\nThe integration of voice recognition into smartphones and home devices like Google Home and Amazon\nEcho has made this technology ubiquitous. As more users engage with voice recognition, the wealth of data\ngenerated enhances the capabilities and accuracy of these systems, indicating a promising trajectory for\nthe technology's future.",
+   "explanation": "The correct answer is (e) Both (b) and (d).\nRefer to the lines, “As more users engage with voice recognition, the wealth of data generated enhances the\ncapabilities and accuracy of these systems, indicating a promising trajectory for the technology's future.”\nExplanation:\nThe passage implies that the wealth of data is crucial for the positive development of voice recognition\ntechnology because it provides a diverse range of speech patterns, accents, and variations (option b). This\ndiverse dataset enriches the system's database, contributing to its adaptability and accuracy. Furthermore,\nthe passage also suggests that the abundance of data enhances the capabilities of voice recognition systems\nto accurately interpret and respond to a wide array of voices and linguistic nuances (option d). Therefore,\nboth (b) and (d) accurately capture the reasons presented in the passage."
+  },
+  {
+   "id": "2023-q79",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most suitable word that should fill the given blank.",
+   "options": {
+    "A": "advent",
+    "B": "oblivious",
+    "C": "conservation",
+    "D": "adversity",
+    "E": "mundane"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (75-80): Read the following passage and answer the questions.\nVoice or speaker recognition refers to a machine or program's ability to interpret dictation or understand\nand execute spoken commands. This technology has become increasingly prominent with the _____________\nof artificial intelligence (AI) and intelligent assistants like Amazon's Alexa and Apple's Siri. Offering hands-\nfree interactions, voice recognition systems enable users to make requests, set reminders, and perform\nvarious tasks simply by speaking.\nThe process involves automatic speech recognition (ASR) programs that can identify and differentiate\nvoices. Some ASR programs necessitate users to train the system for improved accuracy in converting\nspeech to text. Evaluation of a voice's frequency, accent, and speech flow is integral to voice recognition\nsystems.\nWhile voice recognition and speech recognition are often used interchangeably, they have distinct\nmeanings. Voice recognition identifies the speaker, whereas speech recognition assesses the content of\nwhat is said.\nIn practice, voice recognition software on computers converts analog audio into digital signals through\nanalog-to-digital (A/D) conversion. This digital database of words or syllables is then compared to signals\nduring pattern recognition. The size of the program's effective vocabulary depends on the computer's RAM\ncapacity, with faster processing speeds enhancing search capabilities.\nVoice recognition involves analyzing speech through models like the hidden Markov model or recurrent\nneural networks. The former breaks down spoken words into phonemes, while the latter uses previous\noutputs to influence current inputs, improving capabilities and accuracy with increased data.\nThe integration of voice recognition into smartphones and home devices like Google Home and Amazon\nEcho has made this technology ubiquitous. As more users engage with voice recognition, the wealth of data\ngenerated enhances the capabilities and accuracy of these systems, indicating a promising trajectory for\nthe technology's future.",
+   "explanation": "The most suitable word to fill the blank is: (a) advent\nMeaning of words:\n(a) Advent: The arrival or creation of something notable or significant, often used to refer to the beginning\nof a new era or development.\n(b) Oblivious: Lacking awareness, attention, or memory of something; not conscious or mindful.\n(c) Conservation: The act of preserving, protecting, or efficiently using resources, often in the context of the\nenvironment or natural resources.\n(d) Adversity: Difficulties, misfortune, or unfavourable circumstances; facing challenges or hardship.\n(e) Mundane: Ordinary, commonplace, or lacking excitement; pertaining to the ordinary aspects of\neveryday life."
+  },
+  {
+   "id": "2023-q80",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate choice that can substitute the three highlighted words in the\npassage in the same order.",
+   "options": {
+    "A": "require, alleviated, vital",
+    "B": "rationalize, progressed, exclusive",
+    "C": "crucial, discern, inherent",
+    "D": "mandate, elevated, indispensable",
+    "E": "impose, augmented, resilient"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (75-80): Read the following passage and answer the questions.\nVoice or speaker recognition refers to a machine or program's ability to interpret dictation or understand\nand execute spoken commands. This technology has become increasingly prominent with the _____________\nof artificial intelligence (AI) and intelligent assistants like Amazon's Alexa and Apple's Siri. Offering hands-\nfree interactions, voice recognition systems enable users to make requests, set reminders, and perform\nvarious tasks simply by speaking.\nThe process involves automatic speech recognition (ASR) programs that can identify and differentiate\nvoices. Some ASR programs necessitate users to train the system for improved accuracy in converting\nspeech to text. Evaluation of a voice's frequency, accent, and speech flow is integral to voice recognition\nsystems.\nWhile voice recognition and speech recognition are often used interchangeably, they have distinct\nmeanings. Voice recognition identifies the speaker, whereas speech recognition assesses the content of\nwhat is said.\nIn practice, voice recognition software on computers converts analog audio into digital signals through\nanalog-to-digital (A/D) conversion. This digital database of words or syllables is then compared to signals\nduring pattern recognition. The size of the program's effective vocabulary depends on the computer's RAM\ncapacity, with faster processing speeds enhancing search capabilities.\nVoice recognition involves analyzing speech through models like the hidden Markov model or recurrent\nneural networks. The former breaks down spoken words into phonemes, while the latter uses previous\noutputs to influence current inputs, improving capabilities and accuracy with increased data.\nThe integration of voice recognition into smartphones and home devices like Google Home and Amazon\nEcho has made this technology ubiquitous. As more users engage with voice recognition, the wealth of data\ngenerated enhances the capabilities and accuracy of these systems, indicating a promising trajectory for\nthe technology's future.",
+   "explanation": "The most appropriate choice that can substitute the three highlighted words in the passage in the same\norder is: (d) mandate, elevated, indispensable\nMeaning of words:\n(a) require, alleviated, vital:\nrequire: to need or demand\nalleviated: made less severe or more bearable\nvital: essential; necessary for life or existence\n(b) rationalize, progressed, exclusive:\nrationalize: to make something seem reasonable or logical\nprogressed: advanced or moved forward\nexclusive: limited to a particular group; not including all\n(c) crucial, discern, inherent:\ncrucial: extremely important or necessary\ndiscern: perceive or recognize; to distinguish with difficulty\ninherent: existing in something as a permanent, essential, or\n(d) mandate, elevated, indispensable:\nmandate: an official order or commission to do something\nelevated: raised to a higher position; increased in rank or stat\nindispensable: absolutely necessary; essential\n(e) impose, augmented, resilient:\nimpose: to establish or apply by authority\naugmented: increased or enlarged, often in value or amount\nresilient: able to withstand or recover quickly from difficult c"
+  },
+  {
+   "id": "2023-q81",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "In shop A, the ratio of total product sold on Monday to Tuesday is 8 : 5 and total number of\nproducts sold by shop A on Wednesday is 12.5% less than that of on Monday. If D sold total 40%\nproducts on Monday, then find total products sold by D on Tuesday.",
+   "options": {
+    "A": "40",
+    "B": "48",
+    "C": "42",
+    "D": "36",
+    "E": "24"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (81-84): The table given below shows information about total number products sold by\nfive shops (A, B, C, D and E) on three (Monday + Tuesday + Wednesday) days. Read the data carefully\nand answer the questions.\nNote: (i) The difference between total number of products sold by C and E in all three days is 120.\n(ii) Total products sold by D in all three day is 120.\n(iii) Some data are missing, calculate the data if required.",
+   "explanation": "characteristic attribute\natus\nconditions; flexible"
+  },
+  {
+   "id": "2023-q82",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "The difference between total products sold by B on Monday and Tuesday is 15 and Shop B sold\n20% of total products on Tuesday out of total products sold on all three days. Find total number of\nproducts sold by E on Wednesday are what percent of total number of products sold by shop B on\nWednesday.",
+   "options": {
+    "A": "48%",
+    "B": "30%",
+    "C": "36%",
+    "D": "24%",
+    "E": "12%"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (81-84): The table given below shows information about total number products sold by\nfive shops (A, B, C, D and E) on three (Monday + Tuesday + Wednesday) days. Read the data carefully\nand answer the questions.\nNote: (i) The difference between total number of products sold by C and E in all three days is 120.\n(ii) Total products sold by D in all three day is 120.\n(iii) Some data are missing, calculate the data if required."
+  },
+  {
+   "id": "2023-q83",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Total number of products sold by shop A on Monday is two times of the total products sold by\nE on that day and total products sold by A on all three days is 350. Find the ratio of total product\nsold by C to D on Wednesday.",
+   "options": {
+    "A": "5 : 6",
+    "B": "2 : 1",
+    "C": "3 : 4",
+    "D": "1 : 2",
+    "E": "2 : 3"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (81-84): The table given below shows information about total number products sold by\nfive shops (A, B, C, D and E) on three (Monday + Tuesday + Wednesday) days. Read the data carefully\nand answer the questions.\nNote: (i) The difference between total number of products sold by C and E in all three days is 120.\n(ii) Total products sold by D in all three day is 120.\n(iii) Some data are missing, calculate the data if required."
+  },
+  {
+   "id": "2023-q84",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Total number of products sold by shop A in all the three days 246 more than total number of\nproducts sold by shop C and E on Monday together. If total number of products sold by A on Monday\nand Wednesday is equal, then find the ratio of ‘x’ to ‘y’.",
+   "options": {
+    "A": "16: 73",
+    "B": "17: 25",
+    "C": "16: 75",
+    "D": "18: 77",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (81-84): The table given below shows information about total number products sold by\nfive shops (A, B, C, D and E) on three (Monday + Tuesday + Wednesday) days. Read the data carefully\nand answer the questions.\nNote: (i) The difference between total number of products sold by C and E in all three days is 120.\n(ii) Total products sold by D in all three day is 120.\n(iii) Some data are missing, calculate the data if required."
+  },
+  {
+   "id": "2023-q88",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If Ram travels from P to S and Rahul travels from Q to P, then find the difference between the\nmaximum distance travelled by both of them.",
+   "options": {
+    "A": "145",
+    "B": "160",
+    "C": "150",
+    "D": "140",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (88-91): Read the table carefully and answer the following question.\nThe table shows the data about distance (km) covered from one point to another point by the vehicle used\nbetween each point and speed of each vehicle (km/hr).\ni.e., If one person wants to travel from P to S, then he/she can only use vehicle available at the point P\nNote: ** means there is no direct connection between given points"
+  },
+  {
+   "id": "2023-q89",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If Raj wants to travel from P to R, then find the minimum time required to cover this distance\nby Raj.",
+   "options": {
+    "A": "40 hours",
+    "B": "40.5 hours",
+    "C": "30.5 hours",
+    "D": "35 hours",
+    "E": "42 hours"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (88-91): Read the table carefully and answer the following question.\nThe table shows the data about distance (km) covered from one point to another point by the vehicle used\nbetween each point and speed of each vehicle (km/hr).\ni.e., If one person wants to travel from P to S, then he/she can only use vehicle available at the point P\nNote: ** means there is no direct connection between given points"
+  },
+  {
+   "id": "2023-q90",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If Rahul travels from P to S via Q and the fair of the vehicle per km from point Q to S is 20%\nmore than that of from P to Q, then the total fair collected from P to S via Q is Rs. Rs. 72000. Find the\nfare of the taxi per km.",
+   "options": {
+    "A": "Rs. 100",
+    "B": "Rs. 150",
+    "C": "Rs. 120",
+    "D": "Rs. 140",
+    "E": "Rs. 130"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (88-91): Read the table carefully and answer the following question.\nThe table shows the data about distance (km) covered from one point to another point by the vehicle used\nbetween each point and speed of each vehicle (km/hr).\ni.e., If one person wants to travel from P to S, then he/she can only use vehicle available at the point P\nNote: ** means there is no direct connection between given points"
+  },
+  {
+   "id": "2023-q91",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the minimum possible sum of the time (in hours) taken to cover distance from P to S and\nfrom R to S.",
+   "options": {
+    "A": "17⅔",
+    "B": "18⅔",
+    "C": "16",
+    "D": "25",
+    "E": "12"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (88-91): Read the table carefully and answer the following question.\nThe table shows the data about distance (km) covered from one point to another point by the vehicle used\nbetween each point and speed of each vehicle (km/hr).\ni.e., If one person wants to travel from P to S, then he/she can only use vehicle available at the point P\nNote: ** means there is no direct connection between given points"
+  },
+  {
+   "id": "2023-q92",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Two person P and Q together can complete another work ‘Y’ in (x+12) days, while Q and R\ntogether can complete the same work in (y - 2) days. If P, Q and R together can compete the work ‘Y’\nin days, then find efficiency of ‘Q’ is what percent more or less than efficiency of ‘P’.",
+   "options": {
+    "A": "80%",
+    "B": "120%",
+    "C": "100%",
+    "D": "150%",
+    "E": "60%"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (92-94): Read the information carefully and answer the questions.\nA, B, C and D together can do a work ‘X’ in seven days and D did ¼th of the work ‘X’. The ratio of efficiency\nof A to that of B is 3 : 4, while B is 100% more efficient than C. A and B together can complete work ‘X’ in ‘x’\ndays, while A and D can do the same work together in ‘y’ days."
+  },
+  {
+   "id": "2023-q93",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "‘m’ men can complete a work in (x+9) day, while ‘y’ men can complete the same work in ‘n’ days.\nIf ‘y – 7’ men can complete the same work in (n+12) days, then find in how many days (n–m) men\ncan complete the same work?",
+   "options": {
+    "A": "21 days",
+    "B": "42 days",
+    "C": "35 days",
+    "D": "14 days",
+    "E": "84 days"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (92-94): Read the information carefully and answer the questions.\nA, B, C and D together can do a work ‘X’ in seven days and D did ¼th of the work ‘X’. The ratio of efficiency\nof A to that of B is 3 : 4, while B is 100% more efficient than C. A and B together can complete work ‘X’ in ‘x’\ndays, while A and D can do the same work together in ‘y’ days."
+  },
+  {
+   "id": "2023-q94",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "‘m’ men can do a work in ‘n’ days and ‘n’ women can do the same work in ‘2m’ days. ‘x’ men and\n‘1.5y’ women together can complete the same work in 20 days. 5 men and (y+1) women started\nworking together and they did work only for D days and remaining work is completed by a woman\nin days. Find the value of ‘D’.",
+   "options": {
+    "A": "33",
+    "B": "18",
+    "C": "21",
+    "D": "24",
+    "E": "27"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (92-94): Read the information carefully and answer the questions.\nA, B, C and D together can do a work ‘X’ in seven days and D did ¼th of the work ‘X’. The ratio of efficiency\nof A to that of B is 3 : 4, while B is 100% more efficient than C. A and B together can complete work ‘X’ in ‘x’\ndays, while A and D can do the same work together in ‘y’ days."
+  },
+  {
+   "id": "2023-q99",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "ABC is a three-digit number, when ABC is multiplied by a single digit number X, then the\nproduct is 2634. In that three-digit number ABC, the digit at tens place is equal to half of X. Which\nof the following statement/s is/are correct about ABC?\n(i) Unit digit in ABC is 9\n(ii) ABC is a prime number\n(iii) Sum of digits of ABC is 16",
+   "options": {
+    "A": "Only (i) and (iii)",
+    "B": "Only (i) and (ii)",
+    "C": "Only (iii)",
+    "D": "All (i), (ii) and (iii)",
+    "E": "None of these"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2023-q100",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Reading Comprehension",
+   "question": "Read the passage carefully and answer the question.\nThere are two bags A and B having balls of colors red, blue, green and yellow. They have 3 and 4 colored\nballs (not necessarily in the same order). Only one of the bags has yellow color balls. In bag A difference\nbetween red and blue color balls is 6. In both bags, the number of green balls is half of the red color balls.\nThe difference between red and blue balls of bag B is 5. The yellow balls are 3 more than number of green\nballs in the bag containing yellow balls. Average number of balls in bag A and B are 48 & 37 respectively.\nQuantity I : Find the difference between blue balls of A and red balls of bag B.\nQuantity II: Difference between yellow balls of bag containing it and number of green balls in bag B.",
+   "options": {
+    "A": "Quantity I > Quantity II",
+    "B": "Quantity I < Quantity II",
+    "C": "Quantity I ≥ Quantity II",
+    "D": "Quantity I ≤ Quantity II",
+    "E": "Quantity I = Quantity II or can’t be determined"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2023-q101",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Number Series",
+   "question": "What is the value of A + C?",
+   "options": {
+    "A": "221",
+    "B": "222",
+    "C": "223",
+    "D": "224",
+    "E": "225"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (101-102): Solve the number series to answer the following questions.\nNote:\n(i) ‘n’ is a positive integer.\n(ii) Difference between 29 and B is X, which has 3 factors excluding X itself, those are 13, 5 and A but when\nwe include X then number of factors become 4."
+  },
+  {
+   "id": "2023-q102",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Number Series",
+   "question": "What is the LCM of B + 20 and A?",
+   "options": {
+    "A": "101",
+    "B": "102",
+    "C": "114",
+    "D": "104",
+    "E": "115"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (101-102): Solve the number series to answer the following questions.\nNote:\n(i) ‘n’ is a positive integer.\n(ii) Difference between 29 and B is X, which has 3 factors excluding X itself, those are 13, 5 and A but when\nwe include X then number of factors become 4."
+  },
+  {
+   "id": "2023-q103",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the difference between (Y+X) and (Y+Z)",
+   "options": {
+    "A": "12",
+    "B": "24",
+    "C": "14",
+    "D": "4",
+    "E": "25"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (103-105): Solve the series to answer the following\nNote: Both series follows the same patterns"
+  },
+  {
+   "id": "2023-q104",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If a new series starts with the value of (W-X) following th\nseries, then what is the 3rd term of the newly formed series?",
+   "options": {
+    "A": "120",
+    "B": "121",
+    "C": "144",
+    "D": "64",
+    "E": "25"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (103-105): Solve the series to answer the following\nNote: Both series follows the same patterns"
+  },
+  {
+   "id": "2023-q111",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the ratio of the total surface area of the sphere to the lateral surface area of the cube.",
+   "options": {
+    "A": "33: 17",
+    "B": "33: 19",
+    "C": "31: 17",
+    "D": "33: 14",
+    "E": "29: 17"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (111-112): Read the information carefully and answer the following questions.\nA cube of side P cm is placed inside the sphere of radius R cm in such a way that sphere touches all the\nvertex of the cube. A cone of radius √3R cm and height H cm has volume 4950 cm3."
+  },
+  {
+   "id": "2023-q113",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "A four-digit odd number ‘A’ whose unit digit is not 5 and when divided by a prime number\ngives resultant as a three-digit number ‘B’ whose tens place is 0. Sum of digit of A is eight while that\nof B is 5. Which of the following statement/s is/are correct about A and B.\nI. Product of the digits of A is equal to its sum of the digit\nII. Difference between the hundred place digit of A and B is 3\nIII. Sum of A and B is 1624",
+   "options": {
+    "A": "Only (II)",
+    "B": "All of the above",
+    "C": "Only (III)",
+    "D": "Only (I)",
+    "E": "Only (I) and (III)"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2023-q114",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If the length of train Z is average length of train X a",
+   "options": {
+    "A": "14",
+    "B": "32.14",
+    "C": "28",
+    "D": "20",
+    "E": "21"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (114-115): Read the information and answer\nFour stations in a rectangular form ABCDA. The distance betw\nB and C is (20P+100) km. Train Y starts from station A and\ndistance travelled by the train is 2700 km in 25 hours. The t\npole and time to cross platform.\nNote - Average time taken by all the train to cover platform\nmeters."
+  },
+  {
+   "id": "2023-q115",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the ratio of P : Q.",
+   "options": {
+    "A": "require, alleviated, vital:\nrequire: to need or demand\nalleviated: made less severe or more bearable\nvital: essential; necessary for life or existence",
+    "B": "rationalize, progressed, exclusive:\nrationalize: to make something seem reasonable or logical\nprogressed: advanced or moved forward\nexclusive: limited to a particular group; not including all",
+    "C": "crucial, discern, inherent:\ncrucial: extremely important or necessary\ndiscern: perceive or recognize; to distinguish with difficulty\ninherent: existing in something as a permanent, essential, or",
+    "D": "mandate, elevated, indispensable:\nmandate: an official order or commission to do something\nelevated: raised to a higher position; increased in rank or stat\nindispensable: absolutely necessary; essential",
+    "E": "impose, augmented, resilient:\nimpose: to establish or apply by authority\naugmented: increased or enlarged, often in value or amount\nresilient: able to withstand or recover quickly from difficult c\nS81. Ans.(d)\nSol.\ncharacteristic attribute\natus\nconditions; flexible\nS82. Ans.(d)\nSol.\n\nS83. Ans.(b)\nSol.\nS84. Ans.(c)\nSol.\n\nS85. Ans.(a)\nSol.\n\nS86. Ans.(e)\nSol.\nS87. Ans.(a)\nSol.\nS88. Ans.(b)\nSol.\n\nS89. Ans.(c)\nSol.\nS90. Ans.(a)\nSol.\nS91. Ans.(a)\nSol.\nS92. Ans.(c)\nSol.\n\nS93. Ans.(b)\nSol.\n\nS94. Ans.(e)\nSol.\n\nS95. Ans.(a)\nSol.\n\nS96. Ans.(b)\nSol.\n\nS97. Ans.(a)\nSol.\n\nS98. Ans.(a)\nSol.\n\nS99. Ans.(d)\nSol.\nS100. Ans.(a)\nSol.\n\nS101. Ans.(a)\nSol.\nS102. Ans.(c)\nSol.\nS103. Ans.(b)\nSol.\n\nS104. Ans.(d)\nSol.\nS105. Ans.(d)\nSol.\nS106. Ans.(c)\nSol.\n\nS107. Ans.(c)\nSol.\nS108. Ans.(c)\nSol.\nS109. Ans.(b)\nSol.\n\nS110. Ans.(a)\nSol.\nS111. Ans.(d)\nSol.\nS112. Ans.(e)\nSol.\nS113. Ans.(e)\nSol.\n\nS114. Ans.(a)\nSol.\nS115. Ans.(a)\nSol."
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (114-115): Read the information and answer\nFour stations in a rectangular form ABCDA. The distance betw\nB and C is (20P+100) km. Train Y starts from station A and\ndistance travelled by the train is 2700 km in 25 hours. The t\npole and time to cross platform.\nNote - Average time taken by all the train to cover platform\nmeters."
+  }
+ ]
+}

@@ -1,0 +1,1475 @@
+{
+ "id": "rbiasst-2020-prelims",
+ "questions": [
+  {
+   "id": "2020-q1",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following attend meeting in July?",
+   "options": {
+    "A": "P",
+    "B": "Q",
+    "C": "R",
+    "D": "W",
+    "E": "None of these"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2020-q2",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "There are as many persons who attend meeting before W as after ______?",
+   "options": {
+    "A": "P",
+    "B": "Q",
+    "C": "V",
+    "D": "R",
+    "E": "None of these"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2020-q3",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons attend meeting after U?",
+   "options": {
+    "A": "Two",
+    "B": "Three",
+    "C": "Four",
+    "D": "One",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2020-q4",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In which of the following month V attend meeting?",
+   "options": {
+    "A": "January",
+    "B": "July",
+    "C": "August",
+    "D": "October",
+    "E": "None of these"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2020-q5",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in certain way and hence form\na group, find the one which does not belong to that group?",
+   "options": {
+    "A": "R",
+    "B": "Q",
+    "C": "T",
+    "D": "U",
+    "E": "W"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2020-q6",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statement: All numbers are digits. All digits are fraction. No fraction is multiply.\nConclusions: I. All multiply can be digit\nII. Some fraction is number.",
+   "options": {
+    "A": "If only conclusion I follows",
+    "B": "If only conclusion II follows",
+    "C": "If either I or II follows",
+    "D": "If neither I nor II follows",
+    "E": "If both I and II follows"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (6-8): In each of the questions below. Some statements are given followed by\nconclusions/group of conclusions. You have to assume all the statements to be true even if they\nseem to be at variance from the commonly known facts and then decide which of the given\nconclusions logically follow from the information given in the statements:"
+  },
+  {
+   "id": "2020-q7",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statement: No words are letters. Some letters are alphabet. Only a few alphabets are sentence\nConclusions: I. Some alphabets are not word.\nII. Some sentence can be word.",
+   "options": {
+    "A": "If only conclusion I follows",
+    "B": "If only conclusion II follows",
+    "C": "If either I or II follows",
+    "D": "If neither I nor II follows",
+    "E": "If both I and II follows"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (6-8): In each of the questions below. Some statements are given followed by\nconclusions/group of conclusions. You have to assume all the statements to be true even if they\nseem to be at variance from the commonly known facts and then decide which of the given\nconclusions logically follow from the information given in the statements:"
+  },
+  {
+   "id": "2020-q8",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statement: Only e few river is lake. Some lake is mountain. All mountain is hill.\nConclusions: I. Some rivers can be mountain.\nII. Some lakes can be hill",
+   "options": {
+    "A": "If only conclusion I follows",
+    "B": "If only conclusion II follows",
+    "C": "If either I or II follows",
+    "D": "If neither I nor II follows",
+    "E": "If both I and II follows"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (6-8): In each of the questions below. Some statements are given followed by\nconclusions/group of conclusions. You have to assume all the statements to be true even if they\nseem to be at variance from the commonly known facts and then decide which of the given\nconclusions logically follow from the information given in the statements:",
+   "explanation": "MEMORY BASED (Solutions)"
+  },
+  {
+   "id": "2020-q9",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the word ‘PLANTED’, how many pairs of the letters have the same number of letters between them\nin the given word as they have in the English alphabet series?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Four",
+    "D": "Three",
+    "E": "More than four"
+   },
+   "correctAnswer": "D",
+   "explanation": "Solutions (10-14):"
+  },
+  {
+   "id": "2020-q10",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following sits second to the left of H?",
+   "options": {
+    "A": "C",
+    "B": "D",
+    "C": "B",
+    "D": "F",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (10-14): Study the following information carefully and answer the questions given below.\nEight persons are sitting around a circular table facing towards the center of the table. A sits second to the\nleft of B. Only two persons sit between A and H. G sits third to the right of H. E sits immediate left of G. D sit\nsecond to the left of C. F sits third to the right of C."
+  },
+  {
+   "id": "2020-q11",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following faces D?",
+   "options": {
+    "A": "A",
+    "B": "H",
+    "C": "E",
+    "D": "G",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (10-14): Study the following information carefully and answer the questions given below.\nEight persons are sitting around a circular table facing towards the center of the table. A sits second to the\nleft of B. Only two persons sit between A and H. G sits third to the right of H. E sits immediate left of G. D sit\nsecond to the left of C. F sits third to the right of C."
+  },
+  {
+   "id": "2020-q12",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain w\ndoes not belong to the group?",
+   "options": {
+    "A": "H-C",
+    "B": "F-H",
+    "C": "B-A",
+    "D": "A-G",
+    "E": "G-F"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (10-14): Study the following information carefully and answer the questions given below.\nEight persons are sitting around a circular table facing towards the center of the table. A sits second to the\nleft of B. Only two persons sit between A and H. G sits third to the right of H. E sits immediate left of G. D sit\nsecond to the left of C. F sits third to the right of C."
+  },
+  {
+   "id": "2020-q13",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following is true regarding B?",
+   "options": {
+    "A": "B sits third left of D",
+    "B": "B is an immediate neighbor of F",
+    "C": "B faces G",
+    "D": "Both (a) and (b)",
+    "E": "Both (a) and (c)"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (10-14): Study the following information carefully and answer the questions given below.\nEight persons are sitting around a circular table facing towards the center of the table. A sits second to the\nleft of B. Only two persons sit between A and H. G sits third to the right of H. E sits immediate left of G. D sit\nsecond to the left of C. F sits third to the right of C."
+  },
+  {
+   "id": "2020-q14",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit between H and E when cou",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Two",
+    "D": "Three",
+    "E": "More than three"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (10-14): Study the following information carefully and answer the questions given below.\nEight persons are sitting around a circular table facing towards the center of the table. A sits second to the\nleft of B. Only two persons sit between A and H. G sits third to the right of H. E sits immediate left of G. D sit\nsecond to the left of C. F sits third to the right of C."
+  },
+  {
+   "id": "2020-q15",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If the vowel in each of the given words is changed\nits previous letter according to the English alphabetical\nletters?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "Five\nway and hence form a group which of the following\nunted from right of H?\nn the five words given below, Study the following\nto its next letter and each consonant is changed to\nseries, then in how many words there are repeated"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (15-19): Following questions are based on\nnumbers and answer the following question:\nBOY CAT RAT MAT SIT PEN"
+  },
+  {
+   "id": "2020-q16",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many letters are there between the first letter of the second\nthird word from right end in English alphabetical series?",
+   "options": {
+    "A": "Eight",
+    "B": "Six",
+    "C": "Seven",
+    "D": "Five",
+    "E": "More than eight"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (15-19): Following questions are based on\nnumbers and answer the following question:\nBOY CAT RAT MAT SIT PEN"
+  },
+  {
+   "id": "2020-q17",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If the words are arranged according to the English dictionary f\nfollowing word is second from the left end?",
+   "options": {
+    "A": "BOY",
+    "B": "SIT",
+    "C": "CAT",
+    "D": "RAT",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (15-19): Following questions are based on\nnumbers and answer the following question:\nBOY CAT RAT MAT SIT PEN"
+  },
+  {
+   "id": "2020-q18",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If all the letters in each word are arranged according to the Eng\nright, then how many meaningful words are formed?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Five",
+    "E": "Four"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (15-19): Following questions are based on\nnumbers and answer the following question:\nBOY CAT RAT MAT SIT PEN"
+  },
+  {
+   "id": "2020-q19",
+   "section": "Reasoning Ability",
+   "topic": "Word Swap",
+   "question": "If the first letter is interchanged with the third letter within the\nwith a vowel?",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Two",
+    "D": "Three",
+    "E": "More than three"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (15-19): Following questions are based on\nnumbers and answer the following question:\nBOY CAT RAT MAT SIT PEN"
+  },
+  {
+   "id": "2020-q20",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the given number ‘69286257’, If all digits are arranged in\nincreasing and decreasing order in 1st and 2nd arrangement\nrespectively from left to right, then how many digits are remains the\nsame position in both new arrangement?",
+   "options": {
+    "A": "Three",
+    "B": "Two",
+    "C": "None",
+    "D": "One",
+    "E": "None of these\nword from left and first letter of the\nfrom left to right then which of the\nglish alphabetical series from left to\nword then how many words starts"
+   },
+   "correctAnswer": "B",
+   "explanation": "Two\nSolutions (21-23):"
+  },
+  {
+   "id": "2020-q21",
+   "section": "Reasoning Ability",
+   "topic": "Blood Relation",
+   "question": "How many male members are in the family?",
+   "options": {
+    "A": "Three",
+    "B": "Four",
+    "C": "Five",
+    "D": "Six",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (21-23): Study the following information carefully and answer the questions given below:\nThere are eight members of three generations are living in a family. F is grandfather of G who is child of A.\nB and D are siblings of E who is only son of F. H is only grandson of F. C is spouse of B who have only one\nchild. G is child of D."
+  },
+  {
+   "id": "2020-q22",
+   "section": "Reasoning Ability",
+   "topic": "Blood Relation",
+   "question": "How G is related to E?",
+   "options": {
+    "A": "Daughter",
+    "B": "Son",
+    "C": "Nephew",
+    "D": "Niece",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (21-23): Study the following information carefully and answer the questions given below:\nThere are eight members of three generations are living in a family. F is grandfather of G who is child of A.\nB and D are siblings of E who is only son of F. H is only grandson of F. C is spouse of B who have only one\nchild. G is child of D."
+  },
+  {
+   "id": "2020-q23",
+   "section": "Reasoning Ability",
+   "topic": "Blood Relation",
+   "question": "If P is spouse of F, then how P is related to B?",
+   "options": {
+    "A": "Father",
+    "B": "Son",
+    "C": "Mother",
+    "D": "Aunt",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (21-23): Study the following information carefully and answer the questions given below:\nThere are eight members of three generations are living in a family. F is grandfather of G who is child of A.\nB and D are siblings of E who is only son of F. H is only grandson of F. C is spouse of B who have only one\nchild. G is child of D."
+  },
+  {
+   "id": "2020-q24",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the word ‘Creation’, if all the letters are arranged in alphabetical increasing order from left to right,\nthen how many letters are remains in the same position?",
+   "options": {
+    "A": "Only ‘N’",
+    "B": "Both ‘A’ and ‘T’",
+    "C": "Only ‘E’",
+    "D": "Both ‘C’ and ‘O’",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "explanation": "One\nSolutions (25-29):"
+  },
+  {
+   "id": "2020-q25",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following faces the person who sits immediate right of S?",
+   "options": {
+    "A": "C",
+    "B": "D",
+    "C": "A",
+    "D": "B",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (25-29): Study the following information carefully and answer the questions given below:\nTen persons are sitting in two rows. In row 1, A, B, C, D, E are sitting, and they are facing North. In row 2, P,\nQ, R, S, T are sitting, and they are facing South. Each person sitting in row 1 is facing another person sitting\nin row 2. All information is not necessarily in same order.\nTwo persons sit between P and R who faces A. D sits 2nd to the right of C who doesn’t sit next to A. E faces\nT who sits immediate left of R. B faces the person who sits immediate left of Q."
+  },
+  {
+   "id": "2020-q26",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit to the left of B?",
+   "options": {
+    "A": "Two",
+    "B": "Three",
+    "C": "Four",
+    "D": "One",
+    "E": "None"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (25-29): Study the following information carefully and answer the questions given below:\nTen persons are sitting in two rows. In row 1, A, B, C, D, E are sitting, and they are facing North. In row 2, P,\nQ, R, S, T are sitting, and they are facing South. Each person sitting in row 1 is facing another person sitting\nin row 2. All information is not necessarily in same order.\nTwo persons sit between P and R who faces A. D sits 2nd to the right of C who doesn’t sit next to A. E faces\nT who sits immediate left of R. B faces the person who sits immediate left of Q."
+  },
+  {
+   "id": "2020-q27",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following is true?",
+   "options": {
+    "A": "D faces Q",
+    "B": "Two persons sit between S and T",
+    "C": "No person sits left of B",
+    "D": "Both A and C sit at extreme end",
+    "E": "None is true"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (25-29): Study the following information carefully and answer the questions given below:\nTen persons are sitting in two rows. In row 1, A, B, C, D, E are sitting, and they are facing North. In row 2, P,\nQ, R, S, T are sitting, and they are facing South. Each person sitting in row 1 is facing another person sitting\nin row 2. All information is not necessarily in same order.\nTwo persons sit between P and R who faces A. D sits 2nd to the right of C who doesn’t sit next to A. E faces\nT who sits immediate left of R. B faces the person who sits immediate left of Q."
+  },
+  {
+   "id": "2020-q28",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the position of B with respect to A?",
+   "options": {
+    "A": "Immediate left",
+    "B": "Immediate right",
+    "C": "2nd to the right",
+    "D": "2nd to the left",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (25-29): Study the following information carefully and answer the questions given below:\nTen persons are sitting in two rows. In row 1, A, B, C, D, E are sitting, and they are facing North. In row 2, P,\nQ, R, S, T are sitting, and they are facing South. Each person sitting in row 1 is facing another person sitting\nin row 2. All information is not necessarily in same order.\nTwo persons sit between P and R who faces A. D sits 2nd to the right of C who doesn’t sit next to A. E faces\nT who sits immediate left of R. B faces the person who sits immediate left of Q."
+  },
+  {
+   "id": "2020-q29",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If A is related to T, E is related to Q then, in the same manner C is related to _____?",
+   "options": {
+    "A": "P",
+    "B": "R",
+    "C": "S",
+    "D": "B",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (25-29): Study the following information carefully and answer the questions given below:\nTen persons are sitting in two rows. In row 1, A, B, C, D, E are sitting, and they are facing North. In row 2, P,\nQ, R, S, T are sitting, and they are facing South. Each person sitting in row 1 is facing another person sitting\nin row 2. All information is not necessarily in same order.\nTwo persons sit between P and R who faces A. D sits 2nd to the right of C who doesn’t sit next to A. E faces\nT who sits immediate left of R. B faces the person who sits immediate left of Q.",
+   "explanation": "utions (30-32):"
+  },
+  {
+   "id": "2020-q30",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the direction of point P with respect to point S?",
+   "options": {
+    "A": "South-east",
+    "B": "North-east",
+    "C": "North",
+    "D": "South",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (30-32): Study the following information carefully and answer the questions given below:\nRamesh goes to his office from point M. He walks 8m in east and reaches at point N. Then, he turns his left\nand walk 4m to reach at point O. Now, he turns to his right and walk 5m to reach at point P. Again, he turns\nto his right and walk 8m to reach at point Q. Again, he turns to his right and walk 5m to reach at point R.\nThen, he turns to his left and walk 5m to reach at point S. finally, he turns to his right and walk 8m to reach\nhis office."
+  },
+  {
+   "id": "2020-q31",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following points are in straight line?",
+   "options": {
+    "A": "P, O, S",
+    "B": "N, O, S",
+    "C": "P, N, Q",
+    "D": "M, N, S",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (30-32): Study the following information carefully and answer the questions given below:\nRamesh goes to his office from point M. He walks 8m in east and reaches at point N. Then, he turns his left\nand walk 4m to reach at point O. Now, he turns to his right and walk 5m to reach at point P. Again, he turns\nto his right and walk 8m to reach at point Q. Again, he turns to his right and walk 5m to reach at point R.\nThen, he turns to his left and walk 5m to reach at point S. finally, he turns to his right and walk 8m to reach\nhis office."
+  },
+  {
+   "id": "2020-q32",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Ramesh’s office is in which direction with respect to point M?",
+   "options": {
+    "A": "North",
+    "B": "North-west",
+    "C": "South-east",
+    "D": "South",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (30-32): Study the following information carefully and answer the questions given below:\nRamesh goes to his office from point M. He walks 8m in east and reaches at point N. Then, he turns his left\nand walk 4m to reach at point O. Now, he turns to his right and walk 5m to reach at point P. Again, he turns\nto his right and walk 8m to reach at point Q. Again, he turns to his right and walk 5m to reach at point R.\nThen, he turns to his left and walk 5m to reach at point S. finally, he turns to his right and walk 8m to reach\nhis office."
+  },
+  {
+   "id": "2020-q33",
+   "section": "Reasoning Ability",
+   "topic": "Inequalities",
+   "question": "Statements: V > B ≥ G = H > F < D ≤ T, Q < W = E ≤ F\nConclusion I: B > W II: E ≥ B",
+   "options": {
+    "A": "If only conclusion I follows.",
+    "B": "If only conclusion II follows.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If neither conclusion I nor II follows.",
+    "E": "If both conclusions I and II follow."
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (33-35): In each of the questions below are given\nconclusions. You have to take the given statements to be true\nwith commonly known facts. Read all the conclusions and\nconclusions logically follows from the given statements disrega",
+   "explanation": "I: B>W (True) II: E≥B (False)"
+  },
+  {
+   "id": "2020-q34",
+   "section": "Reasoning Ability",
+   "topic": "Inequalities",
+   "question": "Statement II: M < N = B ≤ V > C, L > K ≥ J = H ≥ B\nConclusion I: N ≤ H II: B > J",
+   "options": {
+    "A": "If only conclusion I follows.",
+    "B": "If only conclusion II follows.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If neither conclusion I nor II follows.",
+    "E": "If both conclusions I and II follow."
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (33-35): In each of the questions below are given\nconclusions. You have to take the given statements to be true\nwith commonly known facts. Read all the conclusions and\nconclusions logically follows from the given statements disrega",
+   "explanation": "I: N≤H (True) II: B>J (False)"
+  },
+  {
+   "id": "2020-q35",
+   "section": "Reasoning Ability",
+   "topic": "Inequalities",
+   "question": "Statements: P = L > O ≥ K > U > M, N < H ≤ M = B < K\nConclusion I: L > B II: N < U\nsome statements followed by two\neven if they seem to be at variance\nd then decide which of the given\narding commonly known facts.",
+   "options": {
+    "A": "If only conclusion I follows.",
+    "B": "If only conclusion II follows.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If neither conclusion I nor II follows.",
+    "E": "If both conclusions I and II follow."
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (33-35): In each of the questions below are given\nconclusions. You have to take the given statements to be true\nwith commonly known facts. Read all the conclusions and\nconclusions logically follows from the given statements disrega",
+   "explanation": "I: L>B (True) II: N<U (True)"
+  },
+  {
+   "id": "2020-q36",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "2, 6, 12, 48, 240, 1440, 10080",
+   "options": {
+    "A": "12",
+    "B": "6",
+    "C": "2",
+    "D": "48",
+    "E": "240"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (36 – 40): Find the wrong number in following number",
+   "explanation": "Wrong number = 6\nThere should be 4 in place of 6."
+  },
+  {
+   "id": "2020-q37",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "5, 9, 25, 59, 125, 225, 369",
+   "options": {
+    "A": "369",
+    "B": "225",
+    "C": "25",
+    "D": "59",
+    "E": "9"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (36 – 40): Find the wrong number in following number",
+   "explanation": "Wrong number = 59\nThere should be 61 in place of 59."
+  },
+  {
+   "id": "2020-q38",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "540, 550, 575, 585, 608, 620, 645",
+   "options": {
+    "A": "608",
+    "B": "550",
+    "C": "575",
+    "D": "645",
+    "E": "585"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (36 – 40): Find the wrong number in following number",
+   "explanation": "Wrong number = 608\nThere should be 610 in place of 608."
+  },
+  {
+   "id": "2020-q39",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "4, 11, 30, 67, 128, 221, 346",
+   "options": {
+    "A": "11",
+    "B": "4",
+    "C": "221",
+    "D": "67",
+    "E": "346"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (36 – 40): Find the wrong number in following number",
+   "explanation": "Wrong number = 221\nThere should be 219 in place of 221"
+  },
+  {
+   "id": "2020-q40",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "189, 186, 181, 174, 165, 155, 141",
+   "options": {
+    "A": "189",
+    "B": "181",
+    "C": "165",
+    "D": "155",
+    "E": "141"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (36 – 40): Find the wrong number in following number",
+   "explanation": "Wrong number = 155\nThere should be 154 in place of 155."
+  },
+  {
+   "id": "2020-q41",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Average of 10 numbers is 35. If average of first 5 numbers is\nthen what is the average of remaining two numbers?",
+   "options": {
+    "A": "36",
+    "B": "32",
+    "C": "40",
+    "D": "42",
+    "E": "44\nseries.\n40 and average of last 3 numbers is 22,"
+   },
+   "correctAnswer": "D",
+   "explanation": "Sum of 10 numbers = 35×10 = 350\n{350−(200+66)}\nAverage of remaining 2 number = = 42\n2"
+  },
+  {
+   "id": "2020-q42",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Difference between downstream speed and upstream speed is 4\nis 7 times the speed of current, then what is the time taken by the boat",
+   "options": {
+    "A": "6 hours",
+    "B": "5 hours",
+    "C": "4 hours",
+    "D": "2 hours",
+    "E": "3 hours"
+   },
+   "correctAnswer": "E",
+   "explanation": "Speed of current = = 2 kmph\n2\nSpeed of boat in still water = 14 kmph\n48\nRequired time taken = = 3 hours\n14+2"
+  },
+  {
+   "id": "2020-q43",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A shopkeeper gives 20% discount on a book and he still earns a\nprice of book is Rs.600, then what is the discount given on the book? (i",
+   "options": {
+    "A": "200",
+    "B": "100",
+    "C": "300",
+    "D": "250",
+    "E": "150"
+   },
+   "correctAnswer": "A",
+   "explanation": "SP of book = 600× = 800 Rs.\n3\n100\nMRP of the book = ×800 = 1000 Rs.\n80\nDiscount given on the book = 1000−800 = 200 Rs."
+  },
+  {
+   "id": "2020-q44",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Ratio of present age of A to B is 4 : 3. If C is 4 years younger to B a\nof A and B is 4 years, then what is C’s age 10 years hence?",
+   "options": {
+    "A": "12 years",
+    "B": "22 years",
+    "C": "18 years",
+    "D": "20 years",
+    "E": "24 years"
+   },
+   "correctAnswer": "C",
+   "explanation": "Let Present age of A and B be 4x years and 3x years respectively.\nATQ, 4x−3x = 4\nx = 4\nPresent age of B = 4×3 = 12 years\nPresent age of C = 12−4 = 8 years.\n10 years hence Age of C = 8+10 = 18 years."
+  },
+  {
+   "id": "2020-q45",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A train X travelling at 15 m/sec crosses another train Y travelling\n15 seconds. Find the length of train X which is twice of that of train Y?",
+   "options": {
+    "A": "400 m",
+    "B": "300 m",
+    "C": "350 m",
+    "D": "450 m",
+    "E": "500 m"
+   },
+   "correctAnswer": "C",
+   "explanation": "Let length of the train X be 2a meter.\nATQ\n2a+a\n15 =\n5\n15+72×\n18\n3a\n15 =\n35\na = 175 m\nSo, length of train X = 2a = 350 m"
+  },
+  {
+   "id": "2020-q51",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "45% of 1600 + ?2= 1044",
+   "options": {
+    "A": "18",
+    "B": "14",
+    "C": "16",
+    "D": "22",
+    "E": "12"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "45\n×1600+ ?2 = 1044\n100\n?2 = 324\n? = 18"
+  },
+  {
+   "id": "2020-q52",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "22 % of 1500 + 22.5% of 1000 = ?",
+   "options": {
+    "A": "525",
+    "B": "565",
+    "C": "555",
+    "D": "625",
+    "E": "585"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "× 1500 + ×1000 =?\n100 100\n? = 330+225\n? = 555"
+  },
+  {
+   "id": "2020-q53",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "? + (8)3 = (26)2 -43",
+   "options": {
+    "A": "121",
+    "B": "131",
+    "C": "111",
+    "D": "119",
+    "E": "113"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "? +512 = 676−43\n?= 633−512\n? = 121"
+  },
+  {
+   "id": "2020-q54",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "? +820= 25 % of 6400",
+   "options": {
+    "A": "600",
+    "B": "770",
+    "C": "790",
+    "D": "780",
+    "E": "760\n1 1"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "25\n?+820 = ×6400\n100\n?= 1600−820\n? = 780"
+  },
+  {
+   "id": "2020-q55",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "? + 5 −3 = 3\n2 3\n1",
+   "options": {
+    "A": "6\n1",
+    "B": "3\n5",
+    "C": "6\n2",
+    "D": "3",
+    "E": "1"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "11 10\n? + − = 3\n2 3\n11 10\n?=3− +\n2 3\n5\n? =\nWednesday = ×130 = 91"
+  },
+  {
+   "id": "2020-q56",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "√80% of 500+21×4+18 = ?",
+   "options": {
+    "A": "40",
+    "B": "30",
+    "C": "38",
+    "D": "36",
+    "E": "42"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "√400+84+18 =?\n? = 40"
+  },
+  {
+   "id": "2020-q57",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "2³ × 4² ÷ 8 = (2)?",
+   "options": {
+    "A": "3",
+    "B": "5",
+    "C": "4",
+    "D": "6",
+    "E": "2"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "2? = (2)3 ×(22)2 ÷23\n2? = 24\n? = 4"
+  },
+  {
+   "id": "2020-q58",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "of 143 ÷ 6 -12 = ?\n13",
+   "options": {
+    "A": "8",
+    "B": "10",
+    "C": "12",
+    "D": "11",
+    "E": "14"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "? = ×143 ÷ 6 -12\n13\n? = 10"
+  },
+  {
+   "id": "2020-q59",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "111+11+1111+11111 =?",
+   "options": {
+    "A": "12244",
+    "B": "12334",
+    "C": "12354",
+    "D": "12345",
+    "E": "12344"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "? = 111+11+1111+11111\n?= 12344"
+  },
+  {
+   "id": "2020-q60",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "75% of 300 –175 = 70 –?",
+   "options": {
+    "A": "40",
+    "B": "25",
+    "C": "10",
+    "D": "30",
+    "E": "20\n3"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "75% of 300 - 175=70-?\n225−175 = 70−?\n?=20"
+  },
+  {
+   "id": "2020-q61",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "(√64+3) = 750+?",
+   "options": {
+    "A": "591",
+    "B": "581",
+    "C": "571",
+    "D": "561",
+    "E": "601\n√36×√64"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "(√64+3) = 750+?\n⇒ ?= (11)³-750 = 581"
+  },
+  {
+   "id": "2020-q62",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "= ?\n4",
+   "options": {
+    "A": "12",
+    "B": "15",
+    "C": "13",
+    "D": "11",
+    "E": "11.5\n9800"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "= ?\n4\n6×8\n⇒ ? = = 12\n4"
+  },
+  {
+   "id": "2020-q63",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "= ?\n45+20×2−50",
+   "options": {
+    "A": "300",
+    "B": "290",
+    "C": "275",
+    "D": "270",
+    "E": "280\n\n220÷20×135÷15"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "= ?\n45+20×2−50\n9800\n⇒ ? = = 280\n35"
+  },
+  {
+   "id": "2020-q64",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "= ?\n3",
+   "options": {
+    "A": "33",
+    "B": "35",
+    "C": "34",
+    "D": "32",
+    "E": "31\n4×?"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "= ?\n3\n11×9\n⇒ ? = = 33"
+  },
+  {
+   "id": "2020-q65",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "×210+225 = 351\n100",
+   "options": {
+    "A": "20",
+    "B": "16",
+    "C": "15",
+    "D": "25",
+    "E": "10"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (51 – 65): What will come in the place of question (?) mark?",
+   "explanation": "×210+225 = 351\n100\n?\n⇒ ×210 = 126\n25\n⇒ ? = 15"
+  },
+  {
+   "id": "2020-q66",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Area of a rectangle is 180cm² and difference between\nbreadth of rectangle is equal to the side of a square, then find",
+   "options": {
+    "A": "44 cm",
+    "B": "52 cm",
+    "C": "48 cm",
+    "D": "64 cm",
+    "E": "40 cm"
+   },
+   "correctAnswer": "C",
+   "explanation": "Let the length and breadth of rectangle be (x+3) cm and x cm.\nATQ,\n(x+3)×x = 180\nx²+3x-180 = 0 ----- (i)\nAfter solving, we get\nx= 12\nSo, side of square = 12 cm\nPerimeter of square = 12×4 = 48 cm"
+  },
+  {
+   "id": "2020-q67",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A and B invested in the ratio of 3:2 respectively. They\n5000 Rs., then find the profit share of B?",
+   "options": {
+    "A": "2000 Rs.",
+    "B": "2500 Rs.",
+    "C": "2400 Rs.",
+    "D": "3000 Rs.",
+    "E": "1500 Rs."
+   },
+   "correctAnswer": "A",
+   "explanation": "Let amount invested by A & B be Rs.3x & Rs.2x respectively.\nProfit sharing ratio of A to B = (3x×6) ∶ (2x×6)\n= 3:2\n2\nProfit share of B = ×5000 = 2000 Rs.\n5"
+  },
+  {
+   "id": "2020-q68",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The difference between total SI earned on Rs. ‘P’ at 12%\nsum at 15% p.a for 2 years when compounded annually is Rs.",
+   "options": {
+    "A": "10000",
+    "B": "15000",
+    "C": "20000",
+    "D": "5000",
+    "E": "8000\nn length and breadth of rectangle is 3cm. If\nperimeter of square?\nboth invested for 6 months. If total profit is\n% p.a for 3 years and total CI earned on same\n375. Find P ? (in Rs.)"
+   },
+   "correctAnswer": "A",
+   "explanation": "Total SI = P×12× = Rs.\n100 100\nEffective rate of interest for CI at 15% p.a. compounding annually\n32.25 32.25P\nTotal CI = P× = Rs.\n100 100\n36P 32.25P\nATQ, − = 375\n100 100\nP = 10000 Rs."
+  },
+  {
+   "id": "2020-q69",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Shivam alone and Deepak alone can finish a task in 6 hours and 10 hours respectively. Find the time\ntaken by both of them together to do twice of the work?",
+   "options": {
+    "A": "8 hr\n1",
+    "B": "7 hr\n2\n3",
+    "C": "7 hr\n4",
+    "D": "6 hr\n2",
+    "E": "6 hr\n3"
+   },
+   "correctAnswer": "B",
+   "explanation": "Let the total work be 30 units (LCM of 6 and 10)\nEfficiency of Shivam=5 units/hr\nEfficiency of Deepak=3 units/hr\ntwice of the work= 60 units\n60 1\nRequired time= = 7 hr\n5+3 2\nrespectively.\n(15× 15)\nfor 2 years = 15+15 + = 32.25%"
+  },
+  {
+   "id": "2020-q70",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "In 48 liter of water, 40 liter of juice is mixed and then 50% of the mixture is taken out and then ‘a’\nliter of juice is added again then ratio of water to that of juice becomes 4:5. Find value of ‘a’?",
+   "options": {
+    "A": "10 liter",
+    "B": "8 liter",
+    "C": "12 liter",
+    "D": "6 liter",
+    "E": "9 liter"
+   },
+   "correctAnswer": "A",
+   "explanation": "Ratio of water to that of juice in the initial mixture=6:5\n50% of the mixture=44 liter\nATQ,\n6\n48−44× 4\n11 =\n40−44× 5 +a 5\n11\na = 10 liter"
+  },
+  {
+   "id": "2020-q71",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How did Merina feel after receiving explanation in context of darkness from her parents?",
+   "options": {
+    "A": "she became even more anxious due to her fear overpowering her",
+    "B": "she felt relaxed and was prepared to face her fear of darkness",
+    "C": "she woke up feeling happy next day, for not being afraid and overcoming her fear of darkness",
+    "D": "things didn’t change and a gush of fear still ran through her every time when it was dark",
+    "E": "none of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (71-79): Read the passage carefully and answer the questions based on the passage.\nMarina was extremely afraid of the dark. When the lights went out, everything and every shadow appeared\nto her as the most terrible of monsters. Her parents explained to her, everyday and with great patience,\nthat these things were not monsters. Marina understood her parents, but she could not stop feeling an\nawful fear whenever it was dark. One day her Aunt Valerie came to visit. Valerie was an incredible woman.\nShe was famous for her courage, and for having gone on many journeys of adventure, some of which had\nbeen made into books and movies. Marina wanted to conquer her fear of the dark, so she asked her Aunt\nhow she became so brave, and whether she had ever been frightened. \"A great many times, Marina,\"\nanswered her Aunt, \"I remember when I was small and I was terribly afraid of the dark. I couldn't stay in\nthe dark for even a moment\".\nMarina became very excited. How was it possible that someone so courageous could have been afraid of\nthe dark? \"I'll tell you a secret, Marina. It was some blind children who taught me how to be brave. They\ncan't see, so if they had never discovered the secret of how not to be afraid of the dark, they would have\nbeen forever frightened\". \"It's true!\" said Marina, intrigued, \"Can you tell me that secret?\" \"Of course! The\nsecret is to change your eyes. Since blind children can't see, their hands are their eyes. All you have to do\nto conquer your fear is what they do. Shut the eyes of your face and open the eyes of your hands. Let's make\na deal: tonight, when you go to bed and put out the light, if anything makes you afraid, close your eyes,\ncarefully get out of bed, and try to see what it is that's making you scared. But do it using your hands as\neyes... and tomorrow tell me how you're getting on with the fear\".\nMarina accepted, but she was rather worried. She knew she would need to be brave to close her eyes and\ngo and touch whatever it was that was frightening her; but she was willing to try because she was already\ntoo old for this. When her parents took her to bed, she herself put out the light. After a little while, she felt\nafraid of one of the shadows in the bedroom. Following the advice of Aunt Valerie, she closed the eyes of\nher face and __________(A)___________. And, summoning up all her courage, she went over to grab that\nmysterious shadow. The next morning Marina came running into the kitchen, a big smile on her face, and\na song on her lips. \"The monster is so soft and smooth!...\" she cried,\n\"It's my teddy bear!\"",
+   "explanation": "To validate the answer, refer to the first paragraph, which\nmentions, “Her parents explained to her, everyday and with great\npatience, that these things were not monsters. Marina understood her parents, but she could not stop\nfeeling an awful fear whenever it was dark.” Referring to the quoted text, we can infer that the statement\ngiven in option (d) is most suitable choice in context of the given question. Hence, option (d) is the correct\nanswer choice."
+  },
+  {
+   "id": "2020-q72",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What was Aunt Valerie’s stance regarding her childhood experiences of darkness?",
+   "options": {
+    "A": "she had learnt to ignore her fear and focus on her studies",
+    "B": "she was never afraid of darkness which finally helped her become a courageous woman",
+    "C": "she too was scared of shadows and darkness and always wanted to stay in light",
+    "D": "all are correct",
+    "E": "none of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (71-79): Read the passage carefully and answer the questions based on the passage.\nMarina was extremely afraid of the dark. When the lights went out, everything and every shadow appeared\nto her as the most terrible of monsters. Her parents explained to her, everyday and with great patience,\nthat these things were not monsters. Marina understood her parents, but she could not stop feeling an\nawful fear whenever it was dark. One day her Aunt Valerie came to visit. Valerie was an incredible woman.\nShe was famous for her courage, and for having gone on many journeys of adventure, some of which had\nbeen made into books and movies. Marina wanted to conquer her fear of the dark, so she asked her Aunt\nhow she became so brave, and whether she had ever been frightened. \"A great many times, Marina,\"\nanswered her Aunt, \"I remember when I was small and I was terribly afraid of the dark. I couldn't stay in\nthe dark for even a moment\".\nMarina became very excited. How was it possible that someone so courageous could have been afraid of\nthe dark? \"I'll tell you a secret, Marina. It was some blind children who taught me how to be brave. They\ncan't see, so if they had never discovered the secret of how not to be afraid of the dark, they would have\nbeen forever frightened\". \"It's true!\" said Marina, intrigued, \"Can you tell me that secret?\" \"Of course! The\nsecret is to change your eyes. Since blind children can't see, their hands are their eyes. All you have to do\nto conquer your fear is what they do. Shut the eyes of your face and open the eyes of your hands. Let's make\na deal: tonight, when you go to bed and put out the light, if anything makes you afraid, close your eyes,\ncarefully get out of bed, and try to see what it is that's making you scared. But do it using your hands as\neyes... and tomorrow tell me how you're getting on with the fear\".\nMarina accepted, but she was rather worried. She knew she would need to be brave to close her eyes and\ngo and touch whatever it was that was frightening her; but she was willing to try because she was already\ntoo old for this. When her parents took her to bed, she herself put out the light. After a little while, she felt\nafraid of one of the shadows in the bedroom. Following the advice of Aunt Valerie, she closed the eyes of\nher face and __________(A)___________. And, summoning up all her courage, she went over to grab that\nmysterious shadow. The next morning Marina came running into the kitchen, a big smile on her face, and\na song on her lips. \"The monster is so soft and smooth!...\" she cried,\n\"It's my teddy bear!\"",
+   "explanation": "To validate the answer, refer to the first paragraph, which mentions, “\"A great many times, Marina,\"\nanswered her Aunt, \"I remember when I was small and I was terribly afraid of the dark. I couldn't stay in\nthe dark for even a moment\".” Referring to the quoted text, we can infer that the statement given in option\n(c) is appropriate in context of the given question. Hence, option (c) is the most suitable answer choice."
+  },
+  {
+   "id": "2020-q73",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "The blind children overcome their fears by-",
+   "options": {
+    "A": "they try to shut eyes of hands and open eyes of face",
+    "B": "using their hands to throw off what makes them afraid",
+    "C": "using their hands as their eyes so as to feel what they are afraid of",
+    "D": "putting their hands on their eyes so that they could not feel anything",
+    "E": "all are correct"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (71-79): Read the passage carefully and answer the questions based on the passage.\nMarina was extremely afraid of the dark. When the lights went out, everything and every shadow appeared\nto her as the most terrible of monsters. Her parents explained to her, everyday and with great patience,\nthat these things were not monsters. Marina understood her parents, but she could not stop feeling an\nawful fear whenever it was dark. One day her Aunt Valerie came to visit. Valerie was an incredible woman.\nShe was famous for her courage, and for having gone on many journeys of adventure, some of which had\nbeen made into books and movies. Marina wanted to conquer her fear of the dark, so she asked her Aunt\nhow she became so brave, and whether she had ever been frightened. \"A great many times, Marina,\"\nanswered her Aunt, \"I remember when I was small and I was terribly afraid of the dark. I couldn't stay in\nthe dark for even a moment\".\nMarina became very excited. How was it possible that someone so courageous could have been afraid of\nthe dark? \"I'll tell you a secret, Marina. It was some blind children who taught me how to be brave. They\ncan't see, so if they had never discovered the secret of how not to be afraid of the dark, they would have\nbeen forever frightened\". \"It's true!\" said Marina, intrigued, \"Can you tell me that secret?\" \"Of course! The\nsecret is to change your eyes. Since blind children can't see, their hands are their eyes. All you have to do\nto conquer your fear is what they do. Shut the eyes of your face and open the eyes of your hands. Let's make\na deal: tonight, when you go to bed and put out the light, if anything makes you afraid, close your eyes,\ncarefully get out of bed, and try to see what it is that's making you scared. But do it using your hands as\neyes... and tomorrow tell me how you're getting on with the fear\".\nMarina accepted, but she was rather worried. She knew she would need to be brave to close her eyes and\ngo and touch whatever it was that was frightening her; but she was willing to try because she was already\ntoo old for this. When her parents took her to bed, she herself put out the light. After a little while, she felt\nafraid of one of the shadows in the bedroom. Following the advice of Aunt Valerie, she closed the eyes of\nher face and __________(A)___________. And, summoning up all her courage, she went over to grab that\nmysterious shadow. The next morning Marina came running into the kitchen, a big smile on her face, and\na song on her lips. \"The monster is so soft and smooth!...\" she cried,\n\"It's my teddy bear!\"",
+   "explanation": "To validate the answer, refer to the second paragraph, which mentions, “Since blind children can't see,\ntheir hands are their eyes. All you have to do to conquer your fear is what they do. Shut the eyes of your\nface and open the eyes of your hands.” As per the information available in the given passage, we can infer\nthat option (c) is the most suitable answer choice."
+  },
+  {
+   "id": "2020-q74",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why was it necessary for blind children to learn not to be afraid of darkness?",
+   "options": {
+    "A": "they were destined to be blind forever and spend their life without having any fears",
+    "B": "if they don’t learn how not to be afraid of darkness, they would be scared throughout their life",
+    "C": "if they ever had opportunity to see again they must be able to recognize the things around them",
+    "D": "both (a) and (b)",
+    "E": "none of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (71-79): Read the passage carefully and answer the questions based on the passage.\nMarina was extremely afraid of the dark. When the lights went out, everything and every shadow appeared\nto her as the most terrible of monsters. Her parents explained to her, everyday and with great patience,\nthat these things were not monsters. Marina understood her parents, but she could not stop feeling an\nawful fear whenever it was dark. One day her Aunt Valerie came to visit. Valerie was an incredible woman.\nShe was famous for her courage, and for having gone on many journeys of adventure, some of which had\nbeen made into books and movies. Marina wanted to conquer her fear of the dark, so she asked her Aunt\nhow she became so brave, and whether she had ever been frightened. \"A great many times, Marina,\"\nanswered her Aunt, \"I remember when I was small and I was terribly afraid of the dark. I couldn't stay in\nthe dark for even a moment\".\nMarina became very excited. How was it possible that someone so courageous could have been afraid of\nthe dark? \"I'll tell you a secret, Marina. It was some blind children who taught me how to be brave. They\ncan't see, so if they had never discovered the secret of how not to be afraid of the dark, they would have\nbeen forever frightened\". \"It's true!\" said Marina, intrigued, \"Can you tell me that secret?\" \"Of course! The\nsecret is to change your eyes. Since blind children can't see, their hands are their eyes. All you have to do\nto conquer your fear is what they do. Shut the eyes of your face and open the eyes of your hands. Let's make\na deal: tonight, when you go to bed and put out the light, if anything makes you afraid, close your eyes,\ncarefully get out of bed, and try to see what it is that's making you scared. But do it using your hands as\neyes... and tomorrow tell me how you're getting on with the fear\".\nMarina accepted, but she was rather worried. She knew she would need to be brave to close her eyes and\ngo and touch whatever it was that was frightening her; but she was willing to try because she was already\ntoo old for this. When her parents took her to bed, she herself put out the light. After a little while, she felt\nafraid of one of the shadows in the bedroom. Following the advice of Aunt Valerie, she closed the eyes of\nher face and __________(A)___________. And, summoning up all her courage, she went over to grab that\nmysterious shadow. The next morning Marina came running into the kitchen, a big smile on her face, and\na song on her lips. \"The monster is so soft and smooth!...\" she cried,\n\"It's my teddy bear!\"",
+   "explanation": "To validate the answer, refer to the second paragraph, which mentions, “It was some blind children\nwho taught me how to be brave. They can't see, so if they had never discovered the secret of how not to be\nafraid of the dark, they would have been forever frightened\".” Referring to the quoted text, we can infer\nthat the statement given in option (b) is most suitable in context of the given question. Hence, option (b) is\nthe most suitable answer choice."
+  },
+  {
+   "id": "2020-q75",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why was Merina willing to use the technique told by Aunt Valerie?",
+   "options": {
+    "A": "she wanted to make Aunt Valerie happy for trying to overcome her fear",
+    "B": "she wanted to face her fear and be courageous like her parents",
+    "C": "she was too old to be afraid of darkness",
+    "D": "she was constantly told to do so by her parents",
+    "E": "none of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (71-79): Read the passage carefully and answer the questions based on the passage.\nMarina was extremely afraid of the dark. When the lights went out, everything and every shadow appeared\nto her as the most terrible of monsters. Her parents explained to her, everyday and with great patience,\nthat these things were not monsters. Marina understood her parents, but she could not stop feeling an\nawful fear whenever it was dark. One day her Aunt Valerie came to visit. Valerie was an incredible woman.\nShe was famous for her courage, and for having gone on many journeys of adventure, some of which had\nbeen made into books and movies. Marina wanted to conquer her fear of the dark, so she asked her Aunt\nhow she became so brave, and whether she had ever been frightened. \"A great many times, Marina,\"\nanswered her Aunt, \"I remember when I was small and I was terribly afraid of the dark. I couldn't stay in\nthe dark for even a moment\".\nMarina became very excited. How was it possible that someone so courageous could have been afraid of\nthe dark? \"I'll tell you a secret, Marina. It was some blind children who taught me how to be brave. They\ncan't see, so if they had never discovered the secret of how not to be afraid of the dark, they would have\nbeen forever frightened\". \"It's true!\" said Marina, intrigued, \"Can you tell me that secret?\" \"Of course! The\nsecret is to change your eyes. Since blind children can't see, their hands are their eyes. All you have to do\nto conquer your fear is what they do. Shut the eyes of your face and open the eyes of your hands. Let's make\na deal: tonight, when you go to bed and put out the light, if anything makes you afraid, close your eyes,\ncarefully get out of bed, and try to see what it is that's making you scared. But do it using your hands as\neyes... and tomorrow tell me how you're getting on with the fear\".\nMarina accepted, but she was rather worried. She knew she would need to be brave to close her eyes and\ngo and touch whatever it was that was frightening her; but she was willing to try because she was already\ntoo old for this. When her parents took her to bed, she herself put out the light. After a little while, she felt\nafraid of one of the shadows in the bedroom. Following the advice of Aunt Valerie, she closed the eyes of\nher face and __________(A)___________. And, summoning up all her courage, she went over to grab that\nmysterious shadow. The next morning Marina came running into the kitchen, a big smile on her face, and\na song on her lips. \"The monster is so soft and smooth!...\" she cried,\n\"It's my teddy bear!\"",
+   "explanation": "To validate the answer, refer to the last paragraph, which mentions, “She knew she would need to be\nbrave to close her eyes and go and touch whatever it was that was frightening her; but she was willing to\ntry because she was already too old for this.” Referring to the quoted text, we can infer that the statement\ngiven in option (c) is correct in context of the information available in the passage."
+  },
+  {
+   "id": "2020-q76",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following phrases could fit in the blank (A) to make the statement grammatically correct\nand contextually meaningful?",
+   "options": {
+    "A": "treated by experiencing shadows",
+    "B": "social gatherings would feel anxious",
+    "C": "fear passes from person to person",
+    "D": "opened the eyes of her hands",
+    "E": "none of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (71-79): Read the passage carefully and answer the questions based on the passage.\nMarina was extremely afraid of the dark. When the lights went out, everything and every shadow appeared\nto her as the most terrible of monsters. Her parents explained to her, everyday and with great patience,\nthat these things were not monsters. Marina understood her parents, but she could not stop feeling an\nawful fear whenever it was dark. One day her Aunt Valerie came to visit. Valerie was an incredible woman.\nShe was famous for her courage, and for having gone on many journeys of adventure, some of which had\nbeen made into books and movies. Marina wanted to conquer her fear of the dark, so she asked her Aunt\nhow she became so brave, and whether she had ever been frightened. \"A great many times, Marina,\"\nanswered her Aunt, \"I remember when I was small and I was terribly afraid of the dark. I couldn't stay in\nthe dark for even a moment\".\nMarina became very excited. How was it possible that someone so courageous could have been afraid of\nthe dark? \"I'll tell you a secret, Marina. It was some blind children who taught me how to be brave. They\ncan't see, so if they had never discovered the secret of how not to be afraid of the dark, they would have\nbeen forever frightened\". \"It's true!\" said Marina, intrigued, \"Can you tell me that secret?\" \"Of course! The\nsecret is to change your eyes. Since blind children can't see, their hands are their eyes. All you have to do\nto conquer your fear is what they do. Shut the eyes of your face and open the eyes of your hands. Let's make\na deal: tonight, when you go to bed and put out the light, if anything makes you afraid, close your eyes,\ncarefully get out of bed, and try to see what it is that's making you scared. But do it using your hands as\neyes... and tomorrow tell me how you're getting on with the fear\".\nMarina accepted, but she was rather worried. She knew she would need to be brave to close her eyes and\ngo and touch whatever it was that was frightening her; but she was willing to try because she was already\ntoo old for this. When her parents took her to bed, she herself put out the light. After a little while, she felt\nafraid of one of the shadows in the bedroom. Following the advice of Aunt Valerie, she closed the eyes of\nher face and __________(A)___________. And, summoning up all her courage, she went over to grab that\nmysterious shadow. The next morning Marina came running into the kitchen, a big smile on her face, and\na song on her lips. \"The monster is so soft and smooth!...\" she cried,\n\"It's my teddy bear!\"",
+   "explanation": "Among the given phrases, the most suitable phrase to fill in the blank will be ‘opened the eyes of her\nhands’. The hint can be gathered from the previous statements, where Aunt Valerie mentions that blind\nchildren use the eyes of hands. No other phrase could make the statement both grammatically correct and\ncontextually meaningful. Hence, option (d) is the most suitable answer choice."
+  },
+  {
+   "id": "2020-q77",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Shadow",
+   "options": {
+    "A": "gloom",
+    "B": "interference",
+    "C": "refraction",
+    "D": "mirage",
+    "E": "reflection"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (71-79): Read the passage carefully and answer the questions based on the passage.\nMarina was extremely afraid of the dark. When the lights went out, everything and every shadow appeared\nto her as the most terrible of monsters. Her parents explained to her, everyday and with great patience,\nthat these things were not monsters. Marina understood her parents, but she could not stop feeling an\nawful fear whenever it was dark. One day her Aunt Valerie came to visit. Valerie was an incredible woman.\nShe was famous for her courage, and for having gone on many journeys of adventure, some of which had\nbeen made into books and movies. Marina wanted to conquer her fear of the dark, so she asked her Aunt\nhow she became so brave, and whether she had ever been frightened. \"A great many times, Marina,\"\nanswered her Aunt, \"I remember when I was small and I was terribly afraid of the dark. I couldn't stay in\nthe dark for even a moment\".\nMarina became very excited. How was it possible that someone so courageous could have been afraid of\nthe dark? \"I'll tell you a secret, Marina. It was some blind children who taught me how to be brave. They\ncan't see, so if they had never discovered the secret of how not to be afraid of the dark, they would have\nbeen forever frightened\". \"It's true!\" said Marina, intrigued, \"Can you tell me that secret?\" \"Of course! The\nsecret is to change your eyes. Since blind children can't see, their hands are their eyes. All you have to do\nto conquer your fear is what they do. Shut the eyes of your face and open the eyes of your hands. Let's make\na deal: tonight, when you go to bed and put out the light, if anything makes you afraid, close your eyes,\ncarefully get out of bed, and try to see what it is that's making you scared. But do it using your hands as\neyes... and tomorrow tell me how you're getting on with the fear\".\nMarina accepted, but she was rather worried. She knew she would need to be brave to close her eyes and\ngo and touch whatever it was that was frightening her; but she was willing to try because she was already\ntoo old for this. When her parents took her to bed, she herself put out the light. After a little while, she felt\nafraid of one of the shadows in the bedroom. Following the advice of Aunt Valerie, she closed the eyes of\nher face and __________(A)___________. And, summoning up all her courage, she went over to grab that\nmysterious shadow. The next morning Marina came running into the kitchen, a big smile on her face, and\na song on her lips. \"The monster is so soft and smooth!...\" she cried,\n\"It's my teddy bear!\"",
+   "explanation": "Among the given words, ‘reflection’ can replace ‘shadow’ to give a similar meaning to the statement,\nas given in the passage. Hence, option (e) is the most suitable answer choice."
+  },
+  {
+   "id": "2020-q78",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Put Out",
+   "options": {
+    "A": "blow out",
+    "B": "switch off",
+    "C": "extinguish",
+    "D": "smother",
+    "E": "none of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (71-79): Read the passage carefully and answer the questions based on the passage.\nMarina was extremely afraid of the dark. When the lights went out, everything and every shadow appeared\nto her as the most terrible of monsters. Her parents explained to her, everyday and with great patience,\nthat these things were not monsters. Marina understood her parents, but she could not stop feeling an\nawful fear whenever it was dark. One day her Aunt Valerie came to visit. Valerie was an incredible woman.\nShe was famous for her courage, and for having gone on many journeys of adventure, some of which had\nbeen made into books and movies. Marina wanted to conquer her fear of the dark, so she asked her Aunt\nhow she became so brave, and whether she had ever been frightened. \"A great many times, Marina,\"\nanswered her Aunt, \"I remember when I was small and I was terribly afraid of the dark. I couldn't stay in\nthe dark for even a moment\".\nMarina became very excited. How was it possible that someone so courageous could have been afraid of\nthe dark? \"I'll tell you a secret, Marina. It was some blind children who taught me how to be brave. They\ncan't see, so if they had never discovered the secret of how not to be afraid of the dark, they would have\nbeen forever frightened\". \"It's true!\" said Marina, intrigued, \"Can you tell me that secret?\" \"Of course! The\nsecret is to change your eyes. Since blind children can't see, their hands are their eyes. All you have to do\nto conquer your fear is what they do. Shut the eyes of your face and open the eyes of your hands. Let's make\na deal: tonight, when you go to bed and put out the light, if anything makes you afraid, close your eyes,\ncarefully get out of bed, and try to see what it is that's making you scared. But do it using your hands as\neyes... and tomorrow tell me how you're getting on with the fear\".\nMarina accepted, but she was rather worried. She knew she would need to be brave to close her eyes and\ngo and touch whatever it was that was frightening her; but she was willing to try because she was already\ntoo old for this. When her parents took her to bed, she herself put out the light. After a little while, she felt\nafraid of one of the shadows in the bedroom. Following the advice of Aunt Valerie, she closed the eyes of\nher face and __________(A)___________. And, summoning up all her courage, she went over to grab that\nmysterious shadow. The next morning Marina came running into the kitchen, a big smile on her face, and\na song on her lips. \"The monster is so soft and smooth!...\" she cried,\n\"It's my teddy bear!\"",
+   "explanation": "Put out means “to stop something from burning or shining”. Here, it has been used in context of the\nlights, where ‘switch off’ can aptly replace to infer the similar meaning. Also, ‘extinguish’ cannot fit in the\ngiven blank as it will make the statement grammatically incorrect. Hence, option (b) is the most suitable\nanswer choice.\nExtinguish- to make a fire stop burning or a light stop shining\nBlow out- if a flame, etc. blows out, it is put out by the wind, etc"
+  },
+  {
+   "id": "2020-q79",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Grab",
+   "options": {
+    "A": "obtain",
+    "B": "gather",
+    "C": "grasp",
+    "D": "achieve",
+    "E": "purchase\nDirection (80-84) Read the following sentences carefully, fill\nfrom the given options."
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (71-79): Read the passage carefully and answer the questions based on the passage.\nMarina was extremely afraid of the dark. When the lights went out, everything and every shadow appeared\nto her as the most terrible of monsters. Her parents explained to her, everyday and with great patience,\nthat these things were not monsters. Marina understood her parents, but she could not stop feeling an\nawful fear whenever it was dark. One day her Aunt Valerie came to visit. Valerie was an incredible woman.\nShe was famous for her courage, and for having gone on many journeys of adventure, some of which had\nbeen made into books and movies. Marina wanted to conquer her fear of the dark, so she asked her Aunt\nhow she became so brave, and whether she had ever been frightened. \"A great many times, Marina,\"\nanswered her Aunt, \"I remember when I was small and I was terribly afraid of the dark. I couldn't stay in\nthe dark for even a moment\".\nMarina became very excited. How was it possible that someone so courageous could have been afraid of\nthe dark? \"I'll tell you a secret, Marina. It was some blind children who taught me how to be brave. They\ncan't see, so if they had never discovered the secret of how not to be afraid of the dark, they would have\nbeen forever frightened\". \"It's true!\" said Marina, intrigued, \"Can you tell me that secret?\" \"Of course! The\nsecret is to change your eyes. Since blind children can't see, their hands are their eyes. All you have to do\nto conquer your fear is what they do. Shut the eyes of your face and open the eyes of your hands. Let's make\na deal: tonight, when you go to bed and put out the light, if anything makes you afraid, close your eyes,\ncarefully get out of bed, and try to see what it is that's making you scared. But do it using your hands as\neyes... and tomorrow tell me how you're getting on with the fear\".\nMarina accepted, but she was rather worried. She knew she would need to be brave to close her eyes and\ngo and touch whatever it was that was frightening her; but she was willing to try because she was already\ntoo old for this. When her parents took her to bed, she herself put out the light. After a little while, she felt\nafraid of one of the shadows in the bedroom. Following the advice of Aunt Valerie, she closed the eyes of\nher face and __________(A)___________. And, summoning up all her courage, she went over to grab that\nmysterious shadow. The next morning Marina came running into the kitchen, a big smile on her face, and\na song on her lips. \"The monster is so soft and smooth!...\" she cried,\n\"It's my teddy bear!\"",
+   "explanation": "Among the given words, ‘grasp’ can replace ‘grab’ to give a similar meaning. Although other words are\nsynonymous with ‘grab’ but they would not give the similar meaning to the statement. Hence, option (c) is\nthe most suitable answer choice."
+  },
+  {
+   "id": "2020-q80",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The owl is standing on the tree________________ at the wall",
+   "options": {
+    "A": "barking",
+    "B": "sleeping",
+    "C": "dancing",
+    "D": "looking",
+    "E": "hawk"
+   },
+   "correctAnswer": "D",
+   "explanation": "The most suitable word for the given blank is ‘looking’ which fits the blank grammatically and\ncontextually. All the other words are either grammatically incorrect or contextually meaningless. Hence,\noption (d) is the correct answer choice."
+  },
+  {
+   "id": "2020-q81",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Rahul saw a monkey plucking blackberries from the tree\n___________________ them into the river",
+   "options": {
+    "A": "drop",
+    "B": "eating",
+    "C": "dropping",
+    "D": "asking",
+    "E": "divides\nreplace the highlighted word, as used\nl in the blanks with appropriate word\nand"
+   },
+   "correctAnswer": "C",
+   "explanation": "The most suitable word for the given blank is ‘dropping’ which fits the blank grammatically and\ncontextually. All the other words are either grammatically incorrect or contextually meaningless. Hence,\noption (c) is the correct answer choice."
+  },
+  {
+   "id": "2020-q82",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Honey bees___________________ a sugary juice called nectar from the blossom by sucking it out with their\ntongues.",
+   "options": {
+    "A": "collects",
+    "B": "protecting",
+    "C": "collect",
+    "D": "washes",
+    "E": "wets"
+   },
+   "correctAnswer": "C",
+   "explanation": "The most suitable word for the given blank is ‘collect’ which fits the blank grammatically and\ncontextually. All the other words are either grammatically incorrect or contextually meaningless. Hence,\noption (c) is the correct answer choice."
+  },
+  {
+   "id": "2020-q83",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Sunidhi has been___________________ for the government jobs for three years but could not clear any of\nthe exams.",
+   "options": {
+    "A": "study",
+    "B": "prepare",
+    "C": "prepared",
+    "D": "preparing",
+    "E": "successful"
+   },
+   "correctAnswer": "D",
+   "explanation": "The most suitable word for the given blank is ‘preparing’ which fits the blank grammatically and\ncontextually. All the other words are either grammatically incorrect or contextually meaningless. Hence,\noption (d) is the correct answer choice."
+  },
+  {
+   "id": "2020-q84",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The head of the monkey had been_________________ away with the rifle.",
+   "options": {
+    "A": "blows",
+    "B": "blown",
+    "C": "blew",
+    "D": "sharp",
+    "E": "created"
+   },
+   "correctAnswer": "B",
+   "explanation": "The most suitable word for the given blank is ‘blown’ which fits\nthe blank grammatically and contextually. All the other words are\neither grammatically incorrect or contextually meaningless. Hence,\noption (b) is the correct answer choice."
+  },
+  {
+   "id": "2020-q85",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Choose the correct option for (85) — see the directions above.",
+   "options": {
+    "A": "India urgently needs more ambitious structural and financial sector reform measures.",
+    "B": "The village was tore by rioters.",
+    "C": "The officer found thousands of polythene bags in the backyard over sweet shop.",
+    "D": "All are correct",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (85-89): Read each of the following four sentences to find out whether there is any\ngrammatical mistake/error in it. Choose the sentence with no grammatical error as the correct\nanswer. If all the given sentences are grammatically incorrect, choose (e) i.e., “None of these” as an\nanswer. If all the given sentences are grammatically correct then choose option (d) i.e., “All are\ncorrect”.",
+   "explanation": "In statement (b)Was takes V3 so change ‘tore’ into ‘torn’.\nAlso, in statement (c) change ‘Over’ to ‘of’.\nHere only option (a) is grammatically correct. So correct answer will\nbe option (a)."
+  },
+  {
+   "id": "2020-q86",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Choose the correct option for (86) — see the directions above.",
+   "options": {
+    "A": "Royal Enfield is eyeing global markets for apparel business.",
+    "B": "The IMF in January lowered India’s economic growth estimate for the current fiscal year to 4.8 per cent.",
+    "C": "Permanent commission for women was restricted to only two departments.",
+    "D": "All are correct",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (85-89): Read each of the following four sentences to find out whether there is any\ngrammatical mistake/error in it. Choose the sentence with no grammatical error as the correct\nanswer. If all the given sentences are grammatically incorrect, choose (e) i.e., “None of these” as an\nanswer. If all the given sentences are grammatically correct then choose option (d) i.e., “All are\ncorrect”.",
+   "explanation": "All sentences are grammatically correct. So correct answer will be option (d)."
+  },
+  {
+   "id": "2020-q87",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Choose the correct option for (87) — see the directions above.",
+   "options": {
+    "A": "I has no doubts about women officers handling responsibilities during a crisis.",
+    "B": "Soldiers respect professionalism, good leadership, irrespective of whether it is demonstrated by a male\nor female officers.",
+    "C": "There is some justification in not permitting women in combat roles at this time.",
+    "D": "All are correct",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (85-89): Read each of the following four sentences to find out whether there is any\ngrammatical mistake/error in it. Choose the sentence with no grammatical error as the correct\nanswer. If all the given sentences are grammatically incorrect, choose (e) i.e., “None of these” as an\nanswer. If all the given sentences are grammatically correct then choose option (d) i.e., “All are\ncorrect”.",
+   "explanation": "In statement (a) change ‘has’ to ‘have’.\nIn statement (b) change ‘officers’ to ‘officer’"
+  },
+  {
+   "id": "2020-q88",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Choose the correct option for (88) — see the directions above.",
+   "options": {
+    "A": "The percentage of stale items was very less.",
+    "B": "I can give you some useful informations.",
+    "C": "A looked at Indian contributions to mathematics shows the richness of the scientific tradition in India.",
+    "D": "All are correct",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (85-89): Read each of the following four sentences to find out whether there is any\ngrammatical mistake/error in it. Choose the sentence with no grammatical error as the correct\nanswer. If all the given sentences are grammatically incorrect, choose (e) i.e., “None of these” as an\nanswer. If all the given sentences are grammatically correct then choose option (d) i.e., “All are\ncorrect”.",
+   "explanation": "In statement (a) ‘was’ is correct because ‘percentage of’ takes singular verb\nIn statement (b) information has no plural form, so remove ‘s’ from ‘informations’\nIn statement (c) change ‘over’ to ‘of’\nHere only option (a) is grammatically correct. So correct answer will be option (a)."
+  },
+  {
+   "id": "2020-q89",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Choose the correct option for (89) — see the directions above.",
+   "options": {
+    "A": "MTNL has started leasing out it building in New Delhi.",
+    "B": "The lump sum compensation to be given to employees of BSNL and MTNL have been fixed at 35 days\nof salary for each year in service",
+    "C": "The VRS is approved by the Central government in October last year.",
+    "D": "All are correct",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (85-89): Read each of the following four sentences to find out whether there is any\ngrammatical mistake/error in it. Choose the sentence with no grammatical error as the correct\nanswer. If all the given sentences are grammatically incorrect, choose (e) i.e., “None of these” as an\nanswer. If all the given sentences are grammatically correct then choose option (d) i.e., “All are\ncorrect”.",
+   "explanation": "In statement (a) change ‘it’ to ‘its’\nIn statement (b) change ‘have’ to ‘has’ as compensation is singular in form.\nIn statement (c) change ‘is’ to ‘was’ as sentence is in past form.\nAll sentences are grammatically incorrect. So correct option will be (e)."
+  },
+  {
+   "id": "2020-q90",
+   "section": "English Language",
+   "topic": "Blood Relation",
+   "question": "Happy the girl was, for her mother was dead, her father had married another woman, a widow with\ntwo daughters, and her stepmother didn't like her one little bit.",
+   "options": {
+    "A": "happy",
+    "B": "married",
+    "C": "widow",
+    "D": "like",
+    "E": "None of these."
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (90-95): In the following questions, a sentence is given with four bold words. One of\nthese words may be contextually incorrect. Choose the incorrect word as your answer. If all of the\ngiven words are correct then choose option (e).",
+   "explanation": "In the given sentence ‘happy’ is contextually incorrect because the given sentence is talking about the\nmiseries of the girl. So, instead of ‘happy’ it should be ‘unhappy’. So, the correct answer choice is option (a)."
+  },
+  {
+   "id": "2020-q91",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "One day, while the Bodhisattva was walking through the forest with his discipline Ajita, he saw a\nhungry tigress about to eat her own cubs.",
+   "options": {
+    "A": "walking",
+    "B": "discipline",
+    "C": "hungry",
+    "D": "cubs",
+    "E": "None of these."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (90-95): In the following questions, a sentence is given with four bold words. One of\nthese words may be contextually incorrect. Choose the incorrect word as your answer. If all of the\ngiven words are correct then choose option (e).",
+   "explanation": "In the given sentence, ‘discipline’ is contextually incorrect as it fails to provide meaningful sense to the\nsentence. Instead it should be ‘disciple’ which means a follower or pupil of a teacher. Hence, the correct\nanswer choice would be option (b)."
+  },
+  {
+   "id": "2020-q92",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The merchant had good breakfast and after tidying himself up,\nwent downstairs to thank his cruel host.",
+   "options": {
+    "A": "merchant",
+    "B": "tidying",
+    "C": "downstairs",
+    "D": "cruel",
+    "E": "None of these."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (90-95): In the following questions, a sentence is given with four bold words. One of\nthese words may be contextually incorrect. Choose the incorrect word as your answer. If all of the\ngiven words are correct then choose option (e).",
+   "explanation": "Usage of ‘cruel’ is incorrect here because the host had offered him a good breakfast, from this it can be\ninferred the host was not cruel. So, instead of ‘cruel’ it should be ‘generous’. Hence, the correct answer\nchoice would be option (d)."
+  },
+  {
+   "id": "2020-q93",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Kids made a beautiful agreement by putting coloured rocks\non the sides of the table.",
+   "options": {
+    "A": "beautiful",
+    "B": "agreement",
+    "C": "plural",
+    "D": "sides",
+    "E": "None of these."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (90-95): In the following questions, a sentence is given with four bold words. One of\nthese words may be contextually incorrect. Choose the incorrect word as your answer. If all of the\ngiven words are correct then choose option (e).",
+   "explanation": "In the given sentence ‘agreement’ is incorrect instead it should be ‘arrangement’ because the sentence\nis talking about the kids who placed the rocks on the corner of the tables. Hence, the correct answer choice\nwould be option (b)."
+  },
+  {
+   "id": "2020-q94",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Employees of the state-run BPCL, who participated in a nation-wide strike on 8 January, have\nrejoiced that the company cut four days' salary.",
+   "options": {
+    "A": "Employees",
+    "B": "participated",
+    "C": "strike",
+    "D": "rejoiced",
+    "E": "None of these."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (90-95): In the following questions, a sentence is given with four bold words. One of\nthese words may be contextually incorrect. Choose the incorrect word as your answer. If all of the\ngiven words are correct then choose option (e).",
+   "explanation": "Since the company have cut the salaries of the employees who participated in strike, the employees\ncan not be happy about this. So, instead of ‘rejoiced’ it should be ‘alleged’. Hence, the correct answer choice\nwould be option (d)"
+  },
+  {
+   "id": "2020-q95",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Eight-year-old Gabi Mann sets a bead storage container on the dining room table, and shuts the lid\nopen.",
+   "options": {
+    "A": "bead",
+    "B": "container",
+    "C": "table",
+    "D": "shuts",
+    "E": "None of these."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (90-95): In the following questions, a sentence is given with four bold words. One of\nthese words may be contextually incorrect. Choose the incorrect word as your answer. If all of the\ngiven words are correct then choose option (e).",
+   "explanation": "Taking hint from the last part of the sentence it can be clearly seen that the usage of ‘shuts’ is incorrect\ninstead it should be ‘clicks’. Hence, the correct answer choice would be option (d)."
+  },
+  {
+   "id": "2020-q96",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct option for (96) — see the directions above.",
+   "options": {
+    "A": "running",
+    "B": "falling",
+    "C": "waiting",
+    "D": "watching",
+    "E": "jogging"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (96-100): Read the following passage, few blanks have been provided which have to be\nfilled according to the options given below in such a manner that they provide grammatical and\ncontextual meaning to the sentences.\nOnce there was a very good little girl who lived with her parents in a small bamboo house. One day she was\n(96) over a basket of paddy drying in the sun in front of her house when a large golden crow flew up and\nate every grain.\n\"Oh dear, oh dear,\" cried the little girl said. \"My parents and I will go hungry now with no rice to eat.\"\nThe golden crow felt sorry and and gave her directions to come to his nest to get payment for the paddy.\nThe next day the little girl walked into the forest as instructed and saw a very tall tree with a crow's nest\nhigh in the branches. The crow was waiting for her and said he would let down a ladder for her.\n\"Do you want a ladder of gold or silver or wood?\" he asked.\n\"A wooden one, thank you,\" the little girl said for she has never seen ladders of gold or silver before. But\nthe crow let down a ladder of gold.\nWhen she (97) the nest, the crow offered her a drink of sweet juice.\n\"Would you like it from a gold cup, a silver cup or a clay cup?\" he asked.\n\"A clay cup, thank you,\" the little girl said for she has never seen cups of gold or silver. But the crow gave\nher drink in a cup of gold.\nThe crow then (98) her plate of rice cakes.\n\"Would you like it on a gold plate, a silver plate or a clay plate?\" he asked.\n\"A clay plate, thank you,\" the little girl said for she has never seen plates of gold or silver. But the crow gave\nher cakes on a plate of gold.\nFinally, the crow showed her three bags, big, medium and small. The crow (99) that she take the big bag\nand she came home with it. When she and her parents opened it, it was full of rubies and they became very\nrich.\n\"This is your payment,\" he said. \"Please choose a bag. \"Meanwhile, their next-door neighbours heard the\nstory and their daughter was made to sit in front of the house to watch over a handful of (100) paddy. The\ngolden crow ate up the paddy and the girl demanded payment.",
+   "explanation": "From the given options, only option (d) fits to make a contextually meaningful sentence, remaining\noptions render no meaning to the paragraph. The given sentence talks about the little girl keep a watch at\nthe basket of paddy drying in front of the sun, rest of the options do not fit in the given context other than\nthe mentioned in the answer.\nWatching: look at or observe attentively over a period of time."
+  },
+  {
+   "id": "2020-q97",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct option for (97) — see the directions above.",
+   "options": {
+    "A": "below",
+    "B": "dried",
+    "C": "reached",
+    "D": "dived",
+    "E": "cried"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (96-100): Read the following passage, few blanks have been provided which have to be\nfilled according to the options given below in such a manner that they provide grammatical and\ncontextual meaning to the sentences.\nOnce there was a very good little girl who lived with her parents in a small bamboo house. One day she was\n(96) over a basket of paddy drying in the sun in front of her house when a large golden crow flew up and\nate every grain.\n\"Oh dear, oh dear,\" cried the little girl said. \"My parents and I will go hungry now with no rice to eat.\"\nThe golden crow felt sorry and and gave her directions to come to his nest to get payment for the paddy.\nThe next day the little girl walked into the forest as instructed and saw a very tall tree with a crow's nest\nhigh in the branches. The crow was waiting for her and said he would let down a ladder for her.\n\"Do you want a ladder of gold or silver or wood?\" he asked.\n\"A wooden one, thank you,\" the little girl said for she has never seen ladders of gold or silver before. But\nthe crow let down a ladder of gold.\nWhen she (97) the nest, the crow offered her a drink of sweet juice.\n\"Would you like it from a gold cup, a silver cup or a clay cup?\" he asked.\n\"A clay cup, thank you,\" the little girl said for she has never seen cups of gold or silver. But the crow gave\nher drink in a cup of gold.\nThe crow then (98) her plate of rice cakes.\n\"Would you like it on a gold plate, a silver plate or a clay plate?\" he asked.\n\"A clay plate, thank you,\" the little girl said for she has never seen plates of gold or silver. But the crow gave\nher cakes on a plate of gold.\nFinally, the crow showed her three bags, big, medium and small. The crow (99) that she take the big bag\nand she came home with it. When she and her parents opened it, it was full of rubies and they became very\nrich.\n\"This is your payment,\" he said. \"Please choose a bag. \"Meanwhile, their next-door neighbours heard the\nstory and their daughter was made to sit in front of the house to watch over a handful of (100) paddy. The\ngolden crow ate up the paddy and the girl demanded payment.",
+   "explanation": "From the given options, only option (c) fits to make a contextually meaningful sentence, remaining\noptions render no meaning to the paragraph.\nDived: plunge head first into water with one's arms raised over one's head.\nReached: arrive at; get as far as."
+  },
+  {
+   "id": "2020-q98",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct option for (98) — see the directions above.",
+   "options": {
+    "A": "talked",
+    "B": "offered",
+    "C": "declared",
+    "D": "damaged",
+    "E": "called"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (96-100): Read the following passage, few blanks have been provided which have to be\nfilled according to the options given below in such a manner that they provide grammatical and\ncontextual meaning to the sentences.\nOnce there was a very good little girl who lived with her parents in a small bamboo house. One day she was\n(96) over a basket of paddy drying in the sun in front of her house when a large golden crow flew up and\nate every grain.\n\"Oh dear, oh dear,\" cried the little girl said. \"My parents and I will go hungry now with no rice to eat.\"\nThe golden crow felt sorry and and gave her directions to come to his nest to get payment for the paddy.\nThe next day the little girl walked into the forest as instructed and saw a very tall tree with a crow's nest\nhigh in the branches. The crow was waiting for her and said he would let down a ladder for her.\n\"Do you want a ladder of gold or silver or wood?\" he asked.\n\"A wooden one, thank you,\" the little girl said for she has never seen ladders of gold or silver before. But\nthe crow let down a ladder of gold.\nWhen she (97) the nest, the crow offered her a drink of sweet juice.\n\"Would you like it from a gold cup, a silver cup or a clay cup?\" he asked.\n\"A clay cup, thank you,\" the little girl said for she has never seen cups of gold or silver. But the crow gave\nher drink in a cup of gold.\nThe crow then (98) her plate of rice cakes.\n\"Would you like it on a gold plate, a silver plate or a clay plate?\" he asked.\n\"A clay plate, thank you,\" the little girl said for she has never seen plates of gold or silver. But the crow gave\nher cakes on a plate of gold.\nFinally, the crow showed her three bags, big, medium and small. The crow (99) that she take the big bag\nand she came home with it. When she and her parents opened it, it was full of rubies and they became very\nrich.\n\"This is your payment,\" he said. \"Please choose a bag. \"Meanwhile, their next-door neighbours heard the\nstory and their daughter was made to sit in front of the house to watch over a handful of (100) paddy. The\ngolden crow ate up the paddy and the girl demanded payment.",
+   "explanation": "From the given options, only option (b) fits to make a contextually meaningful sentence, remaining\noptions render no meaning to the paragraph.\nOffered: present (something) for (someone) to accept or reject as desired.\nDemanded: insist on having"
+  },
+  {
+   "id": "2020-q99",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct option for (99) — see the directions above.",
+   "options": {
+    "A": "insisted",
+    "B": "refused",
+    "C": "burned",
+    "D": "surround",
+    "E": "trim"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (96-100): Read the following passage, few blanks have been provided which have to be\nfilled according to the options given below in such a manner that they provide grammatical and\ncontextual meaning to the sentences.\nOnce there was a very good little girl who lived with her parents in a small bamboo house. One day she was\n(96) over a basket of paddy drying in the sun in front of her house when a large golden crow flew up and\nate every grain.\n\"Oh dear, oh dear,\" cried the little girl said. \"My parents and I will go hungry now with no rice to eat.\"\nThe golden crow felt sorry and and gave her directions to come to his nest to get payment for the paddy.\nThe next day the little girl walked into the forest as instructed and saw a very tall tree with a crow's nest\nhigh in the branches. The crow was waiting for her and said he would let down a ladder for her.\n\"Do you want a ladder of gold or silver or wood?\" he asked.\n\"A wooden one, thank you,\" the little girl said for she has never seen ladders of gold or silver before. But\nthe crow let down a ladder of gold.\nWhen she (97) the nest, the crow offered her a drink of sweet juice.\n\"Would you like it from a gold cup, a silver cup or a clay cup?\" he asked.\n\"A clay cup, thank you,\" the little girl said for she has never seen cups of gold or silver. But the crow gave\nher drink in a cup of gold.\nThe crow then (98) her plate of rice cakes.\n\"Would you like it on a gold plate, a silver plate or a clay plate?\" he asked.\n\"A clay plate, thank you,\" the little girl said for she has never seen plates of gold or silver. But the crow gave\nher cakes on a plate of gold.\nFinally, the crow showed her three bags, big, medium and small. The crow (99) that she take the big bag\nand she came home with it. When she and her parents opened it, it was full of rubies and they became very\nrich.\n\"This is your payment,\" he said. \"Please choose a bag. \"Meanwhile, their next-door neighbours heard the\nstory and their daughter was made to sit in front of the house to watch over a handful of (100) paddy. The\ngolden crow ate up the paddy and the girl demanded payment.",
+   "explanation": "From the given options, only option (a) fits to make a contextually\nmeaningful sentence, remaining options render no meaning to the\nparagraph. In the given sentence the crow as a mark of his guilt insists\nthe girl to take the bigger bag which she later finds out to contain\ngemstones.\nInsisted: demand something forcefully, not accepting refusal.\nTrim: make (something) neat or of the required size or form by\ncutting away irregular or unwanted parts.\nSurround: all round a particular place or thing."
+  },
+  {
+   "id": "2020-q100",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the correct option for (100) — see the directions above.",
+   "options": {
+    "A": "speedy",
+    "B": "deleted",
+    "C": "is appropriate in context of the given question. Hence, option (c) is the most suitable answer choice.\nS73. Ans.(c)\nSol. To validate the answer, refer to the second paragraph, which mentions, “Since blind children can't see,\ntheir hands are their eyes. All you have to do to conquer your fear is what they do. Shut the eyes of your\nface and open the eyes of your hands.” As per the information available in the given passage, we can infer\nthat option (c) is the most suitable answer choice.\nS74. Ans.(b)\nSol. To validate the answer, refer to the second paragraph, which mentions, “It was some blind children\nwho taught me how to be brave. They can't see, so if they had never discovered the secret of how not to be\nafraid of the dark, they would have been forever frightened\".” Referring to the quoted text, we can infer\nthat the statement given in option (b) is most suitable in context of the given question. Hence, option (b) is\nthe most suitable answer choice.\nS75. Ans.(c)\nSol. To validate the answer, refer to the last paragraph, which mentions, “She knew she would need to be\nbrave to close her eyes and go and touch whatever it was that was frightening her; but she was willing to\ntry because she was already too old for this.” Referring to the quoted text, we can infer that the statement\ngiven in option (c) is correct in context of the information available in the passage.\nS76. Ans.(d)\nSol. Among the given phrases, the most suitable phrase to fill in the blank will be ‘opened the eyes of her\nhands’. The hint can be gathered from the previous statements, where Aunt Valerie mentions that blind\nchildren use the eyes of hands. No other phrase could make the statement both grammatically correct and\ncontextually meaningful. Hence, option (d) is the most suitable answer choice.\nS77. Ans.(e)\nSol. Among the given words, ‘reflection’ can replace ‘shadow’ to give a similar meaning to the statement,\nas given in the passage. Hence, option (e) is the most suitable answer choice.\nS78. Ans.(b)\nSol. Put out means “to stop something from burning or shining”. Here, it has been used in context of the\nlights, where ‘switch off’ can aptly replace to infer the similar meaning. Also, ‘extinguish’ cannot fit in the\ngiven blank as it will make the statement grammatically incorrect. Hence, option (b) is the most suitable\nanswer choice.\nExtinguish- to make a fire stop burning or a light stop shining\nBlow out- if a flame, etc. blows out, it is put out by the wind, etc\nS79. Ans.(c)\nSol. Among the given words, ‘grasp’ can replace ‘grab’ to give a similar meaning. Although other words are\nsynonymous with ‘grab’ but they would not give the similar meaning to the statement. Hence, option (c) is\nthe most suitable answer choice.\nS80. Ans.(d)\nSol. The most suitable word for the given blank is ‘looking’ which fits the blank grammatically and\ncontextually. All the other words are either grammatically incorrect or contextually meaningless. Hence,\noption (d) is the correct answer choice.\nS81. Ans.(c)\nSol. The most suitable word for the given blank is ‘dropping’ which fits the blank grammatically and\ncontextually. All the other words are either grammatically incorrect or contextually meaningless. Hence,\noption (c) is the correct answer choice.\nS82. Ans.(c)\nSol. The most suitable word for the given blank is ‘collect’ which fits the blank grammatically and\ncontextually. All the other words are either grammatically incorrect or contextually meaningless. Hence,\noption (c) is the correct answer choice.\nS83. Ans.(d)\nSol. The most suitable word for the given blank is ‘preparing’ which fits the blank grammatically and\ncontextually. All the other words are either grammatically incorrect or contextually meaningless. Hence,\noption (d) is the correct answer choice.\nS84. Ans.(b)\nSol. The most suitable word for the given blank is ‘blown’ which fits\nthe blank grammatically and contextually. All the other words are\neither grammatically incorrect or contextually meaningless. Hence,\noption (b) is the correct answer choice.\nS85. Ans.(a)\nSol. In statement (b)Was takes V3 so change ‘tore’ into ‘torn’.\nAlso, in statement (c) change ‘Over’ to ‘of’.\nHere only option (a) is grammatically correct. So correct answer will\nbe option (a).\nS86. Ans.(d)\nSol. All sentences are grammatically correct. So correct answer will be option (d).\nS87. Ans.(c)\nSol. In statement (a) change ‘has’ to ‘have’.\nIn statement (b) change ‘officers’ to ‘officer’\nS88. Ans.(a)\nSol. In statement (a) ‘was’ is correct because ‘percentage of’ takes singular verb\nIn statement (b) information has no plural form, so remove ‘s’ from ‘informations’\nIn statement (c) change ‘over’ to ‘of’\nHere only option (a) is grammatically correct. So correct answer will be option (a).\nS89. Ans.(e)\nSol. In statement (a) change ‘it’ to ‘its’\nIn statement (b) change ‘have’ to ‘has’ as compensation is singular in form.\nIn statement (c) change ‘is’ to ‘was’ as sentence is in past form.\nAll sentences are grammatically incorrect. So correct option will be (e).\nS90. Ans.(a)\nSol. In the given sentence ‘happy’ is contextually incorrect because the given sentence is talking about the\nmiseries of the girl. So, instead of ‘happy’ it should be ‘unhappy’. So, the correct answer choice is option (a).\nS91. Ans.(b)\nSol. In the given sentence, ‘discipline’ is contextually incorrect as it fails to provide meaningful sense to the\nsentence. Instead it should be ‘disciple’ which means a follower or pupil of a teacher. Hence, the correct\nanswer choice would be option (b).\nS92. Ans.(d)\nSol. Usage of ‘cruel’ is incorrect here because the host had offered him a good breakfast, from this it can be\ninferred the host was not cruel. So, instead of ‘cruel’ it should be ‘generous’. Hence, the correct answer\nchoice would be option (d).\nS93. Ans.(b)\nSol. In the given sentence ‘agreement’ is incorrect instead it should be ‘arrangement’ because the sentence\nis talking about the kids who placed the rocks on the corner of the tables. Hence, the correct answer choice\nwould be option (b).\nS94. Ans.(d)\nSol. Since the company have cut the salaries of the employees who participated in strike, the employees\ncan not be happy about this. So, instead of ‘rejoiced’ it should be ‘alleged’. Hence, the correct answer choice\nwould be option (d)\nS95. Ans.(d)\nSol. Taking hint from the last part of the sentence it can be clearly seen that the usage of ‘shuts’ is incorrect\ninstead it should be ‘clicks’. Hence, the correct answer choice would be option (d).\nS96. Ans.(d)\nSol. From the given options, only option (d) fits to make a contextually meaningful sentence, remaining\noptions render no meaning to the paragraph. The given sentence talks about the little girl keep a watch at\nthe basket of paddy drying in front of the sun, rest of the options do not fit in the given context other than\nthe mentioned in the answer.\nWatching: look at or observe attentively over a period of time.\nS97. Ans.(c)\nSol. From the given options, only option (c) fits to make a contextually meaningful sentence, remaining\noptions render no meaning to the paragraph.\nDived: plunge head first into water with one's arms raised over one's head.\nReached: arrive at; get as far as.\nS98. Ans.(b)\nSol. From the given options, only option (b) fits to make a contextually meaningful sentence, remaining\noptions render no meaning to the paragraph.\nOffered: present (something) for (someone) to accept or reject as desired.\nDemanded: insist on having\nS99. Ans.(a)\nSol. From the given options, only option (a) fits to make a contextually\nmeaningful sentence, remaining options render no meaning to the\nparagraph. In the given sentence the crow as a mark of his guilt insists\nthe girl to take the bigger bag which she later finds out to contain\ngemstones.\nInsisted: demand something forcefully, not accepting refusal.\nTrim: make (something) neat or of the required size or form by\ncutting away irregular or unwanted parts.\nSurround: all round a particular place or thing.\nS100. Ans.(d)\nSol. From the given options, only option (d) fits to make a contextually meaningful sentence, remaining\noptions render no meaning to the paragraph. The sentence talks about the neighbours hearing the story of\nthe girl and make their daughter sit outside to watch over drying paddy, hoping they might also find the\ncrow who will make them rich. All the other options present do not make any contextual sense.\nDrying: a mass transfer process consisting of the removal of water or another solvent by evaporation from\na solid, semi-solid or liquid.",
+    "D": "drying",
+    "E": "dusting\nRBI ASSISTANT 2020\nSolution (1-5):\nMonths Persons\nJanuary R\nMarch Q\nApril T\nMay U\nJuly W\nAugust S\nSeptember P\nOctober V\nS1. Ans.(d)\nS2. Ans.(e)\nS3. Ans.(c)\nS4. Ans.(d)\nS5. Ans.(c)\nS6. Ans.(b)\nSol.\nS7. Ans.(e)\nSol.\nS8. Ans.(a)\nSol.\nMEMORY BASED (Solutions)\nS9. Ans.(d)\nSol.\nSolutions (10-14):\nS10. Ans.(a)\nS11. Ans.(b)\nS12. Ans.(b)\nS13. Ans.(c)\nS14. Ans.(b)\nS15. Ans.(a)\nS16. Ans.(e)\nS17. Ans.(c)\nS18. Ans.(c)\nS19. Ans.(a)\nS20. Ans.(b)\nSol. Two\nSolutions (21-23):\nS21. Ans.(c)\nS22. Ans.(d)\n\nS23. Ans.(c)\nSol.\nS24. Ans.(c)\nSol. One\nSolutions (25-29):\nS25. Ans.(d)\nS26. Ans.(b)\nS27. Ans.(b)\nS28. Ans.(e)\nS29. Ans.(a)\nSolutions (30-32):\nS30. Ans.(b)\nS31. Ans.(b)\nS32. Ans.(d)\n\nS33. Ans.(a)\nSol. I: B>W (True) II: E≥B (False)\nS34. Ans.(a)\nSol. I: N≤H (True) II: B>J (False)\nS35. Ans.(e)\nSol. I: L>B (True) II: N<U (True)\nS36. Ans.(b)\nSol. Wrong number = 6\nThere should be 4 in place of 6.\nS37. Ans.(d)\nSol. Wrong number = 59\nThere should be 61 in place of 59.\nS38. Ans.(a)\nSol. Wrong number = 608\nThere should be 610 in place of 608.\nS39. Ans.(c)\nSol. Wrong number = 221\nThere should be 219 in place of 221\nS40. Ans.(d)\nSol. Wrong number = 155\nThere should be 154 in place of 155.\n\nS41. Ans.(d)\nSol. Sum of 10 numbers = 35×10 = 350\n{350−(200+66)}\nAverage of remaining 2 number = = 42\n2\nS42. Ans.(e)\n4\nSol. Speed of current = = 2 kmph\n2\nSpeed of boat in still water = 14 kmph\n48\nRequired time taken = = 3 hours\n14+2\nS43. Ans.(a)\n4\nSol. SP of book = 600× = 800 Rs.\n3\n100\nMRP of the book = ×800 = 1000 Rs.\n80\nDiscount given on the book = 1000−800 = 200 Rs.\nS44. Ans.(c)\nSol. Let Present age of A and B be 4x years and 3x years respectively.\nATQ, 4x−3x = 4\nx = 4\nPresent age of B = 4×3 = 12 years\nPresent age of C = 12−4 = 8 years.\n10 years hence Age of C = 8+10 = 18 years.\nS45. Ans.(c)\nSol. Let length of the train X be 2a meter.\nATQ\n2a+a\n15 =\n5\n15+72×\n18\n3a\n15 =\n35\na = 175 m\nSo, length of train X = 2a = 350 m\nS46. Ans.(d)\nSol. Total toys sold on Monday = 128 + 120 = 248\nTotal toys sold on Wednesday = 130 + 125 = 255\nRequired difference = 255 – 248 = 7\nS47. Ans.(d)\nSol. Total Plastic toys sold on Tuesday and Friday = 134 + 140 = 274\nTotal Wooden toys sold on Wednesday and Friday = 130 + 130 = 260\n274−260\nRequired percent = ×100\n260\n14 5\n= ×100 = 5 %\n260 13\n\nS48. Ans.(b)\n134+125+140 399\nSol. Required average = = = 133\n3 3\nS49. Ans.(c)\nSol. Total toys sold on Thursday=146+124=270\ntotal toys sold on Friday=140+130=270\n270−270\nRequired ratio = ×100 = 0%\n270\nS50. Ans.(e)\nSol. Number of Wooden toys purchased by female on\nS51. Ans.(a)\nSol.\n45\n×1600+ ?2 = 1044\n100\n?2 = 324\n? = 18\nS52. Ans.(c)\n22 22.5\nSol. × 1500 + ×1000 =?\n100 100\n? = 330+225\n? = 555\nS53. Ans.(a)\nSol. ? +512 = 676−43\n?= 633−512\n? = 121\nS54. Ans.(d)\nSol.\n25\n?+820 = ×6400\n100\n?= 1600−820\n? = 780\nS55. Ans.(c)\nSol.\n11 10\n? + − = 3\n2 3\n11 10\n?=3− +\n2 3\n5\n? =\nWednesday = ×130 = 91\nS56. Ans.(a)\nSol. √400+84+18 =?\n? = 40\nS57. Ans.(c)\nSol. 2? = (2)3 ×(22)2 ÷23\n2? = 24\n? = 4\nS58. Ans.(b)\n12\nSol. ? = ×143 ÷ 6 -12\n13\n? = 10\nS59. Ans.(e)\nSol. ? = 111+11+1111+11111\n?= 12344\nS60. Ans.(e)\nSol. 75% of 300 - 175=70-?\n225−175 = 70−?\n?=20\nS61. Ans.(b)\n3\nSol. (√64+3) = 750+?\n⇒ ?= (11)³-750 = 581\nS62. Ans.(a)\n√36×√64\nSol. = ?\n4\n6×8\n⇒ ? = = 12\n4\nS63. Ans.(e)\n9800\nSol. = ?\n45+20×2−50\n9800\n⇒ ? = = 280\n35\nS64. Ans.(a)\n220÷20×135÷15\nSol. = ?\n3\n11×9\n⇒ ? = = 33\n\nS65. Ans.(c)\n4×?\nSol. ×210+225 = 351\n100\n?\n⇒ ×210 = 126\n25\n⇒ ? = 15\nS66. Ans.(c)\nSol. Let the length and breadth of rectangle be (x+3) cm and x cm.\nATQ,\n(x+3)×x = 180\nx²+3x-180 = 0 ----- (i)\nAfter solving, we get\nx= 12\nSo, side of square = 12 cm\nPerimeter of square = 12×4 = 48 cm\nS67. Ans.(a)\nSol. Let amount invested by A & B be Rs.3x & Rs.2x respectively.\nProfit sharing ratio of A to B = (3x×6) ∶ (2x×6)\n= 3:2\n2\nProfit share of B = ×5000 = 2000 Rs.\n5\nS68. Ans.(a)\n3 36P\nSol. Total SI = P×12× = Rs.\n100 100\nEffective rate of interest for CI at 15% p.a. compounding annually\n32.25 32.25P\nTotal CI = P× = Rs.\n100 100\n36P 32.25P\nATQ, − = 375\n100 100\nP = 10000 Rs.\nS69. Ans.(b)\nSol. Let the total work be 30 units (LCM of 6 and 10)\nEfficiency of Shivam=5 units/hr\nEfficiency of Deepak=3 units/hr\ntwice of the work= 60 units\n60 1\nRequired time= = 7 hr\n5+3 2\nrespectively.\n(15× 15)\nfor 2 years = 15+15 + = 32.25%\nS70. Ans.(a)\nSol. Ratio of water to that of juice in the initial mixture=6:5\n50% of the mixture=44 liter\nATQ,\n6\n48−44× 4\n11 =\n40−44× 5 +a 5\n11\na = 10 liter\nS71. Ans.(d)\nSol. To validate the answer, refer to the first paragraph, which\nmentions, “Her parents explained to her, everyday and with great\npatience, that these things were not monsters. Marina understood her parents, but she could not stop\nfeeling an awful fear whenever it was dark.” Referring to the quoted text, we can infer that the statement\ngiven in option (d) is most suitable choice in context of the given question. Hence, option (d) is the correct\nanswer choice.\nS72. Ans.(c)\nSol. To validate the answer, refer to the first paragraph, which mentions, “\"A great many times, Marina,\"\nanswered her Aunt, \"I remember when I was small and I was terribly afraid of the dark. I couldn't stay in\nthe dark for even a moment\".” Referring to the quoted text, we can infer that the statement given in option"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (96-100): Read the following passage, few blanks have been provided which have to be\nfilled according to the options given below in such a manner that they provide grammatical and\ncontextual meaning to the sentences.\nOnce there was a very good little girl who lived with her parents in a small bamboo house. One day she was\n(96) over a basket of paddy drying in the sun in front of her house when a large golden crow flew up and\nate every grain.\n\"Oh dear, oh dear,\" cried the little girl said. \"My parents and I will go hungry now with no rice to eat.\"\nThe golden crow felt sorry and and gave her directions to come to his nest to get payment for the paddy.\nThe next day the little girl walked into the forest as instructed and saw a very tall tree with a crow's nest\nhigh in the branches. The crow was waiting for her and said he would let down a ladder for her.\n\"Do you want a ladder of gold or silver or wood?\" he asked.\n\"A wooden one, thank you,\" the little girl said for she has never seen ladders of gold or silver before. But\nthe crow let down a ladder of gold.\nWhen she (97) the nest, the crow offered her a drink of sweet juice.\n\"Would you like it from a gold cup, a silver cup or a clay cup?\" he asked.\n\"A clay cup, thank you,\" the little girl said for she has never seen cups of gold or silver. But the crow gave\nher drink in a cup of gold.\nThe crow then (98) her plate of rice cakes.\n\"Would you like it on a gold plate, a silver plate or a clay plate?\" he asked.\n\"A clay plate, thank you,\" the little girl said for she has never seen plates of gold or silver. But the crow gave\nher cakes on a plate of gold.\nFinally, the crow showed her three bags, big, medium and small. The crow (99) that she take the big bag\nand she came home with it. When she and her parents opened it, it was full of rubies and they became very\nrich.\n\"This is your payment,\" he said. \"Please choose a bag. \"Meanwhile, their next-door neighbours heard the\nstory and their daughter was made to sit in front of the house to watch over a handful of (100) paddy. The\ngolden crow ate up the paddy and the girl demanded payment.",
+   "explanation": "From the given options, only option (d) fits to make a contextually meaningful sentence, remaining\noptions render no meaning to the paragraph. The sentence talks about the neighbours hearing the story of\nthe girl and make their daughter sit outside to watch over drying paddy, hoping they might also find the\ncrow who will make them rich. All the other options present do not make any contextual sense.\nDrying: a mass transfer process consisting of the removal of water or another solvent by evaporation from\na solid, semi-solid or liquid."
+  }
+ ]
+}

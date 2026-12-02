@@ -1,0 +1,1379 @@
+{
+ "id": "ibpsclerk-2025-prelims-oct05",
+ "questions": [
+  {
+   "id": "2025-q1",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the average number of kiwi sold in May and\nJune.",
+   "options": {
+    "A": "233",
+    "B": "221",
+    "C": "222",
+    "D": "111",
+    "E": "287"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q2",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the ratio of plum sold in the month of April to\nplum sold in May.",
+   "options": {
+    "A": "1:3",
+    "B": "1:1",
+    "C": "2:1",
+    "D": "2:3",
+    "E": "2:7"
+   },
+   "correctAnswer": "D",
+   "explanation": "Required answer = 118:177 = 2:3"
+  },
+  {
+   "id": "2025-q3",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If of kiwi sold in May are rotten, then find the\ndifference between rotten kiwi and plum sold in June.",
+   "options": {
+    "A": "97",
+    "B": "79",
+    "C": "72",
+    "D": "71",
+    "E": "77"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q4",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If the kiwi sold for Rs. 10 and plum sold for Rs.5,\nthen find the difference between selling price of both\nkiwi and plum in the month of May.",
+   "options": {
+    "A": "233",
+    "B": "221",
+    "C": "235",
+    "D": "222",
+    "E": "287"
+   },
+   "correctAnswer": "C",
+   "explanation": "Required answer = 112 x 10 – 177x5 = 1120-885 = 235"
+  },
+  {
+   "id": "2025-q5",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the kiwi sold in June is what percentage of\nplum sold in April and May together.",
+   "options": {
+    "A": "120",
+    "B": "100",
+    "C": "90",
+    "D": "95",
+    "E": "80\nased Paper 5-Oct-2025-1st shift"
+   },
+   "correctAnswer": "A",
+   "explanation": "(c) P\n(d) V\n(e) T\nQ98. What is the designation of S?\n(a) Assistant manager\n(b) Officer\n(c) Team lead\n(d) Supervisor\n(e) Coordinator\nQ99. Which of the following combination is correct?\n(a) Assistant Manager - V\n(b) Supervisor - P\n(c) Coordinator - Q\n(d) Officer - R\n(e) Executive - U\nQ100. Who among the following is designated two\ndesignations senior to R?\n(a) W\n(b) V\n(c) S\n(d) T\n(e) U\ntions"
+  },
+  {
+   "id": "2025-q11",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "48% of 250 + 45% of 600 = ?",
+   "options": {
+    "A": "390",
+    "B": "350",
+    "C": "300",
+    "D": "325",
+    "E": "375"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (11-22): What will come in the place of\nquestion (?) mark in the following question."
+  },
+  {
+   "id": "2025-q12",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "? ×(12+10% of 60)=135",
+   "options": {
+    "A": "5.5",
+    "B": "6.5",
+    "C": "4.5",
+    "D": "5",
+    "E": "7.5"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (11-22): What will come in the place of\nquestion (?) mark in the following question."
+  },
+  {
+   "id": "2025-q14",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "4.8×5 + 8 × 0.75 =?",
+   "options": {
+    "A": "40",
+    "B": "20",
+    "C": "30",
+    "D": "50",
+    "E": "60"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (11-22): What will come in the place of\nquestion (?) mark in the following question.",
+   "explanation": "? = 24 + 6\n? = 30"
+  },
+  {
+   "id": "2025-q17",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "2√75 × 2√300 =?",
+   "options": {
+    "A": "100√3",
+    "B": "120",
+    "C": "75√3",
+    "D": "500",
+    "E": "600"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (11-22): What will come in the place of\nquestion (?) mark in the following question."
+  },
+  {
+   "id": "2025-q19",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "25% of (? + 360) = 150",
+   "options": {
+    "A": "140",
+    "B": "300",
+    "C": "340",
+    "D": "200",
+    "E": "240"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (11-22): What will come in the place of\nquestion (?) mark in the following question."
+  },
+  {
+   "id": "2025-q22",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "24 × 2? = 32 × 64",
+   "options": {
+    "A": "6",
+    "B": "9",
+    "C": "5",
+    "D": "7",
+    "E": "3"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (11-22): What will come in the place of\nquestion (?) mark in the following question."
+  },
+  {
+   "id": "2025-q23",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A man invested 3400 in simple interest at 12% p.a.\nfor (x+1) years. If the interest received by him is 3/5th\nthe amount invested, then find x.",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "3",
+    "D": "5",
+    "E": "1"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q24",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The upstream speed of a boat is 12 km/hr more\nthan the speed of a stream. If the boat can cover 45 km\ndownstream in 2.5 hours, then how much distance is\ncovered by the boat upstream in 5 hours?",
+   "options": {
+    "A": "70 km",
+    "B": "30 km",
+    "C": "25 km",
+    "D": "50 km",
+    "E": "44 km"
+   },
+   "correctAnswer": "A",
+   "explanation": "Let the speed of boat in still water and speed of stream\nis X and Y km/hr respectively.\n(X – Y) – Y = 12\nX – Y – Y = 12\nX -2Y = 12\nX = 12 + 2Y….(I)\nAnd\n18 = X + Y\n18 = 12 + 2Y + Y (From I)\n6 = 3Y\n2 = Y\nX = 12 + 2(2)\nX = 16\nRequired distance = 5×(16-2)=70 km"
+  },
+  {
+   "id": "2025-q25",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The ratio of the present ages of A to B is 16:9,\nrespectively. If the age of A eight years hence is twice the\nage of B two years hence, then find the present age of B\n(in years).",
+   "options": {
+    "A": "14",
+    "B": "12",
+    "C": "18",
+    "D": "16",
+    "E": "20"
+   },
+   "correctAnswer": "C",
+   "explanation": "Let the present ages of A and B be 16a and 9a\nrespectively\nATQ,\n16a + 8 = 18a + 4\n4 = 2a\na = 2\nThe present age of B = 9a = 18 years"
+  },
+  {
+   "id": "2025-q26",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The ratio of milk to water in a 208-liter mixture is\n3:5. If 70 liters of water and X liters of milk are added to\nthe mixture, then the ratio of milk to water in the\nresultant mixture becomes 7:10, respectively. Find X.",
+   "options": {
+    "A": "72",
+    "B": "68",
+    "C": "62",
+    "D": "58",
+    "E": "52"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q27",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "There are three positive integers A, B, and C, and A\nis 8 more than C. The sum of A and B is 26, and B is 2 less\nthan C. Find the ratio of A, B, and C, respectively.",
+   "options": {
+    "A": "2:4:5",
+    "B": "6:4:7",
+    "C": "9:3:5",
+    "D": "5:4:9",
+    "E": "9:4:5"
+   },
+   "correctAnswer": "E",
+   "explanation": "Let C be c\nA = c + 8\nB = c – 2\nATQ,\nc + 8 + c – 2 = 26\n2c = 26 – 6\n2c = 20\nc = 10\nSo, A = c + 8 = 18\nB = c – 2 = 8\nC = 10\nRequired ratio = 18 : 8 : 10\n= 9 : 4: 5"
+  },
+  {
+   "id": "2025-q28",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A, B, and C together can complete a work in 12\ndays. B and C together can complete the same work in\n20 days. Find the time taken by A alone to complete the\nwhole work (in days).",
+   "options": {
+    "A": "30",
+    "B": "20",
+    "C": "25",
+    "D": "10",
+    "E": "15"
+   },
+   "correctAnswer": "A",
+   "explanation": "Let the total work (LCM of 20 and 12) = 60 units\nEfficiency of A, B and C together = 60/12 = 5 units/day\nEfficiency of B and C together = 60/20 = 3 units/day\nEfficiency of A = 5 – 3 =2 units/day\nRequired time = 60/2 = 30 days"
+  },
+  {
+   "id": "2025-q29",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A 300-meter-long train can cross a 190-meter-long\nplatform in 14 seconds. If the speed of the train\nincreased by 20%, then find the time (in seconds) taken\nby the train to cross a man with a speed of 10.8 km/hr\nin the opposite direction.",
+   "options": {
+    "A": "12.5",
+    "B": "8.33",
+    "C": "6.67",
+    "D": "3.33",
+    "E": "16.67"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q30",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Rs P was invested in compound interest at 20% p.a.\nfor two years, and the total amount after two years is Rs\n8064. Find P.",
+   "options": {
+    "A": "5500",
+    "B": "4800",
+    "C": "5600",
+    "D": "5000",
+    "E": "4500"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q31",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A, B, and C started a business with investments of\nRs 4000, Rs 6000, and Rs X. After 1 year the profit share\nof B is Rs 2400 out of a total profit of Rs 7200. Find X.",
+   "options": {
+    "A": "9000",
+    "B": "6000",
+    "C": "4000",
+    "D": "8000",
+    "E": "3000"
+   },
+   "correctAnswer": "D",
+   "explanation": "The profit-sharing ratio of A, B and C = 4000×12\n:6000×12 :X×12\n= 4000 : 6000 : X\nATQ,"
+  },
+  {
+   "id": "2025-q32",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Pipes A and B can fill a tank in 10 hours and 15\nhours, respectively, and pipe C can empty the filled tank\nin 20 hours. If all three pipes opened together, then in\nhow many hours would the tank be filled?",
+   "options": {
+    "A": "47/7",
+    "B": "52/7",
+    "C": "66/7",
+    "D": "33/7",
+    "E": "60/7"
+   },
+   "correctAnswer": "E",
+   "explanation": "Let the capacity of the tank (LCM of 10, 15 and 20) = 60\nunits\nEfficiency of pipes A = 60/10 = 6 units/hour\nEfficiency of pipes B = 60/15 = 4 units/hour\nEfficiency of pipe C = 60/20 = 3 units/hour (outlet pipe)"
+  },
+  {
+   "id": "2025-q33",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A truck can cover 80 km in 5 hours. The speeds of\nthe truck and a car are in the ratio of 2:5, respectively.\nFind the total distance covered by the car in 4 hours.",
+   "options": {
+    "A": "160 km",
+    "B": "120 km",
+    "C": "130 km",
+    "D": "140 km",
+    "E": "150 km"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2025-q34",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The ratio of the weight of A to B is 1:2, and the\nweight of A to C is 2:3, respectively. If the average weight\nof A, B, and C is 18 kg, then find the weight of B (in kg).",
+   "options": {
+    "A": "12",
+    "B": "18",
+    "C": "30",
+    "D": "24",
+    "E": "8"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2025-q35",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The perimeter of a rectangle is 92 cm, and the ratio\nof length to breadth of the rectangle is 14:9,\nrespectively. If the side of a square is 2 cm more than the\nbreadth of the rectangle, then find the perimeter of the\nsquare (in cm).",
+   "options": {
+    "A": "74",
+    "B": "80",
+    "C": "50",
+    "D": "64",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "explanation": "Let the length and breadth of the rectangle be 14a and\n9a respectively.\n2(14a+9a)=92\n23a = 46\na = 2\nBreadth of the rectangle 9a = 18 cm\nSide of the square = 18 + 2 = 20 cm\nRequired perimeter = 4×20=80 cm"
+  },
+  {
+   "id": "2025-q36",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following best explains why many\npeople hesitate to travel alone?",
+   "options": {
+    "A": "They are unsure of how to make proper bookings and\nmanage expenses alone.",
+    "B": "They are uncertain about how to socialize with other\ntravelers during group tours.",
+    "C": "They fear social judgment and discomfort from\nperforming solo activities in public.",
+    "D": "They do not trust travel blogs or movies that romanticize\nsolo travel experiences.",
+    "E": "They believe that solo travel requires expert-level\nnavigation and survival skills."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nSolo travel is often romanticized in movies and travel blogs,\nyet the reality of venturing out alone requires not just\nenthusiasm, but a great deal of strength and conviction. For\nmany, the idea of traveling solo is both exciting and\nintimidating. The freedom of making your own plans,\nwaking up without a set schedule, and discovering new\ncultures at your own pace can be liberating. But it also\ncomes with its own set of challenges that many people are\nhesitant to face.\nOne of the first hurdles is the initial hesitation. People often\nfear loneliness, safety concerns, or simply the discomfort of\ndoing things alone. A surprisingly common fear is eating\nalone in a public space. The thought of sitting in a restaurant\nwithout company, with others watching, makes many\npeople self-conscious. They worry about what others might\nthink, and this anxiety is sometimes enough to discourage\nthem from solo travel altogether.\nHowever, those who do take the plunge often discover that\nthe benefits far outweigh the fears. Solo travel builds\nresilience. It teaches you how to _____________ for yourself,\nhow to plan with precision, and how to handle unexpected\nsituations with calm. With every solo trip, travelers gain\nmore confidence in their decisions, and a stronger sense of\nindependence.\nStaying safe while traveling alone is, understandably, a top\nconcern. This is where preparation becomes key. Carrying\ntravel insurance, knowing emergency contacts, researching\nlocal customs, and keeping a close watch on surroundings\nare all essential parts of traveling alone responsibly. It's not\nabout being paranoid, but about being prepared and aware.\nA solo traveler must learn to make smart choices that keep\nthem safe while still allowing for exploration and adventure.\nMoreover, solo travel allows deep personal reflection.\nWithout distractions, many travelers find a sense of peace\nand clarity. They meet new people not because they have to,\nbut because they genuinely want to. They engage in\nconversations, take risks, and often come back home\nchanged in subtle but meaningful ways.\nIn the end, solo travel isn’t for everyone, and that’s okay. But\nfor those who are willing to move past hesitation and face\nthe journey alone, it becomes a transformative experience.\nIt is not just about seeing new places—it is about seeing\noneself with new eyes, built on the foundation of courage,\nplanning, and conviction.",
+   "explanation": "The passage states that people hesitate to travel solo\ndue to fears of loneliness, safety concerns, and especially\ndiscomfort with activities like eating alone in public under\nothers’ watchful eyes. Option (c) captures this clearly. The\nother options are not mentioned or distort the idea.\nRelevant part of the passage:\n“People often fear loneliness, safety concerns, or simply the\ndiscomfort of doing things alone. A surprisingly common\nfear is eating alone in a public space. The thought of sitting\nin a restaurant without company, with others watching,\nmakes many people self-conscious. They worry about what\nothers might think, and this anxiety is sometimes enough to\ndiscourage them from solo travel altogether.”\nOption Analysis\n(a) They are unsure of how to make proper bookings and\nmanage expenses alone.\n– The passage does not mention bookings or expenses as\nreasons for hesitation. This is incorrect.\n(b) They are uncertain about how to socialize with other\ntravelers during group tours.\n– The passage discusses solo activities, not group tours. This\nis incorrect.\n(c) They fear social judgment and discomfort from\nperforming solo activities in public.\n– This matches the idea of people feel"
+  },
+  {
+   "id": "2025-q37",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What does the passage suggest about the\nemotional impact of solo travel?",
+   "options": {
+    "A": "It leaves people emotionally drained due to constant\nplanning and vigilance.",
+    "B": "It results in people becoming overly dependent on their\npersonal routines.",
+    "C": "It isolates individuals from meaningful social\ninteractions and bonding.",
+    "D": "It facilitates inner clarity and emotional growth through\nsolitude.",
+    "E": "It reinforces the notion that traveling alone should be\navoided."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nSolo travel is often romanticized in movies and travel blogs,\nyet the reality of venturing out alone requires not just\nenthusiasm, but a great deal of strength and conviction. For\nmany, the idea of traveling solo is both exciting and\nintimidating. The freedom of making your own plans,\nwaking up without a set schedule, and discovering new\ncultures at your own pace can be liberating. But it also\ncomes with its own set of challenges that many people are\nhesitant to face.\nOne of the first hurdles is the initial hesitation. People often\nfear loneliness, safety concerns, or simply the discomfort of\ndoing things alone. A surprisingly common fear is eating\nalone in a public space. The thought of sitting in a restaurant\nwithout company, with others watching, makes many\npeople self-conscious. They worry about what others might\nthink, and this anxiety is sometimes enough to discourage\nthem from solo travel altogether.\nHowever, those who do take the plunge often discover that\nthe benefits far outweigh the fears. Solo travel builds\nresilience. It teaches you how to _____________ for yourself,\nhow to plan with precision, and how to handle unexpected\nsituations with calm. With every solo trip, travelers gain\nmore confidence in their decisions, and a stronger sense of\nindependence.\nStaying safe while traveling alone is, understandably, a top\nconcern. This is where preparation becomes key. Carrying\ntravel insurance, knowing emergency contacts, researching\nlocal customs, and keeping a close watch on surroundings\nare all essential parts of traveling alone responsibly. It's not\nabout being paranoid, but about being prepared and aware.\nA solo traveler must learn to make smart choices that keep\nthem safe while still allowing for exploration and adventure.\nMoreover, solo travel allows deep personal reflection.\nWithout distractions, many travelers find a sense of peace\nand clarity. They meet new people not because they have to,\nbut because they genuinely want to. They engage in\nconversations, take risks, and often come back home\nchanged in subtle but meaningful ways.\nIn the end, solo travel isn’t for everyone, and that’s okay. But\nfor those who are willing to move past hesitation and face\nthe journey alone, it becomes a transformative experience.\nIt is not just about seeing new places—it is about seeing\noneself with new eyes, built on the foundation of courage,\nplanning, and conviction.",
+   "explanation": "The passage highlights how solo travel promotes\npersonal reflection, peace, and clarity. Option (d) reflects\nthis. The rest contradict the core message or are\nunsupported by the text.\nRelevant part of the passage:\n“Moreover, solo travel allows deep personal reflection.\nWithout distractions, many travelers find a sense of peace\nand clarity. They meet new people not because they have to,\nbut because they genuinely want to. They engage in\nconversations, take risks, and often come back home\nchanged in subtle but meaningful ways.”\nOption Analysis\n(a) It leaves people emotionally drained due to constant\nplanning and vigilance.\n– The passage does not indicate that solo travel leaves\npeople emotionally drained. It talks about peace, clarity, and\ngrowth. This is incorrect.\n(b) It results in people becoming overly dependent on their\npersonal routines.\n– The passage does not mention dependence on routines.\nThis is incorrect.\n(c) It isolates individuals from meaningful social\ninteractions and bonding.\n– The passage says travelers meet people because they\ngenuinely want to, which implies meaningful interactions,\nnot isolation. This is incorrect.\n(d) It facilitates inner clarity and emotional gr"
+  },
+  {
+   "id": "2025-q38",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the passage, which of the following is\nnot mentioned as a way to stay safe during solo travel?",
+   "options": {
+    "A": "Buying travel insurance.",
+    "B": "Keeping emergency contacts handy.",
+    "C": "Avoiding crowded tourist spots.",
+    "D": "Being aware of local customs.",
+    "E": "Watching surroundings attentively"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nSolo travel is often romanticized in movies and travel blogs,\nyet the reality of venturing out alone requires not just\nenthusiasm, but a great deal of strength and conviction. For\nmany, the idea of traveling solo is both exciting and\nintimidating. The freedom of making your own plans,\nwaking up without a set schedule, and discovering new\ncultures at your own pace can be liberating. But it also\ncomes with its own set of challenges that many people are\nhesitant to face.\nOne of the first hurdles is the initial hesitation. People often\nfear loneliness, safety concerns, or simply the discomfort of\ndoing things alone. A surprisingly common fear is eating\nalone in a public space. The thought of sitting in a restaurant\nwithout company, with others watching, makes many\npeople self-conscious. They worry about what others might\nthink, and this anxiety is sometimes enough to discourage\nthem from solo travel altogether.\nHowever, those who do take the plunge often discover that\nthe benefits far outweigh the fears. Solo travel builds\nresilience. It teaches you how to _____________ for yourself,\nhow to plan with precision, and how to handle unexpected\nsituations with calm. With every solo trip, travelers gain\nmore confidence in their decisions, and a stronger sense of\nindependence.\nStaying safe while traveling alone is, understandably, a top\nconcern. This is where preparation becomes key. Carrying\ntravel insurance, knowing emergency contacts, researching\nlocal customs, and keeping a close watch on surroundings\nare all essential parts of traveling alone responsibly. It's not\nabout being paranoid, but about being prepared and aware.\nA solo traveler must learn to make smart choices that keep\nthem safe while still allowing for exploration and adventure.\nMoreover, solo travel allows deep personal reflection.\nWithout distractions, many travelers find a sense of peace\nand clarity. They meet new people not because they have to,\nbut because they genuinely want to. They engage in\nconversations, take risks, and often come back home\nchanged in subtle but meaningful ways.\nIn the end, solo travel isn’t for everyone, and that’s okay. But\nfor those who are willing to move past hesitation and face\nthe journey alone, it becomes a transformative experience.\nIt is not just about seeing new places—it is about seeing\noneself with new eyes, built on the foundation of courage,\nplanning, and conviction.",
+   "explanation": "While the passage mentions travel insurance,\nemergency contacts, watching surroundings, and\nresearching local customs, it does not mention avoiding\ncrowded tourist spots. Hence, (c) is correct.\nRelevant part of the passage:\n“Staying safe while traveling alone is, understandably, a top\nconcern. This is where preparation becomes key. Carrying\ntravel insurance, knowing emergency contacts,\nresearching local customs, and keeping a close watch on\nsurroundings are all essential parts of traveling alone\nresponsibly.”\nOption Analysis\n(a) Buying travel insurance.\n– Mentioned as “carrying travel insurance.” This is included.\n(b) Keeping emergency contacts handy.\n– Mentioned as “knowing emergency contacts.” This is\nincluded.\n(c) Avoiding crowded tourist spots.\n– The passage does not mention avoiding crowded places as\na safety measure. This is not included.\n(d) Being aware of local customs.\n– Mentioned as “researching local customs.” This is included.\n(e) Watching surroundings attentively.\n– Mentioned as “keeping a close watch on surroundings.”\nThis is included."
+  },
+  {
+   "id": "2025-q39",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Identify the statement that is incorrect according\nto the passage:\n(I) Solo travel always leads to social anxiety, even after\nrepeated attempts.\n(II) Personal growth is one of the outcomes of overcoming\nsolo travel fears.\n(III) Confidence and independence can be developed\nthrough solo travel.",
+   "options": {
+    "A": "Only (I)",
+    "B": "Only (II)",
+    "C": "Only (III)",
+    "D": "Both (I) and (II)",
+    "E": "Both (II) and (III)"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nSolo travel is often romanticized in movies and travel blogs,\nyet the reality of venturing out alone requires not just\nenthusiasm, but a great deal of strength and conviction. For\nmany, the idea of traveling solo is both exciting and\nintimidating. The freedom of making your own plans,\nwaking up without a set schedule, and discovering new\ncultures at your own pace can be liberating. But it also\ncomes with its own set of challenges that many people are\nhesitant to face.\nOne of the first hurdles is the initial hesitation. People often\nfear loneliness, safety concerns, or simply the discomfort of\ndoing things alone. A surprisingly common fear is eating\nalone in a public space. The thought of sitting in a restaurant\nwithout company, with others watching, makes many\npeople self-conscious. They worry about what others might\nthink, and this anxiety is sometimes enough to discourage\nthem from solo travel altogether.\nHowever, those who do take the plunge often discover that\nthe benefits far outweigh the fears. Solo travel builds\nresilience. It teaches you how to _____________ for yourself,\nhow to plan with precision, and how to handle unexpected\nsituations with calm. With every solo trip, travelers gain\nmore confidence in their decisions, and a stronger sense of\nindependence.\nStaying safe while traveling alone is, understandably, a top\nconcern. This is where preparation becomes key. Carrying\ntravel insurance, knowing emergency contacts, researching\nlocal customs, and keeping a close watch on surroundings\nare all essential parts of traveling alone responsibly. It's not\nabout being paranoid, but about being prepared and aware.\nA solo traveler must learn to make smart choices that keep\nthem safe while still allowing for exploration and adventure.\nMoreover, solo travel allows deep personal reflection.\nWithout distractions, many travelers find a sense of peace\nand clarity. They meet new people not because they have to,\nbut because they genuinely want to. They engage in\nconversations, take risks, and often come back home\nchanged in subtle but meaningful ways.\nIn the end, solo travel isn’t for everyone, and that’s okay. But\nfor those who are willing to move past hesitation and face\nthe journey alone, it becomes a transformative experience.\nIt is not just about seeing new places—it is about seeing\noneself with new eyes, built on the foundation of courage,\nplanning, and conviction.",
+   "explanation": "Statement (I) is incorrect — the passage states that\nsocial anxiety is a fear before starting, but resilience grows\nwith experience. Statements (II) and (III) are true and\nsupported by the passage.\nRelevant parts of the passage:\n1. “People often fear loneliness, safety concerns, or simply\nthe discomfort of doing things alone… this anxiety is\nsometimes enough to discourage them from solo travel\naltogether.”\n2. “However, those who do take the plunge often discover\nthat the benefits far outweigh the fears. Solo travel builds\nresilience. It teaches you how to take care of yourself, how\nto plan with precision, and how to handle unexpected\nsituations with calm. With every solo trip, travelers gain\nmore confidence in their decisions, and a stronger sense of\nindependence.”\n3. “Moreover, solo travel allows deep personal reflection…\nthey often come back home changed in subtle but\nmeaningful ways.”\nStatement Analysis\n(I) Solo travel always leads to social anxiety, even after\nrepeated attempts.\n– This is incorrect. The passage says initial hesitation is\ncommon, but those who try gain confidence and grow\npersonally. It does not say social anxiety always remains.\n(II) Personal growth is one of t"
+  },
+  {
+   "id": "2025-q40",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the synonym of the word “safe” based on its\nusage in the passage:",
+   "options": {
+    "A": "Secure",
+    "B": "Adventurous",
+    "C": "Isolated",
+    "D": "Cautious",
+    "E": "Restricted"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nSolo travel is often romanticized in movies and travel blogs,\nyet the reality of venturing out alone requires not just\nenthusiasm, but a great deal of strength and conviction. For\nmany, the idea of traveling solo is both exciting and\nintimidating. The freedom of making your own plans,\nwaking up without a set schedule, and discovering new\ncultures at your own pace can be liberating. But it also\ncomes with its own set of challenges that many people are\nhesitant to face.\nOne of the first hurdles is the initial hesitation. People often\nfear loneliness, safety concerns, or simply the discomfort of\ndoing things alone. A surprisingly common fear is eating\nalone in a public space. The thought of sitting in a restaurant\nwithout company, with others watching, makes many\npeople self-conscious. They worry about what others might\nthink, and this anxiety is sometimes enough to discourage\nthem from solo travel altogether.\nHowever, those who do take the plunge often discover that\nthe benefits far outweigh the fears. Solo travel builds\nresilience. It teaches you how to _____________ for yourself,\nhow to plan with precision, and how to handle unexpected\nsituations with calm. With every solo trip, travelers gain\nmore confidence in their decisions, and a stronger sense of\nindependence.\nStaying safe while traveling alone is, understandably, a top\nconcern. This is where preparation becomes key. Carrying\ntravel insurance, knowing emergency contacts, researching\nlocal customs, and keeping a close watch on surroundings\nare all essential parts of traveling alone responsibly. It's not\nabout being paranoid, but about being prepared and aware.\nA solo traveler must learn to make smart choices that keep\nthem safe while still allowing for exploration and adventure.\nMoreover, solo travel allows deep personal reflection.\nWithout distractions, many travelers find a sense of peace\nand clarity. They meet new people not because they have to,\nbut because they genuinely want to. They engage in\nconversations, take risks, and often come back home\nchanged in subtle but meaningful ways.\nIn the end, solo travel isn’t for everyone, and that’s okay. But\nfor those who are willing to move past hesitation and face\nthe journey alone, it becomes a transformative experience.\nIt is not just about seeing new places—it is about seeing\noneself with new eyes, built on the foundation of courage,\nplanning, and conviction.",
+   "explanation": "In the passage, \"safe\" refers to being free from danger\nor harm, especially while traveling alone. The closest\nsynonym to this meaning is \"secure\". The other options do\nnot match the contextual meaning — for example,\n“adventurous” is nearly the opposite in tone, while\n“isolated,” “cautious,” and “restricted” convey different\nideas.\nMeaning:\n(a) Secure\nEnglish meaning: Protected from danger or risk; free from\nharm\nHindi meaning: सुरक्षित\nExample: She felt secure walking through the well-lit streets\nat night.\nThis matches the meaning of “safe” in the passage. This is\ncorrect.\n(b) Adventurous\nEnglish meaning: Willing to take risks or try new\nexperiences\nHindi meaning: साहक्षसक / रोमाांचक\nExample: He is an adventurous traveler who loves exploring\nunknown places.\nThis is the opposite of “safe.” This is incorrect.\n(c) Isolated\nEnglish meaning: Separated from others; alone\nHindi meaning: अलग-थलग\nExample: The house stood isolated in the middle of the\nforest.\nThis does not mean “safe.” This is incorrect.\n(d) Cautious\nEnglish meaning: Careful to avoid potential problems or\ndangers\nHindi meaning: सतकक\nExample: She was cautious while crossing the busy street.\nThis refers to behavior, not the s"
+  },
+  {
+   "id": "2025-q41",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the antonym of the word “watch” as used in\nthe passage:",
+   "options": {
+    "A": "Ignore",
+    "B": "Observe",
+    "C": "Monitor",
+    "D": "Notice",
+    "E": "Guard"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nSolo travel is often romanticized in movies and travel blogs,\nyet the reality of venturing out alone requires not just\nenthusiasm, but a great deal of strength and conviction. For\nmany, the idea of traveling solo is both exciting and\nintimidating. The freedom of making your own plans,\nwaking up without a set schedule, and discovering new\ncultures at your own pace can be liberating. But it also\ncomes with its own set of challenges that many people are\nhesitant to face.\nOne of the first hurdles is the initial hesitation. People often\nfear loneliness, safety concerns, or simply the discomfort of\ndoing things alone. A surprisingly common fear is eating\nalone in a public space. The thought of sitting in a restaurant\nwithout company, with others watching, makes many\npeople self-conscious. They worry about what others might\nthink, and this anxiety is sometimes enough to discourage\nthem from solo travel altogether.\nHowever, those who do take the plunge often discover that\nthe benefits far outweigh the fears. Solo travel builds\nresilience. It teaches you how to _____________ for yourself,\nhow to plan with precision, and how to handle unexpected\nsituations with calm. With every solo trip, travelers gain\nmore confidence in their decisions, and a stronger sense of\nindependence.\nStaying safe while traveling alone is, understandably, a top\nconcern. This is where preparation becomes key. Carrying\ntravel insurance, knowing emergency contacts, researching\nlocal customs, and keeping a close watch on surroundings\nare all essential parts of traveling alone responsibly. It's not\nabout being paranoid, but about being prepared and aware.\nA solo traveler must learn to make smart choices that keep\nthem safe while still allowing for exploration and adventure.\nMoreover, solo travel allows deep personal reflection.\nWithout distractions, many travelers find a sense of peace\nand clarity. They meet new people not because they have to,\nbut because they genuinely want to. They engage in\nconversations, take risks, and often come back home\nchanged in subtle but meaningful ways.\nIn the end, solo travel isn’t for everyone, and that’s okay. But\nfor those who are willing to move past hesitation and face\nthe journey alone, it becomes a transformative experience.\nIt is not just about seeing new places—it is about seeing\noneself with new eyes, built on the foundation of courage,\nplanning, and conviction.",
+   "explanation": "In the passage, “watch” means to observe carefully or\nstay alert. The opposite of that is “ignore”, which means to\npay no attention. The other options are all synonyms or\nrelated to being alert.\nMeaning:\n(a) Ignore\nEnglish meaning: To pay no attention to something; to\noverlook deliberately or unintentionally\nHindi meaning: अनदखे ा करना\nExample: He ignored the warning signs and entered the\nrestricted area.\nThis is the opposite of “watch,” as it means not paying\nattention. This is correct.\n(b) Observe\nEnglish meaning: To notice or watch carefully\nHindi meaning: क्षनरीिण करना / ध्यान देना\nExample: She observed the details of the painting closely.\nThis is similar to “watch,” not opposite. This is incorrect.\n(c) Monitor\nEnglish meaning: To watch, check, or keep track of carefully\nover a period of time\nHindi meaning: क्षनगरानी रखना\nExample: The nurse monitored the patient’s condition\novernight.\nThis is similar in meaning to “watch.” This is incorrect.\n(d) Notice\nEnglish meaning: To become aware of something\nHindi meaning: ध्यान दने ा / देखना\nExample: He noticed a strange sound coming from the\nengine.\nThis is also close in meaning to “watch.” This is incorrect.\n(e) Guard\nEnglish meaning: "
+  },
+  {
+   "id": "2025-q42",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the synonym of the word “conviction”\nbased on its usage in the passage:",
+   "options": {
+    "A": "Doubt",
+    "B": "Hesitation",
+    "C": "Certainty",
+    "D": "Indifference",
+    "E": "Anxiety"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nSolo travel is often romanticized in movies and travel blogs,\nyet the reality of venturing out alone requires not just\nenthusiasm, but a great deal of strength and conviction. For\nmany, the idea of traveling solo is both exciting and\nintimidating. The freedom of making your own plans,\nwaking up without a set schedule, and discovering new\ncultures at your own pace can be liberating. But it also\ncomes with its own set of challenges that many people are\nhesitant to face.\nOne of the first hurdles is the initial hesitation. People often\nfear loneliness, safety concerns, or simply the discomfort of\ndoing things alone. A surprisingly common fear is eating\nalone in a public space. The thought of sitting in a restaurant\nwithout company, with others watching, makes many\npeople self-conscious. They worry about what others might\nthink, and this anxiety is sometimes enough to discourage\nthem from solo travel altogether.\nHowever, those who do take the plunge often discover that\nthe benefits far outweigh the fears. Solo travel builds\nresilience. It teaches you how to _____________ for yourself,\nhow to plan with precision, and how to handle unexpected\nsituations with calm. With every solo trip, travelers gain\nmore confidence in their decisions, and a stronger sense of\nindependence.\nStaying safe while traveling alone is, understandably, a top\nconcern. This is where preparation becomes key. Carrying\ntravel insurance, knowing emergency contacts, researching\nlocal customs, and keeping a close watch on surroundings\nare all essential parts of traveling alone responsibly. It's not\nabout being paranoid, but about being prepared and aware.\nA solo traveler must learn to make smart choices that keep\nthem safe while still allowing for exploration and adventure.\nMoreover, solo travel allows deep personal reflection.\nWithout distractions, many travelers find a sense of peace\nand clarity. They meet new people not because they have to,\nbut because they genuinely want to. They engage in\nconversations, take risks, and often come back home\nchanged in subtle but meaningful ways.\nIn the end, solo travel isn’t for everyone, and that’s okay. But\nfor those who are willing to move past hesitation and face\nthe journey alone, it becomes a transformative experience.\nIt is not just about seeing new places—it is about seeing\noneself with new eyes, built on the foundation of courage,\nplanning, and conviction.",
+   "explanation": "In the passage, “conviction” refers to a firm belief or\nstrong confidence required to undertake solo travel. The\nword “certainty” closely matches this meaning. The other\noptions — such as “doubt” and “hesitation” — are actually\nopposites or convey different emotions unrelated to\nconfidence.\nMeaning:\n(a) Doubt\nEnglish meaning: A feeling of uncertainty or lack of\nconviction\nHindi meaning: सांदेह\nExample: He had serious doubts about the plan’s success.\nThis is the opposite of conviction. This is incorrect.\n(b) Hesitation\nEnglish meaning: The act of pausing or being uncertain\nHindi meaning: क्षििक\nExample: Her hesitation before answering revealed her\nuncertainty.\nThis is also opposite in sense. This is incorrect.\n(c) Certainty\nEnglish meaning: A firm belief that something is true;\nconfidence\nHindi meaning: क्षनक्षितता / दढ़ृ क्षिश्वास\nExample: She spoke with certainty about her decision to\nmove abroad.\nThis matches the meaning of conviction in the passage. This\nis correct.\n(d) Indifference\nEnglish meaning: Lack of interest, concern, or sympathy\nHindi meaning: उदासीनता\nExample: His indifference to the situation surprised\neveryone.\nThis does not match the meaning of conviction. This is\ni"
+  },
+  {
+   "id": "2025-q43",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most suitable option to fill the given blank:",
+   "options": {
+    "A": "provide assistance",
+    "B": "make decisions",
+    "C": "watch out",
+    "D": "prepare mentally",
+    "E": "depend emotionally"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nSolo travel is often romanticized in movies and travel blogs,\nyet the reality of venturing out alone requires not just\nenthusiasm, but a great deal of strength and conviction. For\nmany, the idea of traveling solo is both exciting and\nintimidating. The freedom of making your own plans,\nwaking up without a set schedule, and discovering new\ncultures at your own pace can be liberating. But it also\ncomes with its own set of challenges that many people are\nhesitant to face.\nOne of the first hurdles is the initial hesitation. People often\nfear loneliness, safety concerns, or simply the discomfort of\ndoing things alone. A surprisingly common fear is eating\nalone in a public space. The thought of sitting in a restaurant\nwithout company, with others watching, makes many\npeople self-conscious. They worry about what others might\nthink, and this anxiety is sometimes enough to discourage\nthem from solo travel altogether.\nHowever, those who do take the plunge often discover that\nthe benefits far outweigh the fears. Solo travel builds\nresilience. It teaches you how to _____________ for yourself,\nhow to plan with precision, and how to handle unexpected\nsituations with calm. With every solo trip, travelers gain\nmore confidence in their decisions, and a stronger sense of\nindependence.\nStaying safe while traveling alone is, understandably, a top\nconcern. This is where preparation becomes key. Carrying\ntravel insurance, knowing emergency contacts, researching\nlocal customs, and keeping a close watch on surroundings\nare all essential parts of traveling alone responsibly. It's not\nabout being paranoid, but about being prepared and aware.\nA solo traveler must learn to make smart choices that keep\nthem safe while still allowing for exploration and adventure.\nMoreover, solo travel allows deep personal reflection.\nWithout distractions, many travelers find a sense of peace\nand clarity. They meet new people not because they have to,\nbut because they genuinely want to. They engage in\nconversations, take risks, and often come back home\nchanged in subtle but meaningful ways.\nIn the end, solo travel isn’t for everyone, and that’s okay. But\nfor those who are willing to move past hesitation and face\nthe journey alone, it becomes a transformative experience.\nIt is not just about seeing new places—it is about seeing\noneself with new eyes, built on the foundation of courage,\nplanning, and conviction.",
+   "explanation": "The correct phrase from the passage is \"watch out for\nyourself\", which means to be cautious and take care of\noneself. This fits best in the context of learning self-reliance\nduring solo travel.\n(a) “Provide assistance” is too general and doesn’t fit the\nreflexive structure.\n(b) “Make decisions” is part of travel learning but doesn’t\ncomplete the sentence appropriately.\n(d) “Prepare mentally” is close in theme but grammatically\nawkward in this structure.\n(e) “Depend emotionally” is irrelevant and out of context.\nOnly option (c) maintains both the grammatical structure\nand contextual meaning."
+  },
+  {
+   "id": "2025-q44",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why is travel insurance emphasized for solo\ntravelers in the passage?",
+   "options": {
+    "A": "To reduce the cost of expensive bookings and\ntransportation in emergencies.",
+    "B": "To gain access to luxury accommodations in unfamiliar\ndestinations.",
+    "C": "To prepare for unplanned situations and ensure safety\nwhile traveling alone.",
+    "D": "To track the location of other travelers during group\nexcursions.",
+    "E": "To avoid having to interact with local authorities in a\nforeign country."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-44): Read the following passage and\nanswer the given questions.\nSolo travel is often romanticized in movies and travel blogs,\nyet the reality of venturing out alone requires not just\nenthusiasm, but a great deal of strength and conviction. For\nmany, the idea of traveling solo is both exciting and\nintimidating. The freedom of making your own plans,\nwaking up without a set schedule, and discovering new\ncultures at your own pace can be liberating. But it also\ncomes with its own set of challenges that many people are\nhesitant to face.\nOne of the first hurdles is the initial hesitation. People often\nfear loneliness, safety concerns, or simply the discomfort of\ndoing things alone. A surprisingly common fear is eating\nalone in a public space. The thought of sitting in a restaurant\nwithout company, with others watching, makes many\npeople self-conscious. They worry about what others might\nthink, and this anxiety is sometimes enough to discourage\nthem from solo travel altogether.\nHowever, those who do take the plunge often discover that\nthe benefits far outweigh the fears. Solo travel builds\nresilience. It teaches you how to _____________ for yourself,\nhow to plan with precision, and how to handle unexpected\nsituations with calm. With every solo trip, travelers gain\nmore confidence in their decisions, and a stronger sense of\nindependence.\nStaying safe while traveling alone is, understandably, a top\nconcern. This is where preparation becomes key. Carrying\ntravel insurance, knowing emergency contacts, researching\nlocal customs, and keeping a close watch on surroundings\nare all essential parts of traveling alone responsibly. It's not\nabout being paranoid, but about being prepared and aware.\nA solo traveler must learn to make smart choices that keep\nthem safe while still allowing for exploration and adventure.\nMoreover, solo travel allows deep personal reflection.\nWithout distractions, many travelers find a sense of peace\nand clarity. They meet new people not because they have to,\nbut because they genuinely want to. They engage in\nconversations, take risks, and often come back home\nchanged in subtle but meaningful ways.\nIn the end, solo travel isn’t for everyone, and that’s okay. But\nfor those who are willing to move past hesitation and face\nthe journey alone, it becomes a transformative experience.\nIt is not just about seeing new places—it is about seeing\noneself with new eyes, built on the foundation of courage,\nplanning, and conviction.",
+   "explanation": "The passage directly links travel insurance to being\nprepared and safe while handling unexpected issues. (c)\ncaptures this purpose. The other options are irrelevant or\nincorrect.\nRelevant part of the passage:\n“Staying safe while traveling alone is, understandably, a top\nconcern. This is where preparation becomes key. Carrying\ntravel insurance, knowing emergency contacts,\nresearching local customs, and keeping a close watch on\nsurroundings are all essential parts of traveling alone\nresponsibly. It's not about being paranoid, but about being\nprepared and aware.”\nThe passage clearly states that travel insurance is part of\nbeing prepared and staying safe while traveling alone.\n(a) To reduce the cost of expensive bookings and\ntransportation in emergencies.\n– The passage does not mention reducing costs or bookings.\nThis is incorrect.\n(b) To gain access to luxury accommodations in unfamiliar\ndestinations.\n– This is not mentioned at all. This is incorrect.\n(c) To prepare for unplanned situations and ensure safety\nwhile traveling alone.\n– This matches the line about preparation and responsible\ntravel. This is correct.\n(d) To track the location of other travelers during group\nexcursions.\n– T"
+  },
+  {
+   "id": "2025-q45",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following is the FIRST sentence after\nrearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (45-49): The following five sentences,\nlabeled (A) to (E), are jumbled. Rearrange them to form\na coherent and meaningful paragraph. Then answer the\nfollow-up questions.\nA. This early opening time is rare, especially for a bookstore\nin a quiet town.\nB. A cozy bookstore near the riverbank surprises many by\nopening its doors at 5 AM.\nC. He believes inspiration often strikes in silence, and he\nwants the store to reflect that.\nD. The owner, a former writer himself, understands the\nunusual rhythm of the creative mind.\nE. As a result, the place has become a quiet haven for early-\nrising poets and novelists.",
+   "explanation": "The correct sequence is: B - A - D - C - E\nExplanation of the Sequence\n1. (B) opens the paragraph by introducing the central\nsubject — a cozy bookstore that opens at 5 AM, creating\nintrigue.\n2. “A cozy bookstore near the riverbank surprises many by\nopening its doors at 5 AM.”\n3. (A) follows naturally, commenting on how unusual this\nearly timing is.\n4. “This early opening time is rare, especially for a bookstore\nin a quiet town.”\n5. (D) provides insight into the person behind this\npeculiarity — the owner, a former writer.\n6. “The owner, a former writer himself, understands the\nunusual rhythm of the creative mind.”\n7. (C) explains the owner’s reasoning and philosophy\nbehind the early opening.\n8. “He believes inspiration often strikes in silence, and he\nwants the store to reflect that.”\n9. (E) concludes the paragraph by describing the impact\n— how the bookstore has become a haven for early-\nrising writers.\n10. “As a result, the place has become a quiet haven for early-\nrising poets and novelists.”"
+  },
+  {
+   "id": "2025-q46",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following is the SECOND sentence\nafter rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (45-49): The following five sentences,\nlabeled (A) to (E), are jumbled. Rearrange them to form\na coherent and meaningful paragraph. Then answer the\nfollow-up questions.\nA. This early opening time is rare, especially for a bookstore\nin a quiet town.\nB. A cozy bookstore near the riverbank surprises many by\nopening its doors at 5 AM.\nC. He believes inspiration often strikes in silence, and he\nwants the store to reflect that.\nD. The owner, a former writer himself, understands the\nunusual rhythm of the creative mind.\nE. As a result, the place has become a quiet haven for early-\nrising poets and novelists.",
+   "explanation": "The correct sequence is: B - A - D - C - E\nExplanation of the Sequence\n1. (B) opens the paragraph by introducing the central\nsubject — a cozy bookstore that opens at 5 AM, creating\nintrigue.\n2. “A cozy bookstore near the riverbank surprises many by\nopening its doors at 5 AM.”\n3. (A) follows naturally, commenting on how unusual this\nearly timing is.\n4. “This early opening time is rare, especially for a bookstore\nin a quiet town.”\n5. (D) provides insight into the person behind this\npeculiarity — the owner, a former writer.\n6. “The owner, a former writer himself, understands the\nunusual rhythm of the creative mind.”\n7. (C) explains the owner’s reasoning and philosophy\nbehind the early opening.\n8. “He believes inspiration often strikes in silence, and he\nwants the store to reflect that.”\n9. (E) concludes the paragraph by describing the impact\n— how the bookstore has become a haven for early-\nrising writers.\n10. “As a result, the place has become a quiet haven for early-\nrising poets and novelists.”"
+  },
+  {
+   "id": "2025-q47",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following is the THIRD sentence after\nrearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (45-49): The following five sentences,\nlabeled (A) to (E), are jumbled. Rearrange them to form\na coherent and meaningful paragraph. Then answer the\nfollow-up questions.\nA. This early opening time is rare, especially for a bookstore\nin a quiet town.\nB. A cozy bookstore near the riverbank surprises many by\nopening its doors at 5 AM.\nC. He believes inspiration often strikes in silence, and he\nwants the store to reflect that.\nD. The owner, a former writer himself, understands the\nunusual rhythm of the creative mind.\nE. As a result, the place has become a quiet haven for early-\nrising poets and novelists.",
+   "explanation": "The correct sequence is: B - A - D - C - E\nExplanation of the Sequence\n1. (B) opens the paragraph by introducing the central\nsubject — a cozy bookstore that opens at 5 AM, creating\nintrigue.\n2. “A cozy bookstore near the riverbank surprises many by\nopening its doors at 5 AM.”\n3. (A) follows naturally, commenting on how unusual this\nearly timing is.\n4. “This early opening time is rare, especially for a bookstore\nin a quiet town.”\n5. (D) provides insight into the person behind this\npeculiarity — the owner, a former writer.\n6. “The owner, a former writer himself, understands the\nunusual rhythm of the creative mind.”\n7. (C) explains the owner’s reasoning and philosophy\nbehind the early opening.\n8. “He believes inspiration often strikes in silence, and he\nwants the store to reflect that.”\n9. (E) concludes the paragraph by describing the impact\n— how the bookstore has become a haven for early-\nrising writers.\n10. “As a result, the place has become a quiet haven for early-\nrising poets and novelists.”"
+  },
+  {
+   "id": "2025-q48",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following is the FOURTH sentence\nafter rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (45-49): The following five sentences,\nlabeled (A) to (E), are jumbled. Rearrange them to form\na coherent and meaningful paragraph. Then answer the\nfollow-up questions.\nA. This early opening time is rare, especially for a bookstore\nin a quiet town.\nB. A cozy bookstore near the riverbank surprises many by\nopening its doors at 5 AM.\nC. He believes inspiration often strikes in silence, and he\nwants the store to reflect that.\nD. The owner, a former writer himself, understands the\nunusual rhythm of the creative mind.\nE. As a result, the place has become a quiet haven for early-\nrising poets and novelists.",
+   "explanation": "The correct sequence is: B - A - D - C - E\nExplanation of the Sequence\n1. (B) opens the paragraph by introducing the central\nsubject — a cozy bookstore that opens at 5 AM, creating\nintrigue.\n2. “A cozy bookstore near the riverbank surprises many by\nopening its doors at 5 AM.”\n3. (A) follows naturally, commenting on how unusual this\nearly timing is.\n4. “This early opening time is rare, especially for a bookstore\nin a quiet town.”\n5. (D) provides insight into the person behind this\npeculiarity — the owner, a former writer.\n6. “The owner, a former writer himself, understands the\nunusual rhythm of the creative mind.”\n7. (C) explains the owner’s reasoning and philosophy\nbehind the early opening.\n8. “He believes inspiration often strikes in silence, and he\nwants the store to reflect that.”\n9. (E) concludes the paragraph by describing the impact\n— how the bookstore has become a haven for early-\nrising writers.\n10. “As a result, the place has become a quiet haven for early-\nrising poets and novelists.”"
+  },
+  {
+   "id": "2025-q49",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following is the FIFTH sentence after\nrearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (45-49): The following five sentences,\nlabeled (A) to (E), are jumbled. Rearrange them to form\na coherent and meaningful paragraph. Then answer the\nfollow-up questions.\nA. This early opening time is rare, especially for a bookstore\nin a quiet town.\nB. A cozy bookstore near the riverbank surprises many by\nopening its doors at 5 AM.\nC. He believes inspiration often strikes in silence, and he\nwants the store to reflect that.\nD. The owner, a former writer himself, understands the\nunusual rhythm of the creative mind.\nE. As a result, the place has become a quiet haven for early-\nrising poets and novelists.",
+   "explanation": "The correct sequence is: B - A - D - C - E\nExplanation of the Sequence\n1. (B) opens the paragraph by introducing the central\nsubject — a cozy bookstore that opens at 5 AM, creating\nintrigue.\n2. “A cozy bookstore near the riverbank surprises many by\nopening its doors at 5 AM.”\n3. (A) follows naturally, commenting on how unusual this\nearly timing is.\n4. “This early opening time is rare, especially for a bookstore\nin a quiet town.”\n5. (D) provides insight into the person behind this\npeculiarity — the owner, a former writer.\n6. “The owner, a former writer himself, understands the\nunusual rhythm of the creative mind.”\n7. (C) explains the owner’s reasoning and philosophy\nbehind the early opening.\n8. “He believes inspiration often strikes in silence, and he\nwants the store to reflect that.”\n9. (E) concludes the paragraph by describing the impact\n— how the bookstore has become a haven for early-\nrising writers.\n10. “As a result, the place has become a quiet haven for early-\nrising poets and novelists.”"
+  },
+  {
+   "id": "2025-q50",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "She spent the favourite (A) afternoon reading her\nentire (B) novel while sipping (C) hot coffee on the balcony.",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "CBA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (50-53): For the following question, a\nsentence is provided with few highlighted words that\nmay be incorrectly positioned. Choose the correct\nsequence to rearrange these words, ensuring the\nsentence is both grammatically and contextually\ncorrect.",
+   "explanation": "Correct order: B A C.\nStep 1: Identify incorrect positions\n“favourite afternoon” sounds unnatural; it should be “entire\nafternoon” to show duration.\n“reading her entire novel” is correct because ‘entire’\nmodifies ‘novel.’\n“sipping hot coffee” is also correct.\nStep 2: Replace correctly\nPosition of (A) → should be B (entire) → “She spent the\nentire afternoon”\nPosition of (B) → should be A (favourite) → “reading her\nfavourite novel”\nPosition of (C) remains the same → “while sipping hot\ncoffee”\nCorrect sentence:\nShe spent the entire (B) afternoon reading her favourite\n(A) novel while sipping (C) hot coffee on the balcony."
+  },
+  {
+   "id": "2025-q51",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "The teacher explained the concept thoroughly (A)\nsimple examples, using (B) that every student understood\nthe topic ensuring (C).",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "BCA",
+    "D": "CBA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (50-53): For the following question, a\nsentence is provided with few highlighted words that\nmay be incorrectly positioned. Choose the correct\nsequence to rearrange these words, ensuring the\nsentence is both grammatically and contextually\ncorrect.",
+   "explanation": "Correct order: B → C → A\nStep 1: Understand the intended meaning\nThe correct sentence should convey:\n“The teacher explained the concept using simple\nexamples, ensuring that every student understood the\ntopic thoroughly.”\nStep 2: Analyze highlighted parts\n(B) using should come first after \"explained the concept\" →\n“explained the concept using simple examples”\n(C) ensuring should follow → “..., ensuring that every\nstudent understood the topic...”\nthoroughly should come last → “…understood the topic\nthoroughly.”\nCorrect Sentence: The teacher explained the concept using\n(B) simple examples, ensuring (C) that every student\nunderstood the topic thoroughly (A)."
+  },
+  {
+   "id": "2025-q52",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "The created (A) announcement unexpected (B) a\nsense of confusion among the employees, leading (C) to\nnumerous questions and speculations.",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "CBA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (50-53): For the following question, a\nsentence is provided with few highlighted words that\nmay be incorrectly positioned. Choose the correct\nsequence to rearrange these words, ensuring the\nsentence is both grammatically and contextually\ncorrect.",
+   "explanation": "Correct order: B A C\nStep 1: Identify incorrect positions\n“The created announcement unexpected…” is\ngrammatically wrong.\n‘unexpected announcement’ is the correct phrase (B\nshould come first).\n‘created’ should follow as the main verb.\n‘leading’ introduces the result clause and is already\ncorrectly placed.\nStep 2: Rearrange correctly\nB (unexpected) → modifies announcement.\nA (created) → main verb, placed after the subject.\nC (leading) → result phrase at the end.\nCorrect sentence: The unexpected (B) announcement\ncreated (A) a sense of confusion among the employees,\nleading (C) to numerous questions and speculations."
+  },
+  {
+   "id": "2025-q53",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "The travel agency offered (A) attractive discounts on\ninternational tour packages to explore (B) more people to\nencourage (C) different cultures.",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "CBA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (50-53): For the following question, a\nsentence is provided with few highlighted words that\nmay be incorrectly positioned. Choose the correct\nsequence to rearrange these words, ensuring the\nsentence is both grammatically and contextually\ncorrect.",
+   "explanation": "Correct order: ACB\nStep 1: Identify incorrect positions\n• “to explore more people” is incorrect — people don’t\nget explored; they explore cultures.\n• The correct structure should be:\n• “The travel agency offered attractive discounts on\ninternational tour packages to encourage more people to\nexplore different cultures.”\nStep 2: Rearrange correctly\n• A (offered) should come first after the subject.\n• C (to encourage) should follow to indicate purpose.\n• B (to explore) should come last to complete the idea.\nCorrect sentence: The travel agency offered (A) attractive\ndiscounts on international tour packages to encourage (C)\nmore people to explore (B) different cultures."
+  },
+  {
+   "id": "2025-q54",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Water ____________ in drought-hit areas has pushed\ngovernments to invest in desalination and recycling\nsolutions.",
+   "options": {
+    "A": "calamity",
+    "B": "charity",
+    "C": "atrocity",
+    "D": "scarcity",
+    "E": "bolster"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (54-58): In the following sentence, a word is\nmissing and replaced by a blank. Choose the best word\nfrom the given options that can fit into the sentence\nwithout altering the intended meaning.",
+   "explanation": "The correct answer is (d) scarcity.\nExplanation:\nCorrect Sentence:\nWater scarcity in drought-hit areas has pushed\ngovernments to invest in desalination and recycling\nsolutions.\nMeanings of the Options:\n1. Calamity (आपदा / क्षिनाश)\no English: A serious event causing great damage or\ndistress; a disaster.\no Example: The earthquake was a major calamity that\naffected thousands.\no Why incorrect: The sentence focuses on the shortage of\nwater, not a disaster.\n2. Charity (दान / परोपकार)\no English: The voluntary giving of help, typically in the\nform of money or goods, to those in need.\no Example: She works for a charity that supports\nchildren’s education.\no Why incorrect: “Charity” does not fit the context of\nwater shortage.\n3. Atrocity (क्रूरता / अत्याचार)\no English: An extremely cruel or wicked act.\no Example: The war was filled with countless atrocities\nagainst civilians.\no Why incorrect: The sentence talks about lack of water,\nnot acts of cruelty.\n4. Scarcity (कमी / अभाि)\no English: The state of being in short supply; shortage.\no Example: The scarcity of food during the drought led to\nwidespread hunger.\no Why correct: It perfectly describes a shortage or lack of\nwater.\n5. Bolster (सहारा "
+  },
+  {
+   "id": "2025-q55",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "She accepted the new role with great _______________,\neager to contribute fresh ideas and take on new\nchallenges.",
+   "options": {
+    "A": "negligence",
+    "B": "apathy",
+    "C": "racism",
+    "D": "enthusiasm",
+    "E": "exciting"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (54-58): In the following sentence, a word is\nmissing and replaced by a blank. Choose the best word\nfrom the given options that can fit into the sentence\nwithout altering the intended meaning.",
+   "explanation": "The correct answer is (d) enthusiasm.\nCorrect Sentence:\nShe accepted the new role with great enthusiasm, eager to\ncontribute fresh ideas and take on new challenges.\nMeanings of the Options:\n1. Negligence (लापरिाही / असाििानी)\no English: Failure to take proper care in doing something.\no Example: The accident happened due to the driver’s\nnegligence.\no Why incorrect: The sentence talks about eagerness\nand positivity, not carelessness.\n2. Apathy (उदासीनता / क्षनरपिे ता)\no English: Lack of interest, enthusiasm, or concern.\no Example: His apathy toward his work worried his\nmanager.\no Why incorrect: Opposite of what the sentence\nconveys—she is eager and active.\n3. Racism (जाक्षतिाद / नस्लीय भदे भाि)\no English: Prejudice or discrimination against someone\nbased on their race.\no Example: Racism remains a serious social issue in many\ncountries.\no Why incorrect: Completely irrelevant to the context of\naccepting a new role.\n4. Enthusiasm (उत्साह / जोश)\no English: Intense and eager enjoyment, interest, or\napproval.\no Example: She started her new job with great\nenthusiasm and optimism.\no Why correct: It perfectly fits the tone of eagerness and\npositivity in the sentence.\n5. Exciting (रोमाचां क / "
+  },
+  {
+   "id": "2025-q56",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Many people ________________ success comes quickly,\nbut it often requires years of persistence, learning, and\nfailure.",
+   "options": {
+    "A": "admired",
+    "B": "assume",
+    "C": "describe",
+    "D": "disapprove",
+    "E": "discard"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (54-58): In the following sentence, a word is\nmissing and replaced by a blank. Choose the best word\nfrom the given options that can fit into the sentence\nwithout altering the intended meaning.",
+   "explanation": "The correct answer is (b) assume.\nCorrect Sentence:\nMany people assume success comes quickly, but it often\nrequires years of persistence, learning, and failure.\nMeanings of the Options:\n1. Admired (प्रशसां ा ककया / सराहा)\no English: To regard someone or something with respect\nor approval.\no Example: She admired her teacher for her patience.\no Why incorrect: The sentence is about belief or\nassumption, not appreciation.\n2. Assume (मान लने ा / कल्पना करना)\no English: To suppose something to be true without\nproof.\no Example: People often assume success happens\novernight, but it takes years of effort.\no Why correct: Fits perfectly with the meaning — people\nbelieve success comes easily.\n3. Describe (िणनक करना)\no English: To give an account of something in words.\no Example: He described the scene in great detail.\no Why incorrect: The sentence isn’t about describing\nsuccess; it’s about people’s belief.\n4. Disapprove (अस्िीकार करना / नापसदां करना)\no English: To have a negative opinion or judgment about\nsomething.\no Example: His parents disapproved of his decision to\ndrop out of college.\no Why incorrect: The sentence doesn’t express judgment\nor disapproval.\n5. Discard (त्यागना / फेंक दने ा)\n"
+  },
+  {
+   "id": "2025-q57",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The app is _____________ quick payments for small\nbusinesses.",
+   "options": {
+    "A": "facilitating",
+    "B": "showing",
+    "C": "spending",
+    "D": "discovering",
+    "E": "reflecting"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (54-58): In the following sentence, a word is\nmissing and replaced by a blank. Choose the best word\nfrom the given options that can fit into the sentence\nwithout altering the intended meaning.",
+   "explanation": "The correct answer is (a) facilitating.\nCorrect Sentence:\nThe app is facilitating quick payments for small businesses.\nMeanings of the Options:\n1. Facilitating (सगु म बनाना / सक्षुििा प्रदान करना)\no English: To make a process easier or help something\nhappen smoothly.\no Example: Digital platforms are facilitating online\nlearning across the world.\no Why correct: The app helps make quick payments\neasier — perfectly fits the context.\n2. Showing (कदखाना)\no English: To display or present something.\no Example: The chart shows the company’s growth rate.\no Why incorrect: The app isn’t just displaying payments;\nit’s enabling them.\n3. Spending (खचक करना)\no English: To use money to pay for goods or services.\no Example: He spent all his savings on travel.\no Why incorrect: The app doesn’t spend money; it\nenables transactions.\n4. Discovering (खोज करना)\no English: To find something for the first time.\no Example: Scientists discovered a new species of frog.\no Why incorrect: The app isn’t finding something; it’s\nperforming a function.\n5. Reflecting (प्रक्षतचबक्षांबत करना / दशानक ा)\no English: To show an image or express an idea.\no Example: Her success reflects her hard work.\no Why incorrect: The app"
+  },
+  {
+   "id": "2025-q58",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The sudden change in schedule caused ______________\namong attendees, delaying the start of the event.",
+   "options": {
+    "A": "conformity",
+    "B": "clarity",
+    "C": "confusion",
+    "D": "casual",
+    "E": "serenity"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (54-58): In the following sentence, a word is\nmissing and replaced by a blank. Choose the best word\nfrom the given options that can fit into the sentence\nwithout altering the intended meaning.",
+   "explanation": "The correct answer is (c) confusion.\nCorrect Sentence:\nThe sudden change in schedule caused confusion among\nattendees, delaying the start of the event.\nMeanings of the Options:\n1. Conformity (अनरूु पता / समानता)\no English: Behavior or actions that follow accepted rules\nor norms.\no Example: Students showed conformity by following the\nschool dress code.\no Why incorrect: A sudden change in schedule would not\ncause people to follow rules — it would cause disorder.\n2. Clarity (स्पष्टता)\no English: The quality of being clear or easy to\nunderstand.\no Example: The teacher explained the concept with great\nclarity.\no Why incorrect: A sudden change does not bring clarity;\nit usually brings confusion.\n3. Confusion (उलिन / भ्रम)\no English: A state of being uncertain or unclear about\nsomething.\no Example: The new seating arrangement created\nconfusion among the guests.\no Why correct: The change in schedule made attendees\nunsure — perfectly fits the context.\n4. Casual (अनौपचाररक / लापरिाह)\no English: Relaxed or informal in style or manner.\no Example: He wore casual clothes to the dinner.\no Why incorrect: It’s an adjective, not a noun; also\ndoesn’t fit the meaning of disorder.\n5. Serenity (शाक्षांत"
+  },
+  {
+   "id": "2025-q59",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The spike in housing prices has led many first-time\nbuyers to postponing their plans indefinitely.",
+   "options": {
+    "A": "to postpone their plan indefinitely",
+    "B": "to postponed their plans indefinitely",
+    "C": "to postpone their plans indefinitely",
+    "D": "in postponing their plans indefinite",
+    "E": "No improvement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (59-60): In the question below, a part is\nhighlighted in bold, which may not be grammatically\ncorrect. Choose the correct alternative for the\nhighlighted part to make the sentence grammatically\ncorrect.",
+   "explanation": "The correct answer is (c) to postpone their plans\nindefinitely.\nExplanation:\nError in the original sentence:\n“...has led many first-time buyers to postponing their plans\nindefinitely.”\nThe verb “led to” is followed by a base verb (infinitive)\nwhen it indicates causing someone to do something, not a\ngerund (-ing form).\nRule:\n• Lead to + noun/gerund → when “lead to” means result\nin.\n• Example: Rising pollution leads to health problems.\n• Lead someone to + verb (infinitive) → when “lead to”\nmeans cause or persuade someone to do something.\n• Example: Her success led her to start her own company.\nHere, the meaning is “caused them to do something”, not\n“resulted in something.”\nCorrection:\n• to postponing → should be to postpone\n• Also, plAns.(plural) is correct because “many first-time\nbuyers” refers to multiple people.\nCorrect sentence:\nThe spike in housing prices has led many first-time buyers to\npostpone their plans indefinitely.\nOther Options Explained:\n• (a) to postpone their plan indefinitely → “plan” should be\nplural (plans) since it refers to many buyers.\n• (b) to postponed → grammatically incorrect; infinitive\nform should be to postpone, not past tense.\n• (d) in postponing their"
+  },
+  {
+   "id": "2025-q60",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The judge ruled that the footage obtained from the\ndrone was not being admissible in court due to privacy\nviolations.",
+   "options": {
+    "A": "was not been admissible",
+    "B": "was not admissible",
+    "C": "were not being admissible",
+    "D": "has not being admissible",
+    "E": "No improvement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (59-60): In the question below, a part is\nhighlighted in bold, which may not be grammatically\ncorrect. Choose the correct alternative for the\nhighlighted part to make the sentence grammatically\ncorrect.",
+   "explanation": "The correct answer is (b) was not admissible.\nExplanation:\nError in the original sentence:\n“...the footage obtained from the drone was not being\nadmissible in court...”\nThe phrase “was not being admissible” is grammatically\nincorrect because “admissible” is an adjective, and the\ncontinuous tense (being) cannot be used directly before an\nadjective in this structure.\nRule:\n• When describing a state or condition, we use the simple\npast tense (“was”) instead of a continuous form (“was\nbeing”).\n• “Admissible” means allowed or acceptable (especially as\nevidence in court) — it describes a state, not an ongoing\naction.\nCorrection:\nwas not admissible — correctly expresses that the footage\nwas not allowed in court.\nOther Options Explained:\n• (a) was not been admissible → incorrect; “been”\ncannot follow “was” — wrong tense combination.\n• (c) were not being admissible → incorrect subject-\nverb agreement (“footage” is singular, so was not were).\n• (d) has not being admissible → incorrect; “being”\nshould be “been” if used, and tense mismatched.\n• (e) No improvement required → incorrect, since “was\nnot being admissible” is grammatically wrong.\nCorrect Sentence:\nThe judge ruled that the footage ob"
+  },
+  {
+   "id": "2025-q61",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "The startup founder (A)/ was confident that his\nidea (B)/ was more superior (C)/ than any other on the\nmarket. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (61-63): Read the sentence to find out\nwhether there is any grammatical or idiomatic error in\nit. The error, if any, will be in one part of the sentence.\nThe corresponding letter of that part is the answer. If\nthe given sentence is correct as it is, then choose option\n‘No error’ as the answer response. (Ignore errors of\npunctuation, if any).",
+   "explanation": "The correct answer is (c) C\nExplanation:\nError in Part (C):\nThe phrase “more superior” is grammatically incorrect\nbecause “superior” is already a comparative adjective,\nmeaning “better than.”\nUsing “more” before “superior” creates redundancy\n(double comparison).\nCorrect form:\n“was superior to any other on the market.”\nRule:\n• Words like superior, inferior, senior, junior, prior,\npreferable are already comparative and do not take\n“more” or “than.”\n• They are followed by “to”, not “than.”\nExample:\nHe is more superior than me.\nHe is superior to me.\nCorrected Sentence:\nThe startup founder was confident that his idea was\nsuperior to any other on the market."
+  },
+  {
+   "id": "2025-q62",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Neither the influencer (A)/ nor her followers (B)/\nwas aware of (C)/ the fake sponsorship deal. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (61-63): Read the sentence to find out\nwhether there is any grammatical or idiomatic error in\nit. The error, if any, will be in one part of the sentence.\nThe corresponding letter of that part is the answer. If\nthe given sentence is correct as it is, then choose option\n‘No error’ as the answer response. (Ignore errors of\npunctuation, if any).",
+   "explanation": "The correct answer is (c) C\nExplanation:\nThe error lies in part (C) — specifically in the verb “was.”\nWhen a sentence uses “neither... nor,” the verb agrees with\nthe subject closer to it (the second one).\nHere, the subjects are:\n• the influencer (singular)\n• her followers (plural)\nSince “followers” is plural and it is closer to the verb, the\nverb should also be plural → “were,” not “was.”\nCorrect sentence:\nNeither the influencer nor her followers were aware of the\nfake sponsorship deal.\nGrammar Rule:\nWhen “neither... nor” joins two subjects, the verb agrees\nwith the subject nearest to it.\nExamples:\n• Neither the teacher nor the students were prepared for\nthe test.\n• Neither the players nor the coach was satisfied with the\nresult.\nHence,\nError → “was”\nCorrection → “were”"
+  },
+  {
+   "id": "2025-q63",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "The crypto investor (A)/ was accused for (B)/\nmanipulating prices (C)/ using fake news. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (61-63): Read the sentence to find out\nwhether there is any grammatical or idiomatic error in\nit. The error, if any, will be in one part of the sentence.\nThe corresponding letter of that part is the answer. If\nthe given sentence is correct as it is, then choose option\n‘No error’ as the answer response. (Ignore errors of\npunctuation, if any).",
+   "explanation": "The correct answer is (b) B\nExplanation:\nThe error is in part (B) — the preposition “for” is incorrect\nafter the verb “accused.”\nThe correct preposition is “of.”\nCorrect usage:\n• Accused of → used to indicate the crime or wrongdoing\nsomeone is charged with.\nCorrect sentence:\nThe crypto investor was accused of manipulating prices\nusing fake news.\nGrammar Rule:\nAfter “accuse,” the correct preposition is “of.”\nYou can remember it like this:\n“Someone is accused of doing something.”\nExamples:\n• He was accused of theft.\n• The company was accused of misleading investors.\nHence,\nError → “accused for”\nCorrection → “accused of”"
+  },
+  {
+   "id": "2025-q64",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "In the question below, four sentences are given in\nwhich only one is correct. Choose the correct statement\nas the answer choice. If all the statements contain\nerrors, then choose option “All are incorrect” as the\nanswer choice.",
+   "options": {
+    "A": "The tourists were exciting to see the Northern Lights for\nthe first time.",
+    "B": "The journalist wrote an article on how misinformation\naffect public opinion.",
+    "C": "The government’s new guidelines aims to promote road\nsafety.",
+    "D": "The rescue team was able to save everyone trapped in\nthe collapsed tunnel.",
+    "E": "All are incorrect"
+   },
+   "correctAnswer": "D",
+   "explanation": "The correct answer is (d) — “The rescue team was able\nto save everyone trapped in the collapsed tunnel.”\nExplanation of Each Option:\n(a) “The tourists were exciting to see the Northern\nLights for the first time.”\nError: Incorrect adjective form.\n• “Exciting” describes something that causes excitement\n(an active meaning).\n• Here, “tourists” are feeling excitement, so the correct\nword is “excited.”\n• Correct: The tourists were excited to see the Northern\nLights for the first time.\n(b) “The journalist wrote an article on how\nmisinformation affect public opinion.”\nError: Subject–verb agreement.\n• The subject “misinformation” is singular, so the verb\nshould be “affects,” not “affect.”\n• Correct: The journalist wrote an article on how\nmisinformation affects public opinion.\n(c) “The government’s new guidelines aims to promote\nroad safety.”\nError: Subject–verb agreement again.\n• The subject “guidelines” is plural, so the verb should be\n“aim,” not “aims.”\n• Correct: The government’s new guidelines aim to\npromote road safety.\n(d) “The rescue team was able to save everyone trapped\nin the collapsed tunnel.”\nCorrect:\n• Subject “team” is singular, so “was” is correct.\n• The sentence is grammatic"
+  },
+  {
+   "id": "2025-q65",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "In the question below, four sentences are given in\nwhich only one is correct. Choose the correct statement\nas the answer choice. If all the statements contain\nerrors, then choose option “All are incorrect” as the\nanswer choice.",
+   "options": {
+    "A": "Despite of the warnings, several people entered the\nrestricted zone.",
+    "B": "The new museum exhibit displays fossils that date back\nmillions of years.",
+    "C": "Every student in the class were given a participation\ncertificate.",
+    "D": "The volunteers distribute food packages to the flood\nvictims yesterday.",
+    "E": "All are incorrect"
+   },
+   "correctAnswer": "B",
+   "explanation": "The correct answer is (b) — “The new museum exhibit\ndisplays fossils that date back millions of years.”\nExplanation of Each Option:\n(a) “Despite of the warnings, several people entered the\nrestricted zone.”\nError: Incorrect prepositional use.\n• “Despite” is never followed by “of.”\n• Correct form: Despite the warnings or In spite of the\nwarnings.\n• Corrected: Despite the warnings, several people entered\nthe restricted zone.\n(b) “The new museum exhibit displays fossils that date\nback millions of years.”\nCorrect:\n• Subject–verb agreement is correct: exhibit (singular) →\ndisplays (singular verb).\n• Phrase “date back millions of years” is idiomatic and\ngrammatically sound.\n• No tense or structural error.\n• Hence, this sentence is grammatically and\ncontextually perfect.\n(c) “Every student in the class were given a participation\ncertificate.”\nError: Subject–verb agreement.\n• “Every student” is singular, so it should be followed by\nwas, not “were.”\n• Corrected: Every student in the class was given a\nparticipation certificate.\n(d) “The volunteers distribute food packages to the\nflood victims yesterday.”\nError: Tense inconsistency.\n• “Yesterday” refers to the past, so the verb should also\nbe"
+  },
+  {
+   "id": "2025-q66",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Who among the following sits third to the left of E?",
+   "options": {
+    "A": "A",
+    "B": "F",
+    "C": "C",
+    "D": "D",
+    "E": "G"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (66-70): Read the given information\ncarefully and answer the related questions.\nEight persons - A, B, C, D, E, F, G and H sit around a square\nshaped table in such a way that four of them sit at the\ncorners and face inside while the other four sit at the middle\nof each side and face outside. All the information is not\nnecessarily in the same order.\nG sits on the middle of the side of the table. Only two persons\nsit between G and B. F sits immediate right of B. A sits third\nto the left of F. Three persons sit between H and D. H and G\nare not immediate neighbours. C sits immediate left of H."
+  },
+  {
+   "id": "2025-q67",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "How many persons sit between B and C when\ncounted from left of C?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "None"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (66-70): Read the given information\ncarefully and answer the related questions.\nEight persons - A, B, C, D, E, F, G and H sit around a square\nshaped table in such a way that four of them sit at the\ncorners and face inside while the other four sit at the middle\nof each side and face outside. All the information is not\nnecessarily in the same order.\nG sits on the middle of the side of the table. Only two persons\nsit between G and B. F sits immediate right of B. A sits third\nto the left of F. Three persons sit between H and D. H and G\nare not immediate neighbours. C sits immediate left of H."
+  },
+  {
+   "id": "2025-q68",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Which of the following statements is/are true?\nI. F and H are immediate neighbours\nII. E sits opposite to G\nIII. C faces outside",
+   "options": {
+    "A": "Only I",
+    "B": "Only I and II",
+    "C": "Only II and III",
+    "D": "Only II",
+    "E": "Only III"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (66-70): Read the given information\ncarefully and answer the related questions.\nEight persons - A, B, C, D, E, F, G and H sit around a square\nshaped table in such a way that four of them sit at the\ncorners and face inside while the other four sit at the middle\nof each side and face outside. All the information is not\nnecessarily in the same order.\nG sits on the middle of the side of the table. Only two persons\nsit between G and B. F sits immediate right of B. A sits third\nto the left of F. Three persons sit between H and D. H and G\nare not immediate neighbours. C sits immediate left of H."
+  },
+  {
+   "id": "2025-q69",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Four of the following five are alike in a certain way\nand thus form a group.\nFind the one who does not belong to the group.",
+   "options": {
+    "A": "B",
+    "B": "C",
+    "C": "H",
+    "D": "D",
+    "E": "A"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (66-70): Read the given information\ncarefully and answer the related questions.\nEight persons - A, B, C, D, E, F, G and H sit around a square\nshaped table in such a way that four of them sit at the\ncorners and face inside while the other four sit at the middle\nof each side and face outside. All the information is not\nnecessarily in the same order.\nG sits on the middle of the side of the table. Only two persons\nsit between G and B. F sits immediate right of B. A sits third\nto the left of F. Three persons sit between H and D. H and G\nare not immediate neighbours. C sits immediate left of H.",
+   "explanation": "Except C, rest of the persons sit at the corners and face\ninside."
+  },
+  {
+   "id": "2025-q70",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "What is the position of G with respect to H?",
+   "options": {
+    "A": "Third to the left",
+    "B": "Second to the right",
+    "C": "Immediate left",
+    "D": "Third to the right",
+    "E": "Immediate right"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (66-70): Read the given information\ncarefully and answer the related questions.\nEight persons - A, B, C, D, E, F, G and H sit around a square\nshaped table in such a way that four of them sit at the\ncorners and face inside while the other four sit at the middle\nof each side and face outside. All the information is not\nnecessarily in the same order.\nG sits on the middle of the side of the table. Only two persons\nsit between G and B. F sits immediate right of B. A sits third\nto the left of F. Three persons sit between H and D. H and G\nare not immediate neighbours. C sits immediate left of H."
+  },
+  {
+   "id": "2025-q71",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the word ‘MONETARY’, how many pairs of the\nletters have the same number of letters between them (both\nforward and backward direction) as in the English alphabet?",
+   "options": {
+    "A": "None",
+    "B": "Two",
+    "C": "One",
+    "D": "Three",
+    "E": "More than three"
+   },
+   "correctAnswer": "D",
+   "explanation": "Three pairs are formed."
+  },
+  {
+   "id": "2025-q72",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "In the question below, some statements are given\nfollowed by two conclusions numbered I and II. You have to\ntake the given statements to be true even if they seem to be\nat variance with commonly known facts. Read all the\nconclusions and then decide which of the given conclusions\nlogically follows from the given statements, disregarding\ncommonly known facts. Give answer-\nStatements:\nOnly a few stars are comet\nSome comet is not moon\nSome moon is satellite\nConclusions:\nI. Some satellite is not comet\nII. All stars being moon is a possibility",
+   "options": {
+    "A": "If neither conclusion I nor II follows",
+    "B": "If only conclusion II follows",
+    "C": "If either conclusion I or II follows",
+    "D": "If only conclusion I follows",
+    "E": "If both conclusions I and II follow"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q73",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "In the question below, some statements are given\nfollowed by two conclusions numbered I and II. You have to\ntake the given statements to be true even if they seem to be\nat variance with commonly known facts. Read all the\nconclusions and then decide which of the given conclusions\nlogically follows from the given statements, disregarding\ncommonly known facts. Give answer-\nStatements:\nOnly a few cup is bottle\nAll bottle is fork\nNo fork is plate\nConclusions:\nI. No bottle is plate\nII. Some cup is plate",
+   "options": {
+    "A": "If either conclusion I or II follows",
+    "B": "If only conclusion II follows",
+    "C": "If only conclusion I follows",
+    "D": "If neither conclusion I nor II follows",
+    "E": "If both conclusions I and II follow"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2025-q74",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "In each question below some statements are given\nfollowed by two conclusions numbered I and II. You have to\ntake the given statements to be true even if they seem to be\nat variance with commonly known facts. Read all the\nconclusions and then decide which of the given conclusions\ndoes not logically follow from the given statements,\ndisregarding commonly known facts. Give answer-\nStatements:\nAll moments are good\nSome memories are good\nNo memories is past\nConclusions:\nI. Some good are moments\nII. Some moments are past",
+   "options": {
+    "A": "Only I",
+    "B": "Only II",
+    "C": "Either I or II",
+    "D": "Neither I nor II",
+    "E": "Both I and II"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q75",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is two persons taller\nthan J?",
+   "options": {
+    "A": "No one",
+    "B": "N",
+    "C": "M",
+    "D": "L",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (75-77): Study the following information\ncarefully and answer the questions given below.\nSix persons – J, K, L, M, N, and P – have different heights, but\nnot necessarily in the same order.\nK is taller than P but shorter than N. As many persons are\ntaller than N as shorter than L.J is shorter than M. N is taller\nthan J but not the tallest. P is shorter than L. K is shorter than\nJ but taller than L."
+  },
+  {
+   "id": "2025-q76",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons are shorter than L?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "None"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (75-77): Study the following information\ncarefully and answer the questions given below.\nSix persons – J, K, L, M, N, and P – have different heights, but\nnot necessarily in the same order.\nK is taller than P but shorter than N. As many persons are\ntaller than N as shorter than L.J is shorter than M. N is taller\nthan J but not the tallest. P is shorter than L. K is shorter than\nJ but taller than L."
+  },
+  {
+   "id": "2025-q77",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is the third tallest?",
+   "options": {
+    "A": "P",
+    "B": "K",
+    "C": "Can’t be determined",
+    "D": "J",
+    "E": "L"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (75-77): Study the following information\ncarefully and answer the questions given below.\nSix persons – J, K, L, M, N, and P – have different heights, but\nnot necessarily in the same order.\nK is taller than P but shorter than N. As many persons are\ntaller than N as shorter than L.J is shorter than M. N is taller\nthan J but not the tallest. P is shorter than L. K is shorter than\nJ but taller than L."
+  },
+  {
+   "id": "2025-q78",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Find the odd one out?",
+   "options": {
+    "A": "GKI",
+    "B": "PTS",
+    "C": "NRP",
+    "D": "TXV",
+    "E": "LPN"
+   },
+   "correctAnswer": "B",
+   "explanation": "Logic here is:"
+  },
+  {
+   "id": "2025-q79",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which element is fifth to the right of eleventh\nelement from the right end?",
+   "options": {
+    "A": "G",
+    "B": "$",
+    "C": "K",
+    "D": "1",
+    "E": "L"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (79-83): Study the following series carefully\nand answer the questions given below:\nD 3 P M 9 A Z % X 2 5 @ K C 6 * T 7 Q ^ 4 G $ 1 L\n¥ B 8",
+   "explanation": "11th from the right end: 7\n5th to the right of 7: $"
+  },
+  {
+   "id": "2025-q80",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If all the odd digits are removed from the series,\nwhich element will be fourteenth from the left end?",
+   "options": {
+    "A": "T",
+    "B": "*",
+    "C": "6",
+    "D": "C",
+    "E": "K"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (79-83): Study the following series carefully\nand answer the questions given below:\nD 3 P M 9 A Z % X 2 5 @ K C 6 * T 7 Q ^ 4 G $ 1 L\n¥ B 8",
+   "explanation": "If all the odd digits are removed from the series, then T\nwill be 14th from the left end"
+  },
+  {
+   "id": "2025-q81",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many symbols are between fifth letter from\nthe left end and fourth digit from the right end?",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Two",
+    "D": "Three",
+    "E": "Four"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (79-83): Study the following series carefully\nand answer the questions given below:\nD 3 P M 9 A Z % X 2 5 @ K C 6 * T 7 Q ^ 4 G $ 1 L\n¥ B 8",
+   "explanation": "D 3 P M 9 A Z % X 2 5 @ K C 6 * T 7 Q ^ 4 G $\n1 L ¥ B 8\nThree symbols are there between Z and 7: %, @, *"
+  },
+  {
+   "id": "2025-q82",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such letters are in the series which are\nimmediately preceded by an even digit and immediately\nfollowed by a symbol?",
+   "options": {
+    "A": "One",
+    "B": "None",
+    "C": "Two",
+    "D": "Three",
+    "E": "Four"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (79-83): Study the following series carefully\nand answer the questions given below:\nD 3 P M 9 A Z % X 2 5 @ K C 6 * T 7 Q ^ 4 G $ 1 L\n¥ B 8",
+   "explanation": "One: 4 G $"
+  },
+  {
+   "id": "2025-q83",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such consonants are immediately\nfollowed by an even digit?",
+   "options": {
+    "A": "Two",
+    "B": "Three",
+    "C": "More than three",
+    "D": "One",
+    "E": "None"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (79-83): Study the following series carefully\nand answer the questions given below:\nD 3 P M 9 A Z % X 2 5 @ K C 6 * T 7 Q ^ 4 G $ 1 L\n¥ B 8",
+   "explanation": "Three: X 2 , C 6, B 8"
+  },
+  {
+   "id": "2025-q84",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "E lives on which of the following floor?",
+   "options": {
+    "A": "5",
+    "B": "2",
+    "C": "7",
+    "D": "3",
+    "E": "6"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (84-88): Read the given information\ncarefully and answer the related questions:\nEight persons A, B, C, D, E, F, G and H live on different floors\nof an eight-floor building where floors are numbered as 1 to\n8 from bottom to top respectively.\nD lives four floor above A. G lives immediately below A. Two\npersons live between G and B. Number of floors above B and\nbelow C are same. F lives immediately above H.",
+   "explanation": "Floors Persons\n8 F\n7 H\n6 D\n5 C\n4 B\n3 E\n2 A\n1 G"
+  },
+  {
+   "id": "2025-q85",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following lives on floor 6?",
+   "options": {
+    "A": "B",
+    "B": "D",
+    "C": "F",
+    "D": "H",
+    "E": "C"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (84-88): Read the given information\ncarefully and answer the related questions:\nEight persons A, B, C, D, E, F, G and H live on different floors\nof an eight-floor building where floors are numbered as 1 to\n8 from bottom to top respectively.\nD lives four floor above A. G lives immediately below A. Two\npersons live between G and B. Number of floors above B and\nbelow C are same. F lives immediately above H.",
+   "explanation": "Floors Persons\n8 F\n7 H\n6 D\n5 C\n4 B\n3 E\n2 A\n1 G"
+  },
+  {
+   "id": "2025-q86",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons live below H?",
+   "options": {
+    "A": "Four",
+    "B": "Two",
+    "C": "Five",
+    "D": "Seven",
+    "E": "Six"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (84-88): Read the given information\ncarefully and answer the related questions:\nEight persons A, B, C, D, E, F, G and H live on different floors\nof an eight-floor building where floors are numbered as 1 to\n8 from bottom to top respectively.\nD lives four floor above A. G lives immediately below A. Two\npersons live between G and B. Number of floors above B and\nbelow C are same. F lives immediately above H.",
+   "explanation": "Floors Persons\n8 F\n7 H\n6 D\n5 C\n4 B\n3 E\n2 A\n1 G"
+  },
+  {
+   "id": "2025-q87",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are similar in a certain\nmanner and belong to a group, which among the\nfollowing is not related to the group?",
+   "options": {
+    "A": "FD",
+    "B": "HC",
+    "C": "BA",
+    "D": "EG",
+    "E": "DG"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (84-88): Read the given information\ncarefully and answer the related questions:\nEight persons A, B, C, D, E, F, G and H live on different floors\nof an eight-floor building where floors are numbered as 1 to\n8 from bottom to top respectively.\nD lives four floor above A. G lives immediately below A. Two\npersons live between G and B. Number of floors above B and\nbelow C are same. F lives immediately above H.",
+   "explanation": "Floors Persons\n8 F\n7 H\n6 D\n5 C\n4 B\n3 E\n2 A\n1 G"
+  },
+  {
+   "id": "2025-q88",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following statement is/are correct?\nI. Two persons live between H and B\nII. A lives on 2nd floor\nIII. One person lives above F",
+   "options": {
+    "A": "Only II",
+    "B": "Only I and II",
+    "C": "Only III",
+    "D": "Only I",
+    "E": "Only I and III"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (84-88): Read the given information\ncarefully and answer the related questions:\nEight persons A, B, C, D, E, F, G and H live on different floors\nof an eight-floor building where floors are numbered as 1 to\n8 from bottom to top respectively.\nD lives four floor above A. G lives immediately below A. Two\npersons live between G and B. Number of floors above B and\nbelow C are same. F lives immediately above H.",
+   "explanation": "Floors Persons\n8 F\n7 H\n6 D\n5 C\n4 B\n3 E\n2 A\n1 G"
+  },
+  {
+   "id": "2025-q89",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "What is the code for ‘secure’?",
+   "options": {
+    "A": "ra",
+    "B": "mi",
+    "C": "lo",
+    "D": "no",
+    "E": "pa"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (89-93): Read the given information\ncarefully and answer the related questions:\nIn a certain code language:\n‘data strong file secure’ is written as ‘ra mi lo ki’\n‘internet access strong code’ is written as ‘no pa mi tu’\n‘digital backup file code is written as ‘xu tu lo sa’\n‘digital internet access secure is written as ‘xu no pa ra’",
+   "explanation": "Words Codes\nStrong mi\nFile lo\nCode tu\nDigital xu\nBackup sa\nInternet/ access no/ pa\nSecure ra\nData ki"
+  },
+  {
+   "id": "2025-q90",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "Which of the following word is coded as ‘sa’?",
+   "options": {
+    "A": "File",
+    "B": "Digital",
+    "C": "Backup",
+    "D": "Code",
+    "E": "Internet"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (89-93): Read the given information\ncarefully and answer the related questions:\nIn a certain code language:\n‘data strong file secure’ is written as ‘ra mi lo ki’\n‘internet access strong code’ is written as ‘no pa mi tu’\n‘digital backup file code is written as ‘xu tu lo sa’\n‘digital internet access secure is written as ‘xu no pa ra’",
+   "explanation": "Words Codes\nStrong mi\nFile lo\nCode tu\nDigital xu\nBackup sa\nInternet/ access no/ pa\nSecure ra\nData ki"
+  },
+  {
+   "id": "2025-q91",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "What may be the code for ‘digital access’?",
+   "options": {
+    "A": "sa pa",
+    "B": "xu pa",
+    "C": "mi xu",
+    "D": "ra sa",
+    "E": "no pa"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (89-93): Read the given information\ncarefully and answer the related questions:\nIn a certain code language:\n‘data strong file secure’ is written as ‘ra mi lo ki’\n‘internet access strong code’ is written as ‘no pa mi tu’\n‘digital backup file code is written as ‘xu tu lo sa’\n‘digital internet access secure is written as ‘xu no pa ra’",
+   "explanation": "Words Codes\nStrong mi\nFile lo\nCode tu\nDigital xu\nBackup sa\nInternet/ access no/ pa\nSecure ra\nData ki"
+  },
+  {
+   "id": "2025-q92",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "What will be the code for ‘strong signal’?",
+   "options": {
+    "A": "no mi",
+    "B": "he cm",
+    "C": "mi cm",
+    "D": "tu sa",
+    "E": "mi lo"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (89-93): Read the given information\ncarefully and answer the related questions:\nIn a certain code language:\n‘data strong file secure’ is written as ‘ra mi lo ki’\n‘internet access strong code’ is written as ‘no pa mi tu’\n‘digital backup file code is written as ‘xu tu lo sa’\n‘digital internet access secure is written as ‘xu no pa ra’",
+   "explanation": "Words Codes\nStrong mi\nFile lo\nCode tu\nDigital xu\nBackup sa\nInternet/ access no/ pa\nSecure ra\nData ki"
+  },
+  {
+   "id": "2025-q93",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "Which of the following words may be coded as ‘no\nki’?",
+   "options": {
+    "A": "Internet data",
+    "B": "Access wire",
+    "C": "Code secure",
+    "D": "Strong data",
+    "E": "Digital backup"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (89-93): Read the given information\ncarefully and answer the related questions:\nIn a certain code language:\n‘data strong file secure’ is written as ‘ra mi lo ki’\n‘internet access strong code’ is written as ‘no pa mi tu’\n‘digital backup file code is written as ‘xu tu lo sa’\n‘digital internet access secure is written as ‘xu no pa ra’",
+   "explanation": "Words Codes\nStrong mi\nFile lo\nCode tu\nDigital xu\nBackup sa\nInternet/ access no/ pa\nSecure ra\nData ki"
+  },
+  {
+   "id": "2025-q94",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the number ‘273518496’, if all digits are arranged\nin descending order from left to right, then which digit will\nbe 3rd to the right of 8th digit from right end?",
+   "options": {
+    "A": "7",
+    "B": "3",
+    "C": "4",
+    "D": "6",
+    "E": "5"
+   },
+   "correctAnswer": "E",
+   "explanation": "273518496 – 987654321\n3rd to the right of 8th from right = 5th from right = 5"
+  },
+  {
+   "id": "2025-q95",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the word ‘ENTROPY’, if all the letters are arranged\nin alphabetical order from left, then find how many letters\nwill remain same on their position?",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Two",
+    "D": "Three",
+    "E": "Four"
+   },
+   "correctAnswer": "C",
+   "explanation": "Only E and N"
+  },
+  {
+   "id": "2025-q96",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many designations are in between U and S?",
+   "options": {
+    "A": "Three",
+    "B": "One",
+    "C": "Two",
+    "D": "Four",
+    "E": "Five"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (96-100): Read the given information\ncarefully and answer the related questions:\nEight persons P, Q, R, S, T, U, V and W work on different\ndesignations in a company, but not in same order as given.\nThe designations are manager, assistant manager,\nsupervisor, team lead, coordinator, officer, executive, clerk\n(given in decreasing order of seniority from manager to\nclerk respectively).\nP is senior to team lead. Two designations are in between P\nand Q. R is immediately junior to Q. Number of persons\nsenior to R is same as the number of persons junior to T. V is\nfour persons senior to W who is not clerk. S is senior to R.",
+   "explanation": "Designations Persons\nManager V\nAssistant manager T\nSupervisor P\nTeam lead S\nCoordinator W\nOfficer Q\nExecutive R\nClerk U"
+  },
+  {
+   "id": "2025-q97",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is designated as\nmanager?",
+   "options": {
+    "A": "W",
+    "B": "S\nSolut\nS1. Ans.(a)\nSol.\nS2. Ans.(d)\nSol.\nRequired answer = 118:177 = 2:3\nS3. Ans.(b)\nSol.\nS4. Ans.(c)\nSol.\nRequired answer = 112 x 10 – 177x5 = 1120-885 = 235\nS5. Ans.(a)\nSol.",
+    "C": "P",
+    "D": "V",
+    "E": "T"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (96-100): Read the given information\ncarefully and answer the related questions:\nEight persons P, Q, R, S, T, U, V and W work on different\ndesignations in a company, but not in same order as given.\nThe designations are manager, assistant manager,\nsupervisor, team lead, coordinator, officer, executive, clerk\n(given in decreasing order of seniority from manager to\nclerk respectively).\nP is senior to team lead. Two designations are in between P\nand Q. R is immediately junior to Q. Number of persons\nsenior to R is same as the number of persons junior to T. V is\nfour persons senior to W who is not clerk. S is senior to R.",
+   "explanation": "Designations Persons\nManager V\nAssistant manager T\nSupervisor P\nTeam lead S\nCoordinator W\nOfficer Q\nExecutive R\nClerk U"
+  },
+  {
+   "id": "2025-q98",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the designation of S?",
+   "options": {
+    "A": "Assistant manager",
+    "B": "Officer",
+    "C": "Team lead",
+    "D": "Supervisor",
+    "E": "Coordinator"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (96-100): Read the given information\ncarefully and answer the related questions:\nEight persons P, Q, R, S, T, U, V and W work on different\ndesignations in a company, but not in same order as given.\nThe designations are manager, assistant manager,\nsupervisor, team lead, coordinator, officer, executive, clerk\n(given in decreasing order of seniority from manager to\nclerk respectively).\nP is senior to team lead. Two designations are in between P\nand Q. R is immediately junior to Q. Number of persons\nsenior to R is same as the number of persons junior to T. V is\nfour persons senior to W who is not clerk. S is senior to R.",
+   "explanation": "Designations Persons\nManager V\nAssistant manager T\nSupervisor P\nTeam lead S\nCoordinator W\nOfficer Q\nExecutive R\nClerk U"
+  },
+  {
+   "id": "2025-q99",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following combination is correct?",
+   "options": {
+    "A": "Assistant Manager - V",
+    "B": "Supervisor - P",
+    "C": "Coordinator - Q",
+    "D": "Officer - R",
+    "E": "Executive - U"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (96-100): Read the given information\ncarefully and answer the related questions:\nEight persons P, Q, R, S, T, U, V and W work on different\ndesignations in a company, but not in same order as given.\nThe designations are manager, assistant manager,\nsupervisor, team lead, coordinator, officer, executive, clerk\n(given in decreasing order of seniority from manager to\nclerk respectively).\nP is senior to team lead. Two designations are in between P\nand Q. R is immediately junior to Q. Number of persons\nsenior to R is same as the number of persons junior to T. V is\nfour persons senior to W who is not clerk. S is senior to R.",
+   "explanation": "Designations Persons\nManager V\nAssistant manager T\nSupervisor P\nTeam lead S\nCoordinator W\nOfficer Q\nExecutive R\nClerk U"
+  },
+  {
+   "id": "2025-q100",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is designated two\ndesignations senior to R?",
+   "options": {
+    "A": "“Despite of the warnings, several people entered the\nrestricted zone.”\nError: Incorrect prepositional use.\n• “Despite” is never followed by “of.”\n• Correct form: Despite the warnings or In spite of the\nwarnings.\n• Corrected: Despite the warnings, several people entered\nthe restricted zone.",
+    "B": "“The new museum exhibit displays fossils that date\nback millions of years.”\nCorrect:\n• Subject–verb agreement is correct: exhibit (singular) →\ndisplays (singular verb).\n• Phrase “date back millions of years” is idiomatic and\ngrammatically sound.\n• No tense or structural error.\n• Hence, this sentence is grammatically and\ncontextually perfect.",
+    "C": "“Every student in the class were given a participation\ncertificate.”\nError: Subject–verb agreement.\n• “Every student” is singular, so it should be followed by\nwas, not “were.”\n• Corrected: Every student in the class was given a\nparticipation certificate.",
+    "D": "“The volunteers distribute food packages to the\nflood victims yesterday.”\nError: Tense inconsistency.\n• “Yesterday” refers to the past, so the verb should also\nbe in the past tense.\n• “Distribute” should be changed to distributed.\n• Corrected: The volunteers distributed food packages to\nthe flood victims yesterday.",
+    "E": "“All are incorrect.”\nIncorrect — since (b) is error-free.\nFinal Answer: (b)\nS66. Ans.(d)\nSol.\nS67. Ans.(b)\nSol.\nS68. Ans.(c)\nSol.\nS69. Ans.(b)\nSol.\nExcept C, rest of the persons sit at the corners and face\ninside.\nS70. Ans.(a)\nSol.\nS71. Ans.(d)\nSol. Three pairs are formed.\nS72. Ans.(b)\nSol.\nS73. Ans.(c)\nSol.\nS74. Ans.(b)\nSol.\nS75. Ans.(c)\nSol.\nS76. Ans.(a)\nSol.\nS77. Ans.(d)\nSol.\nS78. Ans.(b)\nSol. Logic here is:\nS79. Ans.(b)\nSol. 11th from the right end: 7\n5th to the right of 7: $\nS80. Ans.(a)\nSol. If all the odd digits are removed from the series, then T\nwill be 14th from the left end\nS81. Ans.(d)\nSol. D 3 P M 9 A Z % X 2 5 @ K C 6 * T 7 Q ^ 4 G $\n1 L ¥ B 8\nThree symbols are there between Z and 7: %, @, *\nS82. Ans.(a)\nSol. One: 4 G $\nS83. Ans.(b)\nSol. Three: X 2 , C 6, B 8\nS84. Ans.(d)\nSol.\nFloors Persons\n8 F\n7 H\n6 D\n5 C\n4 B\n3 E\n2 A\n1 G\nS85. Ans.(b)\nSol.\nFloors Persons\n8 F\n7 H\n6 D\n5 C\n4 B\n3 E\n2 A\n1 G\nS86. Ans.(e)\nSol.\nFloors Persons\n8 F\n7 H\n6 D\n5 C\n4 B\n3 E\n2 A\n1 G\nS87. Ans.(e)\nSol.\nFloors Persons\n8 F\n7 H\n6 D\n5 C\n4 B\n3 E\n2 A\n1 G\nS88. Ans.(b)\nSol.\nFloors Persons\n8 F\n7 H\n6 D\n5 C\n4 B\n3 E\n2 A\n1 G\nS89. Ans.(a)\nSol.\nWords Codes\nStrong mi\nFile lo\nCode tu\nDigital xu\nBackup sa\nInternet/ access no/ pa\nSecure ra\nData ki\nS90. Ans.(c)\nSol.\nWords Codes\nStrong mi\nFile lo\nCode tu\nDigital xu\nBackup sa\nInternet/ access no/ pa\nSecure ra\nData ki\nS91. Ans.(b)\nSol.\nWords Codes\nStrong mi\nFile lo\nCode tu\nDigital xu\nBackup sa\nInternet/ access no/ pa\nSecure ra\nData ki\nS92. Ans.(c)\nSol.\nWords Codes\nStrong mi\nFile lo\nCode tu\nDigital xu\nBackup sa\nInternet/ access no/ pa\nSecure ra\nData ki\nS93. Ans.(a)\nSol.\nWords Codes\nStrong mi\nFile lo\nCode tu\nDigital xu\nBackup sa\nInternet/ access no/ pa\nSecure ra\nData ki\nS94. Ans.(e)\nSol. 273518496 – 987654321\n3rd to the right of 8th from right = 5th from right = 5\nS95. Ans.(c)\nSol. Only E and N\nS96. Ans.(a)\nSol.\nDesignations Persons\nManager V\nAssistant manager T\nSupervisor P\nTeam lead S\nCoordinator W\nOfficer Q\nExecutive R\nClerk U\nS97. Ans.(d)\nSol.\nDesignations Persons\nManager V\nAssistant manager T\nSupervisor P\nTeam lead S\nCoordinator W\nOfficer Q\nExecutive R\nClerk U\nS98. Ans.(c)\nSol.\nDesignations Persons\nManager V\nAssistant manager T\nSupervisor P\nTeam lead S\nCoordinator W\nOfficer Q\nExecutive R\nClerk U\nS99. Ans.(b)\nSol.\nDesignations Persons\nManager V\nAssistant manager T\nSupervisor P\nTeam lead S\nCoordinator W\nOfficer Q\nExecutive R\nClerk U\nS100. Ans.(a)\nSol.\nDesignations Persons\nManager V\nAssistant manager T\nSupervisor P\nTeam lead S\nCoordinator W\nOfficer Q\nExecutive R\nClerk U"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (96-100): Read the given information\ncarefully and answer the related questions:\nEight persons P, Q, R, S, T, U, V and W work on different\ndesignations in a company, but not in same order as given.\nThe designations are manager, assistant manager,\nsupervisor, team lead, coordinator, officer, executive, clerk\n(given in decreasing order of seniority from manager to\nclerk respectively).\nP is senior to team lead. Two designations are in between P\nand Q. R is immediately junior to Q. Number of persons\nsenior to R is same as the number of persons junior to T. V is\nfour persons senior to W who is not clerk. S is senior to R.",
+   "explanation": "Designations Persons\nManager V\nAssistant manager T\nSupervisor P\nTeam lead S\nCoordinator W\nOfficer Q\nExecutive R\nClerk U"
+  }
+ ]
+}

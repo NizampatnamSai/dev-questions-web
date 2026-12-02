@@ -1,0 +1,1435 @@
+{
+ "id": "sbiclerk-2021-prelims",
+ "questions": [
+  {
+   "id": "2021-q1",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Despite of the rising share of (A) / the Delta variant, the overall incidence in (B)/ Germany has\nbeen steadily (C)/ declining in recent weeks (D)/",
+   "options": {
+    "A": "C",
+    "B": "B",
+    "C": "A",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "C",
+   "explanation": "The correct choice is option (c). In part (A), ‘despite of’ is incorrect as ‘despite’ is never followed\nby ‘of’."
+  },
+  {
+   "id": "2021-q2",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The recently discovery of hundreds of graves (A)/ in Canada has put the spotlight back (B)/ on its\ndark past, when indigenous people (C)/ faced systemic discrimination and violence (D)/",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "A",
+   "explanation": "The error lies in part (A) of the sentence. Here ‘recently’ should be ‘recent’ as we need adjective\nhere while ‘recently’ is adverb."
+  },
+  {
+   "id": "2021-q3",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "I would've gotten (A)/ a perfect score(B)/ accept I made (C)/ simple mistakes. (D)",
+   "options": {
+    "A": "D",
+    "B": "C",
+    "C": "B",
+    "D": "A",
+    "E": "No Error"
+   },
+   "correctAnswer": "B",
+   "explanation": "The error lies in part (C). Here ‘accept’ should be ‘except’. Accept is contextually incorrect in the\ngiven sentence.\naccept means to agree to take something that somebody offers you\nexcept means not including somebody/something; apart from the fact that"
+  },
+  {
+   "id": "2021-q4",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "He lifted the nest (A)/ gently and put it in a (B)/ safety place in the (C)/ forks of the tree. (D)/",
+   "options": {
+    "A": "A",
+    "B": "D",
+    "C": "C",
+    "D": "B",
+    "E": "No Error"
+   },
+   "correctAnswer": "C",
+   "explanation": "The error lies in part (C). Here ‘safety’ should be ‘safe’ as we need an adjective here for the noun\n‘place’."
+  },
+  {
+   "id": "2021-q5",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Sometimes very terrible (A)/ accidents happens, (B)/ and many\npeople are burned (C)/ and injured. (D)",
+   "options": {
+    "A": "D",
+    "B": "C",
+    "C": "B",
+    "D": "A",
+    "E": "No Error"
+   },
+   "correctAnswer": "C",
+   "explanation": "The error lies in part (B). Here ‘happens’ should be replaced by ‘happen’ as to comply with the\nrule of subject verb agreement, we need plural verb for the plural subject (accidents)."
+  },
+  {
+   "id": "2021-q6",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "His culture (A) manners and varied pleasant(B), not less than his artistic skill, contributed(C) to\nrender him popular.",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "BCA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (6-10): In each of the questions given below a sentence is given with three words in bold.\nChoose the option which gives the correct sequence of these words to make the sentence grammatically\nand contextually correct.",
+   "explanation": "The correct sequence of words is BAC. Therefore the correct sentence will be “His pleasant\nmanners and varied culture, not less than his artistic skill, contributed to render him popular.”"
+  },
+  {
+   "id": "2021-q7",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "It was fairly (A) detrimental (B) that his prison stay, especially during the pandemic, was obvious\n(C) to his well-being",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "BCA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (6-10): In each of the questions given below a sentence is given with three words in bold.\nChoose the option which gives the correct sequence of these words to make the sentence grammatically\nand contextually correct.",
+   "explanation": "The correct sequence is ACB. Therefore the correct sentence\nwill be” It was fairly obvious that his prison stay, especially during\nthe pandemic, was detrimental to his well-being”"
+  },
+  {
+   "id": "2021-q8",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "To make matters worse, credible reports that some of the electronic evidence malware (A) in this\ncase could have been planted (B) remotely by gathered (C) were never investigated.",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "CBA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-10): In each of the questions given below a sentence is given with three words in bold.\nChoose the option which gives the correct sequence of these words to make the sentence grammatically\nand contextually correct.",
+   "explanation": "The correct sequence is CBA. Therefore the correct sentence\nwill be” To make matters worse, credible reports that some of the\nelectronic evidence gathered in this case could have been planted\nremotely by malware were never investigated”"
+  },
+  {
+   "id": "2021-q9",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "We must understand mental health conditions (A) for what they are and for how they are\ndisadvantages (B) with associated (C).",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "BCA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (6-10): In each of the questions given below a sentence is given with three words in bold.\nChoose the option which gives the correct sequence of these words to make the sentence grammatically\nand contextually correct.",
+   "explanation": "The correct sequence is ACB. Therefore the correct sentence will be “We must understand mental\nhealth conditions for what they are and for how they are associated with disadvantages”"
+  },
+  {
+   "id": "2021-q10",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Aviation websites are infrastructure (A) with reports of a rapid abuzz (B) of aviation upgradation\n(C) in Tibet.",
+   "options": {
+    "A": "ACB",
+    "B": "BAC",
+    "C": "CAB",
+    "D": "BCA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-10): In each of the questions given below a sentence is given with three words in bold.\nChoose the option which gives the correct sequence of these words to make the sentence grammatically\nand contextually correct.",
+   "explanation": "The correct sequence is BCA. Therefore the correct sentence will be “Aviation websites are abuzz\nwith reports of a rapid upgradation of aviation infrastructure in Tibet.”"
+  },
+  {
+   "id": "2021-q11",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Choose the correct option for (11) — see the directions above.",
+   "options": {
+    "A": "regular",
+    "B": "system",
+    "C": "seldom",
+    "D": "active",
+    "E": "unusual"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (11-18): Given below is a paragraph that has blank spaces. Corresponding to each blank,\nfive options are given, out of which only one is appropriate. Choose the option that fits most suitably\nin the given blank making sentence grammatically and contextually correct.\nGetting a good night’s sleep is just as essential as a healthy diet and ________(11)______ exercise.\nUnfortunately, according to the National Sleep Foundation, 62% of the American adult\npopulation________(12)______ from sleep issues every couple of nights per week.\nSleep deprivation negatively ________(13)______ the quality of your life, as well as your overall health.\nIn fact, multiple studies show that lack of ________(14)______ sleep can negatively impact your\nhormones, exercise performance, brain functioning, and energy levels.\nIn addition, it can ________(15)______ to moodiness, memory issues, and trouble thinking properly\nand focusing. Worse of all, ________(16)______ sleep can cause high blood pressure, weight gain, and\na weak immune system. In-depth studies also reveal that chronic poor sleepers are at a higher risk of\ndeveloping cancer and dying from it.\nIf you’re planning to ________(17)______ your health, ________(18)______ the quality of your sleep,\nand lose weight, you must get a good night’s sleep.",
+   "explanation": "The paragraph illustrates the importance of sleep just as nutrition and exercise is to maintain a\nhealthy body and mind. Therefore, the most suitable word for the given blank is ‘regular’ as it\ncontributes to the theme of the passage about addressing healthy sleep routines.\nRegular- recurring at uniform intervals.\nSystem- a set of things working together as parts of a mechanism or an interconnecting network; a\ncomplex whole.\nSeldom- not often; rarely\nactive- engaging or ready to engage in physically energetic pursuits.\nUnusual- not habitually or commonly occurring or done."
+  },
+  {
+   "id": "2021-q12",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Choose the correct option for (12) — see the directions above.",
+   "options": {
+    "A": "address",
+    "B": "indicate",
+    "C": "results",
+    "D": "suffers",
+    "E": "remarks"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (11-18): Given below is a paragraph that has blank spaces. Corresponding to each blank,\nfive options are given, out of which only one is appropriate. Choose the option that fits most suitably\nin the given blank making sentence grammatically and contextually correct.\nGetting a good night’s sleep is just as essential as a healthy diet and ________(11)______ exercise.\nUnfortunately, according to the National Sleep Foundation, 62% of the American adult\npopulation________(12)______ from sleep issues every couple of nights per week.\nSleep deprivation negatively ________(13)______ the quality of your life, as well as your overall health.\nIn fact, multiple studies show that lack of ________(14)______ sleep can negatively impact your\nhormones, exercise performance, brain functioning, and energy levels.\nIn addition, it can ________(15)______ to moodiness, memory issues, and trouble thinking properly\nand focusing. Worse of all, ________(16)______ sleep can cause high blood pressure, weight gain, and\na weak immune system. In-depth studies also reveal that chronic poor sleepers are at a higher risk of\ndeveloping cancer and dying from it.\nIf you’re planning to ________(17)______ your health, ________(18)______ the quality of your sleep,\nand lose weight, you must get a good night’s sleep.",
+   "explanation": "The given sentence contributes to the central theme of the paragraph which is about healthy\nsleeping habits by providing a statistical data of adults experiencing sleeping issues. Thus, the most\nsuitable word for the given blank is ‘suffers’. All the other words are either grammatically or\ncontextually incorrect.\nSuffers- experience or be subjected to (something bad or unpleasant).\nAddress- think about and begin to deal with (an issue or problem).\nIndicate- point out; show.\nResults- a favourable outcome of an undertaking or contest.\nRemarks- say something as a comment; mention."
+  },
+  {
+   "id": "2021-q13",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Choose the correct option for (13) — see the directions above.",
+   "options": {
+    "A": "affect",
+    "B": "effect",
+    "C": "impacts",
+    "D": "observes",
+    "E": "facilitate"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (11-18): Given below is a paragraph that has blank spaces. Corresponding to each blank,\nfive options are given, out of which only one is appropriate. Choose the option that fits most suitably\nin the given blank making sentence grammatically and contextually correct.\nGetting a good night’s sleep is just as essential as a healthy diet and ________(11)______ exercise.\nUnfortunately, according to the National Sleep Foundation, 62% of the American adult\npopulation________(12)______ from sleep issues every couple of nights per week.\nSleep deprivation negatively ________(13)______ the quality of your life, as well as your overall health.\nIn fact, multiple studies show that lack of ________(14)______ sleep can negatively impact your\nhormones, exercise performance, brain functioning, and energy levels.\nIn addition, it can ________(15)______ to moodiness, memory issues, and trouble thinking properly\nand focusing. Worse of all, ________(16)______ sleep can cause high blood pressure, weight gain, and\na weak immune system. In-depth studies also reveal that chronic poor sleepers are at a higher risk of\ndeveloping cancer and dying from it.\nIf you’re planning to ________(17)______ your health, ________(18)______ the quality of your sleep,\nand lose weight, you must get a good night’s sleep.",
+   "explanation": "The given paragraph mentions the harmful repercussions of sleep deprivation. Therefore, the most\nsuitable word for the given blank is ‘impacts.’\nImpacts- a marked effect or influence.\nAffect- Affect is usually a verb, and it means to impact or change.\nEffect- Effect is usually a noun that you would use to indicate the result of a change.\nObserves- notice or perceive (something) and register it as being significant.\nFacilitate- make (an action or process) easy or easier."
+  },
+  {
+   "id": "2021-q14",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Choose the correct option for (14) — see the directions above.",
+   "options": {
+    "A": "additional",
+    "B": "adequate",
+    "C": "advanced",
+    "D": "anticipated",
+    "E": "barely"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (11-18): Given below is a paragraph that has blank spaces. Corresponding to each blank,\nfive options are given, out of which only one is appropriate. Choose the option that fits most suitably\nin the given blank making sentence grammatically and contextually correct.\nGetting a good night’s sleep is just as essential as a healthy diet and ________(11)______ exercise.\nUnfortunately, according to the National Sleep Foundation, 62% of the American adult\npopulation________(12)______ from sleep issues every couple of nights per week.\nSleep deprivation negatively ________(13)______ the quality of your life, as well as your overall health.\nIn fact, multiple studies show that lack of ________(14)______ sleep can negatively impact your\nhormones, exercise performance, brain functioning, and energy levels.\nIn addition, it can ________(15)______ to moodiness, memory issues, and trouble thinking properly\nand focusing. Worse of all, ________(16)______ sleep can cause high blood pressure, weight gain, and\na weak immune system. In-depth studies also reveal that chronic poor sleepers are at a higher risk of\ndeveloping cancer and dying from it.\nIf you’re planning to ________(17)______ your health, ________(18)______ the quality of your sleep,\nand lose weight, you must get a good night’s sleep.",
+   "explanation": "The most suitable word for the given blank is adequate which means ‘satisfactory or acceptable in\nquality or quantity’ as the passage refers to the harmful impacts on quality of life due to deprived sleep.\nAll the other words are contextually incorrect.\nAdditional- added, extra, or supplementary to what is already present or available\nAdvanced- modern and recently developed.\nAnticipated- regard as probable; expect or predict.\nBarely- only just; almost not."
+  },
+  {
+   "id": "2021-q15",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Choose the correct option for (15) — see the directions above.",
+   "options": {
+    "A": "lead",
+    "B": "indicated",
+    "C": "consist",
+    "D": "transformed",
+    "E": "caused"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (11-18): Given below is a paragraph that has blank spaces. Corresponding to each blank,\nfive options are given, out of which only one is appropriate. Choose the option that fits most suitably\nin the given blank making sentence grammatically and contextually correct.\nGetting a good night’s sleep is just as essential as a healthy diet and ________(11)______ exercise.\nUnfortunately, according to the National Sleep Foundation, 62% of the American adult\npopulation________(12)______ from sleep issues every couple of nights per week.\nSleep deprivation negatively ________(13)______ the quality of your life, as well as your overall health.\nIn fact, multiple studies show that lack of ________(14)______ sleep can negatively impact your\nhormones, exercise performance, brain functioning, and energy levels.\nIn addition, it can ________(15)______ to moodiness, memory issues, and trouble thinking properly\nand focusing. Worse of all, ________(16)______ sleep can cause high blood pressure, weight gain, and\na weak immune system. In-depth studies also reveal that chronic poor sleepers are at a higher risk of\ndeveloping cancer and dying from it.\nIf you’re planning to ________(17)______ your health, ________(18)______ the quality of your sleep,\nand lose weight, you must get a good night’s sleep.",
+   "explanation": "A Modal verb is followed by another verb in the base form. Since ‘can’ is a modal verb, the main\nverb should be in its base form. This shortlists our options to ‘lead’ and ‘consist’. Lead means cause (a\nperson or animal) to go with one by holding them by the hand, a halter, a rope, etc. while moving\nforward; while consist means be composed or made up of. Hence. ‘lead’ is the most suitable word.\nIndicated- point out; show.\nTransformed- make a marked change in the form, nature, or appearance of.\nCaused- make (something, especially something bad) happen."
+  },
+  {
+   "id": "2021-q16",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Choose the correct option for (16) — see the directions above.",
+   "options": {
+    "A": "absolute",
+    "B": "desperate",
+    "C": "disability",
+    "D": "emotional",
+    "E": "chronic"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (11-18): Given below is a paragraph that has blank spaces. Corresponding to each blank,\nfive options are given, out of which only one is appropriate. Choose the option that fits most suitably\nin the given blank making sentence grammatically and contextually correct.\nGetting a good night’s sleep is just as essential as a healthy diet and ________(11)______ exercise.\nUnfortunately, according to the National Sleep Foundation, 62% of the American adult\npopulation________(12)______ from sleep issues every couple of nights per week.\nSleep deprivation negatively ________(13)______ the quality of your life, as well as your overall health.\nIn fact, multiple studies show that lack of ________(14)______ sleep can negatively impact your\nhormones, exercise performance, brain functioning, and energy levels.\nIn addition, it can ________(15)______ to moodiness, memory issues, and trouble thinking properly\nand focusing. Worse of all, ________(16)______ sleep can cause high blood pressure, weight gain, and\na weak immune system. In-depth studies also reveal that chronic poor sleepers are at a higher risk of\ndeveloping cancer and dying from it.\nIf you’re planning to ________(17)______ your health, ________(18)______ the quality of your sleep,\nand lose weight, you must get a good night’s sleep.",
+   "explanation": "The given sentence of the passage mentions the conditions which further aggravate the condition\nof sleep deprivation. Thus, the most suitable word for the given blank is ‘chronic’ which means (of an\nillness) persisting for a long time or constantly recurring.\nAbsolute- not qualified or diminished in any way; total.\nDesperate- (of an act) tried in despair or when everything else has failed.\nDisability- a physical or mental condition that limits a person's movements, senses, or activities.\nEmotional- relating to a person's emotions."
+  },
+  {
+   "id": "2021-q17",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Choose the correct option for (17) — see the directions above.",
+   "options": {
+    "A": "retrieval",
+    "B": "estimate",
+    "C": "optimize",
+    "D": "decline",
+    "E": "degrade"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (11-18): Given below is a paragraph that has blank spaces. Corresponding to each blank,\nfive options are given, out of which only one is appropriate. Choose the option that fits most suitably\nin the given blank making sentence grammatically and contextually correct.\nGetting a good night’s sleep is just as essential as a healthy diet and ________(11)______ exercise.\nUnfortunately, according to the National Sleep Foundation, 62% of the American adult\npopulation________(12)______ from sleep issues every couple of nights per week.\nSleep deprivation negatively ________(13)______ the quality of your life, as well as your overall health.\nIn fact, multiple studies show that lack of ________(14)______ sleep can negatively impact your\nhormones, exercise performance, brain functioning, and energy levels.\nIn addition, it can ________(15)______ to moodiness, memory issues, and trouble thinking properly\nand focusing. Worse of all, ________(16)______ sleep can cause high blood pressure, weight gain, and\na weak immune system. In-depth studies also reveal that chronic poor sleepers are at a higher risk of\ndeveloping cancer and dying from it.\nIf you’re planning to ________(17)______ your health, ________(18)______ the quality of your sleep,\nand lose weight, you must get a good night’s sleep.",
+   "explanation": "The passage mentions that chronic sleep deprivation leads to all sorts of negative effects on\nphysical and social well-being. Hence, it is concluded by advising the readers to improve the quality\nof sleep if one wants to achieve a healthy lifestyle. Therefore the most suitable word for the given blank\nis ‘optimize’.\nOptimize- make the best or most effective use of (a situation or resource).\nRetrieval- the process of getting something back from somewhere.\nEstimate- roughly calculate or judge the value, number, quantity, or extent of.\nDecline- diminish in strength or quality; deteriorate.\nDegrade- lower the quality of; cause to deteriorate."
+  },
+  {
+   "id": "2021-q18",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Choose the correct option for (18) — see the directions above.",
+   "options": {
+    "A": "lower",
+    "B": "corrupt",
+    "C": "aggregate",
+    "D": "improve",
+    "E": "impair"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (11-18): Given below is a paragraph that has blank spaces. Corresponding to each blank,\nfive options are given, out of which only one is appropriate. Choose the option that fits most suitably\nin the given blank making sentence grammatically and contextually correct.\nGetting a good night’s sleep is just as essential as a healthy diet and ________(11)______ exercise.\nUnfortunately, according to the National Sleep Foundation, 62% of the American adult\npopulation________(12)______ from sleep issues every couple of nights per week.\nSleep deprivation negatively ________(13)______ the quality of your life, as well as your overall health.\nIn fact, multiple studies show that lack of ________(14)______ sleep can negatively impact your\nhormones, exercise performance, brain functioning, and energy levels.\nIn addition, it can ________(15)______ to moodiness, memory issues, and trouble thinking properly\nand focusing. Worse of all, ________(16)______ sleep can cause high blood pressure, weight gain, and\na weak immune system. In-depth studies also reveal that chronic poor sleepers are at a higher risk of\ndeveloping cancer and dying from it.\nIf you’re planning to ________(17)______ your health, ________(18)______ the quality of your sleep,\nand lose weight, you must get a good night’s sleep.",
+   "explanation": "The most suitable word for the given blank is ‘improve’ which means make or become better. All\nthe other words are contextually incorrect.\nLower- less high in position.\nCorrupt- evil or morally depraved.\nAggregate- a whole formed by combining several separate elements.\nImpair- weaken or damage (something, especially a faculty or function)."
+  },
+  {
+   "id": "2021-q19",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The petition contended that the establishments and\nenvironmental norms and affected public health.",
+   "options": {
+    "A": "has been operating in violation of",
+    "B": "were operating in violation of",
+    "C": "were operates in violation on",
+    "D": "was operating in violation of",
+    "E": "No improvement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (19-23): In the following question, sentences are g\nin the bold may or may not contain an error. The options fo\nThe correct phrase that is to be replaced will be your answer.\nimprovement required’ as your answer.",
+   "explanation": "The given highlighted phrase is incorrect. The sentence is in past continuous tense hence ‘operates’\nin statement is incorrect hence option (c) is also incorrect. In option (a), ‘has’ is incorrect because subject\n(establishments and factories) is plural here therefore option (d) is also incorrect. Hence correct choice\nis option (b)."
+  },
+  {
+   "id": "2021-q20",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The Delhi Commission for Women (DCW) was issued\nand sought a detailed action taken report.",
+   "options": {
+    "A": "had issued a notice to the police",
+    "B": "have issue a notice to the police",
+    "C": "has been issuing a notice to the police",
+    "D": "has issue a notice to the police",
+    "E": "No improvement required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (19-23): In the following question, sentences are g\nin the bold may or may not contain an error. The options fo\nThe correct phrase that is to be replaced will be your answer.\nimprovement required’ as your answer.",
+   "explanation": "The highlighted phrase in the statement is incorrect as sentence is in Past indefinite. In option (b),\n‘have’ is incorrect as subject (DCW) is singular. Option (c) is in Perfect continuous hence incorrect. In\nOption (d), ‘issue’ is incorrect as ‘has+v3’ is correct."
+  },
+  {
+   "id": "2021-q21",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Ravi was sent to Taloja Jail, where some of his co-accuse\nwithout bail or trial.",
+   "options": {
+    "A": "have now spent more than three year",
+    "B": "have now spend more then three years",
+    "C": "have now spent more then three years",
+    "D": "have now spent more than three years",
+    "E": "No improvement required\n4 Adda2\ngiven with a part in bold. The given phrase\nollowing can replace the incorrect phrase.\nIf the sentences are correct then select ‘No\nfactories were operates in violation of\na notice to the police regarding the same\ned have now spend more than three years\n247 | No. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (19-23): In the following question, sentences are g\nin the bold may or may not contain an error. The options fo\nThe correct phrase that is to be replaced will be your answer.\nimprovement required’ as your answer.",
+   "explanation": "In the highlighted phrase ‘spend’ is incorrect because sentence is in past tense and third form of\nspend is ‘spent’ therefore option (b) is also incorrect. In option (a), ‘year’ should be ‘years’. In option\n(b), ‘then’ should be ‘than’ hence option (c) is also incorrect."
+  },
+  {
+   "id": "2021-q22",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "With technology becoming smarter, there has been a\ncorresponding increase in cyber fraud, harassments and threats.",
+   "options": {
+    "A": "On technology becoming smarter",
+    "B": "At technology becoming smarter",
+    "C": "On technology became smarter",
+    "D": "With technology has become smarter",
+    "E": "No improvement required"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (19-23): In the following question, sentences are g\nin the bold may or may not contain an error. The options fo\nThe correct phrase that is to be replaced will be your answer.\nimprovement required’ as your answer.",
+   "explanation": "The highlighted phrase in the sentence is correct hence no improvement required is correct choice."
+  },
+  {
+   "id": "2021-q23",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "A good coach had the skills of his entire team accounted for,\nand knows where to put them for the best results.",
+   "options": {
+    "A": "have the skills",
+    "B": "have a skill",
+    "C": "has the skills",
+    "D": "had skills",
+    "E": "No improvement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (19-23): In the following question, sentences are g\nin the bold may or may not contain an error. The options fo\nThe correct phrase that is to be replaced will be your answer.\nimprovement required’ as your answer.",
+   "explanation": "The correct replacement of the highlighted phrase is “has the skills” as the sentence follows the\nstructure of present tense. Moreover, the subject of the sentence is singular. Hence, option (c) is the\ncorrect choice."
+  },
+  {
+   "id": "2021-q24",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the statement(s) which is/are TRUE based on the information given in the passage.\n(I) Our systems are built in a way that only allows us to scream in dangerous or threatful situations.\n(II) One of the ways humans tackle fear is by going into a freeze mode and acting dead which is a\nsimilar action to animals.\n(III) The brain sorts the noises we hear regularly on the basis of factors such as gender or high or low\ntone, age, etc.",
+   "options": {
+    "A": "Both II and III",
+    "B": "Both II and I",
+    "C": "Only III",
+    "D": "Both I and III",
+    "E": "Only I"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (24-30): Read the following passage and answer the given questions below it with the help\nof the information provided in it.\nScreaming is a unique noise. Research suggests when we scream in fear, the noise serves the dual\npurpose of sharpening our own focus in the face of a threat as well as of warning others. In fact, our\nbrains process screams in a unique way. Most noises we hear are delivered from our ear to an area of\nthe brain devoted to analyzing a sound and breaking it into its component parts, such as gender, age,\nand tone; high or low; a brass, stringed or electric instrument — or several combined; a ribbit or a coo,\nand what animal makes that sound. This indicates that we differentiate all the noises we hear everyday,\neven subconsciously.\nA scream is different though, according to David Poepple, PhD, a professor of psychology and neural\nscience at New York University. Poepple is the lead author of a 2015 study that looked into what\nhappens in the body when people scream in fear. A scream goes straight from the ear to the amygdala,\nthe part of the brain that processes fear and kickstarts the body’s fight-or-flight response. The sound\njolts our brains into increased alertness and analysis. This is especially true for screams when we’re\nscared. These have a unique sound signature encompassed by the term “roughness.” This roughness\nis what serves to alert others to danger. Humans and other animals scream for many reasons — in joy,\nin surprise, in fear. But we’ve evolved to be able to produce different shrieks and to be able to discern\nthe difference when we hear them. (Incidentally, roughness is also why we find the sound of a baby\ncrying and fingernails on chalkboards disturbing; both sounds have high roughness.) If we focus on\nthe sounds that gain our attention, we will be able to tell which one is rough and which is not.\nBut what about people who have the opposite reaction when they’re scared? What about the people\nwho don’t scream in fear, but become speechless in the face of a threat? This has been less studied, but\nit’s likely a part of the third, overlooked response to terror: paralysis. Contrary to pop medicine, fight\nand flight aren’t the only two reactions to something scary. Humans, like other animals, also evolved\nthe option to freeze, or “play dead” in the face of a threat. This happens involuntarily, when the\ncerebellum, the part of the brain that regulates muscle activity, overpowers other terrified brain\nresponses and basically shuts down all movement. Since screaming takes quite a few muscles (probably\na little less than the 100 used for speaking), a person frozen in fear is rendered mute as well as immobile.",
+   "explanation": "The correct choice for the answer is option (a): Both II and III.\nStatement II is true because it is stated in the last paragraph of the passage that “humans, like other\nanimals, also evolved the option to freeze, or “play dead” in the face of a threat.”\nStatement III is true because in the first paragraph it says: Most noises we hear are delivered from our ear\nto an area of the brain devoted to analyzing a sound and breaking it into its component parts, such as gender, age,\nand tone; high or low; a brass, stringed or electric instrument — or several combined; a ribbit or a coo, and what\nanimal makes that sound.\nStatement I is incorrect because in the last paragraph it says “Humans and other animals scream for\nmany reasons — in joy, in surprise, in fear. “ This tells us that there can be many reasons for humans\nscreaming besides fear.\nHence, option (a) is the correct choice for the answer."
+  },
+  {
+   "id": "2021-q25",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the article, what contributes to alerting someone of the danger a person is in?",
+   "options": {
+    "A": "The gestures and expressions we make when we are confronted with a seemingly dangerous\nsituation.",
+    "B": "The scream one lets out when faced with danger holds an element of roughness which is crucial for\nletting others know of the possible danger.",
+    "C": "Secretion of certain fluids and juices in our bodies by our organs play a part in accomplishing the\nabove said thing.",
+    "D": "The frequency of our screams, i.e., how often we shout in the given amount of time can alert others\nof the presence of danger.",
+    "E": "None of the above"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (24-30): Read the following passage and answer the given questions below it with the help\nof the information provided in it.\nScreaming is a unique noise. Research suggests when we scream in fear, the noise serves the dual\npurpose of sharpening our own focus in the face of a threat as well as of warning others. In fact, our\nbrains process screams in a unique way. Most noises we hear are delivered from our ear to an area of\nthe brain devoted to analyzing a sound and breaking it into its component parts, such as gender, age,\nand tone; high or low; a brass, stringed or electric instrument — or several combined; a ribbit or a coo,\nand what animal makes that sound. This indicates that we differentiate all the noises we hear everyday,\neven subconsciously.\nA scream is different though, according to David Poepple, PhD, a professor of psychology and neural\nscience at New York University. Poepple is the lead author of a 2015 study that looked into what\nhappens in the body when people scream in fear. A scream goes straight from the ear to the amygdala,\nthe part of the brain that processes fear and kickstarts the body’s fight-or-flight response. The sound\njolts our brains into increased alertness and analysis. This is especially true for screams when we’re\nscared. These have a unique sound signature encompassed by the term “roughness.” This roughness\nis what serves to alert others to danger. Humans and other animals scream for many reasons — in joy,\nin surprise, in fear. But we’ve evolved to be able to produce different shrieks and to be able to discern\nthe difference when we hear them. (Incidentally, roughness is also why we find the sound of a baby\ncrying and fingernails on chalkboards disturbing; both sounds have high roughness.) If we focus on\nthe sounds that gain our attention, we will be able to tell which one is rough and which is not.\nBut what about people who have the opposite reaction when they’re scared? What about the people\nwho don’t scream in fear, but become speechless in the face of a threat? This has been less studied, but\nit’s likely a part of the third, overlooked response to terror: paralysis. Contrary to pop medicine, fight\nand flight aren’t the only two reactions to something scary. Humans, like other animals, also evolved\nthe option to freeze, or “play dead” in the face of a threat. This happens involuntarily, when the\ncerebellum, the part of the brain that regulates muscle activity, overpowers other terrified brain\nresponses and basically shuts down all movement. Since screaming takes quite a few muscles (probably\na little less than the 100 used for speaking), a person frozen in fear is rendered mute as well as immobile.",
+   "explanation": "The correct choice for the answer is option (b): The scream one lets out when faced with danger holds\nan element of roughness which is crucial for letting others know of the possible danger.\nThis answer is found in the second paragraph where it says: This is especially true for screams when\nwe’re scared. These have a unique sound signature encompassed by the term “roughness.” This\nroughness is what serves to alert others to danger.\nThe rest of the options are not mentioned anywhere in the passage given. Therefore they cannot be\nconsidered for the answer.\nHence, option (b) is the correct choice for the answer."
+  },
+  {
+   "id": "2021-q26",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Among the following statements, choose option(s) which are FALSE in accordance with the\ninformation given in the passage.\n(I) The part of the brain that understands the fear of the situation and sends us into a full blown\nfight/flight response is called amygdala.\n(II) The number of muscles used in the process of speaking are over 100.\n(III) The purpose of a scream is to vent out your anger and release the emotions a person has been\nwithholding inside.",
+   "options": {
+    "A": "Both I and II",
+    "B": "Only III",
+    "C": "Only II",
+    "D": "Only I",
+    "E": "Both II and III"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (24-30): Read the following passage and answer the given questions below it with the help\nof the information provided in it.\nScreaming is a unique noise. Research suggests when we scream in fear, the noise serves the dual\npurpose of sharpening our own focus in the face of a threat as well as of warning others. In fact, our\nbrains process screams in a unique way. Most noises we hear are delivered from our ear to an area of\nthe brain devoted to analyzing a sound and breaking it into its component parts, such as gender, age,\nand tone; high or low; a brass, stringed or electric instrument — or several combined; a ribbit or a coo,\nand what animal makes that sound. This indicates that we differentiate all the noises we hear everyday,\neven subconsciously.\nA scream is different though, according to David Poepple, PhD, a professor of psychology and neural\nscience at New York University. Poepple is the lead author of a 2015 study that looked into what\nhappens in the body when people scream in fear. A scream goes straight from the ear to the amygdala,\nthe part of the brain that processes fear and kickstarts the body’s fight-or-flight response. The sound\njolts our brains into increased alertness and analysis. This is especially true for screams when we’re\nscared. These have a unique sound signature encompassed by the term “roughness.” This roughness\nis what serves to alert others to danger. Humans and other animals scream for many reasons — in joy,\nin surprise, in fear. But we’ve evolved to be able to produce different shrieks and to be able to discern\nthe difference when we hear them. (Incidentally, roughness is also why we find the sound of a baby\ncrying and fingernails on chalkboards disturbing; both sounds have high roughness.) If we focus on\nthe sounds that gain our attention, we will be able to tell which one is rough and which is not.\nBut what about people who have the opposite reaction when they’re scared? What about the people\nwho don’t scream in fear, but become speechless in the face of a threat? This has been less studied, but\nit’s likely a part of the third, overlooked response to terror: paralysis. Contrary to pop medicine, fight\nand flight aren’t the only two reactions to something scary. Humans, like other animals, also evolved\nthe option to freeze, or “play dead” in the face of a threat. This happens involuntarily, when the\ncerebellum, the part of the brain that regulates muscle activity, overpowers other terrified brain\nresponses and basically shuts down all movement. Since screaming takes quite a few muscles (probably\na little less than the 100 used for speaking), a person frozen in fear is rendered mute as well as immobile.",
+   "explanation": "The correct choice for the answer is option (e): Both II and III\nStatement II is false as the passage says: Since screaming takes quite a few muscles (probably a little less\nthan the 100 used for speaking), a person frozen in fear is rendered mute as well as immobile.\nStatement III is also false because it can be found in the article that: Research suggests when we scream\nin fear, the noise serves the dual purpose of sharpening our own focus in the face of a threat as well as of\nwarning others.\nThe facts present in the passage help us figure out why the statements II and III are false.\nHence, option (e) is the correct choice for the answer."
+  },
+  {
+   "id": "2021-q27",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the option which states the reason for why some people go mute when they are scared.",
+   "options": {
+    "A": "The brain finds it hard to concentrate between how to combat the dangerous situation and figuring\nout how to talk which leaves a person mute.",
+    "B": "Some people find that they don't want to express their feelings of terror and fright which is why\nthey choose to remain quiet in those moments.",
+    "C": "A certain part of the brain responsible for overlooking muscle activity takes over other responses of\nthe brain and forces every movement of the body to shut down, including speech.",
+    "D": "Being quiet has been found to help do away with the dangerous and harmful factors that a person\nmight be facing at that exact moment.",
+    "E": "None of the above"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (24-30): Read the following passage and answer the given questions below it with the help\nof the information provided in it.\nScreaming is a unique noise. Research suggests when we scream in fear, the noise serves the dual\npurpose of sharpening our own focus in the face of a threat as well as of warning others. In fact, our\nbrains process screams in a unique way. Most noises we hear are delivered from our ear to an area of\nthe brain devoted to analyzing a sound and breaking it into its component parts, such as gender, age,\nand tone; high or low; a brass, stringed or electric instrument — or several combined; a ribbit or a coo,\nand what animal makes that sound. This indicates that we differentiate all the noises we hear everyday,\neven subconsciously.\nA scream is different though, according to David Poepple, PhD, a professor of psychology and neural\nscience at New York University. Poepple is the lead author of a 2015 study that looked into what\nhappens in the body when people scream in fear. A scream goes straight from the ear to the amygdala,\nthe part of the brain that processes fear and kickstarts the body’s fight-or-flight response. The sound\njolts our brains into increased alertness and analysis. This is especially true for screams when we’re\nscared. These have a unique sound signature encompassed by the term “roughness.” This roughness\nis what serves to alert others to danger. Humans and other animals scream for many reasons — in joy,\nin surprise, in fear. But we’ve evolved to be able to produce different shrieks and to be able to discern\nthe difference when we hear them. (Incidentally, roughness is also why we find the sound of a baby\ncrying and fingernails on chalkboards disturbing; both sounds have high roughness.) If we focus on\nthe sounds that gain our attention, we will be able to tell which one is rough and which is not.\nBut what about people who have the opposite reaction when they’re scared? What about the people\nwho don’t scream in fear, but become speechless in the face of a threat? This has been less studied, but\nit’s likely a part of the third, overlooked response to terror: paralysis. Contrary to pop medicine, fight\nand flight aren’t the only two reactions to something scary. Humans, like other animals, also evolved\nthe option to freeze, or “play dead” in the face of a threat. This happens involuntarily, when the\ncerebellum, the part of the brain that regulates muscle activity, overpowers other terrified brain\nresponses and basically shuts down all movement. Since screaming takes quite a few muscles (probably\na little less than the 100 used for speaking), a person frozen in fear is rendered mute as well as immobile.",
+   "explanation": "The correct choice for the answer is option (c): A certain part of the brain responsible for overlooking\nmuscle activity takes over other responses of the brain and forces every movement of the body to shut down,\nincluding speech.\nThe answer is found towards the end of the last paragraph: This happens involuntarily, when the\ncerebellum, the part of the brain that regulates muscle activity, overpowers other terrified brain responses and\nbasically shuts down all movement. Since screaming takes quite a few muscles (probably a little less than the 100\nused for speaking), a person frozen in fear is rendered mute as well as immobile.\nAll the other options are nowhere to be found in the above passage.\nHence, option (c) is the correct choice for the answer."
+  },
+  {
+   "id": "2021-q28",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Among all the three responses to fear, how does a scream help us in possible dangerous\nsituations?",
+   "options": {
+    "A": "The brain processes the scream in a part which helps activate our fight or flight mode which then\nhelps us become aware and scan the situation.",
+    "B": "Scream can notify the people in your surroundings like your neighbours or anybody in close vicinity\nto you.",
+    "C": "When you scream, your vocal cords stretch and become flexible enough to scream louder and warn\nothers of the situation.",
+    "D": "None of the above",
+    "E": "All of the above"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (24-30): Read the following passage and answer the given questions below it with the help\nof the information provided in it.\nScreaming is a unique noise. Research suggests when we scream in fear, the noise serves the dual\npurpose of sharpening our own focus in the face of a threat as well as of warning others. In fact, our\nbrains process screams in a unique way. Most noises we hear are delivered from our ear to an area of\nthe brain devoted to analyzing a sound and breaking it into its component parts, such as gender, age,\nand tone; high or low; a brass, stringed or electric instrument — or several combined; a ribbit or a coo,\nand what animal makes that sound. This indicates that we differentiate all the noises we hear everyday,\neven subconsciously.\nA scream is different though, according to David Poepple, PhD, a professor of psychology and neural\nscience at New York University. Poepple is the lead author of a 2015 study that looked into what\nhappens in the body when people scream in fear. A scream goes straight from the ear to the amygdala,\nthe part of the brain that processes fear and kickstarts the body’s fight-or-flight response. The sound\njolts our brains into increased alertness and analysis. This is especially true for screams when we’re\nscared. These have a unique sound signature encompassed by the term “roughness.” This roughness\nis what serves to alert others to danger. Humans and other animals scream for many reasons — in joy,\nin surprise, in fear. But we’ve evolved to be able to produce different shrieks and to be able to discern\nthe difference when we hear them. (Incidentally, roughness is also why we find the sound of a baby\ncrying and fingernails on chalkboards disturbing; both sounds have high roughness.) If we focus on\nthe sounds that gain our attention, we will be able to tell which one is rough and which is not.\nBut what about people who have the opposite reaction when they’re scared? What about the people\nwho don’t scream in fear, but become speechless in the face of a threat? This has been less studied, but\nit’s likely a part of the third, overlooked response to terror: paralysis. Contrary to pop medicine, fight\nand flight aren’t the only two reactions to something scary. Humans, like other animals, also evolved\nthe option to freeze, or “play dead” in the face of a threat. This happens involuntarily, when the\ncerebellum, the part of the brain that regulates muscle activity, overpowers other terrified brain\nresponses and basically shuts down all movement. Since screaming takes quite a few muscles (probably\na little less than the 100 used for speaking), a person frozen in fear is rendered mute as well as immobile.",
+   "explanation": "The correct choice for the answer is option (a): The brain\nprocesses the scream in a part which helps activate our fight or flight mode\nwhich then helps us become aware and scan the situation.\nThis answer is present in the second paragraph: A scream goes\nstraight from the ear to the amygdala, the part of the brain that processes\nfear and kickstarts the body’s fight-or-flight response. The sound jolts our\nbrains into increased alertness and analysis.\nHence, option (a) is the correct choice for the answer."
+  },
+  {
+   "id": "2021-q29",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Select the word which is similar in meaning to the highlighted word INDICATES.",
+   "options": {
+    "A": "announces",
+    "B": "signals",
+    "C": "bargains",
+    "D": "divides",
+    "E": "flows"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (24-30): Read the following passage and answer the given questions below it with the help\nof the information provided in it.\nScreaming is a unique noise. Research suggests when we scream in fear, the noise serves the dual\npurpose of sharpening our own focus in the face of a threat as well as of warning others. In fact, our\nbrains process screams in a unique way. Most noises we hear are delivered from our ear to an area of\nthe brain devoted to analyzing a sound and breaking it into its component parts, such as gender, age,\nand tone; high or low; a brass, stringed or electric instrument — or several combined; a ribbit or a coo,\nand what animal makes that sound. This indicates that we differentiate all the noises we hear everyday,\neven subconsciously.\nA scream is different though, according to David Poepple, PhD, a professor of psychology and neural\nscience at New York University. Poepple is the lead author of a 2015 study that looked into what\nhappens in the body when people scream in fear. A scream goes straight from the ear to the amygdala,\nthe part of the brain that processes fear and kickstarts the body’s fight-or-flight response. The sound\njolts our brains into increased alertness and analysis. This is especially true for screams when we’re\nscared. These have a unique sound signature encompassed by the term “roughness.” This roughness\nis what serves to alert others to danger. Humans and other animals scream for many reasons — in joy,\nin surprise, in fear. But we’ve evolved to be able to produce different shrieks and to be able to discern\nthe difference when we hear them. (Incidentally, roughness is also why we find the sound of a baby\ncrying and fingernails on chalkboards disturbing; both sounds have high roughness.) If we focus on\nthe sounds that gain our attention, we will be able to tell which one is rough and which is not.\nBut what about people who have the opposite reaction when they’re scared? What about the people\nwho don’t scream in fear, but become speechless in the face of a threat? This has been less studied, but\nit’s likely a part of the third, overlooked response to terror: paralysis. Contrary to pop medicine, fight\nand flight aren’t the only two reactions to something scary. Humans, like other animals, also evolved\nthe option to freeze, or “play dead” in the face of a threat. This happens involuntarily, when the\ncerebellum, the part of the brain that regulates muscle activity, overpowers other terrified brain\nresponses and basically shuts down all movement. Since screaming takes quite a few muscles (probably\na little less than the 100 used for speaking), a person frozen in fear is rendered mute as well as immobile.",
+   "explanation": "The correct choice for the answer is option (b): signals.\nTo signal means to convey information or instructions by means of a gesture, action, or sound.\nIndicate means to express an intention, opinion, or wish in an indirect way.\nHence, signals is the word most similar to indicates.\nTo announce means to make a formal public statement about a fact, occurrence, or intention.\nTo bargain means an agreement between two or more people or groups as to what each will do for the\nother.\nTo divide means to separate or be separated into parts.\nFlows mean the action or fact of moving along in a steady, continuous stream."
+  },
+  {
+   "id": "2021-q30",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the phrase which will replace the phrase ‘focus on’ as highlighted in the passage.",
+   "options": {
+    "A": "drain out",
+    "B": "tear apart",
+    "C": "fire away",
+    "D": "concentrate on",
+    "E": "mix into"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (24-30): Read the following passage and answer the given questions below it with the help\nof the information provided in it.\nScreaming is a unique noise. Research suggests when we scream in fear, the noise serves the dual\npurpose of sharpening our own focus in the face of a threat as well as of warning others. In fact, our\nbrains process screams in a unique way. Most noises we hear are delivered from our ear to an area of\nthe brain devoted to analyzing a sound and breaking it into its component parts, such as gender, age,\nand tone; high or low; a brass, stringed or electric instrument — or several combined; a ribbit or a coo,\nand what animal makes that sound. This indicates that we differentiate all the noises we hear everyday,\neven subconsciously.\nA scream is different though, according to David Poepple, PhD, a professor of psychology and neural\nscience at New York University. Poepple is the lead author of a 2015 study that looked into what\nhappens in the body when people scream in fear. A scream goes straight from the ear to the amygdala,\nthe part of the brain that processes fear and kickstarts the body’s fight-or-flight response. The sound\njolts our brains into increased alertness and analysis. This is especially true for screams when we’re\nscared. These have a unique sound signature encompassed by the term “roughness.” This roughness\nis what serves to alert others to danger. Humans and other animals scream for many reasons — in joy,\nin surprise, in fear. But we’ve evolved to be able to produce different shrieks and to be able to discern\nthe difference when we hear them. (Incidentally, roughness is also why we find the sound of a baby\ncrying and fingernails on chalkboards disturbing; both sounds have high roughness.) If we focus on\nthe sounds that gain our attention, we will be able to tell which one is rough and which is not.\nBut what about people who have the opposite reaction when they’re scared? What about the people\nwho don’t scream in fear, but become speechless in the face of a threat? This has been less studied, but\nit’s likely a part of the third, overlooked response to terror: paralysis. Contrary to pop medicine, fight\nand flight aren’t the only two reactions to something scary. Humans, like other animals, also evolved\nthe option to freeze, or “play dead” in the face of a threat. This happens involuntarily, when the\ncerebellum, the part of the brain that regulates muscle activity, overpowers other terrified brain\nresponses and basically shuts down all movement. Since screaming takes quite a few muscles (probably\na little less than the 100 used for speaking), a person frozen in fear is rendered mute as well as immobile.",
+   "explanation": "The correct choice for the answer is option (d): concentrate on.\nFocus on or concentrate on have similar meanings which can be explained as to give most of your\nattention to someone or something.\nThe rest of the phrases are not applicable because they all have different meanings. Hence, they cannot\nbe used to replace the given phrase.\nSolutions (31-35):\nBuilding Total Vacant Occupied\nFlats Flats Flats\nA 400 160 240\nB 460 120 340\nC 540 180 360\nD 600 220 380\nE 420 200 220"
+  },
+  {
+   "id": "2021-q36",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "0.2, 2.7, 7.7, 15.2, ?, 37.7",
+   "options": {
+    "A": "24.2",
+    "B": "30.2",
+    "C": "25.2",
+    "D": "21.2",
+    "E": "27.2\nare approximate what percentage of no. of occupied\nbuilding A and E together to vacant flats in C and D\nwhat percentage of occupied flats in building C.\nw much more or less than that in building A and C\nand 2 people live in each occupied flat of building B,\nquestion mark (?) in the following number series?"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-40): What will come in the place of the",
+   "explanation": "The pattern of the series is –\n0.2+2.5×1 = 2.7\n2.7+2.5×2 = 7.7\n7.7+2.5×3 = 15.2\n15.2+2.5×4 = 25.2\n25.2+2.5×5 = 37.7"
+  },
+  {
+   "id": "2021-q38",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "45, 49, 40, 65, 16, ?",
+   "options": {
+    "A": "137",
+    "B": "121",
+    "C": "97",
+    "D": "143",
+    "E": "109"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (36-40): What will come in the place of the",
+   "explanation": "The pattern of the series is –\n45+22 = 49\n49−32 = 40\n40+52 = 65\n65−72 = 16\n16+112 = 137"
+  },
+  {
+   "id": "2021-q39",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "4, 9, 28, ?, 566, 3397",
+   "options": {
+    "A": "123",
+    "B": "113",
+    "C": "177",
+    "D": "141",
+    "E": "219"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (36-40): What will come in the place of the",
+   "explanation": "The pattern of the series is –\n4×2+1 = 9\n9×3+1 = 28\n28×4+1 = 113\n113×5+1 = 566\n566×6+1 = 3397"
+  },
+  {
+   "id": "2021-q40",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "22, 30, 41, 56, ?, 102",
+   "options": {
+    "A": "74",
+    "B": "76",
+    "C": "72",
+    "D": "84",
+    "E": "86"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (36-40): What will come in the place of the",
+   "explanation": "Pattern of series –\n\nSolutions (41-45):\nGroup X Group Y Group Z Total\nA 30 20 40 90\nB 40 25 15 80\nC 50 25 40 115\nTotal 120 70 95 285"
+  },
+  {
+   "id": "2021-q41",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "What is the total no. of students in group Y of all the classes?",
+   "options": {
+    "A": "95",
+    "B": "70",
+    "C": "120",
+    "D": "80",
+    "E": "60\ntotal students in class A, B and C which\nio of number of students in group Y and\ngroup X, Y and Z is 8: 5: 3.\nThe no of students in group X of class C\nup Z of class C are 20% less than that in\nNo. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (41-45): the data given below shows the information of\nare divided in three groups X, Y and Z.\nClass A: Total no. of students are 90. 30 students are in group X. rati\nZ is 1: 2.\nClass B: Total no. of students are 80. The ratio of no. of students in\nClass C: the no. of students in group Y are half of that in group X. T\nare 20 more than that in group X of class A. no. of students in grou\ngroup X of same class.",
+   "explanation": "Total students in group Y of all the classes = 70"
+  },
+  {
+   "id": "2021-q42",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "No. of students in group X of class B are what",
+   "options": {
+    "A": "160%",
+    "B": "80%",
+    "C": "100%",
+    "D": "150%",
+    "E": "75%"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (41-45): the data given below shows the information of\nare divided in three groups X, Y and Z.\nClass A: Total no. of students are 90. 30 students are in group X. rati\nZ is 1: 2.\nClass B: Total no. of students are 80. The ratio of no. of students in\nClass C: the no. of students in group Y are half of that in group X. T\nare 20 more than that in group X of class A. no. of students in grou\ngroup X of same class.",
+   "explanation": "Required percentage = ×100 = 160%\n25"
+  },
+  {
+   "id": "2021-q43",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "There is total 34 girls in class A. If 12 girls ar\ntogether in class A.",
+   "options": {
+    "A": "38",
+    "B": "34",
+    "C": "30",
+    "D": "32",
+    "E": "36"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (41-45): the data given below shows the information of\nare divided in three groups X, Y and Z.\nClass A: Total no. of students are 90. 30 students are in group X. rati\nZ is 1: 2.\nClass B: Total no. of students are 80. The ratio of no. of students in\nClass C: the no. of students in group Y are half of that in group X. T\nare 20 more than that in group X of class A. no. of students in grou\ngroup X of same class.",
+   "explanation": "Total girls in group Y and Z together = 34−12 = 22\nTotal boys in group Y and Z together on class A = (90−3"
+  },
+  {
+   "id": "2021-q44",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Total no. of students in group X is how much",
+   "options": {
+    "A": "20",
+    "B": "25",
+    "C": "15",
+    "D": "50",
+    "E": "35"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (41-45): the data given below shows the information of\nare divided in three groups X, Y and Z.\nClass A: Total no. of students are 90. 30 students are in group X. rati\nZ is 1: 2.\nClass B: Total no. of students are 80. The ratio of no. of students in\nClass C: the no. of students in group Y are half of that in group X. T\nare 20 more than that in group X of class A. no. of students in grou\ngroup X of same class.",
+   "explanation": "Required difference = 120−95 = 25"
+  },
+  {
+   "id": "2021-q45",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Find the respective ratio between average st\nclass C.",
+   "options": {
+    "A": "12: 17",
+    "B": "7: 23",
+    "C": "4: 21",
+    "D": "7: 12",
+    "E": "11: 16"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (41-45): the data given below shows the information of\nare divided in three groups X, Y and Z.\nClass A: Total no. of students are 90. 30 students are in group X. rati\nZ is 1: 2.\nClass B: Total no. of students are 80. The ratio of no. of students in\nClass C: the no. of students in group Y are half of that in group X. T\nare 20 more than that in group X of class A. no. of students in grou\ngroup X of same class.",
+   "explanation": "Average students in group X of class and B = =\n2\n35 7\nRequired ratio = =\n115 23\n= 750m"
+  },
+  {
+   "id": "2021-q46",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Ratio between length of trains A and B is 3 :\nkm/h & they are running opposite to each other. I\nof train B.",
+   "options": {
+    "A": "350 m",
+    "B": "250 m",
+    "C": "450 m",
+    "D": "150 m",
+    "E": "320 m"
+   },
+   "correctAnswer": "A",
+   "explanation": "Let length of train A = 3x\nLength of train B = 5x\n5\nSpeed of train A = 72 × = 20 m/sec\n18\n5\nSpeed of train B = 54× = 15 m/sec\n18\nATQ,\n8𝑥\n= 16\n20+15\n⇒ x = 70\n∴ Length of train B = 5 × 70 = 350 m"
+  },
+  {
+   "id": "2021-q47",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The perimeter of circle of radius 28 cm is 32\nsquare.",
+   "options": {
+    "A": "1225",
+    "B": "1296",
+    "C": "1156",
+    "D": "1089",
+    "E": "1444\nt percentage of no. of students in groups Y of class C.\nre in group X, then find the no. of boys in group Y and Z\nmore or less than that in group Z.\ntudents in group X in class A and B to total students in\n5. Speed of train A is 72 km/h and that of train B is 54\nIf train A crosses train B in 16 seconds, then find length\ncm more than perimeter of square. Find the area of the"
+   },
+   "correctAnswer": "B",
+   "explanation": "Perimeter of the circle = 2× ×28 = 176 𝑐𝑚\n7\nPerimeter of square = 176−32 = 144\n144\nSide of square = = 36\n4\nSo, area of square = 1296 𝑐𝑚2\n28 Add\n30)−22 = 38\n35\nda247 | No. 1 APP for Banking & SSC Preparation"
+  },
+  {
+   "id": "2021-q48",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A boat in upstream can travel 5 km in 30 minutes. If the speed of the stream is 1.5 kmph, then find the\ntotal distance cover by the boat when boat takes 46 hours to travel from A to b then return to B.",
+   "options": {
+    "A": "260 km",
+    "B": "220 km",
+    "C": "280 km",
+    "D": "520 km",
+    "E": "144 km"
+   },
+   "correctAnswer": "D",
+   "explanation": "Let speed of boat be x kmph\nATQ\n𝑥−1.5 = 10\n𝑥 = 11.5\nLet the distance be D.\n𝐷 𝐷\n+ = 46\n13 10\n𝐷 = 260 𝑘𝑚\nTotal distance travel by boat = 2×260 = 520"
+  },
+  {
+   "id": "2021-q49",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Difference of the interest received when a sum is invested at 15% p.a. at SI for two years and the\ninterest received when that sum is invested at 20% p.a. for one year compounded half yearly is Rs 432,\nfind the sum?",
+   "options": {
+    "A": "Rs. 5400",
+    "B": "Rs. 5000",
+    "C": "Rs. 4500",
+    "D": "Rs. 4000",
+    "E": "Rs. 4800"
+   },
+   "correctAnswer": "E",
+   "explanation": "Let the amount be Rs x\nATQ\n𝑥×30100−𝑥×21100=432\n𝑥=𝑅𝑠 4800"
+  },
+  {
+   "id": "2021-q50",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "In an election only two candidates participate. Candidate ‘P’ got 50% less votes than ‘Q’. Had Q got\n200 votes less there would have been a tie. What is the 8 times of the number of total votes polled.",
+   "options": {
+    "A": "800",
+    "B": "7200",
+    "C": "3200",
+    "D": "9600",
+    "E": "3600"
+   },
+   "correctAnswer": "B",
+   "explanation": "4? ×2 =\n4\n√16\n256\n4? ×2 =\n2\n4? = 64\n4? = (4)3\n? = 3"
+  },
+  {
+   "id": "2021-q51",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A pen was marked up by 50% above cost price and allowed Rs 100 discount on marked price. If\nshopkeeper still made a profit of Rs. 100, then find the selling price of the pen (in Rs.)?",
+   "options": {
+    "A": "450 Rs.",
+    "B": "600 Rs.",
+    "C": "500 Rs.",
+    "D": "400 Rs.",
+    "E": "350 Rs."
+   },
+   "correctAnswer": "C",
+   "explanation": "Let cost price of pen = 100x Rs.\n50\nSo, marked price of pen = 100x ×(1+ ) = 150𝑥 Rs.\n100\nAnd, selling price of pen = (150x – 100) Rs.\nATQ –\n(150x – 100) – 100x = 100\n50x = 200\nx = 4 Rs.\nSo, selling price of pen = (150 ×4−100) = 500 𝑅𝑠."
+  },
+  {
+   "id": "2021-q53",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A and B starts a partnership business by investing Rs. 35000 & Rs. 40000 respectively. After six\nmonths C joined them and at the end of year profit share of C is Rs. 9000 out of total profit of Rs. 39000.\nFind the investment of C?",
+   "options": {
+    "A": "54000 Rs.",
+    "B": "36000 Rs.",
+    "C": "60000 Rs.",
+    "D": "45000 Rs.",
+    "E": "40000 Rs."
+   },
+   "correctAnswer": "D",
+   "explanation": "Let investment of C = X Rs.\nATQ –\n𝑋×6 9000\n=\n(35000 ×12+40000×12+𝑋×6) 39000\nX = 45000 Rs."
+  },
+  {
+   "id": "2021-q54",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Pipe A & pipe B together can fill half of a t\nx hours. When all three pipes open together\nFind value of x?",
+   "options": {
+    "A": "18",
+    "B": "12",
+    "C": "16",
+    "D": "24",
+    "E": "9"
+   },
+   "correctAnswer": "B",
+   "explanation": "Pipe (A +B) together fill the whole tank = 7 ×2 =\n100 5𝑥\nPipe C empty the whole tank in = 𝑥 × = hours\n40 2\nATQ –\n1 2 4\n− =\n14 5𝑥 105\nx = 12"
+  },
+  {
+   "id": "2021-q55",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Average of present age of A & B is 30 ye\nage of A to C was 3 : 4. Find the sum of ages of",
+   "options": {
+    "A": "85 years",
+    "B": "95 years",
+    "C": "90 years",
+    "D": "105 years",
+    "E": "75 years"
+   },
+   "correctAnswer": "B",
+   "explanation": "Total present age of A and B = 30 ×2 = 60 𝑦𝑒𝑎𝑟𝑠\nLet four year ago age of A and C be 3x and 4x respecti\nATQ –\n(4x + 4) – (3x + 4) = 4\nx = 4 years\nPresent age of C = (4 ×4+4) = 20 years\nSo, sum of ages of A, B & C five years hence will be ="
+  },
+  {
+   "id": "2021-q56",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "512 ÷? ×6= 192",
+   "options": {
+    "A": "11",
+    "B": "18",
+    "C": "12",
+    "D": "16",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (56-65): - What will come in place",
+   "explanation": "512÷?×6= 192\n512×6\n?=\n192\n= 16"
+  },
+  {
+   "id": "2021-q57",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "(48% of 625) ÷ 0.75 = ?",
+   "options": {
+    "A": "800",
+    "B": "None of these",
+    "C": "40",
+    "D": "4000",
+    "E": "400"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (56-65): - What will come in place",
+   "explanation": "×625× =?\n100 3\n?= 400"
+  },
+  {
+   "id": "2021-q58",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "65 % of 480 - ? +175 =350",
+   "options": {
+    "A": "125",
+    "B": "129",
+    "C": "137",
+    "D": "147",
+    "E": "153\n460"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (56-65): - What will come in place",
+   "explanation": "65%×480−?+175 = 350\n?= 137"
+  },
+  {
+   "id": "2021-q59",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "45 + 20 % of ? =\n4",
+   "options": {
+    "A": "250",
+    "B": "450",
+    "C": "400",
+    "D": "350",
+    "E": "360\ntank in 7 hours, while pipe C can empty 40% of the same tank\n1\nin same empty tank, then it completely filled in 26 hours.\n4\nears and C is four years older than A. Four years ago ratio of\nA, B & C five years hence will be?\nof (?) question mark in the following questions.\n(16)2"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (56-65): - What will come in place",
+   "explanation": "45 + × ?=\n100 4\n?\n45 + = 115\n5\n? = 350\n14 ℎ𝑜𝑢𝑟𝑠\nively\n60 + 20 + 5 ×3 = 95 𝑦𝑒𝑎𝑟𝑠"
+  },
+  {
+   "id": "2021-q61",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "4 ×(? +120) = (8)3",
+   "options": {
+    "A": "6",
+    "B": "12",
+    "C": "8",
+    "D": "4",
+    "E": "16\n56"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (56-65): - What will come in place",
+   "explanation": "4 ×(? +120) = (8)3\n4 × ?= 512− 480\n32\n? =\n4\n? = 8"
+  },
+  {
+   "id": "2021-q62",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "+ (8)3 = 13% of 4000\n?",
+   "options": {
+    "A": "7",
+    "B": "8",
+    "C": "14",
+    "D": "28",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (56-65): - What will come in place",
+   "explanation": "+512 = ×4000\n? 100\n56\n= 520 − 512\n?\n? = 7"
+  },
+  {
+   "id": "2021-q63",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "4 3 +1 3 – ? = 3 √64\n12 4\n5",
+   "options": {
+    "A": "2\n1",
+    "B": "1\n2",
+    "C": "1",
+    "D": "4",
+    "E": "2"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (56-65): - What will come in place",
+   "explanation": "+ − ? = 4\n12 4\n51+21\n? = −4\n12\n? = 6 – 4 = 2"
+  },
+  {
+   "id": "2021-q64",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "756 ÷ 14 × 5 –√7921=?",
+   "options": {
+    "A": "183",
+    "B": "179",
+    "C": "178",
+    "D": "181",
+    "E": "187"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (56-65): - What will come in place",
+   "explanation": "? = 270-89 = 181"
+  },
+  {
+   "id": "2021-q65",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "462 ÷ 5.25 + 24×12 =?",
+   "options": {
+    "A": "372",
+    "B": "390",
+    "C": "376",
+    "D": "370",
+    "E": "400"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (56-65): - What will come in place",
+   "explanation": "? = 88 +288\n= 376\nSolutions (66-70):"
+  },
+  {
+   "id": "2021-q66",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Who among the following sits opposite to G?",
+   "options": {
+    "A": "H",
+    "B": "B",
+    "C": "D",
+    "D": "F",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (66-70): Study the following information to an\nEight persons sit around a circular table. All of them face\nperson sits between H and F. A sits opposite to D. C sits\nneighbor of B. D is not an immediate neighbor of H. G is a"
+  },
+  {
+   "id": "2021-q67",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Who among the following sits second to the left of th",
+   "options": {
+    "A": "B",
+    "B": "D",
+    "C": "A",
+    "D": "E",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (66-70): Study the following information to an\nEight persons sit around a circular table. All of them face\nperson sits between H and F. A sits opposite to D. C sits\nneighbor of B. D is not an immediate neighbor of H. G is a"
+  },
+  {
+   "id": "2021-q68",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "What is the position of C with respect to D?",
+   "options": {
+    "A": "Third to the right",
+    "B": "Second to the right",
+    "C": "Immediate left",
+    "D": "Second to the left",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (66-70): Study the following information to an\nEight persons sit around a circular table. All of them face\nperson sits between H and F. A sits opposite to D. C sits\nneighbor of B. D is not an immediate neighbor of H. G is a"
+  },
+  {
+   "id": "2021-q69",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Who among the following person sit third to the left",
+   "options": {
+    "A": "F",
+    "B": "B",
+    "C": "G",
+    "D": "C",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (66-70): Study the following information to an\nEight persons sit around a circular table. All of them face\nperson sits between H and F. A sits opposite to D. C sits\nneighbor of B. D is not an immediate neighbor of H. G is a"
+  },
+  {
+   "id": "2021-q70",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Which of the following statement is true about H?",
+   "options": {
+    "A": "H sits second to the left of F",
+    "B": "H faces B",
+    "C": "D sits third to the right of H",
+    "D": "E is not an immediate neighbor of H",
+    "E": "Both (b) and (d)\n14 Add\nnswer the given questions:\ninside. F sits third to the right of E. Only one\nthird to the left of G. C is not an immediate\nan immediate neighbour of E.\nhe one who sits third to the right of H?\nt of A?\nda247 | No. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (66-70): Study the following information to an\nEight persons sit around a circular table. All of them face\nperson sits between H and F. A sits opposite to D. C sits\nneighbor of B. D is not an immediate neighbor of H. G is a",
+   "explanation": "utions (71-73):"
+  },
+  {
+   "id": "2021-q71",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nAll Cloud are Rain.\nOnly a few Cloud are Water.\nConclusions:\nI. Some Water is Rain\nII. All Rain is Water",
+   "options": {
+    "A": "Both I and II follow",
+    "B": "Either I or II follows",
+    "C": "Only II follows.",
+    "D": "Only I follows.",
+    "E": "Neither I nor II follows"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-73): In each of the questions below\nconclusions. You have to take the given statements\ncommonly known facts. Read all the conclusions\nlogically follows from the given statements, disrega"
+  },
+  {
+   "id": "2021-q72",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nOnly a few Apple is Mango.\nSome Mango is Guava.\nConclusions:\nI. All Guava is Apple\nII. Some Guava is not Apple",
+   "options": {
+    "A": "Both I and II follow",
+    "B": "Either I or II follows",
+    "C": "Only II follows.",
+    "D": "Only I follows.",
+    "E": "Neither I nor II follows"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-73): In each of the questions below\nconclusions. You have to take the given statements\ncommonly known facts. Read all the conclusions\nlogically follows from the given statements, disrega"
+  },
+  {
+   "id": "2021-q73",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements:\nAll Green is Blue.\nAll Blue is Yellow.\nNo Blue is Pink.\nConclusions:\nI. No Green is Pink\nII. Some Yellow is not pink",
+   "options": {
+    "A": "Both I and II follow",
+    "B": "Either I or II follows",
+    "C": "Only II follows.",
+    "D": "Only I follows.",
+    "E": "Neither I nor II follows\nw are given some statements followed by some\nto be true even if they seem to be at variance with\nand then decide which of the given conclusions\narding commonly known facts. Give answer"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-73): In each of the questions below\nconclusions. You have to take the given statements\ncommonly known facts. Read all the conclusions\nlogically follows from the given statements, disrega"
+  },
+  {
+   "id": "2021-q74",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many pairs of letters are there in the word ‘CONDITION’, each of which have as many\nletters between them (both forward and backward direction) in the word as they have between them\naccording to English alphabetical order?",
+   "options": {
+    "A": "None",
+    "B": "Two",
+    "C": "Four",
+    "D": "Three",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "explanation": "Solutions (75-79):"
+  },
+  {
+   "id": "2021-q75",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If all consonants are replaced its next letter, then how many alphabets are repeated in the new\narrangement?",
+   "options": {
+    "A": "Four",
+    "B": "One",
+    "C": "Three",
+    "D": "Two",
+    "E": "None"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (75-79): Study the following arrangement carefully and answer the questions given below.\n@ E K & Y R © C A M ® U L $ V Q # P % S I W * O T ɸ G",
+   "explanation": "U"
+  },
+  {
+   "id": "2021-q76",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such symbols are there in the above arrangement each of which is immediately\npreceded by a consonant but not immediately followed by a Vowel?",
+   "options": {
+    "A": "None",
+    "B": "Four",
+    "C": "Two",
+    "D": "Three",
+    "E": "More than Four"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (75-79): Study the following arrangement carefully and answer the questions given below.\n@ E K & Y R © C A M ® U L $ V Q # P % S I W * O T ɸ G"
+  },
+  {
+   "id": "2021-q77",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way based on their position in the above\narrangement and so form a group. Which is the one that does not belong to that group?",
+   "options": {
+    "A": "ER&",
+    "B": "CUM",
+    "C": "L#V",
+    "D": "PW%",
+    "E": "SOW"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (75-79): Study the following arrangement carefully and answer the questions given below.\n@ E K & Y R © C A M ® U L $ V Q # P % S I W * O T ɸ G"
+  },
+  {
+   "id": "2021-q78",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such alphabets are there in the above arrangement each of which is immediately\npreceded and immediately followed by a symbol?",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Two",
+    "D": "Three",
+    "E": "More than three"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (75-79): Study the following arrangement carefully and answer the questions given below.\n@ E K & Y R © C A M ® U L $ V Q # P % S I W * O T ɸ G"
+  },
+  {
+   "id": "2021-q79",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following element is 10th to the right of the element which is 18th from the right end?",
+   "options": {
+    "A": "#",
+    "B": "P",
+    "C": "%",
+    "D": "S",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (75-79): Study the following arrangement carefully and answer the questions given below.\n@ E K & Y R © C A M ® U L $ V Q # P % S I W * O T ɸ G"
+  },
+  {
+   "id": "2021-q80",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If we form a meaningful word by the 3rd, 4th, 7th and 8th letter of the word ‘CONSISTENT”, then\nwhich of the following will be the first letter of the word thus formed. If more than one word is formed\nmark Y as your answer. If no meaningful word is formed, mark X as your answer?",
+   "options": {
+    "A": "X",
+    "B": "N",
+    "C": "Y",
+    "D": "S",
+    "E": "E"
+   },
+   "correctAnswer": "C",
+   "explanation": "Sent and Nest\nSolutions (81-85):"
+  },
+  {
+   "id": "2021-q81",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Who among the following sits 2nd to the left of F?",
+   "options": {
+    "A": "B",
+    "B": "H",
+    "C": "A",
+    "D": "D",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (81-85): Study the following information carefully and answer the questions given below.\nEight persons A, B, C, D, E, F, G and H sit in a row facing to the north direction but not necessarily in\nthe same order.\nB sits 3rd from the right end. Three persons sit between H and B. D is the only neighbour of F. E sits\nimmediate left of G, who sits 2nd to the right of A."
+  },
+  {
+   "id": "2021-q82",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Which of the following statement is true as per the given information?",
+   "options": {
+    "A": "Two persons sit between E and D",
+    "B": "A sits immediate right of C",
+    "C": "C sits at one of the extreme ends",
+    "D": "Both (a) and (c)",
+    "E": "All are true"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (81-85): Study the following information carefully and answer the questions given below.\nEight persons A, B, C, D, E, F, G and H sit in a row facing to the north direction but not necessarily in\nthe same order.\nB sits 3rd from the right end. Three persons sit between H and B. D is the only neighbour of F. E sits\nimmediate left of G, who sits 2nd to the right of A."
+  },
+  {
+   "id": "2021-q83",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Four of the following five are alike in a certain way and so\nform a group. Find the one who does not belong to that group?",
+   "options": {
+    "A": "C",
+    "B": "H",
+    "C": "G",
+    "D": "A",
+    "E": "B"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (81-85): Study the following information carefully and answer the questions given below.\nEight persons A, B, C, D, E, F, G and H sit in a row facing to the north direction but not necessarily in\nthe same order.\nB sits 3rd from the right end. Three persons sit between H and B. D is the only neighbour of F. E sits\nimmediate left of G, who sits 2nd to the right of A."
+  },
+  {
+   "id": "2021-q84",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Who among the following are immediate neighbours of G?",
+   "options": {
+    "A": "F",
+    "B": "C",
+    "C": "B",
+    "D": "E",
+    "E": "Both (c) and (d)"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (81-85): Study the following information carefully and answer the questions given below.\nEight persons A, B, C, D, E, F, G and H sit in a row facing to the north direction but not necessarily in\nthe same order.\nB sits 3rd from the right end. Three persons sit between H and B. D is the only neighbour of F. E sits\nimmediate left of G, who sits 2nd to the right of A."
+  },
+  {
+   "id": "2021-q85",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "What is the position of D with respect to G?",
+   "options": {
+    "A": "3rd to the left",
+    "B": "Immediate left",
+    "C": "2nd to the right",
+    "D": "3rd to the right",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (81-85): Study the following information carefully and answer the questions given below.\nEight persons A, B, C, D, E, F, G and H sit in a row facing to the north direction but not necessarily in\nthe same order.\nB sits 3rd from the right end. Three persons sit between H and B. D is the only neighbour of F. E sits\nimmediate left of G, who sits 2nd to the right of A."
+  },
+  {
+   "id": "2021-q86",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Five persons A, B, C, D and E arranged in a row. One person\nsits between A and D. C sits 3rd to the right of D. What is the positio",
+   "options": {
+    "A": "Immediate right",
+    "B": "2nd to the left",
+    "C": "Immediate left",
+    "D": "3rd to the right",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "explanation": "Solutions (87-89):"
+  },
+  {
+   "id": "2021-q87",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the shortest distance between Point A and Point H?",
+   "options": {
+    "A": "12m",
+    "B": "14m",
+    "C": "16m",
+    "D": "18m",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (87-89): Study the following information carefully and an\nPoint A is in 8m north of point B. Point C is in 4m east of point B.\nPoint F is in 5m north of Point E, which is 8m east of point D. Point\nis in 8m north of Point G."
+  },
+  {
+   "id": "2021-q88",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the direction of Point H with respect to Point D?",
+   "options": {
+    "A": "North-east",
+    "B": "North",
+    "C": "South-east",
+    "D": "North-west",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (87-89): Study the following information carefully and an\nPoint A is in 8m north of point B. Point C is in 4m east of point B.\nPoint F is in 5m north of Point E, which is 8m east of point D. Point\nis in 8m north of Point G."
+  },
+  {
+   "id": "2021-q89",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the shortest distance between Point F and Point C?",
+   "options": {
+    "A": "5m",
+    "B": "8m",
+    "C": "10m",
+    "D": "12m",
+    "E": "None of these\nsits between A and B. One person\non of A with respect to E?\nnswer the questions given below.\nPoint D is in 5m south of point C.\nF is in 4m west of point G. Point H\n. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (87-89): Study the following information carefully and an\nPoint A is in 8m north of point B. Point C is in 4m east of point B.\nPoint F is in 5m north of Point E, which is 8m east of point D. Point\nis in 8m north of Point G.",
+   "explanation": "utions (90-93):\nBoxes\nP\nV\nQ\nR\nU\nW\nT\nS"
+  },
+  {
+   "id": "2021-q90",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Which of the following box is placed immediate above box W?",
+   "options": {
+    "A": "S",
+    "B": "T",
+    "C": "Q",
+    "D": "U",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (90-93): Study the following information to answer the given questions:\nEight boxes are placed one above the other in a stack. Not more than two boxes are placed above box\nQ. Three boxes are placed between box Q and T. Two boxes are placed between box U and S, which is\nplaced below box T. Box U does not place immediate above box T. Box P is placed immediate above\nbox V. Box R is placed above box W but does not place above box V."
+  },
+  {
+   "id": "2021-q91",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "How many boxes are placed between P and R?",
+   "options": {
+    "A": "Four",
+    "B": "One",
+    "C": "Two",
+    "D": "Three",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (90-93): Study the following information to answer the given questions:\nEight boxes are placed one above the other in a stack. Not more than two boxes are placed above box\nQ. Three boxes are placed between box Q and T. Two boxes are placed between box U and S, which is\nplaced below box T. Box U does not place immediate above box T. Box P is placed immediate above\nbox V. Box R is placed above box W but does not place above box V."
+  },
+  {
+   "id": "2021-q92",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "The number of boxes are placed between Q and W is same as the number of boxes are placed\nbetween ____ and _____?",
+   "options": {
+    "A": "P, Q",
+    "B": "V, U",
+    "C": "R, S",
+    "D": "W, T",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (90-93): Study the following information to answer the given questions:\nEight boxes are placed one above the other in a stack. Not more than two boxes are placed above box\nQ. Three boxes are placed between box Q and T. Two boxes are placed between box U and S, which is\nplaced below box T. Box U does not place immediate above box T. Box P is placed immediate above\nbox V. Box R is placed above box W but does not place above box V."
+  },
+  {
+   "id": "2021-q93",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Which of the following box is placed immediate below box S?",
+   "options": {
+    "A": "V",
+    "B": "R",
+    "C": "P",
+    "D": "W",
+    "E": "None"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (90-93): Study the following information to answer the given questions:\nEight boxes are placed one above the other in a stack. Not more than two boxes are placed above box\nQ. Three boxes are placed between box Q and T. Two boxes are placed between box U and S, which is\nplaced below box T. Box U does not place immediate above box T. Box P is placed immediate above\nbox V. Box R is placed above box W but does not place above box V.",
+   "explanation": "utions (94-96):"
+  },
+  {
+   "id": "2021-q94",
+   "section": "Reasoning Ability",
+   "topic": "Inequalities",
+   "question": "Statements: M < N ≤ O < R = S < T\nConclusion I: M = O II: N < S",
+   "options": {
+    "A": "If only conclusion I follows.",
+    "B": "If only conclusion II follows.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If neither conclusion I nor II follows.",
+    "E": "If both conclusions I and II follow."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (94-96): In each of the questions below are given some statements followed by two\nconclusions. You have to take the given statements to be true even if they seem to be at variance with\ncommonly known facts. Read all the conclusions and then decide which of the given conclusions\nlogically follows from the given statements disregarding commonly known facts.",
+   "explanation": "I: M = O (False) II: N < S (True)"
+  },
+  {
+   "id": "2021-q95",
+   "section": "Reasoning Ability",
+   "topic": "Inequalities",
+   "question": "Statements: C ≥ D = E ≤ F < G ≤ H\nConclusion I: C ≥ F II: F > C",
+   "options": {
+    "A": "If only conclusion I follows.",
+    "B": "If only conclusion II follows.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If neither conclusion I nor II follows.",
+    "E": "If both conclusions I and II follow."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (94-96): In each of the questions below are given some statements followed by two\nconclusions. You have to take the given statements to be true even if they seem to be at variance with\ncommonly known facts. Read all the conclusions and then decide which of the given conclusions\nlogically follows from the given statements disregarding commonly known facts.",
+   "explanation": "I: C ≥ F (False) II: F > C (False)"
+  },
+  {
+   "id": "2021-q96",
+   "section": "Reasoning Ability",
+   "topic": "Inequalities",
+   "question": "Statements: S > U ≥ V = W ≤ X; W ≤ Y ≤ Z\nConclusion I: S > W II: U ≥ Y",
+   "options": {
+    "A": "If only conclusion I follows.",
+    "B": "If only conclusion II follows.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If neither conclusion I nor II follows.",
+    "E": "If both conclusions I and II follow."
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (94-96): In each of the questions below are given some statements followed by two\nconclusions. You have to take the given statements to be true even if they seem to be at variance with\ncommonly known facts. Read all the conclusions and then decide which of the given conclusions\nlogically follows from the given statements disregarding commonly known facts.",
+   "explanation": "I: S > W(True) II: U ≥ Y (False)\nSolutions (97-100):"
+  },
+  {
+   "id": "2021-q97",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the position of D with respect to A?",
+   "options": {
+    "A": "Immediate left",
+    "B": "3rd to the right",
+    "C": "Immediate right",
+    "D": "2nd to the left",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (97-100): Study the following information carefully\nTen persons sit in two parallel rows containing 5 persons in\nequal distance between adjacent persons. In the 1st row P, Q, R\nsouth. In the 2nd row A, B, C, D and E sit and all of them fac\norder.\nTwo persons sit between E and D, who sits diagonally opposi\nof R. C faces P but not an immediate neighbour of D. B sits to"
+  },
+  {
+   "id": "2021-q98",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following faces to T?",
+   "options": {
+    "A": "A",
+    "B": "D",
+    "C": "B",
+    "D": "Either (a) or (c)",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (97-100): Study the following information carefully\nTen persons sit in two parallel rows containing 5 persons in\nequal distance between adjacent persons. In the 1st row P, Q, R\nsouth. In the 2nd row A, B, C, D and E sit and all of them fac\norder.\nTwo persons sit between E and D, who sits diagonally opposi\nof R. C faces P but not an immediate neighbour of D. B sits to"
+  },
+  {
+   "id": "2021-q99",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and\nnot belong to that group?",
+   "options": {
+    "A": "T",
+    "B": "Q",
+    "C": "C",
+    "D": "B",
+    "E": "P"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (97-100): Study the following information carefully\nTen persons sit in two parallel rows containing 5 persons in\nequal distance between adjacent persons. In the 1st row P, Q, R\nsouth. In the 2nd row A, B, C, D and E sit and all of them fac\norder.\nTwo persons sit between E and D, who sits diagonally opposi\nof R. C faces P but not an immediate neighbour of D. B sits to"
+  },
+  {
+   "id": "2021-q100",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit between Q and T?",
+   "options": {
+    "A": "One",
+    "B": ", ‘then’ should be ‘than’ hence option (c) is also incorrect.\nS22. Ans.(e)\nSol. The highlighted phrase in the sentence is correct hence no improvement required is correct choice.\nS23. Ans.(c)\nSol. The correct replacement of the highlighted phrase is “has the skills” as the sentence follows the\nstructure of present tense. Moreover, the subject of the sentence is singular. Hence, option (c) is the\ncorrect choice.\nS24. Ans.(a)\nSol. The correct choice for the answer is option (a): Both II and III.\nStatement II is true because it is stated in the last paragraph of the passage that “humans, like other\nanimals, also evolved the option to freeze, or “play dead” in the face of a threat.”\nStatement III is true because in the first paragraph it says: Most noises we hear are delivered from our ear\nto an area of the brain devoted to analyzing a sound and breaking it into its component parts, such as gender, age,\nand tone; high or low; a brass, stringed or electric instrument — or several combined; a ribbit or a coo, and what\nanimal makes that sound.\nStatement I is incorrect because in the last paragraph it says “Humans and other animals scream for\nmany reasons — in joy, in surprise, in fear. “ This tells us that there can be many reasons for humans\nscreaming besides fear.\nHence, option (a) is the correct choice for the answer.\nS25. Ans.(b)\nSol. The correct choice for the answer is option (b): The scream one lets out when faced with danger holds\nan element of roughness which is crucial for letting others know of the possible danger.\nThis answer is found in the second paragraph where it says: This is especially true for screams when\nwe’re scared. These have a unique sound signature encompassed by the term “roughness.” This\nroughness is what serves to alert others to danger.\nThe rest of the options are not mentioned anywhere in the passage given. Therefore they cannot be\nconsidered for the answer.\nHence, option (b) is the correct choice for the answer.\nS26. Ans.(e)\nSol. The correct choice for the answer is option (e): Both II and III\nStatement II is false as the passage says: Since screaming takes quite a few muscles (probably a little less\nthan the 100 used for speaking), a person frozen in fear is rendered mute as well as immobile.\nStatement III is also false because it can be found in the article that: Research suggests when we scream\nin fear, the noise serves the dual purpose of sharpening our own focus in the face of a threat as well as of\nwarning others.\nThe facts present in the passage help us figure out why the statements II and III are false.\nHence, option (e) is the correct choice for the answer.\nS27. Ans.(c)\nSol. The correct choice for the answer is option (c): A certain part of the brain responsible for overlooking\nmuscle activity takes over other responses of the brain and forces every movement of the body to shut down,\nincluding speech.\nThe answer is found towards the end of the last paragraph: This happens involuntarily, when the\ncerebellum, the part of the brain that regulates muscle activity, overpowers other terrified brain responses and\nbasically shuts down all movement. Since screaming takes quite a few muscles (probably a little less than the 100\nused for speaking), a person frozen in fear is rendered mute as well as immobile.\nAll the other options are nowhere to be found in the above passage.\nHence, option (c) is the correct choice for the answer.\nS28. Ans.(a)\nSol. The correct choice for the answer is option (a): The brain\nprocesses the scream in a part which helps activate our fight or flight mode\nwhich then helps us become aware and scan the situation.\nThis answer is present in the second paragraph: A scream goes\nstraight from the ear to the amygdala, the part of the brain that processes\nfear and kickstarts the body’s fight-or-flight response. The sound jolts our\nbrains into increased alertness and analysis.\nHence, option (a) is the correct choice for the answer.\nS29. Ans.(b)\nSol. The correct choice for the answer is option (b): signals.\nTo signal means to convey information or instructions by means of a gesture, action, or sound.\nIndicate means to express an intention, opinion, or wish in an indirect way.\nHence, signals is the word most similar to indicates.\nTo announce means to make a formal public statement about a fact, occurrence, or intention.\nTo bargain means an agreement between two or more people or groups as to what each will do for the\nother.\nTo divide means to separate or be separated into parts.\nFlows mean the action or fact of moving along in a steady, continuous stream.\nS30. Ans.(d)\nSol. The correct choice for the answer is option (d): concentrate on.\nFocus on or concentrate on have similar meanings which can be explained as to give most of your\nattention to someone or something.\nThe rest of the phrases are not applicable because they all have different meanings. Hence, they cannot\nbe used to replace the given phrase.\nSolutions (31-35):\nBuilding Total Vacant Occupied\nFlats Flats Flats\nA 400 160 240\nB 460 120 340\nC 540 180 360\nD 600 220 380\nE 420 200 220\nS31. Ans.(c)\n(180+220) 2\nSol. Required percentage = ×100 = 66 % ≈ 67%\n(380+220) 3\nS32. Ans.(a)\n240+220 460\nSol. Required ratio = =\n180+220 400\n= 23 ∶ 20\nS33. Ans.(b)\n160+200\nSol. Average vacant flats in A and E = = 180\n2\n180\nRequired percentage = ×100 = 50%\n360\nS34. Ans.(d)\nSol. Required Difference = (460+600)−(400+540)\n= 1060−940 = 120\nS35. Ans.(c)\nSol. Required no. = 3×240+2×340 = 720+680\n= 1400\nS36. Ans.(c)\nSol. The pattern of the series is –\n0.2+2.5×1 = 2.7\n2.7+2.5×2 = 7.7\n7.7+2.5×3 = 15.2\n15.2+2.5×4 = 25.2\n25.2+2.5×5 = 37.7\nS37. Ans.(d)\nSol. The pattern of the series is –\n15×4 = 60\n60×3.5 = 210\n210×3 = 630\n630×2.5 = 1575\n1575×2 = 3150\nS38. Ans.(a)\nSol. The pattern of the series is –\n45+22 = 49\n49−32 = 40\n40+52 = 65\n65−72 = 16\n16+112 = 137\nS39. Ans.(b)\nSol. The pattern of the series is –\n4×2+1 = 9\n9×3+1 = 28\n28×4+1 = 113\n113×5+1 = 566\n566×6+1 = 3397\nS40. Ans.(b)\nSol. Pattern of series –\n\nSolutions (41-45):\nGroup X Group Y Group Z Total\nA 30 20 40 90\nB 40 25 15 80\nC 50 25 40 115\nTotal 120 70 95 285\nS41. Ans.(b)\nSol. Total students in group Y of all the classes = 70\nS42. Ans.(a)\n40\nSol. Required percentage = ×100 = 160%\n25\nS43. Ans.(a)\nSol. Total girls in group Y and Z together = 34−12 = 22\nTotal boys in group Y and Z together on class A = (90−3\nS44. Ans.(b)\nSol. Required difference = 120−95 = 25\nS45. Ans.(b)\n40+30\nSol. Average students in group X of class and B = =\n2\n35 7\nRequired ratio = =\n115 23\n= 750m\nS46. Ans.(a)\nSol. Let length of train A = 3x\nLength of train B = 5x\n5\nSpeed of train A = 72 × = 20 m/sec\n18\n5\nSpeed of train B = 54× = 15 m/sec\n18\nATQ,\n8𝑥\n= 16\n20+15\n⇒ x = 70\n∴ Length of train B = 5 × 70 = 350 m\nS47. Ans.(b)\n22\nSol. Perimeter of the circle = 2× ×28 = 176 𝑐𝑚\n7\nPerimeter of square = 176−32 = 144\n144\nSide of square = = 36\n4\nSo, area of square = 1296 𝑐𝑚2\n28 Add\n30)−22 = 38\n35\nda247 | No. 1 APP for Banking & SSC Preparation\nS48. Ans.(d)\nSol. Let speed of boat be x kmph\nATQ\n𝑥−1.5 = 10\n𝑥 = 11.5\nLet the distance be D.\n𝐷 𝐷\n+ = 46\n13 10\n𝐷 = 260 𝑘𝑚\nTotal distance travel by boat = 2×260 = 520\nS49. Ans.(e)\nSol. Let the amount be Rs x\nATQ\n𝑥×30100−𝑥×21100=432\n𝑥=𝑅𝑠 4800\nS50. Ans.(d)\nSol. Q got = 100x votes\nSo, P got = 50x votes\nTotal votes = 150x votes\nFor tie → Q’s votes = P’s votes = 75x\n⇒ 100x – 75x = 200\n⇒ x = 8\nTotal votes → 8 × 150 = 1200\nRequired number = 1200 × 8 = 9600\nS51. Ans.(c)\nSol. Let cost price of pen = 100x Rs.\n50\nSo, marked price of pen = 100x ×(1+ ) = 150𝑥 Rs.\n100\nAnd, selling price of pen = (150x – 100) Rs.\nATQ –\n(150x – 100) – 100x = 100\n50x = 200\nx = 4 Rs.\nSo, selling price of pen = (150 ×4−100) = 500 𝑅𝑠.\nS52. Ans.(a)\nSol. Ratio of milk to water in mixture = (120 – 20) : 20 =\n1\nTotal water in final mixture = 20 - 36× = 14 liters\n6\n1\nTotal milk in final mixture = 100 - 36× + 6 = 76 liters\n6\n76−14\nRequired percentage = ×100 = 81.67 = 82%\n76\n29 A\n5 : 1\nS53. Ans.(d)\nSol. Let investment of C = X Rs.\nATQ –\n𝑋×6 9000\n=\n(35000 ×12+40000×12+𝑋×6) 39000\nX = 45000 Rs.\nS54. Ans.(b)\nSol. Pipe (A +B) together fill the whole tank = 7 ×2 =\n100 5𝑥\nPipe C empty the whole tank in = 𝑥 × = hours\n40 2\nATQ –\n1 2 4\n− =\n14 5𝑥 105\nx = 12\nS55. Ans.(b)\nSol. Total present age of A and B = 30 ×2 = 60 𝑦𝑒𝑎𝑟𝑠\nLet four year ago age of A and C be 3x and 4x respecti\nATQ –\n(4x + 4) – (3x + 4) = 4\nx = 4 years\nPresent age of C = (4 ×4+4) = 20 years\nSo, sum of ages of A, B & C five years hence will be =\nS56. Ans.(d)\nSol. 512÷?×6= 192\n512×6\n?=\n192\n= 16\nS57. Ans.(e)\n48 4\nSol. ×625× =?\n100 3\n?= 400\nS58. Ans.(c)\nSol. 65%×480−?+175 = 350\n?= 137\nS59. Ans.(d)\n20 460\nSol. 45 + × ?=\n100 4\n?\n45 + = 115\n5\n? = 350\n14 ℎ𝑜𝑢𝑟𝑠\nively\n60 + 20 + 5 ×3 = 95 𝑦𝑒𝑎𝑟𝑠\nS50. Ans.(b)\n162\nSol. 4? ×2 =\n4\n√16\n256\n4? ×2 =\n2\n4? = 64\n4? = (4)3\n? = 3\nS61. Ans.(c)\nSol. 4 ×(? +120) = (8)3\n4 × ?= 512− 480\n32\n? =\n4\n? = 8\nS62. Ans.(a)\n56 13\nSol. +512 = ×4000\n? 100\n56\n= 520 − 512\n?\n? = 7\nS63. Ans.(e)\n51 7\nSol. + − ? = 4\n12 4\n51+21\n? = −4\n12\n? = 6 – 4 = 2\nS64. Ans.(d)\nSol. ? = 270-89 = 181\nS65. Ans.(c)\nSol. ? = 88 +288\n= 376\nSolutions (66-70):\n\nS66. Ans.(d)\nS67. Ans.(c)\nS68. Ans.(b)\nS69. Ans.(a)\nS70. Ans.(e)\nSolutions (71-73):\nS71. Ans.(d)\nSol.\nS72. Ans.(b)\nSol.\nS73. Ans.(a)\nSol.\nS74. Ans.(d)\nSol.\nSolutions (75-79):\nS75. Ans.(b)\nSol. U\n\nS76. Ans.(e)\nS77. Ans.(d)\nS78. Ans.(b)\nS79. Ans.(d)\nS80. Ans.(c)\nSol. Sent and Nest\nSolutions (81-85):\nS81. Ans.(a)\nS82. Ans.(d)\nS83. Ans.(a)\nS84. Ans.(e)\nS85. Ans.(c)\nS86. Ans.(a)\nSol.\nSolutions (87-89):\nS87. Ans.(c)\nS88. Ans.(a)\nS89. Ans.(b)\n\nSolutions (90-93):\nBoxes\nP\nV\nQ\nR\nU\nW\nT\nS\nS90. Ans.(d)\nS91. Ans.(c)\nS92. Ans.(b)\nS93. Ans.(e)\nSolutions (94-96):\nS94. Ans.(b)\nSol. I: M = O (False) II: N < S (True)\nS95. Ans.(c)\nSol. I: C ≥ F (False) II: F > C (False)\nS96. Ans.(a)\nSol. I: S > W(True) II: U ≥ Y (False)\nSolutions (97-100):\nS97. Ans.(c)\nS98. Ans.(a)\nS99. Ans.(d)\nS100. Ans.(a)",
+    "C": "None",
+    "D": "Two",
+    "E": "None of these\n20 Adda24\nand answer the questions given below.\neach row in such a way that there is an\nR, S and T sit and all of them face\nce north but not necessarily in the same\nite to S. E faces Q, who sits 3rd to the right\nthe left of A.\nso form a group. Find the one who does\n47 | No. 1 APP for Banking & SSC Preparation\nSolutions\nS1. Ans.(c)\nSol. The correct choice is option (c). In part (A), ‘despite of’ is incorrect as ‘despite’ is never followed\nby ‘of’.\nS2. Ans.(a)\nSol. The error lies in part (A) of the sentence. Here ‘recently’ should be ‘recent’ as we need adjective\nhere while ‘recently’ is adverb.\nS3. Ans.(b)\nSol. The error lies in part (C). Here ‘accept’ should be ‘except’. Accept is contextually incorrect in the\ngiven sentence.\naccept means to agree to take something that somebody offers you\nexcept means not including somebody/something; apart from the fact that\nS4. Ans.(c)\nSol. The error lies in part (C). Here ‘safety’ should be ‘safe’ as we need an adjective here for the noun\n‘place’.\nS5. Ans.(c)\nSol. The error lies in part (B). Here ‘happens’ should be replaced by ‘happen’ as to comply with the\nrule of subject verb agreement, we need plural verb for the plural subject (accidents).\nS6. Ans.(b)\nSol. The correct sequence of words is BAC. Therefore the correct sentence will be “His pleasant\nmanners and varied culture, not less than his artistic skill, contributed to render him popular.”\nS7. Ans.(a)\nSol. The correct sequence is ACB. Therefore the correct sentence\nwill be” It was fairly obvious that his prison stay, especially during\nthe pandemic, was detrimental to his well-being”\nS8. Ans.(d)\nSol. The correct sequence is CBA. Therefore the correct sentence\nwill be” To make matters worse, credible reports that some of the\nelectronic evidence gathered in this case could have been planted\nremotely by malware were never investigated”\nS9. Ans.(a)\nSol. The correct sequence is ACB. Therefore the correct sentence will be “We must understand mental\nhealth conditions for what they are and for how they are associated with disadvantages”\nS10. Ans.(d)\nSol. The correct sequence is BCA. Therefore the correct sentence will be “Aviation websites are abuzz\nwith reports of a rapid upgradation of aviation infrastructure in Tibet.”\nS11. Ans.(a)\nSol. The paragraph illustrates the importance of sleep just as nutrition and exercise is to maintain a\nhealthy body and mind. Therefore, the most suitable word for the given blank is ‘regular’ as it\ncontributes to the theme of the passage about addressing healthy sleep routines.\nRegular- recurring at uniform intervals.\nSystem- a set of things working together as parts of a mechanism or an interconnecting network; a\ncomplex whole.\nSeldom- not often; rarely\nactive- engaging or ready to engage in physically energetic pursuits.\nUnusual- not habitually or commonly occurring or done.\nS12. Ans.(d)\nSol. The given sentence contributes to the central theme of the paragraph which is about healthy\nsleeping habits by providing a statistical data of adults experiencing sleeping issues. Thus, the most\nsuitable word for the given blank is ‘suffers’. All the other words are either grammatically or\ncontextually incorrect.\nSuffers- experience or be subjected to (something bad or unpleasant).\nAddress- think about and begin to deal with (an issue or problem).\nIndicate- point out; show.\nResults- a favourable outcome of an undertaking or contest.\nRemarks- say something as a comment; mention.\nS13. Ans.(c)\nSol. The given paragraph mentions the harmful repercussions of sleep deprivation. Therefore, the most\nsuitable word for the given blank is ‘impacts.’\nImpacts- a marked effect or influence.\nAffect- Affect is usually a verb, and it means to impact or change.\nEffect- Effect is usually a noun that you would use to indicate the result of a change.\nObserves- notice or perceive (something) and register it as being significant.\nFacilitate- make (an action or process) easy or easier.\nS14. Ans.(b)\nSol. The most suitable word for the given blank is adequate which means ‘satisfactory or acceptable in\nquality or quantity’ as the passage refers to the harmful impacts on quality of life due to deprived sleep.\nAll the other words are contextually incorrect.\nAdditional- added, extra, or supplementary to what is already present or available\nAdvanced- modern and recently developed.\nAnticipated- regard as probable; expect or predict.\nBarely- only just; almost not.\nS15. Ans.(a)\nSol. A Modal verb is followed by another verb in the base form. Since ‘can’ is a modal verb, the main\nverb should be in its base form. This shortlists our options to ‘lead’ and ‘consist’. Lead means cause (a\nperson or animal) to go with one by holding them by the hand, a halter, a rope, etc. while moving\nforward; while consist means be composed or made up of. Hence. ‘lead’ is the most suitable word.\nIndicated- point out; show.\nTransformed- make a marked change in the form, nature, or appearance of.\nCaused- make (something, especially something bad) happen.\nS16. Ans.(e)\nSol. The given sentence of the passage mentions the conditions which further aggravate the condition\nof sleep deprivation. Thus, the most suitable word for the given blank is ‘chronic’ which means (of an\nillness) persisting for a long time or constantly recurring.\nAbsolute- not qualified or diminished in any way; total.\nDesperate- (of an act) tried in despair or when everything else has failed.\nDisability- a physical or mental condition that limits a person's movements, senses, or activities.\nEmotional- relating to a person's emotions.\nS17. Ans.(c)\nSol. The passage mentions that chronic sleep deprivation leads to all sorts of negative effects on\nphysical and social well-being. Hence, it is concluded by advising the readers to improve the quality\nof sleep if one wants to achieve a healthy lifestyle. Therefore the most suitable word for the given blank\nis ‘optimize’.\nOptimize- make the best or most effective use of (a situation or resource).\nRetrieval- the process of getting something back from somewhere.\nEstimate- roughly calculate or judge the value, number, quantity, or extent of.\nDecline- diminish in strength or quality; deteriorate.\nDegrade- lower the quality of; cause to deteriorate.\nS18. Ans.(d)\nSol. The most suitable word for the given blank is ‘improve’ which means make or become better. All\nthe other words are contextually incorrect.\nLower- less high in position.\nCorrupt- evil or morally depraved.\nAggregate- a whole formed by combining several separate elements.\nImpair- weaken or damage (something, especially a faculty or function).\nS19. Ans.(b)\nSol. The given highlighted phrase is incorrect. The sentence is in past continuous tense hence ‘operates’\nin statement is incorrect hence option (c) is also incorrect. In option (a), ‘has’ is incorrect because subject\n(establishments and factories) is plural here therefore option (d) is also incorrect. Hence correct choice\nis option (b).\nS20. Ans.(a)\nSol. The highlighted phrase in the statement is incorrect as sentence is in Past indefinite. In option (b),\n‘have’ is incorrect as subject (DCW) is singular. Option (c) is in Perfect continuous hence incorrect. In\nOption (d), ‘issue’ is incorrect as ‘has+v3’ is correct.\nS21. Ans.(d)\nSol. In the highlighted phrase ‘spend’ is incorrect because sentence is in past tense and third form of\nspend is ‘spent’ therefore option (b) is also incorrect. In option (a), ‘year’ should be ‘years’. In option"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (97-100): Study the following information carefully\nTen persons sit in two parallel rows containing 5 persons in\nequal distance between adjacent persons. In the 1st row P, Q, R\nsouth. In the 2nd row A, B, C, D and E sit and all of them fac\norder.\nTwo persons sit between E and D, who sits diagonally opposi\nof R. C faces P but not an immediate neighbour of D. B sits to"
+  }
+ ]
+}

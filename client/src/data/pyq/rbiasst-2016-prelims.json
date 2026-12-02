@@ -1,0 +1,1301 @@
+{
+ "id": "rbiasst-2016-prelims",
+ "questions": [
+  {
+   "id": "2016-q1",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is second to the right of U?",
+   "options": {
+    "A": "O",
+    "B": "Q",
+    "C": "T",
+    "D": "R",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2016-q2",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who is sitting third to the right of the one who is sitting second to the right of M?",
+   "options": {
+    "A": "P",
+    "B": "O",
+    "C": "U",
+    "D": "T",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2016-q3",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons are sitting between T and P, if counted anti clock-wise from P?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "None of these"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2016-q4",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the position of M with respect to T?",
+   "options": {
+    "A": "Second to the right",
+    "B": "Third to the left",
+    "C": "Second to the left",
+    "D": "Fifth to the right",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "explanation": "The correct use is ‘concluded, resorted’ where ‘concluded’ means to bring or come to an end and\n‘resorted’ means turn to and adopt (a course of action, especially an extreme or undesirable one) so as to\nresolve a difficult situation."
+  },
+  {
+   "id": "2016-q5",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who sits third to the left of Q?",
+   "options": {
+    "A": "M",
+    "B": "S",
+    "C": "T",
+    "D": "O",
+    "E": "None of these."
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2016-q6",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: All cocacola are mirinda.\nAll mirinda are fanta.\nSome fanta are dew.\nConclusions:\nI. All cocacola are fanta.\nII. Some dews are cocacola.",
+   "options": {
+    "A": "If only conclusions I follows.",
+    "B": "If only conclusions II follows.",
+    "C": "If either I or II follows.",
+    "D": "If neither I nor II follows.",
+    "E": "If both I and II follow."
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (6-10): In each question below are\nnumbered I and II. You have to take the three give\nvariance from commonly known facts and then\nfollows from the three statements disregarding co"
+  },
+  {
+   "id": "2016-q7",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: Some honda are ford.\nAll ford are fiat.\nSome fiat are bmw.\nConclusions:\nI. Some ford are bmw.\nII. Some fiat are honda.",
+   "options": {
+    "A": "If only conclusions I follows.",
+    "B": "If only conclusions II follows.",
+    "C": "If either I or II follows.",
+    "D": "If neither I nor II follows.",
+    "E": "If both I and II follow."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (6-10): In each question below are\nnumbered I and II. You have to take the three give\nvariance from commonly known facts and then\nfollows from the three statements disregarding co"
+  },
+  {
+   "id": "2016-q8",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: Some apache are pulser.\nSome pulser are yamaha.\nSome yamaha are duke.\nConclusions:\nI. some apache are yamaha.\nII. Some pulser are duke.",
+   "options": {
+    "A": "If only conclusions I follows.",
+    "B": "If only conclusions II follows.",
+    "C": "If either I or II follows.",
+    "D": "If neither I nor II follows.",
+    "E": "If both I and II follow."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-10): In each question below are\nnumbered I and II. You have to take the three give\nvariance from commonly known facts and then\nfollows from the three statements disregarding co"
+  },
+  {
+   "id": "2016-q9",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: Some wallets are bags.\nSome bags are leather.\nAll purses are leather.\nConclusions:\nI. some purse are bags.\nII. Some purse are wallet.",
+   "options": {
+    "A": "If only conclusions I follows.",
+    "B": "If only conclusions II follows.",
+    "C": "If either I or II follows.",
+    "D": "If neither I nor II follows.",
+    "E": "If both I and II follow."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-10): In each question below are\nnumbered I and II. You have to take the three give\nvariance from commonly known facts and then\nfollows from the three statements disregarding co",
+   "explanation": "tant Pre 2016 (Solutions)"
+  },
+  {
+   "id": "2016-q10",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: All windows are operating.\nAll dos are operating.\nSome operating are processing.\nConclusions:\nI. Some processing are windows.\nII. No processing are window.\nthree statements followed by two conclusions\nen statements to be true even if they seem to be at\ndecide which of the given conclusions logically\nommonly known facts. Give answer",
+   "options": {
+    "A": "If only conclusions I follows.",
+    "B": "If only conclusions II follows.",
+    "C": "If either I or II follows.",
+    "D": "If neither I nor II follows.",
+    "E": "If both I and II follow."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (6-10): In each question below are\nnumbered I and II. You have to take the three give\nvariance from commonly known facts and then\nfollows from the three statements disregarding co",
+   "explanation": "Directions (11 - 15):\nDays Plays\nMon A\nTue F\nWed B\nThu D\nFri G\nSat C\nSun E"
+  },
+  {
+   "id": "2016-q11",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Play D will be held on which day?",
+   "options": {
+    "A": "Monday",
+    "B": "Tuesday",
+    "C": "Wednesday",
+    "D": "Thursday",
+    "E": "Saturday"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (11-15): Study the given information carefully and answer the given questions:\nSeven plays – A, B, C, D, E, F and G are to be held on seven consecutive days (starting on Monday and ending\non Sunday) not necessarily in the same order. Only one play can be held on one day. Only two plays will be\nheld after play G. Only two plays will be held between play F and play G. Only three plays will be held\nbetween play B and play E. Play B will not be held on Sunday. Play A will be held before play D and play C.\nPlay C will be held after play D (not necessarily immediately after)."
+  },
+  {
+   "id": "2016-q12",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which play will be held immediately after play C?",
+   "options": {
+    "A": "Play E",
+    "B": "Play F",
+    "C": "Play B",
+    "D": "Play G",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (11-15): Study the given information carefully and answer the given questions:\nSeven plays – A, B, C, D, E, F and G are to be held on seven consecutive days (starting on Monday and ending\non Sunday) not necessarily in the same order. Only one play can be held on one day. Only two plays will be\nheld after play G. Only two plays will be held between play F and play G. Only three plays will be held\nbetween play B and play E. Play B will not be held on Sunday. Play A will be held before play D and play C.\nPlay C will be held after play D (not necessarily immediately after)."
+  },
+  {
+   "id": "2016-q13",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which play will be held on Monday?",
+   "options": {
+    "A": "Play F",
+    "B": "Play B",
+    "C": "Play E",
+    "D": "Play D",
+    "E": "Play A"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (11-15): Study the given information carefully and answer the given questions:\nSeven plays – A, B, C, D, E, F and G are to be held on seven consecutive days (starting on Monday and ending\non Sunday) not necessarily in the same order. Only one play can be held on one day. Only two plays will be\nheld after play G. Only two plays will be held between play F and play G. Only three plays will be held\nbetween play B and play E. Play B will not be held on Sunday. Play A will be held before play D and play C.\nPlay C will be held after play D (not necessarily immediately after)."
+  },
+  {
+   "id": "2016-q14",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If all seven plays are held in the alphabetical order of their names starting on Monday and\nending on Sunday, the positions of how many will remain unchanged as compared to the original\nschedule?",
+   "options": {
+    "A": "Three",
+    "B": "More than three",
+    "C": "One",
+    "D": "None",
+    "E": "Two"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (11-15): Study the given information carefully and answer the given questions:\nSeven plays – A, B, C, D, E, F and G are to be held on seven consecutive days (starting on Monday and ending\non Sunday) not necessarily in the same order. Only one play can be held on one day. Only two plays will be\nheld after play G. Only two plays will be held between play F and play G. Only three plays will be held\nbetween play B and play E. Play B will not be held on Sunday. Play A will be held before play D and play C.\nPlay C will be held after play D (not necessarily immediately after)."
+  },
+  {
+   "id": "2016-q16",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following is exactly midway between the tenth\nelement from the left end?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "1",
+    "D": "",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (16-20): Answer the following questions referring\nsequence given below:\nX N 5 C Z 2 $ PA B 1 Q 3 Y N O 9 L 6 M 4 ~ F 7 I"
+  },
+  {
+   "id": "2016-q17",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many letters are there in the above sequence which\nnumber and immediately followed by a consonant?",
+   "options": {
+    "A": "None",
+    "B": "one",
+    "C": "Two",
+    "D": "Three",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (16-20): Answer the following questions referring\nsequence given below:\nX N 5 C Z 2 $ PA B 1 Q 3 Y N O 9 L 6 M 4 ~ F 7 I",
+   "explanation": "5CZ ,3YN"
+  },
+  {
+   "id": "2016-q18",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What should come in place of the question mark (?) in the fol\n?, 2AC, Q$, 1NA",
+   "options": {
+    "A": "5$X",
+    "B": "CPN",
+    "C": "ZP5",
+    "D": "5$Q",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (16-20): Answer the following questions referring\nsequence given below:\nX N 5 C Z 2 $ PA B 1 Q 3 Y N O 9 L 6 M 4 ~ F 7 I",
+   "explanation": "5$X"
+  },
+  {
+   "id": "2016-q19",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following is the eleventh element to the right of\nend in the above sequence?",
+   "options": {
+    "A": "9",
+    "B": "1",
+    "C": "M",
+    "D": "4",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (16-20): Answer the following questions referring\nsequence given below:\nX N 5 C Z 2 $ PA B 1 Q 3 Y N O 9 L 6 M 4 ~ F 7 I",
+   "explanation": "R=11th\nL=2nd\n_________\nL=13th => Q"
+  },
+  {
+   "id": "2016-q20",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If both the halves of the above sequence are written in\nreverse order, which will be the sixth element to the right of the\nsixteenth element from the right end?",
+   "options": {
+    "A": "4",
+    "B": "~",
+    "C": "O",
+    "D": "N",
+    "E": "None of these\ng to the symbol-letter-number\nelement from the right and fifth\nare immediately preceded by a\nllowing sequence?\nthe second element from the left"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (16-20): Answer the following questions referring\nsequence given below:\nX N 5 C Z 2 $ PA B 1 Q 3 Y N O 9 L 6 M 4 ~ F 7 I"
+  },
+  {
+   "id": "2016-q23",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: G≥F>A=C<D, A=B≥E<H\nConclusions: I. A≤G II. D>E",
+   "options": {
+    "A": "Only I is true",
+    "B": "Only II is true",
+    "C": "If either I or II follow",
+    "D": "If neither I or II follow",
+    "E": "If both I and II follow"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (21-25): Study the following informatio",
+   "explanation": "G≥F>A=C=B≥E<H<D"
+  },
+  {
+   "id": "2016-q24",
+   "section": "Reasoning Ability",
+   "topic": "Number Series",
+   "question": "What should be placed in place of question\nalways true.",
+   "options": {
+    "A": "=, >, ≥",
+    "B": "=, <, ≥",
+    "C": "=, >,<",
+    "D": "=, >, ≤",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (21-25): Study the following informatio",
+   "explanation": "B ≤ A = N > K ≥ S"
+  },
+  {
+   "id": "2016-q26",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is second to the left of O?",
+   "options": {
+    "A": "E",
+    "B": "I",
+    "C": "B",
+    "D": "Other than those given as options",
+    "E": "A"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (26-30): Study the following information carefully\nbelow:\nSeven persons, A, E, I, O, U, B and C are sitting in a straight line facing\norder.) U sits third from the right end. E sits third to the right of C, w\nor A, who sits third to the left of O, who is an immediate neighbour\non the immediate left of I. Neither E nor B sits at any end of the line.\nI and U but that person is neither C nor B."
+  },
+  {
+   "id": "2016-q27",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following sit at the ends of the rows?",
+   "options": {
+    "A": "C and O",
+    "B": "I and E",
+    "C": "A and O",
+    "D": "Can’t be determined",
+    "E": "Other than those given as options"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (26-30): Study the following information carefully\nbelow:\nSeven persons, A, E, I, O, U, B and C are sitting in a straight line facing\norder.) U sits third from the right end. E sits third to the right of C, w\nor A, who sits third to the left of O, who is an immediate neighbour\non the immediate left of I. Neither E nor B sits at any end of the line.\nI and U but that person is neither C nor B."
+  },
+  {
+   "id": "2016-q28",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following sits third to the left of E?",
+   "options": {
+    "A": "I",
+    "B": "C",
+    "C": "A",
+    "D": "Can’t be determined",
+    "E": "Other than those given as options"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (26-30): Study the following information carefully\nbelow:\nSeven persons, A, E, I, O, U, B and C are sitting in a straight line facing\norder.) U sits third from the right end. E sits third to the right of C, w\nor A, who sits third to the left of O, who is an immediate neighbour\non the immediate left of I. Neither E nor B sits at any end of the line.\nI and U but that person is neither C nor B."
+  },
+  {
+   "id": "2016-q29",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the position of I with respect to C?",
+   "options": {
+    "A": "Second to the left",
+    "B": "Third to the left",
+    "C": "Fourth to the right",
+    "D": "Fifth to the right",
+    "E": "Other than those given as options"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (26-30): Study the following information carefully\nbelow:\nSeven persons, A, E, I, O, U, B and C are sitting in a straight line facing\norder.) U sits third from the right end. E sits third to the right of C, w\nor A, who sits third to the left of O, who is an immediate neighbour\non the immediate left of I. Neither E nor B sits at any end of the line.\nI and U but that person is neither C nor B."
+  },
+  {
+   "id": "2016-q30",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following statements is true?",
+   "options": {
+    "A": "I sits on the immediate left of A",
+    "B": "The person who sits exactly between I and U is C.",
+    "C": "The person who sits exactly between C and A is B.",
+    "D": "Only (b) and (c) are true",
+    "E": "None is true\ny and answer the questions given\nnorth (but not necessarily in the same\nwho is not an immediate neighbor of I\nof C. U sits between O and E, who sits\n. There is only one person sit between"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (26-30): Study the following information carefully\nbelow:\nSeven persons, A, E, I, O, U, B and C are sitting in a straight line facing\norder.) U sits third from the right end. E sits third to the right of C, w\nor A, who sits third to the left of O, who is an immediate neighbour\non the immediate left of I. Neither E nor B sits at any end of the line.\nI and U but that person is neither C nor B."
+  },
+  {
+   "id": "2016-q31",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such pairs of letters are there in the word INTEREST each of which has as many\nletters between them in the word as in the English alphabetical series?",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Two",
+    "D": "Three",
+    "E": "More than three"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2016-q32",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many meaningful English words can be formed with the letters ABTI using all the letters,\nand each letter only once in each word?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "None",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "explanation": "ABTI→BAIT"
+  },
+  {
+   "id": "2016-q33",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following pairs sits at the extreme ends of the row?",
+   "options": {
+    "A": "OD",
+    "B": "AD",
+    "C": "NA",
+    "D": "DN",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (33-34): Study the following information carefully and answer the given question:\nThere are six letter O, R, U, D, N and A which are arranged in a particular manner such that A is placed\nfourth to the left of N. O is not placed immediately next to either A or N. Both letters R and U are placed\nimmediately next to O. D is not at the left end of the row.",
+   "explanation": "A R O U N D or A U O R N D"
+  },
+  {
+   "id": "2016-q34",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following meaningful words will be formed after arrangement?",
+   "options": {
+    "A": "DAROUN",
+    "B": "ARDOUN",
+    "C": "AROUND",
+    "D": "ARUNOD",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (33-34): Study the following information carefully and answer the given question:\nThere are six letter O, R, U, D, N and A which are arranged in a particular manner such that A is placed\nfourth to the left of N. O is not placed immediately next to either A or N. Both letters R and U are placed\nimmediately next to O. D is not at the left end of the row.",
+   "explanation": "Meaningful word is AROUND"
+  },
+  {
+   "id": "2016-q35",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In a row of 25 persons, Ronaldo is twelfth from the right. If there are five persons between\nRonaldo and Rivaldo, who is on the right side of Ronaldo, what is the position of Rivaldo from the\nleft?",
+   "options": {
+    "A": "21",
+    "B": "19",
+    "C": "20",
+    "D": "18",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "explanation": "here Ronaldo is 12th from the right,\ntherefore, the position of Rivaldo is 14 + 5 + 1"
+  },
+  {
+   "id": "2016-q36",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "If Ratio of male and female come in PVR theatre to watch movies is 4 : 7. Then find the\ndifference between number of male to number of female come in PVR theatre to watch movie.",
+   "options": {
+    "A": "448",
+    "B": "784",
+    "C": "224",
+    "D": "336",
+    "E": "360\n𝟏𝟎𝟎"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (36-40): Pie-chart given below shows number of persons come to watch movies in five\ndifferent theaters. Study the data carefully and answer the following questions.\nTotal person = 4400\nLive\n14%\nCinema\n24%\nPVR\nDT\n28%\n18%\nInox\n16%",
+   "explanation": "Total person came to PVR theatre\n28\n= ×4400 = 1232\n100\n(7–4)\nRequired value = ×1232 = 336\ni.e. 14th from the left.\n= 20th from the left."
+  },
+  {
+   "id": "2016-q37",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "‘Cinema’ theatre shows three movies. 25% of person watch Padmavat, % of person watch\n𝟑\npadman and remaining watch ‘College Diaries’. Find the average number of person who watch\nPadmavat and College Diaries.",
+   "options": {
+    "A": "340",
+    "B": "352",
+    "C": "368",
+    "D": "374",
+    "E": "382\n𝟓𝟎 𝟐𝟎𝟎"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (36-40): Pie-chart given below shows number of persons come to watch movies in five\ndifferent theaters. Study the data carefully and answer the following questions.\nTotal person = 4400\nLive\n14%\nCinema\n24%\nPVR\nDT\n28%\n18%\nInox\n16%",
+   "explanation": "Total person come in Cinema theatre\n24\n= ×4400 = 1056\n100\n100\n1 [25+(100 –25– )]\nRequired value = × 3 ×1056\n2 100\n1 200\n= × ×1056 = 352\n200 3"
+  },
+  {
+   "id": "2016-q38",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "% of the person came in DT cinema bought popcorn. % of the person bought pepsi and\n𝟑 𝟑\nremaining person bought both the items. Find the total number of person who bought atmost one\nitem?",
+   "options": {
+    "A": "726",
+    "B": "583",
+    "C": "440",
+    "D": "550",
+    "E": "660"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (36-40): Pie-chart given below shows number of persons come to watch movies in five\ndifferent theaters. Study the data carefully and answer the following questions.\nTotal person = 4400\nLive\n14%\nCinema\n24%\nPVR\nDT\n28%\n18%\nInox\n16%",
+   "explanation": "Total person come in DT theatre\n18\n= ×4400 = 792\n100\n50 200 792\nRequired value = [ + ]× = 660\n3 3 100"
+  },
+  {
+   "id": "2016-q39",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Find the difference between the person w\nperson who visit LIVE & INOX theatre together?",
+   "options": {
+    "A": "462",
+    "B": "484",
+    "C": "506",
+    "D": "352",
+    "E": "528"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (36-40): Pie-chart given below shows number of persons come to watch movies in five\ndifferent theaters. Study the data carefully and answer the following questions.\nTotal person = 4400\nLive\n14%\nCinema\n24%\nPVR\nDT\n28%\n18%\nInox\n16%",
+   "explanation": "Required value = ×4400\n100\n12\n= ×4400 = 528\n100"
+  },
+  {
+   "id": "2016-q40",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Person come to DT theatre is what percent",
+   "options": {
+    "A": "50%\n200",
+    "B": "%\n3",
+    "C": "75%\n250",
+    "D": "%\n3\n400",
+    "E": "%\n3"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (36-40): Pie-chart given below shows number of persons come to watch movies in five\ndifferent theaters. Study the data carefully and answer the following questions.\nTotal person = 4400\nLive\n14%\nCinema\n24%\nPVR\nDT\n28%\n18%\nInox\n16%",
+   "explanation": "Required% = ×100 = 75%\n24"
+  },
+  {
+   "id": "2016-q41",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "18, 55, 167, 504, ?, 4553",
+   "options": {
+    "A": "1216",
+    "B": "1516",
+    "C": "1520",
+    "D": "1816",
+    "E": "1220"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (41-45): What will come in the place\nseries?",
+   "explanation": "Pattern is\n18 × 3 + 1 = 55\n55 × 3 + 2 = 167\n167 × 3 + 3 = 504\n504 × 3 + 4 = 1516"
+  },
+  {
+   "id": "2016-q42",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "279, 294, 324, 369, 429, ?",
+   "options": {
+    "A": "504",
+    "B": "520",
+    "C": "564",
+    "D": "604",
+    "E": "524"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (41-45): What will come in the place\nseries?",
+   "explanation": "Pattern is"
+  },
+  {
+   "id": "2016-q43",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "10, 26, 50, 110, 320, ?",
+   "options": {
+    "A": "825",
+    "B": "1245",
+    "C": "1065",
+    "D": "1265",
+    "E": "1625\nwho visit Cinema and DT theatre together to the\nof the person who come to Cinema theatre?\nof the question mark (?) in the following number"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (41-45): What will come in the place\nseries?",
+   "explanation": "Pattern is"
+  },
+  {
+   "id": "2016-q44",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "286, 142, ?, 34, 16, 7",
+   "options": {
+    "A": "54",
+    "B": "70",
+    "C": "60",
+    "D": "64",
+    "E": "50"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (41-45): What will come in the place\nseries?",
+   "explanation": "Pattern is\n286 142 70 34\n−1 = 142, −1 = 70, −1 = 34, −1 = 16\n2 2 2 2"
+  },
+  {
+   "id": "2016-q45",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "200, 320, 464, 613, 786, 964 , ?",
+   "options": {
+    "A": "1284",
+    "B": "1066",
+    "C": "1166",
+    "D": "1612",
+    "E": "1264"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (41-45): What will come in the place\nseries?",
+   "explanation": "Pattern is"
+  },
+  {
+   "id": "2016-q46",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "𝟏𝟖𝟕 ×(𝟒𝟐)𝟐–𝟐𝟐𝟎% 𝐨𝐟 𝟑𝟖𝟎 = 𝟐𝟓% 𝐨𝐟 ?\n𝟑𝟓𝟕",
+   "options": {
+    "A": "330",
+    "B": "358",
+    "C": "342",
+    "D": "352",
+    "E": "362"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (46-55): What should come in place of",
+   "explanation": "187 ×(42)2–22×38 = ?\n357 4\n11 ?\n×42×42 –22×38 =\n21 4\n22 (42 – 38) × 4 = ?\n? = 352"
+  },
+  {
+   "id": "2016-q47",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "44 × 46 – 160% of 950 = √𝟒𝟒𝟏 × ?",
+   "options": {
+    "A": "14",
+    "B": "24",
+    "C": "18",
+    "D": "28",
+    "E": "26"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (46-55): What should come in place of",
+   "explanation": "44 × 46 – 160% of 950 = 21 × ?\n2024 – 1520 = 21 × ?\n504\n?= = 24\n21"
+  },
+  {
+   "id": "2016-q48",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "2744 – 1418 + 1756 – 1956 = ? + 986",
+   "options": {
+    "A": "110",
+    "B": "120",
+    "C": "140",
+    "D": "150",
+    "E": "180"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (46-55): What should come in place of",
+   "explanation": "? = 1126 – 986 = 140"
+  },
+  {
+   "id": "2016-q49",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "77% of 150 + 37.5% of 260 = ?% of 284",
+   "options": {
+    "A": "75",
+    "B": "65",
+    "C": "55",
+    "D": "45",
+    "E": "85\nquestion mark (?) in the following questions?\n𝟏 𝟐 𝟏 𝟓 𝟏 𝟏"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (46-55): What should come in place of",
+   "explanation": "77% × 150 + 37.5% × 260 = ?% × 284\n115.5 + 97.5 = ?% × 284\n213\n×100 =?\n284\n? = 75"
+  },
+  {
+   "id": "2016-q50",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "𝟕 +𝟗 –𝟒 =?–𝟓 +𝟔 +𝟑\n𝟔 𝟑 𝟐 𝟔 𝟐 𝟔",
+   "options": {
+    "A": "8\n1",
+    "B": "8\n2\n1",
+    "C": "8\n3\n3",
+    "D": "8\n4\n2",
+    "E": "8\n3"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (46-55): What should come in place of",
+   "explanation": "?= (7+9 –4+5 –6 –3)+( + – + – – ) =\n6 3 2 6 2 6"
+  },
+  {
+   "id": "2016-q51",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "𝟐𝟓 ×𝟐𝟕 ÷𝟒𝟑 ×𝟖𝟒 ÷𝟏𝟔𝟑 = 𝟐?",
+   "options": {
+    "A": "5",
+    "B": "4",
+    "C": "8",
+    "D": "6",
+    "E": "9"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (46-55): What should come in place of",
+   "explanation": "25×27×84\n= 2?\n43×163\n2? =\n212×212\n= 26\n26×212\n⇒ ? = 6\n1 1\n8+ = 8\n2 2"
+  },
+  {
+   "id": "2016-q52",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "√𝟓𝟕𝟔×√𝟔𝟓𝟔𝟏 =?×√𝟏𝟏𝟔𝟔𝟒",
+   "options": {
+    "A": "15",
+    "B": "18",
+    "C": "21",
+    "D": "24",
+    "E": "28"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (46-55): What should come in place of",
+   "explanation": "√576×√6561 =?×√11664\n⇒ ? × 108 = 24 × 81\n24×81\n⇒?= = 18\n108"
+  },
+  {
+   "id": "2016-q53",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "𝟑𝟎𝟔 × 𝟒𝟖𝟑 ÷ 𝟔𝟑 =?𝟐\n𝟔𝟗 𝟑𝟒 𝟐𝟓",
+   "options": {
+    "A": "25",
+    "B": "21",
+    "C": "6",
+    "D": "5",
+    "E": "7\n𝟏"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (46-55): What should come in place of",
+   "explanation": "306 × 483 × 25 =?2\n69 34 63\n⇒? ² = 25\n⇒ ? = 5"
+  },
+  {
+   "id": "2016-q54",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "𝟎.𝟒×𝟐𝟐𝟎÷𝟒𝟖×𝟏𝟖 =? ×(𝟏𝟑𝟑𝟏)𝟑",
+   "options": {
+    "A": "3",
+    "B": "6",
+    "C": "9",
+    "D": "2",
+    "E": "4"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (46-55): What should come in place of",
+   "explanation": "=? ×11\n48\n⇒ ? = 3"
+  },
+  {
+   "id": "2016-q55",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "22.5% of 120 + 47.5% of 360 = ? × 11",
+   "options": {
+    "A": "19",
+    "B": "14",
+    "C": "15",
+    "D": "16",
+    "E": "18"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (46-55): What should come in place of"
+  },
+  {
+   "id": "2016-q56",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Difference between 40% of y and 20% of x is 270 whereas difference between 40% of x and\n20% of y is zero. Find the sum of ‘x’ and ‘y’ ?",
+   "options": {
+    "A": "1250",
+    "B": "1400",
+    "C": "1200",
+    "D": "1350",
+    "E": "1500"
+   },
+   "correctAnswer": "D",
+   "explanation": "y− x = 270\n100 100\n⇒ 2y – x = 1350 …(i)\n40 20\nand x– y = 0\n100 100\n2x – y = 0 …(ii)\nOn solving (i) & (ii)\nx = 450\ny = 900\nRequired sum = 1350"
+  },
+  {
+   "id": "2016-q57",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Speed of Satish is 40% of speed of Aman. Aman covers 2340 m in 18 seconds. Find in how much\ntime Satish can cover 468 m.",
+   "options": {
+    "A": "8 seconds",
+    "B": "9 seconds",
+    "C": "10 seconds",
+    "D": "11 seconds",
+    "E": "12 seconds"
+   },
+   "correctAnswer": "B",
+   "explanation": "Speed of Aman = = 130 m/s\n18\n40\nSpeed of Satish = ×130 = 52 m/s\n100\n468\nTime taken by Satish = = 9 seconds\n52"
+  },
+  {
+   "id": "2016-q58",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A retailer buys article A and markup it 20 % above its cost price. At the time of sale if he gave\n10% discount instead of 20% and he gets Rs. 4.8 more. Find the cost price of the article A.",
+   "options": {
+    "A": "100",
+    "B": "80",
+    "C": "60",
+    "D": "40",
+    "E": "50"
+   },
+   "correctAnswer": "D",
+   "explanation": "Let C.P. of A = x\nMarked price of article = 1.2x\nATQ,\nS1.2x × 0.9 – 1.2x × 0.8 = 4.8\nS1.2x × 0.1 = 4.8\nx = 40"
+  },
+  {
+   "id": "2016-q59",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A boatman can cover a river of 60 km length and came back at its initial point in 4.5 hrs. If\nspeed of boat is thrice than that of the speed of stream then find the speed (in kmph) of boat?",
+   "options": {
+    "A": "10",
+    "B": "30",
+    "C": "20",
+    "D": "60",
+    "E": "25"
+   },
+   "correctAnswer": "B",
+   "explanation": "Let, speed of stream = x\nSpeed of boat = 3x\nATQ,\n60 60\n+ = 4.5\n3x+x 3x−x\n60 60\n+ = 4.5\n4x 2x\n15 30\n+ = 4.5\nx x\n⇒ x = 10\nSpeed of boat = 30 km/hr"
+  },
+  {
+   "id": "2016-q60",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Area of a given circle is 616 m². Perimeter of a rectangle is same as perimeter of circle. Find\nthe diagonal (in m) of the rectangle if length of rectangle is 20% more than the breadth of the\nrectangle.",
+   "options": {
+    "A": "2√59",
+    "B": "2√62",
+    "C": "4√61",
+    "D": "4√15",
+    "E": "2√65"
+   },
+   "correctAnswer": "C",
+   "explanation": "πr² = 616\n⇒ r = 14 m\nPerimeter of rectangle = Perimeter of circle\n22\n= 2πr = 2× ×14 = 88\n7\nAnd,\n2(ℓ + b) = 88\n(1.2b + b) = 44\nS2.2b=44\nb = 20\nℓ = 24\nDiagonal = √202 +242 = √976 = 4√61m"
+  },
+  {
+   "id": "2016-q61",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A man can row 15 kmph in still water and it takes him 75 minutes to row to a place and back\nif the speed of current is 3 Kmph, then how far is the place?",
+   "options": {
+    "A": "9 km",
+    "B": "6 km",
+    "C": "12 km",
+    "D": "15 km",
+    "E": "13.5 km"
+   },
+   "correctAnswer": "A",
+   "explanation": "Speed downstream = (15+3) = 18 kmph\nSpeed upstream = (15−3) = 12 kmph\nLet the required distance be x km.\nx x 75\nThen, + =\n18 12 60\n5\n⇒ 2x+3x = ( ×36)\n4\n⇒ 5x = 45\n⇒ x = 9\nHence, the required distance is 9 km."
+  },
+  {
+   "id": "2016-q62",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "There are 5 multiple choice questions in an examination. How many sequences of answers are\npossible, if the first three questions have 4 choices each and the next two have 6 choices each?",
+   "options": {
+    "A": "2804",
+    "B": "3456",
+    "C": "7776",
+    "D": "2304",
+    "E": "1024"
+   },
+   "correctAnswer": "D",
+   "explanation": "Places: - - - - -\nDigits: 4 4 4 6 6\nTotal number of sequences = 4 × 4 × 4 × 6 × 6 = 2304."
+  },
+  {
+   "id": "2016-q63",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A bag has seven red, four white and three green balls while another bag has five red, six yellow\nand three blue balls. A bag is selected at random and a ball drawn out of it, then Find the probability\nthat the ball drawn is red.\n1",
+   "options": {
+    "A": "7\n3",
+    "B": "7\n2",
+    "C": "7",
+    "D": "1\n6",
+    "E": "7"
+   },
+   "correctAnswer": "B",
+   "explanation": "In this case we need to select the probability of choosing\n1\n=\n2\nSo the required probability\n1\n= (Red ball from bag 1 + Red ball from bag 2)\n2\n1 7 5 12 6 3\n= ( + ) = = =\n2 14 14 28 14 7"
+  },
+  {
+   "id": "2016-q64",
+   "section": "Quantitative Aptitude",
+   "topic": "Blood Relation",
+   "question": "Veer’s grandfather was 11 times older to him 6 years ago and he will be 3 times of veer’s age\n18 years from now. Six years hence form now, what will be the ratio of Veer’s age to that of his\ngrandfather?",
+   "options": {
+    "A": "5 : 11",
+    "B": "11 : 5",
+    "C": "4 : 15",
+    "D": "13 : 3",
+    "E": "3 : 13"
+   },
+   "correctAnswer": "E",
+   "explanation": "Let the Present age of Veer and his grandfather be x and\nATQ,\ny−6 11\n=\nx−6 1\n⇒ y−6 = 11x−66………(i)\nAnd,\ny+18 3\n=\nx+18 1\n⇒ y+18 = 3x+54…………(ii)\nOn solving (i) and (ii), We got\nx = 12 ;y = 72\n12+6 18 3\nRequired Ratio = = =\n72+6 78 13"
+  },
+  {
+   "id": "2016-q65",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "What will be the cost of fencing the rectangular field whose area is 486 sq. m. if the cost of\nfencing is Rs 11 per meter and length of the field is 50% more than the breadth of the field.",
+   "options": {
+    "A": "Rs 1100",
+    "B": "Rs 990",
+    "C": "Rs 880",
+    "D": "Rs 770",
+    "E": "Rs. 660"
+   },
+   "correctAnswer": "B",
+   "explanation": "Let ‘l’ be the length of field\nATQ, l = 1.5b\nl×b = 486\nS1.5b2 = 486\nb = 18\n⇒ l = 27\nCost of fencing = 2×(18+27)×11=Rs.990"
+  },
+  {
+   "id": "2016-q66",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Average of three numbers is 44. If ratio of smallest number to largest number is 8 : 15 while\nthe sum of smallest and second smallest number is 72, find the difference between second smallest\nnumber and smallest number ?",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "6",
+    "D": "8",
+    "E": "10"
+   },
+   "correctAnswer": "D",
+   "explanation": "Let the numbers are x, y and z (in ascending order)\nATQ,\nx + y + z = 44 × 3 = 132\nx + y = 72\n⇒ z = 60\n60\n⇒ x = ×8 = 32\n15\n⇒ y = 132 – 60 – 32 = 40\nRequired difference = 40 – 32 = 8\n8 Adda\none bag out of two given bags which will be\ny.\na247 | No. 1 APP for Banking & SSC Preparation"
+  },
+  {
+   "id": "2016-q67",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A mixture of 25 ℓ contains milk and water in the ratio 3 : 2. ‘x’ ℓ of water is added in mixture\nto make the ratio of milk and water as 1 : 1. After that ‘y’ ℓ of milk is added to make the proportion\nof milk and water same as in initial condition. Find ‘y’ is what percent more than ‘x’?",
+   "options": {
+    "A": "12.5%",
+    "B": "25%",
+    "C": "37.5%",
+    "D": "50%",
+    "E": "62.5%"
+   },
+   "correctAnswer": "D",
+   "explanation": "ATQ,\nInitially Quantity of milk\n3\n= ×25 = 15ℓ\n5\nInitially quantity of water\n2\n= ×25 = 10ℓ\n5\n‘x’ ℓ of water is added to make the ratio of milk and water 1 :\nquantity of water after adding ‘x’ ℓ water = 15ℓ.\n⇒ x = 15 – 10 = 5ℓ\nQuantity of total mixture now = 25 + 5 = 30ℓ.\n‘y’ ℓ of milk is added now to make the proportion of milk and\n3 15+𝑦\n⇒ =\n5 30+𝑦\n⇒ 90 + 3y = 75 + 5y\n2y = 90 – 75\ny = 7.5 ℓ\n7.5 –5 2.5\n𝑅𝑒𝑞𝑢𝑖𝑟𝑒𝑑 % = ×100 = ×100 = 50%\n5 5"
+  },
+  {
+   "id": "2016-q68",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Ratio of upstream speed to downstream speed is 1 : 11. If speed of boat is 30 km/hr. Find the\ndistance covered in upstream in 5 hours ? (in km)",
+   "options": {
+    "A": "66",
+    "B": "55",
+    "C": "25",
+    "D": "30",
+    "E": "40"
+   },
+   "correctAnswer": "C",
+   "explanation": "Let upstream speed = x\nDownstream speed = 11x\n1\n𝑆𝑝𝑒𝑒𝑑 𝑜𝑓 𝑏𝑜𝑎𝑡 = (𝑥+11𝑥) = 30\n2\n30×2\n⇒ 𝑥 = = 5\n12\n⇒ upstream speed = 5 km/hr\nDistance travelled in 5 hours in upstream = 5 × 5 = 25 km"
+  },
+  {
+   "id": "2016-q69",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Five year hence, average age of A, B and C is 27. Six years ago ratio of age of A and B is 6 : 7. B\nis 8 years younger than C. then, find the difference between C’s age and A’s age ?",
+   "options": {
+    "A": "14",
+    "B": "12",
+    "C": "10",
+    "D": "8",
+    "E": "6"
+   },
+   "correctAnswer": "C",
+   "explanation": "Let A’s age, B’s age and C’s age is a, b and c respectively\na + b + c = 3 × 27 – 15 = 81 − 15 = 66 …(i)\n𝑎 –6 6\n= ⇒ 7𝑎 –6𝑏 = 6 …(𝑖𝑖)\n𝑏 –6 7\nb = c – 8 …(iii)\nUse (i), (ii) & (iii)\n6𝑏+6\n+𝑏+𝑏 +8 = 66\n7\n6𝑏+𝑏+7𝑏+7𝑏+56\n= 66\n7\n20b = 66 × 7 – 62 = 400\nb = 20\na = 18\nc = 28\nRequired difference = 28 – 18 = 10 years\n9 Adda\n1 ⇒ Quantity of milk initially is same as\nwater same as before = 3 : 2\na247 | No. 1 APP for Banking & SSC Preparation"
+  },
+  {
+   "id": "2016-q70",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A retailer sold bat at 25% profit. Cost price of 5 bats is equal to cost price of 4 balls. On ball\nretailer earns 40% profit. If on selling one bat and one ball he earns Rs. 45 profit then find the cost\nprice of one ball.",
+   "options": {
+    "A": "Rs. 40",
+    "B": "Rs. 50",
+    "C": "Rs.90",
+    "D": "Rs.60",
+    "E": "Rs. 75"
+   },
+   "correctAnswer": "E",
+   "explanation": "Let C.P. of 1 bat = 4x\n𝑆.𝑃.𝑜𝑓 1 𝑏𝑎𝑡 = 4𝑥 ×1.25 = 5𝑥\n4𝑥×5\n𝐶.𝑃.𝑜𝑓 1 𝑏𝑎𝑙𝑙 = = 5𝑥\n4\nS.P. 1 ball = 5x × 1.4 =7x\nATQ,\n5x + 7x – 4x – 5x = 45\n3x = 45\nx = 15\ncost price of one ball = 15 × 5 = Rs. 75"
+  },
+  {
+   "id": "2016-q71",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following is true according to the story?",
+   "options": {
+    "A": "Haridatta had asked his son to give milk to the cobra because he himself was tired of doing it",
+    "B": "The cobra gave Haridatta a diamond everyday",
+    "C": "Haridatta’s son was greedy .",
+    "D": "Haridatta had no idea as to why the cobra had killed his son",
+    "E": "All are true"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (71-80): Read the following passage carefully and answer the given below it. Certain\nwords/phrases have been printed in bold to help you locate them while answering some of the\nquestions.\nLong ago, a Brahmin called Haridatta lived in a little village. He was a farmer but the piece of land he\ncultivated provided him with so little to survive on that he was very poor.\nOne day, unable to stand in the heat of the summer Sun, he went to rest for a while under a big tree on his\nland. Before he could stretch out on the ground, he saw a huge black cobra slithering out of an anthill\nnearby. The snake then spread his hood and swayed gracefully from side to side. Haridatta was astonished\nto see this and he thought, “This cobra must really be the god of this land. I have never seen or worshiped\nhim before, which is probably why I am not able to get anything from the land. From this day onwards, I\nwill worship him.” He hurried back to his home at once and returned with a glass full of milk. He poured it\ninto a bowl and turning to the anthill said, “O ruler of the land, I did not know you were living in this anthill.\nThat is why I have not paid my tribute to you. Please accept my apologies for this omission and accept this\nhumble offering.” He then placed the bowl of milk at the entrance of the anthill and left the place.\nThe next day when the Brahmin arrived to work on his land before the Sun rose, he found a gold coin in\nthe bowl he had left at the anthill. He was very happy indeed and from that day on, he made it a practice to\noffer the cobra milk in a bowl each day. The next morning he would collect a gold coin and leave.\nOne day Haridatta had to go to a neighbouring village on business. He asked his son to go to the anthill as\nusual and leave a bowl of milk for the cobra. The son did as he was told, but when he went to the same spot\nthe next day and collected the gold coin he thought, “This anthill must be full of gold. If I kill the cobra, I can\ncollect all the gold in an instant, instead of having to waste my time coming here everyday”. He then struck\nthe cobra with a big stick. The cobra deftly dodged the blow but bit Haridatta’s son with liis poisonous\nfangs. The boy soon died. When Haridatta returned to his village the next day, he heard how his son had\nmet his death. He realized at once that his son’s greed would probably have caused him to attack the cobra.\nThe Brahmin went to the anthill the day after his son’s cremation and offered milk to the cobra as usual.\nThis time, the cobra did not even come out of his hole. Instead he called out to Haridatta, “You have come\nhere for gold, forgetting that you have just lost a precious son and that you are in mourning. The reason for\nthis is pure greed. From today, there is no meaning to our relationship. I am going to give you a diamond\nas a final gift. But please don’t ever come back again.” He slithered away as the Brahmin watched.",
+   "explanation": "The passage says : Haridatta’s son killed snake because he thought the anthill must be full of gold and\nthus if he kills the cobra, he can collect all the gold in an instant, instead of having to waste his time coming\nhere everyday which clearly shows that he was greedy. Thus, (c) is the correct option."
+  },
+  {
+   "id": "2016-q72",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What was the cobra’s final gift to the Brahmin?",
+   "options": {
+    "A": "Venom",
+    "B": "A diamond",
+    "C": "A bite",
+    "D": "A gold coin",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (71-80): Read the following passage carefully and answer the given below it. Certain\nwords/phrases have been printed in bold to help you locate them while answering some of the\nquestions.\nLong ago, a Brahmin called Haridatta lived in a little village. He was a farmer but the piece of land he\ncultivated provided him with so little to survive on that he was very poor.\nOne day, unable to stand in the heat of the summer Sun, he went to rest for a while under a big tree on his\nland. Before he could stretch out on the ground, he saw a huge black cobra slithering out of an anthill\nnearby. The snake then spread his hood and swayed gracefully from side to side. Haridatta was astonished\nto see this and he thought, “This cobra must really be the god of this land. I have never seen or worshiped\nhim before, which is probably why I am not able to get anything from the land. From this day onwards, I\nwill worship him.” He hurried back to his home at once and returned with a glass full of milk. He poured it\ninto a bowl and turning to the anthill said, “O ruler of the land, I did not know you were living in this anthill.\nThat is why I have not paid my tribute to you. Please accept my apologies for this omission and accept this\nhumble offering.” He then placed the bowl of milk at the entrance of the anthill and left the place.\nThe next day when the Brahmin arrived to work on his land before the Sun rose, he found a gold coin in\nthe bowl he had left at the anthill. He was very happy indeed and from that day on, he made it a practice to\noffer the cobra milk in a bowl each day. The next morning he would collect a gold coin and leave.\nOne day Haridatta had to go to a neighbouring village on business. He asked his son to go to the anthill as\nusual and leave a bowl of milk for the cobra. The son did as he was told, but when he went to the same spot\nthe next day and collected the gold coin he thought, “This anthill must be full of gold. If I kill the cobra, I can\ncollect all the gold in an instant, instead of having to waste my time coming here everyday”. He then struck\nthe cobra with a big stick. The cobra deftly dodged the blow but bit Haridatta’s son with liis poisonous\nfangs. The boy soon died. When Haridatta returned to his village the next day, he heard how his son had\nmet his death. He realized at once that his son’s greed would probably have caused him to attack the cobra.\nThe Brahmin went to the anthill the day after his son’s cremation and offered milk to the cobra as usual.\nThis time, the cobra did not even come out of his hole. Instead he called out to Haridatta, “You have come\nhere for gold, forgetting that you have just lost a precious son and that you are in mourning. The reason for\nthis is pure greed. From today, there is no meaning to our relationship. I am going to give you a diamond\nas a final gift. But please don’t ever come back again.” He slithered away as the Brahmin watched.",
+   "explanation": "A diamond was the cobra’s final gift to the Brahmin."
+  },
+  {
+   "id": "2016-q73",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What did Haridatta think on seeing the cobra for the first time?",
+   "options": {
+    "A": "The cobra was divine and he would get gold coins from it if worshipped",
+    "B": "The cobra was the god of his land and had to be worshipped",
+    "C": "He was fearful of the cobra and ran away from the spot",
+    "D": "The cobra was responsible for his poverty",
+    "E": "None of the above"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (71-80): Read the following passage carefully and answer the given below it. Certain\nwords/phrases have been printed in bold to help you locate them while answering some of the\nquestions.\nLong ago, a Brahmin called Haridatta lived in a little village. He was a farmer but the piece of land he\ncultivated provided him with so little to survive on that he was very poor.\nOne day, unable to stand in the heat of the summer Sun, he went to rest for a while under a big tree on his\nland. Before he could stretch out on the ground, he saw a huge black cobra slithering out of an anthill\nnearby. The snake then spread his hood and swayed gracefully from side to side. Haridatta was astonished\nto see this and he thought, “This cobra must really be the god of this land. I have never seen or worshiped\nhim before, which is probably why I am not able to get anything from the land. From this day onwards, I\nwill worship him.” He hurried back to his home at once and returned with a glass full of milk. He poured it\ninto a bowl and turning to the anthill said, “O ruler of the land, I did not know you were living in this anthill.\nThat is why I have not paid my tribute to you. Please accept my apologies for this omission and accept this\nhumble offering.” He then placed the bowl of milk at the entrance of the anthill and left the place.\nThe next day when the Brahmin arrived to work on his land before the Sun rose, he found a gold coin in\nthe bowl he had left at the anthill. He was very happy indeed and from that day on, he made it a practice to\noffer the cobra milk in a bowl each day. The next morning he would collect a gold coin and leave.\nOne day Haridatta had to go to a neighbouring village on business. He asked his son to go to the anthill as\nusual and leave a bowl of milk for the cobra. The son did as he was told, but when he went to the same spot\nthe next day and collected the gold coin he thought, “This anthill must be full of gold. If I kill the cobra, I can\ncollect all the gold in an instant, instead of having to waste my time coming here everyday”. He then struck\nthe cobra with a big stick. The cobra deftly dodged the blow but bit Haridatta’s son with liis poisonous\nfangs. The boy soon died. When Haridatta returned to his village the next day, he heard how his son had\nmet his death. He realized at once that his son’s greed would probably have caused him to attack the cobra.\nThe Brahmin went to the anthill the day after his son’s cremation and offered milk to the cobra as usual.\nThis time, the cobra did not even come out of his hole. Instead he called out to Haridatta, “You have come\nhere for gold, forgetting that you have just lost a precious son and that you are in mourning. The reason for\nthis is pure greed. From today, there is no meaning to our relationship. I am going to give you a diamond\nas a final gift. But please don’t ever come back again.” He slithered away as the Brahmin watched.",
+   "explanation": "Haridatta was astonished to see this and he thought, “This cobra must really be the god of this land. I\nhave never seen or worshiped him before, which is probably why I am not able to get anything from the\nland.” So, (b) is the correct option."
+  },
+  {
+   "id": "2016-q74",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following is possibly the most appropriate title for the story?",
+   "options": {
+    "A": "The Cobra and The Brahmin",
+    "B": "The Foolish Brahmin",
+    "C": "The Brave Cobra",
+    "D": "Haridatta and His Son",
+    "E": "The Mourning Father"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (71-80): Read the following passage carefully and answer the given below it. Certain\nwords/phrases have been printed in bold to help you locate them while answering some of the\nquestions.\nLong ago, a Brahmin called Haridatta lived in a little village. He was a farmer but the piece of land he\ncultivated provided him with so little to survive on that he was very poor.\nOne day, unable to stand in the heat of the summer Sun, he went to rest for a while under a big tree on his\nland. Before he could stretch out on the ground, he saw a huge black cobra slithering out of an anthill\nnearby. The snake then spread his hood and swayed gracefully from side to side. Haridatta was astonished\nto see this and he thought, “This cobra must really be the god of this land. I have never seen or worshiped\nhim before, which is probably why I am not able to get anything from the land. From this day onwards, I\nwill worship him.” He hurried back to his home at once and returned with a glass full of milk. He poured it\ninto a bowl and turning to the anthill said, “O ruler of the land, I did not know you were living in this anthill.\nThat is why I have not paid my tribute to you. Please accept my apologies for this omission and accept this\nhumble offering.” He then placed the bowl of milk at the entrance of the anthill and left the place.\nThe next day when the Brahmin arrived to work on his land before the Sun rose, he found a gold coin in\nthe bowl he had left at the anthill. He was very happy indeed and from that day on, he made it a practice to\noffer the cobra milk in a bowl each day. The next morning he would collect a gold coin and leave.\nOne day Haridatta had to go to a neighbouring village on business. He asked his son to go to the anthill as\nusual and leave a bowl of milk for the cobra. The son did as he was told, but when he went to the same spot\nthe next day and collected the gold coin he thought, “This anthill must be full of gold. If I kill the cobra, I can\ncollect all the gold in an instant, instead of having to waste my time coming here everyday”. He then struck\nthe cobra with a big stick. The cobra deftly dodged the blow but bit Haridatta’s son with liis poisonous\nfangs. The boy soon died. When Haridatta returned to his village the next day, he heard how his son had\nmet his death. He realized at once that his son’s greed would probably have caused him to attack the cobra.\nThe Brahmin went to the anthill the day after his son’s cremation and offered milk to the cobra as usual.\nThis time, the cobra did not even come out of his hole. Instead he called out to Haridatta, “You have come\nhere for gold, forgetting that you have just lost a precious son and that you are in mourning. The reason for\nthis is pure greed. From today, there is no meaning to our relationship. I am going to give you a diamond\nas a final gift. But please don’t ever come back again.” He slithered away as the Brahmin watched.",
+   "explanation": "‘The Cobra and The Brahmin’ is the most appropriate title of the passage."
+  },
+  {
+   "id": "2016-q75",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why did Haridatta’s son try to kill the cobra?",
+   "options": {
+    "A": "The cobra had angered him through his behaviour",
+    "B": "The cobra was known to be poisonous and had killed several men in the village by biting them",
+    "C": "He believed that the anthill in which the cobra lived contained all the gold coins",
+    "D": "He thought the cobra would bite him if he went near it",
+    "E": "He did not like the fact that his father was wasting his time by feeding the cobra milk everyday"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (71-80): Read the following passage carefully and answer the given below it. Certain\nwords/phrases have been printed in bold to help you locate them while answering some of the\nquestions.\nLong ago, a Brahmin called Haridatta lived in a little village. He was a farmer but the piece of land he\ncultivated provided him with so little to survive on that he was very poor.\nOne day, unable to stand in the heat of the summer Sun, he went to rest for a while under a big tree on his\nland. Before he could stretch out on the ground, he saw a huge black cobra slithering out of an anthill\nnearby. The snake then spread his hood and swayed gracefully from side to side. Haridatta was astonished\nto see this and he thought, “This cobra must really be the god of this land. I have never seen or worshiped\nhim before, which is probably why I am not able to get anything from the land. From this day onwards, I\nwill worship him.” He hurried back to his home at once and returned with a glass full of milk. He poured it\ninto a bowl and turning to the anthill said, “O ruler of the land, I did not know you were living in this anthill.\nThat is why I have not paid my tribute to you. Please accept my apologies for this omission and accept this\nhumble offering.” He then placed the bowl of milk at the entrance of the anthill and left the place.\nThe next day when the Brahmin arrived to work on his land before the Sun rose, he found a gold coin in\nthe bowl he had left at the anthill. He was very happy indeed and from that day on, he made it a practice to\noffer the cobra milk in a bowl each day. The next morning he would collect a gold coin and leave.\nOne day Haridatta had to go to a neighbouring village on business. He asked his son to go to the anthill as\nusual and leave a bowl of milk for the cobra. The son did as he was told, but when he went to the same spot\nthe next day and collected the gold coin he thought, “This anthill must be full of gold. If I kill the cobra, I can\ncollect all the gold in an instant, instead of having to waste my time coming here everyday”. He then struck\nthe cobra with a big stick. The cobra deftly dodged the blow but bit Haridatta’s son with liis poisonous\nfangs. The boy soon died. When Haridatta returned to his village the next day, he heard how his son had\nmet his death. He realized at once that his son’s greed would probably have caused him to attack the cobra.\nThe Brahmin went to the anthill the day after his son’s cremation and offered milk to the cobra as usual.\nThis time, the cobra did not even come out of his hole. Instead he called out to Haridatta, “You have come\nhere for gold, forgetting that you have just lost a precious son and that you are in mourning. The reason for\nthis is pure greed. From today, there is no meaning to our relationship. I am going to give you a diamond\nas a final gift. But please don’t ever come back again.” He slithered away as the Brahmin watched.",
+   "explanation": "Haridatta’s son killed snake because he thought the anthill must be full of gold and thus if he kills the\ncobra, he can collect all the gold in an instant, instead of having to waste his time coming here everyday\nwhich clearly shows that he was greedy. Thus, (c) is the correct option."
+  },
+  {
+   "id": "2016-q76",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Humble",
+   "options": {
+    "A": "Rich",
+    "B": "Waste",
+    "C": "Meek",
+    "D": "Poor",
+    "E": "Low"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (71-80): Read the following passage carefully and answer the given below it. Certain\nwords/phrases have been printed in bold to help you locate them while answering some of the\nquestions.\nLong ago, a Brahmin called Haridatta lived in a little village. He was a farmer but the piece of land he\ncultivated provided him with so little to survive on that he was very poor.\nOne day, unable to stand in the heat of the summer Sun, he went to rest for a while under a big tree on his\nland. Before he could stretch out on the ground, he saw a huge black cobra slithering out of an anthill\nnearby. The snake then spread his hood and swayed gracefully from side to side. Haridatta was astonished\nto see this and he thought, “This cobra must really be the god of this land. I have never seen or worshiped\nhim before, which is probably why I am not able to get anything from the land. From this day onwards, I\nwill worship him.” He hurried back to his home at once and returned with a glass full of milk. He poured it\ninto a bowl and turning to the anthill said, “O ruler of the land, I did not know you were living in this anthill.\nThat is why I have not paid my tribute to you. Please accept my apologies for this omission and accept this\nhumble offering.” He then placed the bowl of milk at the entrance of the anthill and left the place.\nThe next day when the Brahmin arrived to work on his land before the Sun rose, he found a gold coin in\nthe bowl he had left at the anthill. He was very happy indeed and from that day on, he made it a practice to\noffer the cobra milk in a bowl each day. The next morning he would collect a gold coin and leave.\nOne day Haridatta had to go to a neighbouring village on business. He asked his son to go to the anthill as\nusual and leave a bowl of milk for the cobra. The son did as he was told, but when he went to the same spot\nthe next day and collected the gold coin he thought, “This anthill must be full of gold. If I kill the cobra, I can\ncollect all the gold in an instant, instead of having to waste my time coming here everyday”. He then struck\nthe cobra with a big stick. The cobra deftly dodged the blow but bit Haridatta’s son with liis poisonous\nfangs. The boy soon died. When Haridatta returned to his village the next day, he heard how his son had\nmet his death. He realized at once that his son’s greed would probably have caused him to attack the cobra.\nThe Brahmin went to the anthill the day after his son’s cremation and offered milk to the cobra as usual.\nThis time, the cobra did not even come out of his hole. Instead he called out to Haridatta, “You have come\nhere for gold, forgetting that you have just lost a precious son and that you are in mourning. The reason for\nthis is pure greed. From today, there is no meaning to our relationship. I am going to give you a diamond\nas a final gift. But please don’t ever come back again.” He slithered away as the Brahmin watched.",
+   "explanation": "Humble means having or showing a modest or low estimate of one's importance. So, meek is the word\nwhich is similar in meaning to it."
+  },
+  {
+   "id": "2016-q77",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Astonished",
+   "options": {
+    "A": "Petrified",
+    "B": "Upset",
+    "C": "Dazed",
+    "D": "Fearful",
+    "E": "Surprised"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (71-80): Read the following passage carefully and answer the given below it. Certain\nwords/phrases have been printed in bold to help you locate them while answering some of the\nquestions.\nLong ago, a Brahmin called Haridatta lived in a little village. He was a farmer but the piece of land he\ncultivated provided him with so little to survive on that he was very poor.\nOne day, unable to stand in the heat of the summer Sun, he went to rest for a while under a big tree on his\nland. Before he could stretch out on the ground, he saw a huge black cobra slithering out of an anthill\nnearby. The snake then spread his hood and swayed gracefully from side to side. Haridatta was astonished\nto see this and he thought, “This cobra must really be the god of this land. I have never seen or worshiped\nhim before, which is probably why I am not able to get anything from the land. From this day onwards, I\nwill worship him.” He hurried back to his home at once and returned with a glass full of milk. He poured it\ninto a bowl and turning to the anthill said, “O ruler of the land, I did not know you were living in this anthill.\nThat is why I have not paid my tribute to you. Please accept my apologies for this omission and accept this\nhumble offering.” He then placed the bowl of milk at the entrance of the anthill and left the place.\nThe next day when the Brahmin arrived to work on his land before the Sun rose, he found a gold coin in\nthe bowl he had left at the anthill. He was very happy indeed and from that day on, he made it a practice to\noffer the cobra milk in a bowl each day. The next morning he would collect a gold coin and leave.\nOne day Haridatta had to go to a neighbouring village on business. He asked his son to go to the anthill as\nusual and leave a bowl of milk for the cobra. The son did as he was told, but when he went to the same spot\nthe next day and collected the gold coin he thought, “This anthill must be full of gold. If I kill the cobra, I can\ncollect all the gold in an instant, instead of having to waste my time coming here everyday”. He then struck\nthe cobra with a big stick. The cobra deftly dodged the blow but bit Haridatta’s son with liis poisonous\nfangs. The boy soon died. When Haridatta returned to his village the next day, he heard how his son had\nmet his death. He realized at once that his son’s greed would probably have caused him to attack the cobra.\nThe Brahmin went to the anthill the day after his son’s cremation and offered milk to the cobra as usual.\nThis time, the cobra did not even come out of his hole. Instead he called out to Haridatta, “You have come\nhere for gold, forgetting that you have just lost a precious son and that you are in mourning. The reason for\nthis is pure greed. From today, there is no meaning to our relationship. I am going to give you a diamond\nas a final gift. But please don’t ever come back again.” He slithered away as the Brahmin watched.",
+   "explanation": "Astonished means greatly surprised or impressed. So, surprised is the word which is similar in\nmeaning to it."
+  },
+  {
+   "id": "2016-q78",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Stretch out",
+   "options": {
+    "A": "Lie-down",
+    "B": "Exercise",
+    "C": "Fall",
+    "D": "Elongate",
+    "E": "Extend out"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (71-80): Read the following passage carefully and answer the given below it. Certain\nwords/phrases have been printed in bold to help you locate them while answering some of the\nquestions.\nLong ago, a Brahmin called Haridatta lived in a little village. He was a farmer but the piece of land he\ncultivated provided him with so little to survive on that he was very poor.\nOne day, unable to stand in the heat of the summer Sun, he went to rest for a while under a big tree on his\nland. Before he could stretch out on the ground, he saw a huge black cobra slithering out of an anthill\nnearby. The snake then spread his hood and swayed gracefully from side to side. Haridatta was astonished\nto see this and he thought, “This cobra must really be the god of this land. I have never seen or worshiped\nhim before, which is probably why I am not able to get anything from the land. From this day onwards, I\nwill worship him.” He hurried back to his home at once and returned with a glass full of milk. He poured it\ninto a bowl and turning to the anthill said, “O ruler of the land, I did not know you were living in this anthill.\nThat is why I have not paid my tribute to you. Please accept my apologies for this omission and accept this\nhumble offering.” He then placed the bowl of milk at the entrance of the anthill and left the place.\nThe next day when the Brahmin arrived to work on his land before the Sun rose, he found a gold coin in\nthe bowl he had left at the anthill. He was very happy indeed and from that day on, he made it a practice to\noffer the cobra milk in a bowl each day. The next morning he would collect a gold coin and leave.\nOne day Haridatta had to go to a neighbouring village on business. He asked his son to go to the anthill as\nusual and leave a bowl of milk for the cobra. The son did as he was told, but when he went to the same spot\nthe next day and collected the gold coin he thought, “This anthill must be full of gold. If I kill the cobra, I can\ncollect all the gold in an instant, instead of having to waste my time coming here everyday”. He then struck\nthe cobra with a big stick. The cobra deftly dodged the blow but bit Haridatta’s son with liis poisonous\nfangs. The boy soon died. When Haridatta returned to his village the next day, he heard how his son had\nmet his death. He realized at once that his son’s greed would probably have caused him to attack the cobra.\nThe Brahmin went to the anthill the day after his son’s cremation and offered milk to the cobra as usual.\nThis time, the cobra did not even come out of his hole. Instead he called out to Haridatta, “You have come\nhere for gold, forgetting that you have just lost a precious son and that you are in mourning. The reason for\nthis is pure greed. From today, there is no meaning to our relationship. I am going to give you a diamond\nas a final gift. But please don’t ever come back again.” He slithered away as the Brahmin watched.",
+   "explanation": "Stretch out means to stretch oneself out on the ground. So, Lie-down is the word which is similar in\nmeaning to it."
+  },
+  {
+   "id": "2016-q79",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Deftly",
+   "options": {
+    "A": "Nimbly",
+    "B": "Artistically",
+    "C": "Skillfully",
+    "D": "Shallowly",
+    "E": "Sluggishly"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (71-80): Read the following passage carefully and answer the given below it. Certain\nwords/phrases have been printed in bold to help you locate them while answering some of the\nquestions.\nLong ago, a Brahmin called Haridatta lived in a little village. He was a farmer but the piece of land he\ncultivated provided him with so little to survive on that he was very poor.\nOne day, unable to stand in the heat of the summer Sun, he went to rest for a while under a big tree on his\nland. Before he could stretch out on the ground, he saw a huge black cobra slithering out of an anthill\nnearby. The snake then spread his hood and swayed gracefully from side to side. Haridatta was astonished\nto see this and he thought, “This cobra must really be the god of this land. I have never seen or worshiped\nhim before, which is probably why I am not able to get anything from the land. From this day onwards, I\nwill worship him.” He hurried back to his home at once and returned with a glass full of milk. He poured it\ninto a bowl and turning to the anthill said, “O ruler of the land, I did not know you were living in this anthill.\nThat is why I have not paid my tribute to you. Please accept my apologies for this omission and accept this\nhumble offering.” He then placed the bowl of milk at the entrance of the anthill and left the place.\nThe next day when the Brahmin arrived to work on his land before the Sun rose, he found a gold coin in\nthe bowl he had left at the anthill. He was very happy indeed and from that day on, he made it a practice to\noffer the cobra milk in a bowl each day. The next morning he would collect a gold coin and leave.\nOne day Haridatta had to go to a neighbouring village on business. He asked his son to go to the anthill as\nusual and leave a bowl of milk for the cobra. The son did as he was told, but when he went to the same spot\nthe next day and collected the gold coin he thought, “This anthill must be full of gold. If I kill the cobra, I can\ncollect all the gold in an instant, instead of having to waste my time coming here everyday”. He then struck\nthe cobra with a big stick. The cobra deftly dodged the blow but bit Haridatta’s son with liis poisonous\nfangs. The boy soon died. When Haridatta returned to his village the next day, he heard how his son had\nmet his death. He realized at once that his son’s greed would probably have caused him to attack the cobra.\nThe Brahmin went to the anthill the day after his son’s cremation and offered milk to the cobra as usual.\nThis time, the cobra did not even come out of his hole. Instead he called out to Haridatta, “You have come\nhere for gold, forgetting that you have just lost a precious son and that you are in mourning. The reason for\nthis is pure greed. From today, there is no meaning to our relationship. I am going to give you a diamond\nas a final gift. But please don’t ever come back again.” He slithered away as the Brahmin watched.",
+   "explanation": "Deftly means that sense of doing something both skillfully and quickly. So, Sluggishly is the word which\nis opposite in meaning to it."
+  },
+  {
+   "id": "2016-q80",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "In an instant",
+   "options": {
+    "A": "In lieu of",
+    "B": "Quickly",
+    "C": "At once",
+    "D": "One each day",
+    "E": "Speedily"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (71-80): Read the following passage carefully and answer the given below it. Certain\nwords/phrases have been printed in bold to help you locate them while answering some of the\nquestions.\nLong ago, a Brahmin called Haridatta lived in a little village. He was a farmer but the piece of land he\ncultivated provided him with so little to survive on that he was very poor.\nOne day, unable to stand in the heat of the summer Sun, he went to rest for a while under a big tree on his\nland. Before he could stretch out on the ground, he saw a huge black cobra slithering out of an anthill\nnearby. The snake then spread his hood and swayed gracefully from side to side. Haridatta was astonished\nto see this and he thought, “This cobra must really be the god of this land. I have never seen or worshiped\nhim before, which is probably why I am not able to get anything from the land. From this day onwards, I\nwill worship him.” He hurried back to his home at once and returned with a glass full of milk. He poured it\ninto a bowl and turning to the anthill said, “O ruler of the land, I did not know you were living in this anthill.\nThat is why I have not paid my tribute to you. Please accept my apologies for this omission and accept this\nhumble offering.” He then placed the bowl of milk at the entrance of the anthill and left the place.\nThe next day when the Brahmin arrived to work on his land before the Sun rose, he found a gold coin in\nthe bowl he had left at the anthill. He was very happy indeed and from that day on, he made it a practice to\noffer the cobra milk in a bowl each day. The next morning he would collect a gold coin and leave.\nOne day Haridatta had to go to a neighbouring village on business. He asked his son to go to the anthill as\nusual and leave a bowl of milk for the cobra. The son did as he was told, but when he went to the same spot\nthe next day and collected the gold coin he thought, “This anthill must be full of gold. If I kill the cobra, I can\ncollect all the gold in an instant, instead of having to waste my time coming here everyday”. He then struck\nthe cobra with a big stick. The cobra deftly dodged the blow but bit Haridatta’s son with liis poisonous\nfangs. The boy soon died. When Haridatta returned to his village the next day, he heard how his son had\nmet his death. He realized at once that his son’s greed would probably have caused him to attack the cobra.\nThe Brahmin went to the anthill the day after his son’s cremation and offered milk to the cobra as usual.\nThis time, the cobra did not even come out of his hole. Instead he called out to Haridatta, “You have come\nhere for gold, forgetting that you have just lost a precious son and that you are in mourning. The reason for\nthis is pure greed. From today, there is no meaning to our relationship. I am going to give you a diamond\nas a final gift. But please don’t ever come back again.” He slithered away as the Brahmin watched.",
+   "explanation": "In an instant means if something happens in an instant, it happens very rapidly. So, One each day is\nthe word which is opposite in meaning to it."
+  },
+  {
+   "id": "2016-q82",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "Once there lived a cunning fox who always ………… to ……….. others with his awful acts.",
+   "options": {
+    "A": "wished, cheating",
+    "B": "desired, betrayed",
+    "C": "thought, fooling",
+    "D": "tried, deceive",
+    "E": "longed, beaten"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (81-85): These sentences have two blanks, each blank indicating that something has\nbeen omitted. Choose the set of words for the blanks which best fits the meaning of the sentence, as\na whole.",
+   "explanation": "‘tried, deceive’ is the correct use because ‘to deceive’ is making the correct sense here which makes\nsentence structure grammatically correct."
+  },
+  {
+   "id": "2016-q83",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "I ……….. a friend named Raj who ……….. a horse ranch the city.",
+   "options": {
+    "A": "has, buys",
+    "B": "need, holds",
+    "C": "possess, runs",
+    "D": "have, owns",
+    "E": "got, sells"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (81-85): These sentences have two blanks, each blank indicating that something has\nbeen omitted. Choose the set of words for the blanks which best fits the meaning of the sentence, as\na whole.",
+   "explanation": "‘have, owns’ is the correct use because both the words when used together makes correct sense where\nown is used with a possessive to emphasize that someone or something belongs or relates to the person\nmentioned."
+  },
+  {
+   "id": "2016-q85",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "If criminals are…………….to join electoral fray, ………………is likely to increase.",
+   "options": {
+    "A": "compelled, brotherhood",
+    "B": "encouraged, harmony",
+    "C": "allowed, extortion",
+    "D": "deterred, corruption",
+    "E": "invited, voting"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (81-85): These sentences have two blanks, each blank indicating that something has\nbeen omitted. Choose the set of words for the blanks which best fits the meaning of the sentence, as\na whole.",
+   "explanation": "The correct use is ‘allowed, extortion’ where ‘extortion’ means the practice of obtaining something,\nespecially money, through force or threats.\nFor questions (86-90)\nSol. The correct sequence to form meaningful paragraph is BADEFC."
+  },
+  {
+   "id": "2016-q86",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the SECOND sentence after the rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "F",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (86-90): Rearrange the given six sentences A, B, C, D, E and F in a proper sequence so as\nto form a meaningful paragraph and then answer the given questions.\nA. He did whatever work was assigned to him and soon the lion became so fond of him that he promised to\ngive him a cart full of almonds as pension when he (the squirrel) retired.\nB. Once a squirrel joined the service of the King of the forest: the Lion.\nC. The squirrel had waited so long for this day but when he saw the almonds, he was seized with sadness\nas he realized that they were of no use to him now when he had lost all his teeth.\nD. However, he envied other squirrels in the forest because of their carefree life which he could not enjoy\nas he had to be by the King’s side all the time.\nE. He consoled himself with the thought that at the end of his career, he would receive a cart full of almonds,\na food that only a few squirrels got to taste in their lifetime.\nF. Finally the day came when it was time for him to retire and as promised the King gave a grand banquet\nin his honour and presented him with a cart full of almonds."
+  },
+  {
+   "id": "2016-q87",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the FIRST sentence after the rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "C",
+    "C": "B",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (86-90): Rearrange the given six sentences A, B, C, D, E and F in a proper sequence so as\nto form a meaningful paragraph and then answer the given questions.\nA. He did whatever work was assigned to him and soon the lion became so fond of him that he promised to\ngive him a cart full of almonds as pension when he (the squirrel) retired.\nB. Once a squirrel joined the service of the King of the forest: the Lion.\nC. The squirrel had waited so long for this day but when he saw the almonds, he was seized with sadness\nas he realized that they were of no use to him now when he had lost all his teeth.\nD. However, he envied other squirrels in the forest because of their carefree life which he could not enjoy\nas he had to be by the King’s side all the time.\nE. He consoled himself with the thought that at the end of his career, he would receive a cart full of almonds,\na food that only a few squirrels got to taste in their lifetime.\nF. Finally the day came when it was time for him to retire and as promised the King gave a grand banquet\nin his honour and presented him with a cart full of almonds."
+  },
+  {
+   "id": "2016-q88",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the FIFTH sentence after the rearrangement?",
+   "options": {
+    "A": "E",
+    "B": "D",
+    "C": "B",
+    "D": "F",
+    "E": "A"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (86-90): Rearrange the given six sentences A, B, C, D, E and F in a proper sequence so as\nto form a meaningful paragraph and then answer the given questions.\nA. He did whatever work was assigned to him and soon the lion became so fond of him that he promised to\ngive him a cart full of almonds as pension when he (the squirrel) retired.\nB. Once a squirrel joined the service of the King of the forest: the Lion.\nC. The squirrel had waited so long for this day but when he saw the almonds, he was seized with sadness\nas he realized that they were of no use to him now when he had lost all his teeth.\nD. However, he envied other squirrels in the forest because of their carefree life which he could not enjoy\nas he had to be by the King’s side all the time.\nE. He consoled himself with the thought that at the end of his career, he would receive a cart full of almonds,\na food that only a few squirrels got to taste in their lifetime.\nF. Finally the day came when it was time for him to retire and as promised the King gave a grand banquet\nin his honour and presented him with a cart full of almonds."
+  },
+  {
+   "id": "2016-q89",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the FOURTH sentence after the rearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "F",
+    "E": "E"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (86-90): Rearrange the given six sentences A, B, C, D, E and F in a proper sequence so as\nto form a meaningful paragraph and then answer the given questions.\nA. He did whatever work was assigned to him and soon the lion became so fond of him that he promised to\ngive him a cart full of almonds as pension when he (the squirrel) retired.\nB. Once a squirrel joined the service of the King of the forest: the Lion.\nC. The squirrel had waited so long for this day but when he saw the almonds, he was seized with sadness\nas he realized that they were of no use to him now when he had lost all his teeth.\nD. However, he envied other squirrels in the forest because of their carefree life which he could not enjoy\nas he had to be by the King’s side all the time.\nE. He consoled himself with the thought that at the end of his career, he would receive a cart full of almonds,\na food that only a few squirrels got to taste in their lifetime.\nF. Finally the day came when it was time for him to retire and as promised the King gave a grand banquet\nin his honour and presented him with a cart full of almonds."
+  },
+  {
+   "id": "2016-q90",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the SIXTH (LAST) sentence after the rearrangement?",
+   "options": {
+    "A": "C",
+    "B": "D",
+    "C": "A",
+    "D": "B",
+    "E": "E"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (86-90): Rearrange the given six sentences A, B, C, D, E and F in a proper sequence so as\nto form a meaningful paragraph and then answer the given questions.\nA. He did whatever work was assigned to him and soon the lion became so fond of him that he promised to\ngive him a cart full of almonds as pension when he (the squirrel) retired.\nB. Once a squirrel joined the service of the King of the forest: the Lion.\nC. The squirrel had waited so long for this day but when he saw the almonds, he was seized with sadness\nas he realized that they were of no use to him now when he had lost all his teeth.\nD. However, he envied other squirrels in the forest because of their carefree life which he could not enjoy\nas he had to be by the King’s side all the time.\nE. He consoled himself with the thought that at the end of his career, he would receive a cart full of almonds,\na food that only a few squirrels got to taste in their lifetime.\nF. Finally the day came when it was time for him to retire and as promised the King gave a grand banquet\nin his honour and presented him with a cart full of almonds."
+  }
+ ]
+}

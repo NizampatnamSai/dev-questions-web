@@ -39,12 +39,10 @@ SUBJECT_FILE = {'English Language': 'english', 'Quantitative Aptitude': 'quant',
 # letting anyone assume these are IBPS papers. This source also prints the
 # answer INLINE after each question ("Ans.(e)") instead of collecting solutions
 # at the back, which needs the inline parse path.
-INLINE_PAPERS = [
-    ('sbipo-2026-prelims-aug01', 'SBI PO Prelims 2026 — 1 Aug (Shift 1)', '2026',
-     'Memory-based · 1 Aug 2026', 'sbipo-2026-aug01-s1.pdf'),
-    ('sbipo-2026-prelims-aug02', 'SBI PO Prelims 2026 — 2 Aug (Shift 1)', '2026',
-     'Memory-based · 2 Aug 2026', 'sbipo-2026-aug02-s1.pdf'),
-]
+# The SBI PO 2026 papers moved to build_more_pyq.py, which knows SBI PO's
+# 40 / 30 / 30 split (this script's fixed 30 / 35 / 35 blueprint mislabelled
+# English Q31-40 as Quant).
+INLINE_PAPERS = []
 
 RRB_PAPERS = [
     ('rrbpo-2025-nov23', 'IBPS RRB PO Prelims 2025 — 23 Nov (Shift 1)', '2025', 'Memory-based · 23 Nov 2025', 'rrbpo-2025-nov23-s1.pdf'),
@@ -285,6 +283,9 @@ def emit(qs, ss, sec, year, pid=None):
 def main():
     doc = json.load(open(OUT))
     papers = []
+    # build_more_pyq.py adds the other exams' papers to the same index — keep them.
+    owned = ({p[0] for p in PAPERS} | {p[0] for p in SPLIT_PAPERS} | {p[0] for p in RRB_PAPERS})
+    others = [p for p in doc['papers'] if p['id'] not in owned]
     jobs = ([(p, lambda p=p: build(*p)) for p in PAPERS] +
             [((pid, name, year, shift), lambda y=year, i=pid: build_split(int(y), i))
              for pid, name, year, shift in SPLIT_PAPERS] +
@@ -319,7 +320,7 @@ def main():
             json.dump({'id': pid, 'questions': qlist}, fh, ensure_ascii=False, indent=1)
         print(f'{name:34} {len(qlist):3} Qs  keyless={len(nokey):2}  chart-flagged={flagged:2}  '
               f'unanswerable={len(unans)} {unans if unans else ""}')
-    doc['papers'] = papers
+    doc['papers'] = papers + others
     json.dump(doc, open(OUT, 'w'), ensure_ascii=False, indent=1)
     idx_kb = os.path.getsize(OUT) / 1024
     tot_kb = sum(os.path.getsize(f'{PAPER_DIR}{p["id"]}.json') for p in papers) / 1024

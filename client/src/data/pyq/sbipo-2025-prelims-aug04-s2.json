@@ -1,0 +1,1458 @@
+{
+ "id": "sbipo-2025-prelims-aug04-s2",
+ "questions": [
+  {
+   "id": "2025-q1",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Select the most appropriate option that can\nsubstitute the highlighted segment in the given\nsentence. If there is no need to substitute it, select ‘No\nreplacement required’.\nIf he would have studied harder, he might have passed\nthe exam.",
+   "options": {
+    "A": "If he studied harder",
+    "B": "If he would study harder",
+    "C": "If he had studied harder",
+    "D": "If he has studied harder",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "C",
+   "explanation": "This is a case of a third conditional sentence, which\ndescribes a hypothetical past situation.\nCorrect form:\nIf + past perfect, would/might have + past participle\n• “If he had studied harder, he might have passed the\nexam”\n• The original sentence incorrectly uses “would have” in\nthe if-clause, which is grammatically wrong.\nCorrect answer: (c)"
+  },
+  {
+   "id": "2025-q2",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Select the most appropriate option that can\nsubstitute the highlighted segment in the given\nsentence. If there is no need to substitute it, select ‘No\nreplacement required’.\nShe suggested that he goes to the doctor immediately.",
+   "options": {
+    "A": "that he go to the doctor",
+    "B": "that he gone to the doctor",
+    "C": "that he had go to the doctor",
+    "D": "that he went to doctor",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "A",
+   "explanation": "This sentence requires the subjunctive mood, often\nused after verbs like suggest, recommend, demand, etc.\nCorrect subjunctive structure:\nSubject + suggest that + subject + base verb\n→ She suggested that he go, not goes\nCorrect answer: (a)"
+  },
+  {
+   "id": "2025-q3",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the passage, what is a key finding from\nthe 2017 study involving individuals with hearing\nimpairments?",
+   "options": {
+    "A": "Most participants were unfamiliar with any form of sign\nlanguage.",
+    "B": "Regional and grammatically complex signs posed\nchallenges in comprehension.",
+    "C": "Participants showed greater preference for music\ntherapy over sign language.",
+    "D": "Urban participants understood signs better than rural\nparticipants.",
+    "E": "Sign language was entirely misunderstood without\nwritten translation."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (3-12): Read the following passage and\nanswer the given questions.\nOver the past two decades, research has emphasized the\nimportance of accessible communication and inclusive\nprograms for people with disabilities. The World Health\nOrganization (WHO) estimates that over 1.3 billion people\nglobally live with some form of disability, with\ncommunication barriers ranking among the most\nsignificant challenges.\nFor individuals who are deaf or hard of hearing, sign\nlanguage remains a primary communication tool. Studies\nfrom the National Institute on Deafness and Other\nCommunication Disorders show that early exposure to sign\nlanguage enhances cognitive skills, literacy, and social\nintegration. However, barriers such as a shortage of trained\ninterpreters and limited public awareness persist. In 2017,\na targeted study involving 20 individuals with hearing\nimpairments _________________________. Findings revealed that\nwhile basic signs were widely understood comprehension\ndropped when regional variations or complex grammatical\nstructures were used, pointing to the need for standardized\nlearning and broader public training.\nTo address these gaps, several disability-focused\nassociations have implemented bold initiatives, including\nlarge-scale sign language training for both disabled and\nnon-disabled individuals. This direct approach fosters\nmutual understanding and reduces social isolation.\nRecent research also highlights the growing role of music-\nbased interventions in disability support. While commonly\nassociated with auditory experiences, music therapy\nleverages rhythm, vibration, and movement to stimulate\naper Based on 4th August 2nd Shift\nmultiple senses. The Journal of Music Therapy reports that\ntactile vibrations from instruments—particularly\npercussion—can be felt and enjoyed by those with hearing\nimpairments. For individuals with mobility or cognitive\nchallenges, structured music activities improve\ncoordination, memory, and emotional well-being.\nMusic therapy extends beyond passive listening. Interactive\nmethods—such as drumming circles, rhythm exercises, and\nmovement-to-music sessions—encourage active\nengagement. Neurological studies indicate these activities\npromote neuroplasticity, strengthening brain connections\nand aiding rehabilitation for those adapting to long-term\ndisabilities.\nMany associations have joined international collaborations\nto share expertise on combining communication tools with\ncreative therapies. Global reports confirm that integrating\nsign language accessibility with music-based programs\nleads to measurable improvements in social participation,\nself-confidence, and mental health.\nIn conclusion, evidence strongly supports combining\naccessible communication with sensory-inclusive activities\nlike music therapy. By merging research-backed strategies\nwith community engagement, organizations can create\ninclusive environments that empower individuals with\ndisabilities to participate fully and thrive.",
+   "explanation": "The passage states:\n“...comprehension dropped when regional variations or\ncomplex grammatical structures were used...”\nOnly (b) reflects this accurately. Other options are either\nfalse or not mentioned.\nThe passage states that in the 2017 study, \"Findings revealed\nthat while basic signs were widely understood comprehension\ndropped when regional variations or complex grammatical\nstructures were used.\"\nThis directly matches option (b).\nOption (a) is wrong because the passage says basic signs\nwere widely understood, meaning most participants were\nfamiliar with them.\nOption (c) is incorrect — the study’s focus was on sign\nlanguage comprehension, not preference for music therapy.\nOption (d) is not mentioned anywhere in the passage.\nOption (e) is wrong because comprehension was not\nentirely absent; basic signs were understood.\n(b) Three\n(c) Four\n(d) Five\n(e) None of the above\nQ100. Choose the correct combination.\n(a) A - Nickel\n(b) E - Silver\n(c) D - Copper\n(d) C - Mercury\n(e) G - Gold\ntions"
+  },
+  {
+   "id": "2025-q4",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Identify the correct statements based on the\npassage:\n(I) Music therapy benefits only those with hearing\nimpairments.\n(II) Structured music-based activities aid memory and\nemotional well-being.\n(III) Communication barriers are among the most\nsignificant challenges for people with disabilities.",
+   "options": {
+    "A": "Only II",
+    "B": "I and II",
+    "C": "II and III",
+    "D": "I and III",
+    "E": "All I, II, and III"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (3-12): Read the following passage and\nanswer the given questions.\nOver the past two decades, research has emphasized the\nimportance of accessible communication and inclusive\nprograms for people with disabilities. The World Health\nOrganization (WHO) estimates that over 1.3 billion people\nglobally live with some form of disability, with\ncommunication barriers ranking among the most\nsignificant challenges.\nFor individuals who are deaf or hard of hearing, sign\nlanguage remains a primary communication tool. Studies\nfrom the National Institute on Deafness and Other\nCommunication Disorders show that early exposure to sign\nlanguage enhances cognitive skills, literacy, and social\nintegration. However, barriers such as a shortage of trained\ninterpreters and limited public awareness persist. In 2017,\na targeted study involving 20 individuals with hearing\nimpairments _________________________. Findings revealed that\nwhile basic signs were widely understood comprehension\ndropped when regional variations or complex grammatical\nstructures were used, pointing to the need for standardized\nlearning and broader public training.\nTo address these gaps, several disability-focused\nassociations have implemented bold initiatives, including\nlarge-scale sign language training for both disabled and\nnon-disabled individuals. This direct approach fosters\nmutual understanding and reduces social isolation.\nRecent research also highlights the growing role of music-\nbased interventions in disability support. While commonly\nassociated with auditory experiences, music therapy\nleverages rhythm, vibration, and movement to stimulate\naper Based on 4th August 2nd Shift\nmultiple senses. The Journal of Music Therapy reports that\ntactile vibrations from instruments—particularly\npercussion—can be felt and enjoyed by those with hearing\nimpairments. For individuals with mobility or cognitive\nchallenges, structured music activities improve\ncoordination, memory, and emotional well-being.\nMusic therapy extends beyond passive listening. Interactive\nmethods—such as drumming circles, rhythm exercises, and\nmovement-to-music sessions—encourage active\nengagement. Neurological studies indicate these activities\npromote neuroplasticity, strengthening brain connections\nand aiding rehabilitation for those adapting to long-term\ndisabilities.\nMany associations have joined international collaborations\nto share expertise on combining communication tools with\ncreative therapies. Global reports confirm that integrating\nsign language accessibility with music-based programs\nleads to measurable improvements in social participation,\nself-confidence, and mental health.\nIn conclusion, evidence strongly supports combining\naccessible communication with sensory-inclusive activities\nlike music therapy. By merging research-backed strategies\nwith community engagement, organizations can create\ninclusive environments that empower individuals with\ndisabilities to participate fully and thrive.",
+   "explanation": "Statement I is incorrect. The passage states that music\ntherapy helps individuals with mobility or cognitive\nchallenges as well:\n• \"For individuals with mobility or cognitive challenges,\nstructured music activities improve coordination,\nmemory, and emotional well-being.\"\n• Therefore, music therapy is not limited to people with\nhearing impairments.\n• Statement II is correct. As seen in the sentence above,\nmusic-based activities do support memory and\nemotional well-being.\n• Statement III is correct. The passage says:\n• \"Communication barriers ranking among the most\nsignificant challenges,\" confirming that this is a major\nconcern for people with disabilities.\nThus, only statements II and III are correct."
+  },
+  {
+   "id": "2025-q5",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What do neurological studies reveal about\ninteractive music-based therapy?",
+   "options": {
+    "A": "It helps build social bonds among caregivers and\nfamilies only.",
+    "B": "It decreases attention span and discourages repetitive\nlearning patterns.",
+    "C": "It strengthens brain connections and aids rehabilitation\nfor long-term disabilities.",
+    "D": "It causes overstimulation in individuals with sensory\nsensitivity.",
+    "E": "It encourages passive reflection and slower recovery\nprocesses."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (3-12): Read the following passage and\nanswer the given questions.\nOver the past two decades, research has emphasized the\nimportance of accessible communication and inclusive\nprograms for people with disabilities. The World Health\nOrganization (WHO) estimates that over 1.3 billion people\nglobally live with some form of disability, with\ncommunication barriers ranking among the most\nsignificant challenges.\nFor individuals who are deaf or hard of hearing, sign\nlanguage remains a primary communication tool. Studies\nfrom the National Institute on Deafness and Other\nCommunication Disorders show that early exposure to sign\nlanguage enhances cognitive skills, literacy, and social\nintegration. However, barriers such as a shortage of trained\ninterpreters and limited public awareness persist. In 2017,\na targeted study involving 20 individuals with hearing\nimpairments _________________________. Findings revealed that\nwhile basic signs were widely understood comprehension\ndropped when regional variations or complex grammatical\nstructures were used, pointing to the need for standardized\nlearning and broader public training.\nTo address these gaps, several disability-focused\nassociations have implemented bold initiatives, including\nlarge-scale sign language training for both disabled and\nnon-disabled individuals. This direct approach fosters\nmutual understanding and reduces social isolation.\nRecent research also highlights the growing role of music-\nbased interventions in disability support. While commonly\nassociated with auditory experiences, music therapy\nleverages rhythm, vibration, and movement to stimulate\naper Based on 4th August 2nd Shift\nmultiple senses. The Journal of Music Therapy reports that\ntactile vibrations from instruments—particularly\npercussion—can be felt and enjoyed by those with hearing\nimpairments. For individuals with mobility or cognitive\nchallenges, structured music activities improve\ncoordination, memory, and emotional well-being.\nMusic therapy extends beyond passive listening. Interactive\nmethods—such as drumming circles, rhythm exercises, and\nmovement-to-music sessions—encourage active\nengagement. Neurological studies indicate these activities\npromote neuroplasticity, strengthening brain connections\nand aiding rehabilitation for those adapting to long-term\ndisabilities.\nMany associations have joined international collaborations\nto share expertise on combining communication tools with\ncreative therapies. Global reports confirm that integrating\nsign language accessibility with music-based programs\nleads to measurable improvements in social participation,\nself-confidence, and mental health.\nIn conclusion, evidence strongly supports combining\naccessible communication with sensory-inclusive activities\nlike music therapy. By merging research-backed strategies\nwith community engagement, organizations can create\ninclusive environments that empower individuals with\ndisabilities to participate fully and thrive.",
+   "explanation": "The passage states:\n“Neurological studies indicate these activities promote\nneuroplasticity, strengthening brain connections and aiding\nrehabilitation...”\nThe relevant sentence in the passage is:\n\"Neurological studies indicate these activities promote\nneuroplasticity, strengthening brain connections and aiding\nrehabilitation for those adapting to long-term disabilities.\"\n• Option (c) accurately reflects this idea using\nparaphrased but contextually correct language.\n• Option (a) is incorrect because the passage does not\nlimit the benefit to caregivers and families.\n• Option (b) is directly contradicted by the evidence in\nthe passage.\n• Option (d) introduces an idea (overstimulation) not\nmentioned.\n• Option (e) misrepresents the therapy as passive,\nwhereas the passage emphasizes active engagement.\nCorrect answer: (c)"
+  },
+  {
+   "id": "2025-q6",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following is NOT a challenge\nmentioned in the passage regarding sign language\nadoption?",
+   "options": {
+    "A": "Overuse of sign language in non-disabled populations.",
+    "B": "Inconsistent understanding of regional sign variations.",
+    "C": "Lack of trained interpreters in communities.",
+    "D": "Limited public awareness of sign communication.",
+    "E": "Difficulty understanding complex grammar in signs."
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (3-12): Read the following passage and\nanswer the given questions.\nOver the past two decades, research has emphasized the\nimportance of accessible communication and inclusive\nprograms for people with disabilities. The World Health\nOrganization (WHO) estimates that over 1.3 billion people\nglobally live with some form of disability, with\ncommunication barriers ranking among the most\nsignificant challenges.\nFor individuals who are deaf or hard of hearing, sign\nlanguage remains a primary communication tool. Studies\nfrom the National Institute on Deafness and Other\nCommunication Disorders show that early exposure to sign\nlanguage enhances cognitive skills, literacy, and social\nintegration. However, barriers such as a shortage of trained\ninterpreters and limited public awareness persist. In 2017,\na targeted study involving 20 individuals with hearing\nimpairments _________________________. Findings revealed that\nwhile basic signs were widely understood comprehension\ndropped when regional variations or complex grammatical\nstructures were used, pointing to the need for standardized\nlearning and broader public training.\nTo address these gaps, several disability-focused\nassociations have implemented bold initiatives, including\nlarge-scale sign language training for both disabled and\nnon-disabled individuals. This direct approach fosters\nmutual understanding and reduces social isolation.\nRecent research also highlights the growing role of music-\nbased interventions in disability support. While commonly\nassociated with auditory experiences, music therapy\nleverages rhythm, vibration, and movement to stimulate\naper Based on 4th August 2nd Shift\nmultiple senses. The Journal of Music Therapy reports that\ntactile vibrations from instruments—particularly\npercussion—can be felt and enjoyed by those with hearing\nimpairments. For individuals with mobility or cognitive\nchallenges, structured music activities improve\ncoordination, memory, and emotional well-being.\nMusic therapy extends beyond passive listening. Interactive\nmethods—such as drumming circles, rhythm exercises, and\nmovement-to-music sessions—encourage active\nengagement. Neurological studies indicate these activities\npromote neuroplasticity, strengthening brain connections\nand aiding rehabilitation for those adapting to long-term\ndisabilities.\nMany associations have joined international collaborations\nto share expertise on combining communication tools with\ncreative therapies. Global reports confirm that integrating\nsign language accessibility with music-based programs\nleads to measurable improvements in social participation,\nself-confidence, and mental health.\nIn conclusion, evidence strongly supports combining\naccessible communication with sensory-inclusive activities\nlike music therapy. By merging research-backed strategies\nwith community engagement, organizations can create\ninclusive environments that empower individuals with\ndisabilities to participate fully and thrive.",
+   "explanation": "Analysis:\n(a) Overuse of sign language in non-disabled\npopulations – This is not mentioned at all in the passage.\nThe text promotes sign language training among both\ndisabled and non-disabled people as a positive and\ninclusive measure. So this is not a challenge and is therefore\nthe correct answer.\n(b) Inconsistent understanding of regional sign\nvariations – The passage discusses how comprehension\ndrops when regional variations are introduced. This is\nmentioned.\n(c) Lack of trained interpreters in communities – The\npassage states that a shortage of trained interpreters\nremains a barrier. This is mentioned.\n(d) Limited public awareness of sign communication –\nThe passage highlights limited public awareness as a\nproblem. This is mentioned.\n(e) Difficulty understanding complex grammar in signs\n– Also mentioned in the 2017 study findings, where\ncomprehension declined due to complex grammatical\nstructures.\nCorrect answer: (a)"
+  },
+  {
+   "id": "2025-q7",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate synonym for the word\n“bold” as used in the sentence:",
+   "options": {
+    "A": "Cautious",
+    "B": "Timid",
+    "C": "Selective",
+    "D": "Highlight",
+    "E": "Fearless"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (3-12): Read the following passage and\nanswer the given questions.\nOver the past two decades, research has emphasized the\nimportance of accessible communication and inclusive\nprograms for people with disabilities. The World Health\nOrganization (WHO) estimates that over 1.3 billion people\nglobally live with some form of disability, with\ncommunication barriers ranking among the most\nsignificant challenges.\nFor individuals who are deaf or hard of hearing, sign\nlanguage remains a primary communication tool. Studies\nfrom the National Institute on Deafness and Other\nCommunication Disorders show that early exposure to sign\nlanguage enhances cognitive skills, literacy, and social\nintegration. However, barriers such as a shortage of trained\ninterpreters and limited public awareness persist. In 2017,\na targeted study involving 20 individuals with hearing\nimpairments _________________________. Findings revealed that\nwhile basic signs were widely understood comprehension\ndropped when regional variations or complex grammatical\nstructures were used, pointing to the need for standardized\nlearning and broader public training.\nTo address these gaps, several disability-focused\nassociations have implemented bold initiatives, including\nlarge-scale sign language training for both disabled and\nnon-disabled individuals. This direct approach fosters\nmutual understanding and reduces social isolation.\nRecent research also highlights the growing role of music-\nbased interventions in disability support. While commonly\nassociated with auditory experiences, music therapy\nleverages rhythm, vibration, and movement to stimulate\naper Based on 4th August 2nd Shift\nmultiple senses. The Journal of Music Therapy reports that\ntactile vibrations from instruments—particularly\npercussion—can be felt and enjoyed by those with hearing\nimpairments. For individuals with mobility or cognitive\nchallenges, structured music activities improve\ncoordination, memory, and emotional well-being.\nMusic therapy extends beyond passive listening. Interactive\nmethods—such as drumming circles, rhythm exercises, and\nmovement-to-music sessions—encourage active\nengagement. Neurological studies indicate these activities\npromote neuroplasticity, strengthening brain connections\nand aiding rehabilitation for those adapting to long-term\ndisabilities.\nMany associations have joined international collaborations\nto share expertise on combining communication tools with\ncreative therapies. Global reports confirm that integrating\nsign language accessibility with music-based programs\nleads to measurable improvements in social participation,\nself-confidence, and mental health.\nIn conclusion, evidence strongly supports combining\naccessible communication with sensory-inclusive activities\nlike music therapy. By merging research-backed strategies\nwith community engagement, organizations can create\ninclusive environments that empower individuals with\ndisabilities to participate fully and thrive.",
+   "explanation": "In the passage, “bold” refers to brave, confident, or\ncourageous actions taken by organizations.\nLet’s examine each option:\n• (a) Cautious – Opposite of bold; means careful or\nhesitant.\n• Hindi meaning: सतर्क\n• (b) Timid – Means lacking courage; opposite of bold.\n• Hindi meaning: डरपोर् / संर्ोची\n• (c) Selective – Means choosing carefully; unrelated to\ncourage or boldness.\n• Hindi meaning: चयनशील\n• (d) Highlight – Is a verb, meaning to emphasize; it’s not\na synonym for the adjective “bold.”\n• Hindi meaning: प्रमखु ता देना\n• (e) Fearless – Correct; it means courageous, brave, or\nunafraid, which matches the context of taking strong,\ndecisive action.\n• Hindi meaning: ननडर / साहसी\nCorrect answer: (e) Fearless"
+  },
+  {
+   "id": "2025-q8",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate synonym for the word\n“direct” as used in the passage.",
+   "options": {
+    "A": "Right",
+    "B": "Indirect",
+    "C": "Confused",
+    "D": "Straightforward",
+    "E": "Subtle"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (3-12): Read the following passage and\nanswer the given questions.\nOver the past two decades, research has emphasized the\nimportance of accessible communication and inclusive\nprograms for people with disabilities. The World Health\nOrganization (WHO) estimates that over 1.3 billion people\nglobally live with some form of disability, with\ncommunication barriers ranking among the most\nsignificant challenges.\nFor individuals who are deaf or hard of hearing, sign\nlanguage remains a primary communication tool. Studies\nfrom the National Institute on Deafness and Other\nCommunication Disorders show that early exposure to sign\nlanguage enhances cognitive skills, literacy, and social\nintegration. However, barriers such as a shortage of trained\ninterpreters and limited public awareness persist. In 2017,\na targeted study involving 20 individuals with hearing\nimpairments _________________________. Findings revealed that\nwhile basic signs were widely understood comprehension\ndropped when regional variations or complex grammatical\nstructures were used, pointing to the need for standardized\nlearning and broader public training.\nTo address these gaps, several disability-focused\nassociations have implemented bold initiatives, including\nlarge-scale sign language training for both disabled and\nnon-disabled individuals. This direct approach fosters\nmutual understanding and reduces social isolation.\nRecent research also highlights the growing role of music-\nbased interventions in disability support. While commonly\nassociated with auditory experiences, music therapy\nleverages rhythm, vibration, and movement to stimulate\naper Based on 4th August 2nd Shift\nmultiple senses. The Journal of Music Therapy reports that\ntactile vibrations from instruments—particularly\npercussion—can be felt and enjoyed by those with hearing\nimpairments. For individuals with mobility or cognitive\nchallenges, structured music activities improve\ncoordination, memory, and emotional well-being.\nMusic therapy extends beyond passive listening. Interactive\nmethods—such as drumming circles, rhythm exercises, and\nmovement-to-music sessions—encourage active\nengagement. Neurological studies indicate these activities\npromote neuroplasticity, strengthening brain connections\nand aiding rehabilitation for those adapting to long-term\ndisabilities.\nMany associations have joined international collaborations\nto share expertise on combining communication tools with\ncreative therapies. Global reports confirm that integrating\nsign language accessibility with music-based programs\nleads to measurable improvements in social participation,\nself-confidence, and mental health.\nIn conclusion, evidence strongly supports combining\naccessible communication with sensory-inclusive activities\nlike music therapy. By merging research-backed strategies\nwith community engagement, organizations can create\ninclusive environments that empower individuals with\ndisabilities to participate fully and thrive.",
+   "explanation": "In this context, “direct” means clear, straightforward,\nand focused.\nAnalysis:\n• (a) Right – Means correct or morally just; not a\nsynonym of “direct” in this context.\n• Hindi meaning: सही / उनचत\n• (b) Indirect – Opposite of direct.\n• Hindi meaning: परोक्ष / घमु ा-फिरा र्र\n• (c) Confused – Unclear or disorganized; not related to\n“direct.”\n• Hindi meaning: भ्रनमत\n• (d) Straightforward – Correct answer. It means\nhonest, clear, and direct in manner or approach.\n• Hindi meaning: सीधा-सादा / स्पष्ट\n• (e) Subtle – Delicate or not obvious; opposite of\nstraightforward.\n• Hindi meaning: सूक्ष्म / जटिल\nCorrect answer: (d) Straightforward"
+  },
+  {
+   "id": "2025-q9",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate antonym for the word\n“joined” as used in the passage.",
+   "options": {
+    "A": "United",
+    "B": "Participated",
+    "C": "Engaged",
+    "D": "Separated",
+    "E": "Combined"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (3-12): Read the following passage and\nanswer the given questions.\nOver the past two decades, research has emphasized the\nimportance of accessible communication and inclusive\nprograms for people with disabilities. The World Health\nOrganization (WHO) estimates that over 1.3 billion people\nglobally live with some form of disability, with\ncommunication barriers ranking among the most\nsignificant challenges.\nFor individuals who are deaf or hard of hearing, sign\nlanguage remains a primary communication tool. Studies\nfrom the National Institute on Deafness and Other\nCommunication Disorders show that early exposure to sign\nlanguage enhances cognitive skills, literacy, and social\nintegration. However, barriers such as a shortage of trained\ninterpreters and limited public awareness persist. In 2017,\na targeted study involving 20 individuals with hearing\nimpairments _________________________. Findings revealed that\nwhile basic signs were widely understood comprehension\ndropped when regional variations or complex grammatical\nstructures were used, pointing to the need for standardized\nlearning and broader public training.\nTo address these gaps, several disability-focused\nassociations have implemented bold initiatives, including\nlarge-scale sign language training for both disabled and\nnon-disabled individuals. This direct approach fosters\nmutual understanding and reduces social isolation.\nRecent research also highlights the growing role of music-\nbased interventions in disability support. While commonly\nassociated with auditory experiences, music therapy\nleverages rhythm, vibration, and movement to stimulate\naper Based on 4th August 2nd Shift\nmultiple senses. The Journal of Music Therapy reports that\ntactile vibrations from instruments—particularly\npercussion—can be felt and enjoyed by those with hearing\nimpairments. For individuals with mobility or cognitive\nchallenges, structured music activities improve\ncoordination, memory, and emotional well-being.\nMusic therapy extends beyond passive listening. Interactive\nmethods—such as drumming circles, rhythm exercises, and\nmovement-to-music sessions—encourage active\nengagement. Neurological studies indicate these activities\npromote neuroplasticity, strengthening brain connections\nand aiding rehabilitation for those adapting to long-term\ndisabilities.\nMany associations have joined international collaborations\nto share expertise on combining communication tools with\ncreative therapies. Global reports confirm that integrating\nsign language accessibility with music-based programs\nleads to measurable improvements in social participation,\nself-confidence, and mental health.\nIn conclusion, evidence strongly supports combining\naccessible communication with sensory-inclusive activities\nlike music therapy. By merging research-backed strategies\nwith community engagement, organizations can create\ninclusive environments that empower individuals with\ndisabilities to participate fully and thrive.",
+   "explanation": "In this context, “joined” means to become part of or\ntake part in something.\nAnalysis:\n• (a) United – Means to come together; synonym, not\nantonym.\n• Hindi meaning: एर्जुि होना\n• (b) Participated – Also similar to “joined”; means to\ntake part.\n• Hindi meaning: भाग नलया\n• (c) Engaged – Involved in something; also a synonym.\n• Hindi meaning: संलग्न\n• (d) Separated – Correct answer. It means to stay\napart or not be part of a group or activity.\n• Hindi meaning: अलग होना / अलग फर्या हुआ\n• (e) Combined – Again, a synonym; means to come\ntogether.\n• Hindi meaning: नमलाया हुआ / संयुक्त फर्या गया\nCorrect answer: (d) Separated"
+  },
+  {
+   "id": "2025-q10",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Fill in the blank with the most appropriate option.",
+   "options": {
+    "A": "analyzed the impact of music therapy on speech\ndevelopment in deaf children",
+    "B": "investigated the challenges in understanding sign\nlanguage",
+    "C": "surveyed how often participants used facial expressions\ninstead of hand signs",
+    "D": "assessed the role of interpreters in urban healthcare\ncommunication",
+    "E": "examined vocabulary retention in bilingual hearing-\nimpaired classrooms"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (3-12): Read the following passage and\nanswer the given questions.\nOver the past two decades, research has emphasized the\nimportance of accessible communication and inclusive\nprograms for people with disabilities. The World Health\nOrganization (WHO) estimates that over 1.3 billion people\nglobally live with some form of disability, with\ncommunication barriers ranking among the most\nsignificant challenges.\nFor individuals who are deaf or hard of hearing, sign\nlanguage remains a primary communication tool. Studies\nfrom the National Institute on Deafness and Other\nCommunication Disorders show that early exposure to sign\nlanguage enhances cognitive skills, literacy, and social\nintegration. However, barriers such as a shortage of trained\ninterpreters and limited public awareness persist. In 2017,\na targeted study involving 20 individuals with hearing\nimpairments _________________________. Findings revealed that\nwhile basic signs were widely understood comprehension\ndropped when regional variations or complex grammatical\nstructures were used, pointing to the need for standardized\nlearning and broader public training.\nTo address these gaps, several disability-focused\nassociations have implemented bold initiatives, including\nlarge-scale sign language training for both disabled and\nnon-disabled individuals. This direct approach fosters\nmutual understanding and reduces social isolation.\nRecent research also highlights the growing role of music-\nbased interventions in disability support. While commonly\nassociated with auditory experiences, music therapy\nleverages rhythm, vibration, and movement to stimulate\naper Based on 4th August 2nd Shift\nmultiple senses. The Journal of Music Therapy reports that\ntactile vibrations from instruments—particularly\npercussion—can be felt and enjoyed by those with hearing\nimpairments. For individuals with mobility or cognitive\nchallenges, structured music activities improve\ncoordination, memory, and emotional well-being.\nMusic therapy extends beyond passive listening. Interactive\nmethods—such as drumming circles, rhythm exercises, and\nmovement-to-music sessions—encourage active\nengagement. Neurological studies indicate these activities\npromote neuroplasticity, strengthening brain connections\nand aiding rehabilitation for those adapting to long-term\ndisabilities.\nMany associations have joined international collaborations\nto share expertise on combining communication tools with\ncreative therapies. Global reports confirm that integrating\nsign language accessibility with music-based programs\nleads to measurable improvements in social participation,\nself-confidence, and mental health.\nIn conclusion, evidence strongly supports combining\naccessible communication with sensory-inclusive activities\nlike music therapy. By merging research-backed strategies\nwith community engagement, organizations can create\ninclusive environments that empower individuals with\ndisabilities to participate fully and thrive.",
+   "explanation": "The passage clearly states:\n\"In 2017, a targeted study involving 20 individuals with\nhearing impairments investigated the challenges in\nunderstanding sign language...\"\nOnly option (b) directly reflects this idea and maintains the\nlogical connection with the second sentence in the question.\n• (a) shifts focus to music therapy, which is not relevant\nhere.\n• (c) introduces a detail about facial expressions that is\nnot mentioned.\n• (d) is unrelated to this specific study.\n• (e) talks about bilingualism and vocabulary retention,\nwhich is not the study’s focus.\nCorrect answer: (b)"
+  },
+  {
+   "id": "2025-q11",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Identify the statements that are true based on the\npassage:\n(I) Music therapy is limited to auditory stimulation and is\nnot suitable for individuals with hearing impairments.\n(II) The 2017 study found that sign comprehension\ndeclined when regional differences and complex grammar\nwere involved.\n(III) Sign language training is being conducted for both\ndisabled and non-disabled individuals to promote inclusion.",
+   "options": {
+    "A": "Only II",
+    "B": "Only III",
+    "C": "I and III",
+    "D": "II and III",
+    "E": "All I, II, and III"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (3-12): Read the following passage and\nanswer the given questions.\nOver the past two decades, research has emphasized the\nimportance of accessible communication and inclusive\nprograms for people with disabilities. The World Health\nOrganization (WHO) estimates that over 1.3 billion people\nglobally live with some form of disability, with\ncommunication barriers ranking among the most\nsignificant challenges.\nFor individuals who are deaf or hard of hearing, sign\nlanguage remains a primary communication tool. Studies\nfrom the National Institute on Deafness and Other\nCommunication Disorders show that early exposure to sign\nlanguage enhances cognitive skills, literacy, and social\nintegration. However, barriers such as a shortage of trained\ninterpreters and limited public awareness persist. In 2017,\na targeted study involving 20 individuals with hearing\nimpairments _________________________. Findings revealed that\nwhile basic signs were widely understood comprehension\ndropped when regional variations or complex grammatical\nstructures were used, pointing to the need for standardized\nlearning and broader public training.\nTo address these gaps, several disability-focused\nassociations have implemented bold initiatives, including\nlarge-scale sign language training for both disabled and\nnon-disabled individuals. This direct approach fosters\nmutual understanding and reduces social isolation.\nRecent research also highlights the growing role of music-\nbased interventions in disability support. While commonly\nassociated with auditory experiences, music therapy\nleverages rhythm, vibration, and movement to stimulate\naper Based on 4th August 2nd Shift\nmultiple senses. The Journal of Music Therapy reports that\ntactile vibrations from instruments—particularly\npercussion—can be felt and enjoyed by those with hearing\nimpairments. For individuals with mobility or cognitive\nchallenges, structured music activities improve\ncoordination, memory, and emotional well-being.\nMusic therapy extends beyond passive listening. Interactive\nmethods—such as drumming circles, rhythm exercises, and\nmovement-to-music sessions—encourage active\nengagement. Neurological studies indicate these activities\npromote neuroplasticity, strengthening brain connections\nand aiding rehabilitation for those adapting to long-term\ndisabilities.\nMany associations have joined international collaborations\nto share expertise on combining communication tools with\ncreative therapies. Global reports confirm that integrating\nsign language accessibility with music-based programs\nleads to measurable improvements in social participation,\nself-confidence, and mental health.\nIn conclusion, evidence strongly supports combining\naccessible communication with sensory-inclusive activities\nlike music therapy. By merging research-backed strategies\nwith community engagement, organizations can create\ninclusive environments that empower individuals with\ndisabilities to participate fully and thrive.",
+   "explanation": "Let’s evaluate each statement:\n• (I) False\n• The passage refutes this idea. It clearly states that\nmusic therapy uses vibration, rhythm, and\nmovement, and that people with hearing\nimpairments can feel and enjoy tactile vibrations,\nespecially from percussion instruments.\n• (II) True\n• The passage says:\n“Findings revealed that while basic signs were widely\nunderstood, comprehension dropped when regional\nvariations or complex grammatical structures were used...”\nSo, this is correct.\n• (III) True\n• The passage states:\n“...large-scale sign language training for both disabled and\nnon-disabled individuals... fosters mutual understanding...”\nSo, this is also correct."
+  },
+  {
+   "id": "2025-q12",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Identify the statement(s) that is/are false based on\nthe passage:\n(I) The passage states that music therapy is mostly a passive\nlistening activity aimed at calming emotional distress.\n(II) According to the WHO, over one billion people globally\nare affected by communication disorders.\n(III) One challenge in sign language adoption is the\ndifficulty in understanding regional and grammatical\nvariations.",
+   "options": {
+    "A": "Only I",
+    "B": "I and II",
+    "C": "Only II",
+    "D": "II and III",
+    "E": "All I, II, and III"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (3-12): Read the following passage and\nanswer the given questions.\nOver the past two decades, research has emphasized the\nimportance of accessible communication and inclusive\nprograms for people with disabilities. The World Health\nOrganization (WHO) estimates that over 1.3 billion people\nglobally live with some form of disability, with\ncommunication barriers ranking among the most\nsignificant challenges.\nFor individuals who are deaf or hard of hearing, sign\nlanguage remains a primary communication tool. Studies\nfrom the National Institute on Deafness and Other\nCommunication Disorders show that early exposure to sign\nlanguage enhances cognitive skills, literacy, and social\nintegration. However, barriers such as a shortage of trained\ninterpreters and limited public awareness persist. In 2017,\na targeted study involving 20 individuals with hearing\nimpairments _________________________. Findings revealed that\nwhile basic signs were widely understood comprehension\ndropped when regional variations or complex grammatical\nstructures were used, pointing to the need for standardized\nlearning and broader public training.\nTo address these gaps, several disability-focused\nassociations have implemented bold initiatives, including\nlarge-scale sign language training for both disabled and\nnon-disabled individuals. This direct approach fosters\nmutual understanding and reduces social isolation.\nRecent research also highlights the growing role of music-\nbased interventions in disability support. While commonly\nassociated with auditory experiences, music therapy\nleverages rhythm, vibration, and movement to stimulate\naper Based on 4th August 2nd Shift\nmultiple senses. The Journal of Music Therapy reports that\ntactile vibrations from instruments—particularly\npercussion—can be felt and enjoyed by those with hearing\nimpairments. For individuals with mobility or cognitive\nchallenges, structured music activities improve\ncoordination, memory, and emotional well-being.\nMusic therapy extends beyond passive listening. Interactive\nmethods—such as drumming circles, rhythm exercises, and\nmovement-to-music sessions—encourage active\nengagement. Neurological studies indicate these activities\npromote neuroplasticity, strengthening brain connections\nand aiding rehabilitation for those adapting to long-term\ndisabilities.\nMany associations have joined international collaborations\nto share expertise on combining communication tools with\ncreative therapies. Global reports confirm that integrating\nsign language accessibility with music-based programs\nleads to measurable improvements in social participation,\nself-confidence, and mental health.\nIn conclusion, evidence strongly supports combining\naccessible communication with sensory-inclusive activities\nlike music therapy. By merging research-backed strategies\nwith community engagement, organizations can create\ninclusive environments that empower individuals with\ndisabilities to participate fully and thrive.",
+   "explanation": "Let’s assess each statement:\n• (I) False\n• The passage contradicts this:\n“Music therapy extends beyond passive listening...\nencourages active engagement...”\nSo, this is false.\n• (II) False\n• The passage states:\n“...over 1.3 billion people globally live with some form of\ndisability...”\nIt refers to disabilities, not just communication\ndisorders. Therefore, the number and scope are\nmisrepresented. This is false.\n• (III) True\n• The passage says:\n“...comprehension dropped when regional variations or\ncomplex grammatical structures were used...”\nThis is a true statement."
+  },
+  {
+   "id": "2025-q13",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the FIRST sentence\nafter rearrangement?",
+   "options": {
+    "A": "D",
+    "B": "A",
+    "C": "B",
+    "D": "E",
+    "E": "C"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (13-17): Rearrange the following sentences\nin the proper sequence to form a meaningful\nparagraph; then answer the questions given below\nthem.\n(A) He discovered many patients were diagnosed before\nturning 65.\n(B) Recently, scientists found a genetic marker tied to early-\nonset Alzheimer’s.\n(C) Alzheimer’s is a brain disorder that damages memory\nand thinking over time.\n(D) Using this lead, Rohan studied data from 48 states in the\nUSA.\n(E) This result points to the need for early detection and\npreventive therapy.\n(F) This gradual decline is made worse because most\ntreatments only manage symptoms.",
+   "explanation": "Correct Sequence: C – F – B – D – A – E\nStep-by-step reasoning:\n1. C introduces the topic by defining Alzheimer’s as a\nbrain disorder that damages memory and thinking over\ntime.\n2. F logically follows, explaining that the decline worsens\nbecause treatments only manage symptoms.\n3. B comes next, presenting a recent scientific discovery\nthat offers a possible breakthrough.\n4. D connects directly to B by showing that Rohan acted\non this discovery through a study in 48 states.\n5. A follows, revealing the key finding from his research —\nmany patients were diagnosed before 65.\n6. E concludes, showing the implication of this finding —\nthe need for early detection and prevention."
+  },
+  {
+   "id": "2025-q14",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the THIRD sentence\nafter rearrangement?",
+   "options": {
+    "A": "C",
+    "B": "F",
+    "C": "E",
+    "D": "B",
+    "E": "D"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (13-17): Rearrange the following sentences\nin the proper sequence to form a meaningful\nparagraph; then answer the questions given below\nthem.\n(A) He discovered many patients were diagnosed before\nturning 65.\n(B) Recently, scientists found a genetic marker tied to early-\nonset Alzheimer’s.\n(C) Alzheimer’s is a brain disorder that damages memory\nand thinking over time.\n(D) Using this lead, Rohan studied data from 48 states in the\nUSA.\n(E) This result points to the need for early detection and\npreventive therapy.\n(F) This gradual decline is made worse because most\ntreatments only manage symptoms.",
+   "explanation": "Correct Sequence: C – F – B – D – A – E\nStep-by-step reasoning:\n1. C introduces the topic by defining Alzheimer’s as a\nbrain disorder that damages memory and thinking over\ntime.\n2. F logically follows, explaining that the decline worsens\nbecause treatments only manage symptoms.\n3. B comes next, presenting a recent scientific discovery\nthat offers a possible breakthrough.\n4. D connects directly to B by showing that Rohan acted\non this discovery through a study in 48 states.\n5. A follows, revealing the key finding from his research —\nmany patients were diagnosed before 65.\n6. E concludes, showing the implication of this finding —\nthe need for early detection and prevention."
+  },
+  {
+   "id": "2025-q15",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the LAST sentence\nafter rearrangement?",
+   "options": {
+    "A": "D",
+    "B": "B",
+    "C": "A",
+    "D": "E",
+    "E": "C"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (13-17): Rearrange the following sentences\nin the proper sequence to form a meaningful\nparagraph; then answer the questions given below\nthem.\n(A) He discovered many patients were diagnosed before\nturning 65.\n(B) Recently, scientists found a genetic marker tied to early-\nonset Alzheimer’s.\n(C) Alzheimer’s is a brain disorder that damages memory\nand thinking over time.\n(D) Using this lead, Rohan studied data from 48 states in the\nUSA.\n(E) This result points to the need for early detection and\npreventive therapy.\n(F) This gradual decline is made worse because most\ntreatments only manage symptoms.",
+   "explanation": "Correct Sequence: C – F – B – D – A – E\nStep-by-step reasoning:\n1. C introduces the topic by defining Alzheimer’s as a\nbrain disorder that damages memory and thinking over\ntime.\n2. F logically follows, explaining that the decline worsens\nbecause treatments only manage symptoms.\n3. B comes next, presenting a recent scientific discovery\nthat offers a possible breakthrough.\n4. D connects directly to B by showing that Rohan acted\non this discovery through a study in 48 states.\n5. A follows, revealing the key finding from his research —\nmany patients were diagnosed before 65.\n6. E concludes, showing the implication of this finding —\nthe need for early detection and prevention."
+  },
+  {
+   "id": "2025-q16",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the SECOND\nsentence after rearrangement?",
+   "options": {
+    "A": "F",
+    "B": "D",
+    "C": "B",
+    "D": "C",
+    "E": "E"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (13-17): Rearrange the following sentences\nin the proper sequence to form a meaningful\nparagraph; then answer the questions given below\nthem.\n(A) He discovered many patients were diagnosed before\nturning 65.\n(B) Recently, scientists found a genetic marker tied to early-\nonset Alzheimer’s.\n(C) Alzheimer’s is a brain disorder that damages memory\nand thinking over time.\n(D) Using this lead, Rohan studied data from 48 states in the\nUSA.\n(E) This result points to the need for early detection and\npreventive therapy.\n(F) This gradual decline is made worse because most\ntreatments only manage symptoms.",
+   "explanation": "Correct Sequence: C – F – B – D – A – E\nStep-by-step reasoning:\n1. C introduces the topic by defining Alzheimer’s as a\nbrain disorder that damages memory and thinking over\ntime.\n2. F logically follows, explaining that the decline worsens\nbecause treatments only manage symptoms.\n3. B comes next, presenting a recent scientific discovery\nthat offers a possible breakthrough.\n4. D connects directly to B by showing that Rohan acted\non this discovery through a study in 48 states.\n5. A follows, revealing the key finding from his research —\nmany patients were diagnosed before 65.\n6. E concludes, showing the implication of this finding —\nthe need for early detection and prevention."
+  },
+  {
+   "id": "2025-q17",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which of the following should be the FOURTH\nsentence after rearrangement?",
+   "options": {
+    "A": "D",
+    "B": "E",
+    "C": "B",
+    "D": "A",
+    "E": "C"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (13-17): Rearrange the following sentences\nin the proper sequence to form a meaningful\nparagraph; then answer the questions given below\nthem.\n(A) He discovered many patients were diagnosed before\nturning 65.\n(B) Recently, scientists found a genetic marker tied to early-\nonset Alzheimer’s.\n(C) Alzheimer’s is a brain disorder that damages memory\nand thinking over time.\n(D) Using this lead, Rohan studied data from 48 states in the\nUSA.\n(E) This result points to the need for early detection and\npreventive therapy.\n(F) This gradual decline is made worse because most\ntreatments only manage symptoms.",
+   "explanation": "Correct Sequence: C – F – B – D – A – E\nStep-by-step reasoning:\n1. C introduces the topic by defining Alzheimer’s as a\nbrain disorder that damages memory and thinking over\ntime.\n2. F logically follows, explaining that the decline worsens\nbecause treatments only manage symptoms.\n3. B comes next, presenting a recent scientific discovery\nthat offers a possible breakthrough.\n4. D connects directly to B by showing that Rohan acted\non this discovery through a study in 48 states.\n5. A follows, revealing the key finding from his research —\nmany patients were diagnosed before 65.\n6. E concludes, showing the implication of this finding —\nthe need for early detection and prevention."
+  },
+  {
+   "id": "2025-q18",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words will fit in the given blank\n(A)?",
+   "options": {
+    "A": "mediocre",
+    "B": "colossal",
+    "C": "trivial",
+    "D": "obscure",
+    "E": "predictable"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (18-23): In the following passage, there are\nblanks, each of which has been denoted by a letter. For\neach blank, five options are given. Choose the most\nappropriate word from the options that fits the blank\nappropriately.\nRayan was once a name that echoed in every music hall and\naward stage. His debut concert was a (A)________ success—\ntickets sold out within minutes, and fans cheered until the\nearly hours of the morning. Music critics described his voice\nas both raw and celestial, a rare combination that made him\nan instant (B)________ in the industry. In the beginning,\nRayan remained grounded. He credited his team, his\nparents, and his inspiration—old-school jazz legends. But as\nthe fame grew, so did his (C)________. The humility that once\ndefined him began to erode. He started arriving late for\nrehearsals, dismissing his bandmates’ inputs, and even\ncanceled small-town concerts that had once meant\neverything to him. Slowly, the charm began to wear off. His\nperformances lost their magic, his voice felt strained, and\nhis new songs lacked the emotional (D)________ that once\ncaptivated audiences. Social media, once filled with praises\nand fan art, now bristled with harsh reviews and sarcasm.\nDespite several PR efforts to (E)________ his image, the\naudience had moved on. New faces had emerged—fresh\nvoices that resonated with the evolving mood of the times.\nRayan’s latest concert barely filled half the arena; the empty\nseats echoed louder than the applause. Sitting backstage,\nstaring at old photos, Rayan realized how far he had drifted\nfrom the soul of his music. A journey that began with\npassion had been (F)________ by pride.",
+   "explanation": "The word that can be filled in the blank is ‘colossal’ to\nmake the sentence grammatically and contextually correct.\n‘Colossal’ means extremely large or great in size, degree,\nor extent.\nAs per the context, the sentence is describing the\noverwhelming success of Rayan’s debut concert—“tickets\nsold out within minutes”, indicating a massive or\nmonumental event. So, ‘colossal’ fits perfectly.\nMeanings of other given words and why they are\nincorrect:\nMediocre – (average in quality; neither good nor bad) –\ndoesn’t match the idea of instant, grand success.\nTrivial – (of little value or importance) – contradicts the idea\nof “tickets sold out”.\nObscure – (not well-known or unclear) – opposite of being\nfamous or celebrated.\nPredictable – (able to be foretold or expected) – irrelevant\nto describing the scale of success."
+  },
+  {
+   "id": "2025-q19",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words will fit in the given blank\n(B)?",
+   "options": {
+    "A": "recluse",
+    "B": "veteran",
+    "C": "prodigy",
+    "D": "novice",
+    "E": "understudy"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (18-23): In the following passage, there are\nblanks, each of which has been denoted by a letter. For\neach blank, five options are given. Choose the most\nappropriate word from the options that fits the blank\nappropriately.\nRayan was once a name that echoed in every music hall and\naward stage. His debut concert was a (A)________ success—\ntickets sold out within minutes, and fans cheered until the\nearly hours of the morning. Music critics described his voice\nas both raw and celestial, a rare combination that made him\nan instant (B)________ in the industry. In the beginning,\nRayan remained grounded. He credited his team, his\nparents, and his inspiration—old-school jazz legends. But as\nthe fame grew, so did his (C)________. The humility that once\ndefined him began to erode. He started arriving late for\nrehearsals, dismissing his bandmates’ inputs, and even\ncanceled small-town concerts that had once meant\neverything to him. Slowly, the charm began to wear off. His\nperformances lost their magic, his voice felt strained, and\nhis new songs lacked the emotional (D)________ that once\ncaptivated audiences. Social media, once filled with praises\nand fan art, now bristled with harsh reviews and sarcasm.\nDespite several PR efforts to (E)________ his image, the\naudience had moved on. New faces had emerged—fresh\nvoices that resonated with the evolving mood of the times.\nRayan’s latest concert barely filled half the arena; the empty\nseats echoed louder than the applause. Sitting backstage,\nstaring at old photos, Rayan realized how far he had drifted\nfrom the soul of his music. A journey that began with\npassion had been (F)________ by pride.",
+   "explanation": "The word that can be filled in the blank is ‘prodigy’ to\nmake the sentence grammatically and contextually correct.\n‘Prodigy’ means a young person with exceptional\nqualities or abilities, especially in music, arts, etc.\nAs per the context, Rayan is described as an instant\nsensation whose voice was praised by critics—indicating\nsomeone highly talented and exceptional. Hence, ‘prodigy’\nis the correct fit.\nMeanings of other given words and why they are\nincorrect:\nRecluse – (a person who lives a solitary life and avoids\npeople) – unrelated to a rising public figure.\nVeteran – (someone with long experience) – Rayan is new,\nnot experienced.\nNovice – (a beginner) – does not match the idea of someone\nbeing an instant star.\nUnderstudy – (a backup actor or performer) – irrelevant in\nthe context of fame."
+  },
+  {
+   "id": "2025-q20",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words will fit in the given blank\n(C)?",
+   "options": {
+    "A": "discipline",
+    "B": "diligence",
+    "C": "humility",
+    "D": "ego",
+    "E": "gratitude"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (18-23): In the following passage, there are\nblanks, each of which has been denoted by a letter. For\neach blank, five options are given. Choose the most\nappropriate word from the options that fits the blank\nappropriately.\nRayan was once a name that echoed in every music hall and\naward stage. His debut concert was a (A)________ success—\ntickets sold out within minutes, and fans cheered until the\nearly hours of the morning. Music critics described his voice\nas both raw and celestial, a rare combination that made him\nan instant (B)________ in the industry. In the beginning,\nRayan remained grounded. He credited his team, his\nparents, and his inspiration—old-school jazz legends. But as\nthe fame grew, so did his (C)________. The humility that once\ndefined him began to erode. He started arriving late for\nrehearsals, dismissing his bandmates’ inputs, and even\ncanceled small-town concerts that had once meant\neverything to him. Slowly, the charm began to wear off. His\nperformances lost their magic, his voice felt strained, and\nhis new songs lacked the emotional (D)________ that once\ncaptivated audiences. Social media, once filled with praises\nand fan art, now bristled with harsh reviews and sarcasm.\nDespite several PR efforts to (E)________ his image, the\naudience had moved on. New faces had emerged—fresh\nvoices that resonated with the evolving mood of the times.\nRayan’s latest concert barely filled half the arena; the empty\nseats echoed louder than the applause. Sitting backstage,\nstaring at old photos, Rayan realized how far he had drifted\nfrom the soul of his music. A journey that began with\npassion had been (F)________ by pride.",
+   "explanation": "The word that can be filled in the blank is ‘ego’ to make\nthe sentence grammatically and contextually correct.\n‘Ego’ refers to a person’s sense of self-importance, often\nto an exaggerated level.\nAs per the context, Rayan becomes arrogant—“arriving\nlate… dismissing bandmates”, etc.—showing rising self-\ncenteredness. So, ‘ego’ fits naturally.\nMeanings of other given words and why they are\nincorrect:\nDiscipline – (controlled behavior or training) – opposite of\nwhat’s implied.\nDiligence – (careful and persistent work or effort) – again,\nnot matching his decline in behavior.\nHumility – (modesty, absence of ego) – the opposite of what\nis growing.\nGratitude – (thankfulness) – not relevant to the context of\narrogance."
+  },
+  {
+   "id": "2025-q21",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words will fit in the given blank\n(D)?",
+   "options": {
+    "A": "detachment",
+    "B": "resonance",
+    "C": "monotony",
+    "D": "volume",
+    "E": "distortion"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (18-23): In the following passage, there are\nblanks, each of which has been denoted by a letter. For\neach blank, five options are given. Choose the most\nappropriate word from the options that fits the blank\nappropriately.\nRayan was once a name that echoed in every music hall and\naward stage. His debut concert was a (A)________ success—\ntickets sold out within minutes, and fans cheered until the\nearly hours of the morning. Music critics described his voice\nas both raw and celestial, a rare combination that made him\nan instant (B)________ in the industry. In the beginning,\nRayan remained grounded. He credited his team, his\nparents, and his inspiration—old-school jazz legends. But as\nthe fame grew, so did his (C)________. The humility that once\ndefined him began to erode. He started arriving late for\nrehearsals, dismissing his bandmates’ inputs, and even\ncanceled small-town concerts that had once meant\neverything to him. Slowly, the charm began to wear off. His\nperformances lost their magic, his voice felt strained, and\nhis new songs lacked the emotional (D)________ that once\ncaptivated audiences. Social media, once filled with praises\nand fan art, now bristled with harsh reviews and sarcasm.\nDespite several PR efforts to (E)________ his image, the\naudience had moved on. New faces had emerged—fresh\nvoices that resonated with the evolving mood of the times.\nRayan’s latest concert barely filled half the arena; the empty\nseats echoed louder than the applause. Sitting backstage,\nstaring at old photos, Rayan realized how far he had drifted\nfrom the soul of his music. A journey that began with\npassion had been (F)________ by pride.",
+   "explanation": "The word that can be filled in the blank is ‘resonance’ to\nmake the sentence grammatically and contextually correct.\n‘Resonance’ means the ability to evoke emotion or\nmeaning; depth and connection in a sound or idea.\nThe context says his new songs \"lacked emotional ________”,\nimplying a lack of emotional depth or impact. So, ‘resonance’\nfits perfectly.\nMeanings of other given words and why they are\nincorrect:\nDetachment – (lack of emotional involvement) – the\nopposite of what is desired.\nMonotony – (dull repetition) – a symptom, not a missing\nquality.\nVolume – (loudness) – not related to emotional content.\nDistortion – (twisting out of shape or meaning) – negative\nand doesn’t convey emotional connection."
+  },
+  {
+   "id": "2025-q22",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words will fit in the given blank\n(E)?",
+   "options": {
+    "A": "look down",
+    "B": "tear up",
+    "C": "brush off",
+    "D": "patch up",
+    "E": "give away"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (18-23): In the following passage, there are\nblanks, each of which has been denoted by a letter. For\neach blank, five options are given. Choose the most\nappropriate word from the options that fits the blank\nappropriately.\nRayan was once a name that echoed in every music hall and\naward stage. His debut concert was a (A)________ success—\ntickets sold out within minutes, and fans cheered until the\nearly hours of the morning. Music critics described his voice\nas both raw and celestial, a rare combination that made him\nan instant (B)________ in the industry. In the beginning,\nRayan remained grounded. He credited his team, his\nparents, and his inspiration—old-school jazz legends. But as\nthe fame grew, so did his (C)________. The humility that once\ndefined him began to erode. He started arriving late for\nrehearsals, dismissing his bandmates’ inputs, and even\ncanceled small-town concerts that had once meant\neverything to him. Slowly, the charm began to wear off. His\nperformances lost their magic, his voice felt strained, and\nhis new songs lacked the emotional (D)________ that once\ncaptivated audiences. Social media, once filled with praises\nand fan art, now bristled with harsh reviews and sarcasm.\nDespite several PR efforts to (E)________ his image, the\naudience had moved on. New faces had emerged—fresh\nvoices that resonated with the evolving mood of the times.\nRayan’s latest concert barely filled half the arena; the empty\nseats echoed louder than the applause. Sitting backstage,\nstaring at old photos, Rayan realized how far he had drifted\nfrom the soul of his music. A journey that began with\npassion had been (F)________ by pride.",
+   "explanation": "The word that can be filled in the blank is ‘patch up’ to\nmake the sentence grammatically and contextually correct.\n‘Patch up’ is a phrasal verb meaning to repair or improve\na damaged situation or relationship.\nThe sentence talks about PR efforts to improve Rayan’s\ndamaged image, so “patch up” fits very well.\nMeanings of other given words and why they are\nincorrect:\nLook down – (to consider inferior) – contextually incorrect.\nTear up – (rip into pieces or become emotional) – irrelevant\nto PR.\nBrush off – (dismiss something lightly) – opposite of\nrepairing image.\nGive away – (reveal or distribute freely) – not suitable for\nimage repair."
+  },
+  {
+   "id": "2025-q23",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words will fit in the given blank\n(F)?",
+   "options": {
+    "A": "nurtured",
+    "B": "dismantled",
+    "C": "elevated",
+    "D": "inspired",
+    "E": "adored"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (18-23): In the following passage, there are\nblanks, each of which has been denoted by a letter. For\neach blank, five options are given. Choose the most\nappropriate word from the options that fits the blank\nappropriately.\nRayan was once a name that echoed in every music hall and\naward stage. His debut concert was a (A)________ success—\ntickets sold out within minutes, and fans cheered until the\nearly hours of the morning. Music critics described his voice\nas both raw and celestial, a rare combination that made him\nan instant (B)________ in the industry. In the beginning,\nRayan remained grounded. He credited his team, his\nparents, and his inspiration—old-school jazz legends. But as\nthe fame grew, so did his (C)________. The humility that once\ndefined him began to erode. He started arriving late for\nrehearsals, dismissing his bandmates’ inputs, and even\ncanceled small-town concerts that had once meant\neverything to him. Slowly, the charm began to wear off. His\nperformances lost their magic, his voice felt strained, and\nhis new songs lacked the emotional (D)________ that once\ncaptivated audiences. Social media, once filled with praises\nand fan art, now bristled with harsh reviews and sarcasm.\nDespite several PR efforts to (E)________ his image, the\naudience had moved on. New faces had emerged—fresh\nvoices that resonated with the evolving mood of the times.\nRayan’s latest concert barely filled half the arena; the empty\nseats echoed louder than the applause. Sitting backstage,\nstaring at old photos, Rayan realized how far he had drifted\nfrom the soul of his music. A journey that began with\npassion had been (F)________ by pride.",
+   "explanation": "The word that can be filled in the blank is ‘dismantled’\nto make the sentence grammatically and contextually\ncorrect.\n‘Dismantled’ means taken apart, ruined, or\ndisassembled, usually applied to systems, organizations, or\nin this case, a career.\nThe sentence suggests that pride ruined his once-\npromising musical journey. Thus, ‘dismantled’ is the best fit.\nMeanings of other given words and why they are\nincorrect:\nNurtured – (supported or developed) – contradicts the idea\nof destruction.\nElevated – (raised or improved) – opposite of what pride\ndid.\nInspired – (motivated positively) – doesn’t show the\nnegative result.\nAdored – (loved deeply) – unrelated to the act of downfall."
+  },
+  {
+   "id": "2025-q24",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "He had scarcely (A)/ stepped out of the (B)/ house\nthan it began (C)/ to rain heavily. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (24-27): The sentence is divided into four\nsegments: (A), (B), (C), and (D). Identify the segment\nthat contains a grammatical error. If the sentence is\nboth grammatically and contextually correct, select “No\nerror” as the correct answer.",
+   "explanation": "The correct answer is: (c) C\nExplanation:\nLet’s analyze each segment:\n(A) \"He had scarcely\" –\nCorrect. The word \"scarcely\" is used with the past perfect\ntense (\"had + past participle\"), which is appropriately\nused here.\n(B) \"stepped out of the\" –\nCorrect. The verb “stepped out” is the past participle form\nand fits with the helping verb “had.”\n(C) \"house than it began\" –\nIncorrect.\nThis part should use \"when\" instead of \"than\" after\n\"scarcely.\"\nRule:\nWhen using correlative adverbs such as:\n• Scarcely,\n• Hardly,\n• No sooner,\nThey follow specific pairs:\n• Scarcely / Hardly ... when\n• No sooner ... than\nSo:\n• Incorrect: He had scarcely stepped out of the house\nthan it began to rain.\n• Correct: He had scarcely stepped out of the house\nwhen it began to rain.\n(D) \"to rain heavily.\" –\nCorrect. No issue with the verb or adverb here.\nCorrected Sentence:\nHe had scarcely stepped out of the house when it began\nto rain heavily.\nOne More Example:\n• Hardly had he left the room when the phone rang.\n• No sooner had she sat down than the doorbell rang."
+  },
+  {
+   "id": "2025-q25",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "By the time we will finish (A)/ our breakfast and\n(B)/ leave the house, the (C)/ movie will have already\nstarted. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (24-27): The sentence is divided into four\nsegments: (A), (B), (C), and (D). Identify the segment\nthat contains a grammatical error. If the sentence is\nboth grammatically and contextually correct, select “No\nerror” as the correct answer.",
+   "explanation": "The correct answer is: (a) A\nError Explanation:\nIncorrect segment:\n(A) By the time we will finish\nGrammatical Rule:\nIn complex future time clauses (introduced by time\nexpressions such as by the time, when, after, before, as soon\nas, etc.), we do not use \"will\" in the subordinate clause,\neven if the action refers to the future.\nInstead, we use the present simple tense in the time clause\nand the future perfect or future simple in the main clause.\nCorrect Sentence Structure:\n• Subordinate clause (time clause) → present simple\n• Main clause → future perfect\nCorrect Sentence:\n\"By the time we finish our breakfast and leave the\nhouse, the movie will have already started.\"\nExample for Clarity:\n• By the time she will arrive, we will leave. (incorrect)\n• By the time she arrives, we will leave. (correct)\nAnswer:\n(a) A is the segment with the grammatical error."
+  },
+  {
+   "id": "2025-q26",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Years of misuse and lack (A)/ of repairs had slowly\ntook (B)/ a toll on the ancient bridge, (C)/ leading to\nvisible cracks and instability. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (24-27): The sentence is divided into four\nsegments: (A), (B), (C), and (D). Identify the segment\nthat contains a grammatical error. If the sentence is\nboth grammatically and contextually correct, select “No\nerror” as the correct answer.",
+   "explanation": "The correct answer is: (b) B\nError Explanation:\nIncorrect segment:\n(B) of repairs had slowly took\nGrammatical Nobody has seen her since the roof caved\nin during the earthquake. Rule:\nWhen using the past perfect tense, the verb structure\nshould be:\nhad + past participle (V3)\n• The verb “took” is the simple past (V2) form of “take.”\n• The correct past participle (V3) is “taken.”\nSo, “had took” is incorrect, and it should be “had taken.”\nCorrect Sentence:\n\"Years of misuse and lack of repairs had slowly taken a\ntoll on the ancient bridge, leading to visible cracks and\ninstability.\"\nExample for Reference:\n• She had went to the store. (incorrect)\n• She had gone to the store. (correct)\n• They had ate already. (incorrect)\n• They had eaten already. (correct)\nAnswer:\n(b) B is the segment with the grammatical error."
+  },
+  {
+   "id": "2025-q27",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Nobody saw (A)/ him since the balcony (B)/\ncollapsed during (C)/ the heavy storm. (D)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (24-27): The sentence is divided into four\nsegments: (A), (B), (C), and (D). Identify the segment\nthat contains a grammatical error. If the sentence is\nboth grammatically and contextually correct, select “No\nerror” as the correct answer.",
+   "explanation": "The correct answer is: (a) A\nError Explanation:\nIncorrect segment: (A) Nobody saw\nGrammatical Rule:\nThe sentence refers to an action that started in the past\nand continues into the present—i.e., no one has seen\nhim since the balcony collapsed.\nIn such cases, the present perfect tense should be used:\nSubject + has/have + past participle (V3)\nIncorrect:\n• Nobody saw him since the balcony collapsed.\n\"Saw\" is simple past tense, which is incorrect here.\nCorrect form:\n• Nobody has seen him since the balcony collapsed.\nCorrected Sentence:\n\"Nobody has seen him since the balcony collapsed\nduring the heavy storm.\"\nExample for Reference:\n• I saw her since last week. (incorrect)\n• I have seen her since last week. (correct)\nAnswer:\n(a) A contains the grammatical error."
+  },
+  {
+   "id": "2025-q28",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "In the question below, few words are given in bold\nwhich may not be placed in the correctly. Choose the\ncorrect interchange needed between these words to\nmake the sentence grammatically and contextually\ncorrect.\nDeveloping emotional intelligence helps in (A) building\nstronger conflicts (B) and managing relationships (C)\neffectively in professional (D) and personal life.",
+   "options": {
+    "A": "A-B",
+    "B": "C-B and A-D",
+    "C": "C-D",
+    "D": "B-C",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "D",
+   "explanation": "“Developing emotional intelligence helps in building\nstronger conflicts and managing relationships effectively\nin professional and personal life.”\n• The phrase “building stronger conflicts” is illogical.\nEmotional intelligence does not aim to create or\nstrengthen conflicts.\n• The correct phrase should be: “building stronger\nrelationships”, which fits perfectly with the theme of\nemotional intelligence.\nSo, we need to interchange B (conflicts) and C\n(relationships).\nCorrect sentence after the swap:\n“Developing emotional intelligence helps in building\nstronger relationships and managing conflicts effectively\nin professional and personal life.”\nThis version is both grammatically and contextually\naccurate.\nCorrect answer: (d) B-C\nRestructured sentence:\nDeveloping emotional intelligence helps in building\nstronger relationships and managing conflicts effectively\nin professional and personal life."
+  },
+  {
+   "id": "2025-q29",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "In the question below, few words are given in bold\nwhich may not be placed in the correctly. Choose the\ncorrect interchange needed between these words to\nmake the sentence grammatically and contextually\ncorrect.\nEffective communication (A) and a clear achieving (B)\npromote teamwork toward understanding (C) shared\ngoals and ensure progress (D).",
+   "options": {
+    "A": "A-B",
+    "B": "C-B and A-D",
+    "C": "C-D",
+    "D": "B-C",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "D",
+   "explanation": "This construction is grammatically incorrect and\nawkward. Let’s focus on the bold words:\n• (B) achieving – this is a verb/participle, but it’s being\nused where a noun like \"understanding\" should be.\n• (C) understanding – a noun being used to describe a\ngoal, which is okay, but placing \"achieving\" there would\nmake more sense in the phrase \"toward achieving\nshared goals.\"\nLet’s swap B and C:\nRevised sentence:\n\"Effective communication and a clear understanding\npromote teamwork toward achieving shared goals and\nensure progress.\"\nNow, this version is grammatically correct and\ncontextually meaningful.\n• \"a clear understanding\" – correct usage.\n• \"toward achieving shared goals\" – also correct.\nCorrect answer: (d) B-C\nRestructured sentence:\nEffective communication and a clear understanding\npromote teamwork toward achieving shared goals and\nensure progress."
+  },
+  {
+   "id": "2025-q30",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "In the question below, few words are given in bold\nwhich may not be placed in the correctly. Choose the\ncorrect interchange needed between these words to\nmake the sentence grammatically and contextually\ncorrect.\nConsistent effort (A) and disciplined practice are vital (B)\nfor mastering complex skills (C) and achieving long-term\nprofessional success (D).",
+   "options": {
+    "A": "A-B",
+    "B": "C-B and A-D",
+    "C": "C-D",
+    "D": "B-C",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "E",
+   "explanation": "The placement of the words in the given sentence is\ncorrect. Hence no rearrangement is required.\nConsistent effort and disciplined practice are vital for\nmastering complex skills and achieving long-term\nprofessional success."
+  },
+  {
+   "id": "2025-q31",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "In the question below, few words are given in bold\nwhich may not be placed in the correctly. Choose the\ncorrect interchange needed between these words to\nmake the sentence grammatically and contextually\ncorrect.\nStaying adaptable (A) and open to learning prepares (B)\ngrowth and fosters (C) individuals for unexpected\nopportunities and challenges (D).",
+   "options": {
+    "A": "B-C",
+    "B": "C-B and A-D",
+    "C": "A-C and B-D",
+    "D": "A-B",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "A",
+   "explanation": "\"Staying adaptable and open to learning prepares\ngrowth and fosters individuals for unexpected\nopportunities and challenges.\"\nThis is awkward and incorrect. The phrase \"learning\nprepares growth\" doesn’t make sense, while \"fosters\nindividuals\" is fine.\nLet’s test interchanging B (prepares) and C (fosters)**:\nNew sentence:\n\"Staying adaptable and open to learning fosters growth\nand prepares individuals for unexpected opportunities and\nchallenges.\"\nNow this reads smoothly and logically:\n• \"learning fosters growth\" – correct\n• \"prepares individuals for opportunities and\nchallenges\" – also correct\nThe other pairs are unrelated or disrupt meaning.\nCorrect answer: (a) B-C\nRestructured sentence:\nStaying adaptable and open to learning fosters growth and\nprepares individuals for unexpected opportunities and\nchallenges."
+  },
+  {
+   "id": "2025-q32",
+   "section": "English Language",
+   "topic": "Word Swap",
+   "question": "In the question below, few words are given in bold\nwhich may not be placed in the correctly. Choose the\ncorrect interchange needed between these words to\nmake the sentence grammatically and contextually\ncorrect.\nCareful planning and (A) timely execution in (B) strategies\ncan (C) significantly improve efficiency and productivity of\n(D) challenging situations.",
+   "options": {
+    "A": "A-B",
+    "B": "C-B and A-D",
+    "C": "A-C and B-D",
+    "D": "B-D",
+    "E": "No interchange required"
+   },
+   "correctAnswer": "D",
+   "explanation": "There are two awkward phrases here:\n• \"execution in strategies\" → sounds incorrect. The\nusual phrase is \"execution of strategies.\"\n• \"productivity of challenging situations\" → this is\nillogical. You improve productivity in situations, not\nproductivity of situations.\nLet’s swap B (in) and D (of)** and read the corrected\nversion:\n\"Careful planning and timely execution of strategies can\nsignificantly improve efficiency and productivity in\nchallenging situations.\"\nThis version is both grammatically correct and\ncontextually appropriate.\n• \"execution of strategies\" – correct idiomatic\nexpression\n• \"productivity in challenging situations\" – logical\nusage\nCorrect answer: (d) B-D\nRestructured sentence:\nCareful planning and timely execution of strategies can\nsignificantly improve efficiency and productivity in\nchallenging situations."
+  },
+  {
+   "id": "2025-q33",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "A word has been given in the question and used in\nthe sentences below. Identify the statements where the\nword has been used in a contextually and\ngrammatically correct manner.\nINCESSANT\n(A) The incessant rain caused severe flooding in several\nlow-lying areas.\n(B) His incessant dedication to study ensured he topped the\nexamination.\n(C) The speech was incessant for only five minutes before it\nended abruptly.",
+   "options": {
+    "A": "Only (A)",
+    "B": "Only (B)",
+    "C": "Both (A) and (B)",
+    "D": "All of these",
+    "E": "Both (A) and (C)"
+   },
+   "correctAnswer": "C",
+   "explanation": "Word: Incessant\nMeaning in English: Continuing without interruption;\nnever-ending (often used with a negative or irritating\nconnotation).\nMeaning in Hindi: ननरंतर / लगातार\nSentence-wise Evaluation:\n(A) Correct – \"Incessant rain\" appropriately describes rain\nthat continues without stopping, which fits the meaning\nperfectly.\n(B) Correct – \"Incessant dedication\" conveys dedication\nthat is continuous and unceasing, making it contextually\naccurate.\n(C) Incorrect – \"Incessant\" means continuous; the phrase\n\"incessant for only five minutes\" is contradictory and\nillogical."
+  },
+  {
+   "id": "2025-q34",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "A word has been given in the question and used in\nthe sentences below. Identify the statements where the\nword has been used in a contextually and\ngrammatically correct manner.\nBREAK\n(A) They decided to take a short break after working\ncontinuously for three hours.\n(B) The thief managed to break into the shop without\ntriggering the alarm.\n(C) The vase will break beauty once placed on the decorated\ntable.",
+   "options": {
+    "A": "Only (A)",
+    "B": "Only (B)",
+    "C": "Both (B) and (C)",
+    "D": "All of these",
+    "E": "Both (A) and (B)"
+   },
+   "correctAnswer": "E",
+   "explanation": "Word: Break\nMeaning in English:\n• (Verb) To separate into pieces as a result of force; to\ninterrupt or stop something.\n• (Noun) A pause in work or activity; an interruption.\nMeaning in Hindi: तोड़ना / निराम / अिर्ाश\nSentence-wise Evaluation:\n(A) Correct – \"Break\" is used as a noun meaning a pause\nfrom work, which is grammatically and contextually\naccurate.\n(B) Correct – \"Break into\" is a phrasal verb meaning to\nenter illegally or by force, fitting the sentence context.\n(C) Incorrect – \"Break\" is incorrectly used; the sentence is\nillogical as “break beauty” has no proper meaning in\nEnglish."
+  },
+  {
+   "id": "2025-q35",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "A word has been given in the question and used in\nthe sentences below. Identify the statements where the\nword has been used in a contextually and\ngrammatically correct manner.\nBORNE OUT\n(A) His claims were borne out by the evidence presented\nduring the investigation.\n(B) The heavy weight was too much to be borne out by the\nfragile wooden shelf.\n(C) Her success was borne out of years of hard work and\nconsistent effort.",
+   "options": {
+    "A": "Only (A)",
+    "B": "Only (B)",
+    "C": "Both (A) and (B)",
+    "D": "All of these",
+    "E": "Both (A) and (C)"
+   },
+   "correctAnswer": "A",
+   "explanation": "Word: Borne out\nMeaning in English: Proven true or confirmed by evidence\nor facts.\nMeaning in Hindi: प्रमानित होना / साक्ष्य से नसद्ध होना\nSentence-wise Evaluation:\n(A) Correct – \"Borne out\" is correctly used to mean that the\nclaims were proven true by evidence.\n(B) Incorrect – This should use \"borne\" (meaning carried\nor supported), not \"borne out\" (meaning proven true).\n(C) Incorrect – The correct phrase here would be \"borne\nout of\" meaning \"resulting from,\" but \"borne out\" alone in\nthis structure is inaccurate."
+  },
+  {
+   "id": "2025-q36",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "A word has been given in the question and used in\nthe sentences below. Identify the statements where the\nword has been used in a contextually and\ngrammatically correct manner.\nESSENCE\n(A) The essence of her argument was that fairness should\nbe prioritized over profit.\n(B) The perfume was made from natural flower essence,\ngiving it a soft and lasting fragrance.\n(C) He essence the report to highlight only the main findings\nfor the board meeting.",
+   "options": {
+    "A": "Only (A)",
+    "B": "Only (B)",
+    "C": "Both (A) and (B)",
+    "D": "All of these",
+    "E": "Both (A) and (C)"
+   },
+   "correctAnswer": "C",
+   "explanation": "Word: Essence\nMeaning in English:\n• The fundamental nature or most important quality of\nsomething.\n• A concentrated extract of a substance, often used for\nfragrance or flavor.\nMeaning in Hindi: सार / मलू तत्ि / सुगंनधत अर्क\nSentence-wise Evaluation:\n(A) Correct – \"Essence\" is used to mean the core or most\nimportant part of her argument, which is contextually\naccurate.\n(B) Correct – Refers to a concentrated fragrance from\nflowers, fitting the meaning of the word.\n(C) Incorrect – Grammatically wrong (\"essence\" is a noun;\nhere it is wrongly used as a verb)."
+  },
+  {
+   "id": "2025-q37",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The given sentences have been jumbled up.\nArrange these sentences in a meaningful order.\nP. His simple way of life and integrity had earned him a lot\nof respect.\nQ. People from distant villages came to him for advice and\nhelp.\nR. Hari was known throughout the district as an honest man.\nS. They trusted him more than they trusted the officials.",
+   "options": {
+    "A": "RPQS",
+    "B": "RPSQ",
+    "C": "PRSQ",
+    "D": "QRSP",
+    "E": "SRPQ"
+   },
+   "correctAnswer": "A",
+   "explanation": "The correct sequence is RPQS.\nR introduces the subject (Hari) and his reputation.\nP supports it with more detail about his lifestyle.\nQ shows the effect—people seeking his advice.\nS deepens this trust by comparing it to officials."
+  },
+  {
+   "id": "2025-q38",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The given sentences have been jumbled up.\nArrange these sentences in a meaningful order.\nP. The noise scared away the tiger.\nQ. The villagers rushed with sticks and tools.\nR. A tiger had wandered into the fields at dawn.\nS. The farmer saw it and raised an alarm.",
+   "options": {
+    "A": "SPQR",
+    "B": "RQSP",
+    "C": "RSPQ",
+    "D": "PQRS",
+    "E": "PRSQ"
+   },
+   "correctAnswer": "C",
+   "explanation": "The correct sequence is RSPQ.\nR begins the narrative—tiger enters the field.\nS tells us someone spotted it and raised alarm.\nP shows the response—the villagers came rushing.\nQ concludes the scene—the noise made the tiger flee."
+  },
+  {
+   "id": "2025-q39",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The given sentences have been jumbled up.\nArrange these sentences in a meaningful order.\nP. With hard work, she finally cracked the exam.\nQ. Priya had always dreamt of becoming a civil servant.\nR. She faced many challenges along the way.\nS. But she never gave up on her goal.",
+   "options": {
+    "A": "QPRS",
+    "B": "QRSP",
+    "C": "PRSQ",
+    "D": "QSRP",
+    "E": "RSPQ"
+   },
+   "correctAnswer": "B",
+   "explanation": "The correct sequence is QRSP.\nQ introduces the goal (dream of becoming a civil servant).\nR shows the struggle and challenges.\nS presents her resilience and determination.\nP is the natural ending—success achieved."
+  },
+  {
+   "id": "2025-q40",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The given sentences have been jumbled up.\nArrange these sentences in a meaningful order.\nP. But few paid attention to her warnings.\nQ. Years later, her predictions proved to be true.\nR. Meera often spoke about the climate crisis.\nS. She urged people to act before it was too late.",
+   "options": {
+    "A": "RSPQ",
+    "B": "PQRS",
+    "C": "RPSQ",
+    "D": "QSRP",
+    "E": "RSQP"
+   },
+   "correctAnswer": "A",
+   "explanation": "The correct sequence is RSPQ.\nR starts with Meera’s warnings about climate.\nS shows her active efforts urging people to act.\nP introduces the response—people ignored her.\nQ wraps up with validation—her predictions were right."
+  },
+  {
+   "id": "2025-q41",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A and B started a business in the ratio of 7 : 9\nrespectively and after six months, C joined the business\nwith two times of the capital of A. After one year, the\ntotal profit of the business is Rs. 92000. Find the sum of\nprofit of B and C (in Rs.)?",
+   "options": {
+    "A": "60000",
+    "B": "64000",
+    "C": "48000",
+    "D": "56000",
+    "E": "46000"
+   },
+   "correctAnswer": "B",
+   "explanation": "Information Given:\nA and B started a business in the ratio 7 : 9\nC joined after 6 months with capital = 2 × A's capital\nTotal time = 1 year\nTotal profit = Rs. 92,000\nWe need: Profit share of B + C\nFormula Used:\nProfit is divided in the ratio of Capital × Time invested\nExplanation:\nLet A's capital = 7x, B's = 9x\nC's capital = 2 × 7x = 14x (joined after 6 months)\nTime:\nA and B invested for 12 months\nC invested for 6 months\nSo effective investments:\nA = 7x × 12 = 84x\nB = 9x × 12 = 108x\nC = 14x × 6 = 84x\nTotal ratio = 84x : 108x : 84x\nDivide each by 12x → 7 : 9 : 7\nTotal parts = 7 + 9 + 7 = 23\nTotal profit = Rs. 92000\nSo:\nA’s share = (7/23) × 92000 = ₹28000\nB’s share = (9/23) × 92000 = ₹36000\nC’s share = (7/23) × 92000 = ₹28000\nRequired: B + C = ₹36000 + ₹28000 = ₹64000"
+  },
+  {
+   "id": "2025-q42",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The area of a rectangle is 216 meters square and\nthe ratio of length to breadth of the rectangle is 3 : 2. If\n𝟏\ndiameter of a circle is 1 th of the breadth of the\n𝟔\nrectangle, then find the difference between area of the\nrectangle and circle (in meters square)?",
+   "options": {
+    "A": "54",
+    "B": "72",
+    "C": "62",
+    "D": "48",
+    "E": "60"
+   },
+   "correctAnswer": "C",
+   "explanation": "Information Given:\nArea of rectangle = 216 m²\nRatio of length : breadth = 3 : 2\nDiameter of a circle = 7/6 of the breadth of the rectangle\nRequired: Difference between area of rectangle and circle\nFormula Used:\nIf length : breadth = 3:2, then\nLet length = 3x and breadth = 2x\nArea of rectangle = length × breadth = 3x × 2x = 6x²\nArea of circle = πr², where r = (diameter/2)\nExplanation:\nUse area to find x\nArea = 6x² = 216\nx² = 36\nx = 6\nFind actual dimensions\nLength = 3x = 18 m\nBreadth = 2x = 12 m\nFind diameter of circle\nDiameter = (7/6) × Breadth = (7/6) × 12 = 14 m\nRadius = 14 / 2 = 7 m\nArea of circle = πr² = (22/7) × 7² = (22/7) × 49 = 154 m²\nDifference = Area of rectangle - Area of circle = 216 - 154 =\n62 m²"
+  },
+  {
+   "id": "2025-q43",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Given a > b and a > 4, while b < 5.",
+   "options": {
+    "A": "Quantity I > Quantity II",
+    "B": "Quantity I < Quantity II",
+    "C": "Quantity I ≥ Quantity II",
+    "D": "Quantity I ≤ Quantity II",
+    "E": "Quantity I = Quantity II or no relation"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (43-44): In the given questions, two\nquantities are given, one as ‘Quantity I’ and another as\n‘Quantity II’. You have to determine relationship\nbetween two quantities and choose the appropriate\noption. Compare only numerical values",
+   "explanation": "Given:\na > b\na > 4\nb < 5\nWe are comparing:\nQuantity I: 1/a + 1/b\nQuantity II: (1/b - 1/a)²\nQuantity I = 0 only if 1/a = -1/b ⇒ a = -b, which is not\npossible because both a and b are positive (a > 4, b < 5).\nSo, Quantity I > 0\nQuantity II = 0 only if 1/b = 1/a ⇒ a = b, but we’re given a >\nb ⇒ Quantity II > 0\nNow, try real values to compare:\nExample 1: a = 6, b = 3\nQuantity I = 1/6 + 1/3 = 0.166 + 0.333 = 0.5\nQuantity II = (1/3 - 1/6)² = (0.333 - 0.166)² = 0.167² = 0.027\nExample 2: a = 10, b = 4.9\nQuantity I = 1/10 + 1/4.9 ≈ 0.1 + 0.204 = 0.304\nQuantity II = (1/4.9 - 1/10)² = (0.204 - 0.1)² = 0.104² ≈ 0.011\nIn both cases, Quantity I > Quantity II"
+  },
+  {
+   "id": "2025-q44",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If x2 – 5x + 6 = 0 and 2y2 – 9y + 9 =0, then\nQuantity I- Product of largest root of both equations\nQuantity II- ∛729",
+   "options": {
+    "A": "Quantity I > Quantity II",
+    "B": "Quantity I < Quantity II",
+    "C": "Quantity I ≥ Quantity II",
+    "D": "Quantity I ≤ Quantity II",
+    "E": "Quantity I = Quantity II or no relation"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (43-44): In the given questions, two\nquantities are given, one as ‘Quantity I’ and another as\n‘Quantity II’. You have to determine relationship\nbetween two quantities and choose the appropriate\noption. Compare only numerical values",
+   "explanation": "For, x2 – 5x + 6 = 0\nx2 – 3x -2x+6 = 0\nx(x-3) – 2(x-3)=0\n(x-3) (x-2) =0\nx = 3 & 2\nlargest root = 3\nFor, 2y2 – 9y + 9 =0\n2y2 – 6y – 3y + 9 = 0\n2y(y-3) –3(y-3) = 0\n(y-3) (2y-3)\ny = 3 & 1.5\nlargest root = 3\nQuantity I- Product of largest root of both equations = 3×3\n= 9\nQuantity II- ∛729 =9\nSo, Quantity I = Quantity II"
+  },
+  {
+   "id": "2025-q45",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "14, 16, 12,18, 10, 22, 8",
+   "options": {
+    "A": "14",
+    "B": "16",
+    "C": "18",
+    "D": "22",
+    "E": "10"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (45-47): There is one term is wrong in each\nseries given below. Find out the wrong term of each\nseries.",
+   "explanation": "Pattern of the series –\n14 + 2 = 16\n16 – 4 = 12\n12 + 6 = 18\n18 – 8 = 10\n10 + 10 = 20\n20 – 12 = 8"
+  },
+  {
+   "id": "2025-q46",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "204800, 6400, 400, 50, 12.5, 6.5, 6.25",
+   "options": {
+    "A": "204800",
+    "B": "6400",
+    "C": "400",
+    "D": "50",
+    "E": "6.5"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (45-47): There is one term is wrong in each\nseries given below. Find out the wrong term of each\nseries.",
+   "explanation": "Pattern of the series –\n204800 ÷ 32 = 6400\n6400 ÷ 16 = 400\n400 ÷ 8 = 50\n50 ÷ 4 = 12.5\n12.5 ÷ 2 = 6.25\n6.25 ÷ 1 = 6.25"
+  },
+  {
+   "id": "2025-q47",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "19, 23, 32, 48, 73, 109, 154",
+   "options": {
+    "A": "19",
+    "B": "32",
+    "C": "154",
+    "D": "109",
+    "E": "48"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (45-47): There is one term is wrong in each\nseries given below. Find out the wrong term of each\nseries.",
+   "explanation": "Pattern of the series –\n19 + 22 = 23\n23 + 32 = 32\n32 + 42 = 48\n48 + 52 = 73\n73 + 62 = 109\n109 + 72 = 158"
+  },
+  {
+   "id": "2025-q48",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Vessel A contains mixture of milk and water in the\nratio of 3 : 1 respectively. 20 liters of mixture taken out\nfrom vessel A and added in vessel B which contains x\nliters of milk and 30 liters of water. If the ratio of milk\nto water in the resultant mixture in vessel B is 11 : 7,\nthen find the value of x?",
+   "options": {
+    "A": "55",
+    "B": "35",
+    "C": "41",
+    "D": "62",
+    "E": "40"
+   },
+   "correctAnswer": "E",
+   "explanation": "Information Given:\nVessel A: Milk : Water = 3 : 1\n20 liters of mixture taken out from A and added to vessel B\nVessel B contains:\nx liters of milk and 30 liters of water\nResultant milk : water ratio in vessel B = 11 : 7\nNeed to find x\nFormula Used:\nIn a ratio 3:1, milk = (3/4) of mixture, water = (1/4)\nTotal milk in B = milk from A + existing milk = (3/4)×20 + x\nTotal water in B = water from A + existing water = (1/4)×20\n+ 30\nUse given ratio to form an equation:\nExplanation:\nFrom vessel A:\nMilk taken = (3/4) × 20 = 15 liters\nWater taken = (1/4) × 20 = 5 liters\nIn vessel B:\nMilk = x + 15\nWater = 30 + 5 = 35\nNow apply ratio:\nCross-multiply:\n7(x+15)=11×35\n7x+105=385\n7x=280\nx=40"
+  },
+  {
+   "id": "2025-q49",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Sneha marks up an article 40% above the cost\nprice and allows a discount of10% on marked price. If\nSneha made a profit of Rs. 364, then find the difference\nbetween both profits when he sold the same article at\n25% profit?",
+   "options": {
+    "A": "16",
+    "B": "14",
+    "C": "18",
+    "D": "20",
+    "E": "24"
+   },
+   "correctAnswer": "B",
+   "explanation": "Information Given:\nMarkup = 40% above Cost Price (CP)\nDiscount = 10% on Marked Price (MP)\nProfit earned = Rs. 364\nNeed to find the difference in profit if sold at 25% profit\ninstead\nFormula Used:\nMarked Price (MP) = CP × (1 + Markup%)\nSelling Price (SP) = MP × (1 - Discount%)\nProfit = SP - CP\nAlso, Profit = (Profit%) × CP\nUse profit = 364 to find CP\nThen find new profit when profit% = 25%\nDifference = New Profit - 364\nExplanation:\nLet CP = x\nThen, MP = x × 1.40\nSP = 1.40x × 0.90 = 1.26x\nProfit = 1.26x - x = 0.26x\nGiven: 0.26x = 364\nx = 364 / 0.26 = 1400\nProfit at 25%\nNew profit = 25% of 1400 = 0.25 × 1400 = ₹350\nDifference = 364 - 350 = Rs. 14\nShort Exam Hall Approach:\nLet CP = x\n40% markup & 10% discount → SP = x × 1.26\nProfit = 0.26x = 364 ⇒ x = 1400\n25% profit = 0.25 × 1400 = 350\nDifference = 364 - 350 = Rs. 14"
+  },
+  {
+   "id": "2025-q50",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The length of train A is 300 meters and it cross a\n500 meters long platform in 30 seconds. If length of\ntrain B is two times of the length of train A and speed of\ntrain B is 198 km/hr, then find the time taken by train\nB to cross the platform (in seconds)?",
+   "options": {
+    "A": "30",
+    "B": "25",
+    "C": "15",
+    "D": "20",
+    "E": "40"
+   },
+   "correctAnswer": "D",
+   "explanation": "Information Given:\nLength of Train A = 300 meters\nPlatform length = 500 meters\nTrain A crosses platform in 30 seconds\nLength of Train B = 2 × 300 = 600 meters\nSpeed of Train B = 198 km/hr\nNeed to find time taken by Train B to cross the same\nplatform\nFormula Used:\nSpeed = Distance / Time\nDistance covered when crossing a platform = Train length +\nPlatform length\nExplanation:\nSpeed = 198 km/hr × 5/18 = 55 m/s\nDistance = 600 + 500 = 1100\nTime = 1100 / 55 = 20 seconds"
+  },
+  {
+   "id": "2025-q51",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A alone can do a work in 12 days and B alone can\ndo the same work in 30 days. A and B work together for\nsix days, and then C replaced both. If C complete the\n50% of the remaining work, then find the percentage of\nthe work done by C?",
+   "options": {
+    "A": "25%",
+    "B": "20%",
+    "C": "10%",
+    "D": "15%",
+    "E": "5%"
+   },
+   "correctAnswer": "D",
+   "explanation": "Information Given:\nA can do the work in 12 days → A’s 1-day work = 1/12\nB can do the work in 30 days → B’s 1-day work = 1/30\nA and B work together for 6 days\nC then replaces both and completes 50% of the remaining\nwork\nNeed to find: What percentage of total work is done by C?\nFormula Used:\nTotal work = 1 unit\nWork done = Efficiency × Time\nRemaining work = 1 - (work done by A & B in 6 days)\nC completes 50% of remaining work → (1 - previous work)\n× 50%\nExplanation:"
+  },
+  {
+   "id": "2025-q52",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "There are 140 cakes in a bucket, and 80 more\ncakes are added to the bucket. If the cakes are\ndistributed between males and females in the ratio of\n7:4, what is the difference between the total number of\ncakes received by males and females?",
+   "options": {
+    "A": "30",
+    "B": "80",
+    "C": "40",
+    "D": "60",
+    "E": "90"
+   },
+   "correctAnswer": "D",
+   "explanation": "Information Given:\nInitial cakes = 140\nAdditional cakes = 80\nTotal cakes = 140 + 80 = 220\nCakes distributed between males and females in ratio\n= 7 : 4\nNeed to find: Difference in number of cakes received by\nmales and females\nFormula Used:\nIn a ratio a : b, total parts = a + b\nShare of a group = (respective ratio part / total parts) × total\nquantity\nDifference = Male's share − Female's share\nExplanation:\nTotal = 220, ratio = 7:4\nDifference = (7 - 4)/11 × 220 = 3/11 × 220 = 60"
+  },
+  {
+   "id": "2025-q59",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the average number of girls in A, C & D.",
+   "options": {
+    "A": "18",
+    "B": "14",
+    "C": "16",
+    "D": "12",
+    "E": "10"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (59-64): The bar shows the total number of\nstudents in four schools and it also shows the difference\nbetween boys and girls in these schools.",
+   "explanation": "In school A,\nBoys + girls = 72\nBoys – Girls = 48\nBoys = (72+48)/2 = 60\nGirls = 12\nSimilarly, for others"
+  },
+  {
+   "id": "2025-q60",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Total girls in A and B together is what percentage\nof more than that of girls in C.",
+   "options": {
+    "A": "55.55%",
+    "B": "24.55%",
+    "C": "56.55%",
+    "D": "52.55%",
+    "E": "40.55%"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (59-64): The bar shows the total number of\nstudents in four schools and it also shows the difference\nbetween boys and girls in these schools.",
+   "explanation": "In school A,\nBoys + girls = 72\nBoys – Girls = 48\nBoys = (72+48)/2 = 60\nGirls = 12\nSimilarly, for others"
+  },
+  {
+   "id": "2025-q61",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If boys in D increase by 25% and girls decreased\nby 50%, then find the new number of total students in\nD.",
+   "options": {
+    "A": "48",
+    "B": "47",
+    "C": "46",
+    "D": "45",
+    "E": "44"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (59-64): The bar shows the total number of\nstudents in four schools and it also shows the difference\nbetween boys and girls in these schools.",
+   "explanation": "In school A,\nBoys + girls = 72\nBoys – Girls = 48\nBoys = (72+48)/2 = 60\nGirls = 12\nSimilarly, for others\nRequired answer = 125% of 28 + 50% of 24 = 35 + 12 = 47"
+  },
+  {
+   "id": "2025-q62",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the ratio of 50% of total students in B and C to\ntotal boys in A and D.",
+   "options": {
+    "A": "48:31",
+    "B": "31:24",
+    "C": "31:36",
+    "D": "32:41",
+    "E": "27:44"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (59-64): The bar shows the total number of\nstudents in four schools and it also shows the difference\nbetween boys and girls in these schools.",
+   "explanation": "In school A,\nBoys + girls = 72\nBoys – Girls = 48\nBoys = (72+48)/2 = 60\nGirls = 12\nSimilarly, for others\nRequired answer = 50% of (60+48): 60 + 28 = 54: 88 = 27:44"
+  },
+  {
+   "id": "2025-q63",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "In school E, the ratio of boys and girls be 7: 9 and\nboys in E is 50% more than girls in A and B together.\nFind the girls in E.",
+   "options": {
+    "A": "48",
+    "B": "54",
+    "C": "36",
+    "D": "32",
+    "E": "40"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (59-64): The bar shows the total number of\nstudents in four schools and it also shows the difference\nbetween boys and girls in these schools.",
+   "explanation": "In school A,\nBoys + girls = 72\nBoys – Girls = 48\nBoys = (72+48)/2 = 60\nGirls = 12\nSimilarly, for others\nBoys in E = 150% of (12 + 16) = 42"
+  },
+  {
+   "id": "2025-q64",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "25% of the total students in C are absent and out\nof that 10 girls are absent. Find the absent boys in C is\nhow many more/less than total girls in D.",
+   "options": {
+    "A": "48",
+    "B": "22",
+    "C": "36",
+    "D": "32",
+    "E": "40"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (59-64): The bar shows the total number of\nstudents in four schools and it also shows the difference\nbetween boys and girls in these schools.",
+   "explanation": "In school A,\nBoys + girls = 72\nBoys – Girls = 48\nBoys = (72+48)/2 = 60\nGirls = 12\nSimilarly, for others\nAbsent students in C = 25% of 48 = 12\nAbsent girls = 10\nAbsent boys = 2\nRequired answer = 24 – 2= 22"
+  },
+  {
+   "id": "2025-q65",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the total females visit to the museum in all\nday?",
+   "options": {
+    "A": "85",
+    "B": "84",
+    "C": "76",
+    "D": "62",
+    "E": "40"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (65-68): Read the information and answer\nthe following questions.\nThe information is about the total males and females visits\nmuseum in three different days (Monday, Tuesday and\nSunday). Total people visit all the three days is 135. Males\nvisit on Sunday is 40% of females visit on Monday. Females\nvisit on Sunday is 5 less than that on Monday. Males and\nfemales visit on Tuesday is 20 and 40 respectively. The ratio\nof people visit on Sunday and Tuesday is 1: 2.",
+   "explanation": "Total people visit to museum = 135\nMales visit on Sunday and females visit on Monday be 2x\nand 5x respectively.\nfemales visit on Sunday = 5x – 5\nMales and females visit on Tuesday = 60\nMales and females visit on Sunday\n2x + 5x – 5 = 30\n7x = 35\n5 = x\n135 – (30 + 60) – 5x = males visit on Monday\nMales visit on Monday = 20\nRequired answer = 85"
+  },
+  {
+   "id": "2025-q66",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the sum of number of female visits to museum\non Monday and male visit on Tuesday.",
+   "options": {
+    "A": "48",
+    "B": "24",
+    "C": "45",
+    "D": "32",
+    "E": "40"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (65-68): Read the information and answer\nthe following questions.\nThe information is about the total males and females visits\nmuseum in three different days (Monday, Tuesday and\nSunday). Total people visit all the three days is 135. Males\nvisit on Sunday is 40% of females visit on Monday. Females\nvisit on Sunday is 5 less than that on Monday. Males and\nfemales visit on Tuesday is 20 and 40 respectively. The ratio\nof people visit on Sunday and Tuesday is 1: 2.",
+   "explanation": "Total people visit to museum = 135\nMales visit on Sunday and females visit on Monday be 2x\nand 5x respectively.\nfemales visit on Sunday = 5x – 5\nMales and females visit on Tuesday = 60\nMales and females visit on Sunday\n2x + 5x – 5 = 30\n7x = 35\n5 = x\n135 – (30 + 60) – 5x = males visit on Monday\nMales visit on Monday = 20\nRequired answer = 25 + 20 = 45"
+  },
+  {
+   "id": "2025-q67",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The cost of entry of female is Rs 5 each and the cost\nof entry of a male is Rs x each. If the total amount\ncollected by the museum on Tuesday is Rs 220, then\nfind x.",
+   "options": {
+    "A": "5",
+    "B": "4",
+    "C": "3",
+    "D": "2",
+    "E": "1"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (65-68): Read the information and answer\nthe following questions.\nThe information is about the total males and females visits\nmuseum in three different days (Monday, Tuesday and\nSunday). Total people visit all the three days is 135. Males\nvisit on Sunday is 40% of females visit on Monday. Females\nvisit on Sunday is 5 less than that on Monday. Males and\nfemales visit on Tuesday is 20 and 40 respectively. The ratio\nof people visit on Sunday and Tuesday is 1: 2.",
+   "explanation": "Total people visit to museum = 135\nMales visit on Sunday and females visit on Monday be 2x\nand 5x respectively.\nfemales visit on Sunday = 5x – 5\nMales and females visit on Tuesday = 60\nMales and females visit on Sunday\n2x + 5x – 5 = 30\n7x = 35\n5 = x\n135 – (30 + 60) – 5x = males visit on Monday\nMales visit on Monday = 20\n220 = 5×40+x×20\n20 = 20x\n1 = x"
+  },
+  {
+   "id": "2025-q68",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the ratio of total people visited to museum on\nSunday to Monday.",
+   "options": {
+    "A": "1:8",
+    "B": "2:1",
+    "C": "3:2",
+    "D": "2:3",
+    "E": "4:1"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (65-68): Read the information and answer\nthe following questions.\nThe information is about the total males and females visits\nmuseum in three different days (Monday, Tuesday and\nSunday). Total people visit all the three days is 135. Males\nvisit on Sunday is 40% of females visit on Monday. Females\nvisit on Sunday is 5 less than that on Monday. Males and\nfemales visit on Tuesday is 20 and 40 respectively. The ratio\nof people visit on Sunday and Tuesday is 1: 2.",
+   "explanation": "Total people visit to museum = 135\nMales visit on Sunday and females visit on Monday be 2x\nand 5x respectively.\nfemales visit on Sunday = 5x – 5\nMales and females visit on Tuesday = 60\nMales and females visit on Sunday\n2x + 5x – 5 = 30\n7x = 35\n5 = x\n135 – (30 + 60) – 5x = males visit on Monday\nMales visit on Monday = 20\nRequired answer = 30 : 45 = 2:3"
+  },
+  {
+   "id": "2025-q69",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The average weight of 12 students in a class is ‘y’\nkg. Two new students joined them with total weight of\n72 kg and the average weight of the class is decreased\nby y/16 kg. If the weight of heavier student out of two\nstudents who joined is y – 24 kg, then find the difference\nbetween weight of two students who joined.",
+   "options": {
+    "A": "10 kg",
+    "B": "4 kg",
+    "C": "12 kg",
+    "D": "8 kg",
+    "E": "6 kg"
+   },
+   "correctAnswer": "D",
+   "explanation": "96y + 576 = 105y\n9y = 576\ny = 64\nWeight of heavier student out of two students who joined =\n(64 – 24) = 40 kg\nWeight of lighter student out of two students who joined =\n40 – (72-40)= 8 kg"
+  },
+  {
+   "id": "2025-q70",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The monthly income of A is Rs. 50000 and he\nspends x% of his monthly income on rent, 20% of the\nremaining monthly income he spends on his children\neducation and half of the remaining monthly income he\nspends on travelling. If A saves Rs. 18000, then find\namount spends by A on travelling is what percent more\nthan that of on rent.",
+   "options": {
+    "A": "130%",
+    "B": "260%",
+    "C": "160%",
+    "D": "240%",
+    "E": "360%"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q71",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following person sits immediate\nright of R?",
+   "options": {
+    "A": "P",
+    "B": "S",
+    "C": "D",
+    "D": "C",
+    "E": "B"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-75): Study the following information\ncarefully and answer the given questions.\nEight persons - A, B, C, D, P, Q, R, and S are sitting around a\ncircle table, but not necessarily in the same order. Four of\nthem is facing inside the center and four of them is facing\noutside the center.\nBoth the immediate neighbors of A face away from the\ncenter. Q faces towards the center and sits to the immediate\nleft of B. A and B face towards the center and sit opposite to\neach other. Three people sit between Q and R. C and B are\nthe immediate neighbors of D who faces away from the\ncenter. C faces away from the center. S is not an immediate\nneighbor of A.",
+   "explanation": "C sits immediate right of R"
+  },
+  {
+   "id": "2025-q72",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who of the following person is sitting between B\nand S when counted from the left of B?",
+   "options": {
+    "A": "P",
+    "B": "Q",
+    "C": "D",
+    "D": "C",
+    "E": "R"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-75): Study the following information\ncarefully and answer the given questions.\nEight persons - A, B, C, D, P, Q, R, and S are sitting around a\ncircle table, but not necessarily in the same order. Four of\nthem is facing inside the center and four of them is facing\noutside the center.\nBoth the immediate neighbors of A face away from the\ncenter. Q faces towards the center and sits to the immediate\nleft of B. A and B face towards the center and sit opposite to\neach other. Three people sit between Q and R. C and B are\nthe immediate neighbors of D who faces away from the\ncenter. C faces away from the center. S is not an immediate\nneighbor of A.",
+   "explanation": "Q sits between B and S when counted from the left of B"
+  },
+  {
+   "id": "2025-q73",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the position of B with respect to D?",
+   "options": {
+    "A": "Second to the left",
+    "B": "Immediate left",
+    "C": "Third to the left",
+    "D": "Second to the right",
+    "E": "Immediate right"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (71-75): Study the following information\ncarefully and answer the given questions.\nEight persons - A, B, C, D, P, Q, R, and S are sitting around a\ncircle table, but not necessarily in the same order. Four of\nthem is facing inside the center and four of them is facing\noutside the center.\nBoth the immediate neighbors of A face away from the\ncenter. Q faces towards the center and sits to the immediate\nleft of B. A and B face towards the center and sit opposite to\neach other. Three people sit between Q and R. C and B are\nthe immediate neighbors of D who faces away from the\ncenter. C faces away from the center. S is not an immediate\nneighbor of A.",
+   "explanation": "B sits immediate right of D"
+  },
+  {
+   "id": "2025-q74",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following statements is correct about\nP?",
+   "options": {
+    "A": "P sits second to the left of R",
+    "B": "P sits second to the right of R",
+    "C": "Three persons sit between P and C",
+    "D": "Two persons sit between P and A",
+    "E": "All are correct"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-75): Study the following information\ncarefully and answer the given questions.\nEight persons - A, B, C, D, P, Q, R, and S are sitting around a\ncircle table, but not necessarily in the same order. Four of\nthem is facing inside the center and four of them is facing\noutside the center.\nBoth the immediate neighbors of A face away from the\ncenter. Q faces towards the center and sits to the immediate\nleft of B. A and B face towards the center and sit opposite to\neach other. Three people sit between Q and R. C and B are\nthe immediate neighbors of D who faces away from the\ncenter. C faces away from the center. S is not an immediate\nneighbor of A.",
+   "explanation": "P sits second to the left of R – is correct"
+  },
+  {
+   "id": "2025-q75",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is sitting adjacent to A?",
+   "options": {
+    "A": "P",
+    "B": "R",
+    "C": "D",
+    "D": "C",
+    "E": "Both P and R"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (71-75): Study the following information\ncarefully and answer the given questions.\nEight persons - A, B, C, D, P, Q, R, and S are sitting around a\ncircle table, but not necessarily in the same order. Four of\nthem is facing inside the center and four of them is facing\noutside the center.\nBoth the immediate neighbors of A face away from the\ncenter. Q faces towards the center and sits to the immediate\nleft of B. A and B face towards the center and sit opposite to\neach other. Three people sit between Q and R. C and B are\nthe immediate neighbors of D who faces away from the\ncenter. C faces away from the center. S is not an immediate\nneighbor of A.",
+   "explanation": "Both P and R sit adjacent to A"
+  },
+  {
+   "id": "2025-q76",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many pairs of letters are there in the word\n‘PRESENCE’, each of which have as many letters between\nthem as they have in English alphabetical series (both\nforward and backward direction)?",
+   "options": {
+    "A": "One",
+    "B": "Three",
+    "C": "None",
+    "D": "Two",
+    "E": "Four"
+   },
+   "correctAnswer": "B",
+   "explanation": "Three pairs found"
+  },
+  {
+   "id": "2025-q77",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "The number of persons live above V is same as the\nnumber of persons live below _____?",
+   "options": {
+    "A": "P",
+    "B": "Q",
+    "C": "N",
+    "D": "S",
+    "E": "M"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (77-81): Read the following information\ncarefully and answer the questions given below:\nTen persons- M, N, O, P, Q, R, S, T, U and V live on different\nfloors of a ten-storey building where ground floor is\nnumbered as 1, above it is 2 and so on till the topmost floor\nis numbered as 10.\nFour persons live between N and O who lives immediate\nbelow P. N lives on an even numbered floor but not on top\nfloor. Q lives three floors below P. The number of persons\nlive above R is same as the number of persons live below S\nbut they do not live adjacent to each other. T lives adjacent\nto S. U lives on an odd numbered floor but above V and\nbelow M."
+  },
+  {
+   "id": "2025-q78",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way\nand form a group. Who among the following does not\nbelong to that group?",
+   "options": {
+    "A": "O",
+    "B": "Q",
+    "C": "U",
+    "D": "S",
+    "E": "R"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (77-81): Read the following information\ncarefully and answer the questions given below:\nTen persons- M, N, O, P, Q, R, S, T, U and V live on different\nfloors of a ten-storey building where ground floor is\nnumbered as 1, above it is 2 and so on till the topmost floor\nis numbered as 10.\nFour persons live between N and O who lives immediate\nbelow P. N lives on an even numbered floor but not on top\nfloor. Q lives three floors below P. The number of persons\nlive above R is same as the number of persons live below S\nbut they do not live adjacent to each other. T lives adjacent\nto S. U lives on an odd numbered floor but above V and\nbelow M."
+  },
+  {
+   "id": "2025-q79",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons live between T and O?",
+   "options": {
+    "A": "Two",
+    "B": "Six",
+    "C": "Four",
+    "D": "One",
+    "E": "Three"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (77-81): Read the following information\ncarefully and answer the questions given below:\nTen persons- M, N, O, P, Q, R, S, T, U and V live on different\nfloors of a ten-storey building where ground floor is\nnumbered as 1, above it is 2 and so on till the topmost floor\nis numbered as 10.\nFour persons live between N and O who lives immediate\nbelow P. N lives on an even numbered floor but not on top\nfloor. Q lives three floors below P. The number of persons\nlive above R is same as the number of persons live below S\nbut they do not live adjacent to each other. T lives adjacent\nto S. U lives on an odd numbered floor but above V and\nbelow M."
+  },
+  {
+   "id": "2025-q80",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following lives just above the floor\non which N lives?",
+   "options": {
+    "A": "U",
+    "B": "M",
+    "C": "T",
+    "D": "S",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (77-81): Read the following information\ncarefully and answer the questions given below:\nTen persons- M, N, O, P, Q, R, S, T, U and V live on different\nfloors of a ten-storey building where ground floor is\nnumbered as 1, above it is 2 and so on till the topmost floor\nis numbered as 10.\nFour persons live between N and O who lives immediate\nbelow P. N lives on an even numbered floor but not on top\nfloor. Q lives three floors below P. The number of persons\nlive above R is same as the number of persons live below S\nbut they do not live adjacent to each other. T lives adjacent\nto S. U lives on an odd numbered floor but above V and\nbelow M."
+  },
+  {
+   "id": "2025-q81",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following is incorrect?",
+   "options": {
+    "A": "P- 10th Floor",
+    "B": "Q – 7th Floor",
+    "C": "N – 4th Floor",
+    "D": "S – 2nd Floor",
+    "E": "M – 6th Floor"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (77-81): Read the following information\ncarefully and answer the questions given below:\nTen persons- M, N, O, P, Q, R, S, T, U and V live on different\nfloors of a ten-storey building where ground floor is\nnumbered as 1, above it is 2 and so on till the topmost floor\nis numbered as 10.\nFour persons live between N and O who lives immediate\nbelow P. N lives on an even numbered floor but not on top\nfloor. Q lives three floors below P. The number of persons\nlive above R is same as the number of persons live below S\nbut they do not live adjacent to each other. T lives adjacent\nto S. U lives on an odd numbered floor but above V and\nbelow M."
+  },
+  {
+   "id": "2025-q82",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the number '45787259’, if the digits before 8 are\nadded by 2 and the digits after 8 are subtracted by 1, then\nhow many digits appear after the prime digit, in the new\nnumber formed?",
+   "options": {
+    "A": "Two",
+    "B": "Six",
+    "C": "Four",
+    "D": "One",
+    "E": "Three"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2025-q83",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is the fourth tallest\nperson?",
+   "options": {
+    "A": "E",
+    "B": "C",
+    "C": "D",
+    "D": "B",
+    "E": "F"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (83-85): Read the following information\ncarefully and answer the questions given below:\nSix persons A, B, C, D, E and F are of different height but not\nnecessarily in the same order. A is 2nd tallest person among\nthem. There are two persons between A and B. C is just taller\nthan D but shorter than E. The height of the 2nd tallest\nperson is 177cm."
+  },
+  {
+   "id": "2025-q84",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If the sum of height of A and D is 300cm, and the\nheight of B is 114cm then what is the sum of the height\nof B and D?",
+   "options": {
+    "A": "192cm",
+    "B": "263cm",
+    "C": "260cm",
+    "D": "237m",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (83-85): Read the following information\ncarefully and answer the questions given below:\nSix persons A, B, C, D, E and F are of different height but not\nnecessarily in the same order. A is 2nd tallest person among\nthem. There are two persons between A and B. C is just taller\nthan D but shorter than E. The height of the 2nd tallest\nperson is 177cm."
+  },
+  {
+   "id": "2025-q85",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is the lightest person?",
+   "options": {
+    "A": "E",
+    "B": "C",
+    "C": "D",
+    "D": "B",
+    "E": "F"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (83-85): Read the following information\ncarefully and answer the questions given below:\nSix persons A, B, C, D, E and F are of different height but not\nnecessarily in the same order. A is 2nd tallest person among\nthem. There are two persons between A and B. C is just taller\nthan D but shorter than E. The height of the 2nd tallest\nperson is 177cm."
+  },
+  {
+   "id": "2025-q86",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the designation of S?",
+   "options": {
+    "A": "SMO",
+    "B": "GM",
+    "C": "DG",
+    "D": "Manager",
+    "E": "Clerk"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (86-90): Read the given information\ncarefully and answer the given questions:\nEight persons P, Q, R, S, T, U, V and W - work on different\ndesignation in an organization. The designations are Clerk,\nPO, SMO, Manager, DG, GM, AGM, DGM (designations are\ngiven in increasing order of seniority from clerk to PO\nrespectively). They also like different colors – Red, Blue,\nGreen, Yellow, Orange, White, Pink, Silver. The information\nof persons and colors is not used in the same order as given.\nAt most two persons are junior to T. Two persons are in\nbetween T and the one who likes blue color. Q is three posts\nsenior to the one who likes blue color. Four persons are in\nbetween Q and the one who likes orange color. R is junior to\nDG but does not like blue and red color. P is just junior to R\nbut senior to the one who likes green color. Number of\npersons junior to P is same as the number of persons senior\nto the one who likes white color. V is not DGM but V is senior\nto the one who likes white color. The one who likes silver\ncolor is three post junior to U. S is just junior to the one who\nlikes yellow color."
+  },
+  {
+   "id": "2025-q87",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following color is liked by Manager?",
+   "options": {
+    "A": "Blue",
+    "B": "Pink",
+    "C": "Orange",
+    "D": "Silver",
+    "E": "Yellow"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (86-90): Read the given information\ncarefully and answer the given questions:\nEight persons P, Q, R, S, T, U, V and W - work on different\ndesignation in an organization. The designations are Clerk,\nPO, SMO, Manager, DG, GM, AGM, DGM (designations are\ngiven in increasing order of seniority from clerk to PO\nrespectively). They also like different colors – Red, Blue,\nGreen, Yellow, Orange, White, Pink, Silver. The information\nof persons and colors is not used in the same order as given.\nAt most two persons are junior to T. Two persons are in\nbetween T and the one who likes blue color. Q is three posts\nsenior to the one who likes blue color. Four persons are in\nbetween Q and the one who likes orange color. R is junior to\nDG but does not like blue and red color. P is just junior to R\nbut senior to the one who likes green color. Number of\npersons junior to P is same as the number of persons senior\nto the one who likes white color. V is not DGM but V is senior\nto the one who likes white color. The one who likes silver\ncolor is three post junior to U. S is just junior to the one who\nlikes yellow color."
+  },
+  {
+   "id": "2025-q88",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "U is ____ and likes _____ color.",
+   "options": {
+    "A": "DGM, Red",
+    "B": "GM, White",
+    "C": "DG, Blue",
+    "D": "AGM, Yellow",
+    "E": "Manger, Pink"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (86-90): Read the given information\ncarefully and answer the given questions:\nEight persons P, Q, R, S, T, U, V and W - work on different\ndesignation in an organization. The designations are Clerk,\nPO, SMO, Manager, DG, GM, AGM, DGM (designations are\ngiven in increasing order of seniority from clerk to PO\nrespectively). They also like different colors – Red, Blue,\nGreen, Yellow, Orange, White, Pink, Silver. The information\nof persons and colors is not used in the same order as given.\nAt most two persons are junior to T. Two persons are in\nbetween T and the one who likes blue color. Q is three posts\nsenior to the one who likes blue color. Four persons are in\nbetween Q and the one who likes orange color. R is junior to\nDG but does not like blue and red color. P is just junior to R\nbut senior to the one who likes green color. Number of\npersons junior to P is same as the number of persons senior\nto the one who likes white color. V is not DGM but V is senior\nto the one who likes white color. The one who likes silver\ncolor is three post junior to U. S is just junior to the one who\nlikes yellow color."
+  },
+  {
+   "id": "2025-q89",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following likes silver color?",
+   "options": {
+    "A": "The one who is immediate senior to W",
+    "B": "P",
+    "C": "The one who is clerk",
+    "D": "The one who is two posts junior to S",
+    "E": "S"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (86-90): Read the given information\ncarefully and answer the given questions:\nEight persons P, Q, R, S, T, U, V and W - work on different\ndesignation in an organization. The designations are Clerk,\nPO, SMO, Manager, DG, GM, AGM, DGM (designations are\ngiven in increasing order of seniority from clerk to PO\nrespectively). They also like different colors – Red, Blue,\nGreen, Yellow, Orange, White, Pink, Silver. The information\nof persons and colors is not used in the same order as given.\nAt most two persons are junior to T. Two persons are in\nbetween T and the one who likes blue color. Q is three posts\nsenior to the one who likes blue color. Four persons are in\nbetween Q and the one who likes orange color. R is junior to\nDG but does not like blue and red color. P is just junior to R\nbut senior to the one who likes green color. Number of\npersons junior to P is same as the number of persons senior\nto the one who likes white color. V is not DGM but V is senior\nto the one who likes white color. The one who likes silver\ncolor is three post junior to U. S is just junior to the one who\nlikes yellow color."
+  },
+  {
+   "id": "2025-q90",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which of the following statement is correct?\nI. R is not junior to W\nII. S is junior to GM\nIII. W does not like green color",
+   "options": {
+    "A": "Only II",
+    "B": "Only I",
+    "C": "Only I and II",
+    "D": "Only II and III",
+    "E": "None is correct"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (86-90): Read the given information\ncarefully and answer the given questions:\nEight persons P, Q, R, S, T, U, V and W - work on different\ndesignation in an organization. The designations are Clerk,\nPO, SMO, Manager, DG, GM, AGM, DGM (designations are\ngiven in increasing order of seniority from clerk to PO\nrespectively). They also like different colors – Red, Blue,\nGreen, Yellow, Orange, White, Pink, Silver. The information\nof persons and colors is not used in the same order as given.\nAt most two persons are junior to T. Two persons are in\nbetween T and the one who likes blue color. Q is three posts\nsenior to the one who likes blue color. Four persons are in\nbetween Q and the one who likes orange color. R is junior to\nDG but does not like blue and red color. P is just junior to R\nbut senior to the one who likes green color. Number of\npersons junior to P is same as the number of persons senior\nto the one who likes white color. V is not DGM but V is senior\nto the one who likes white color. The one who likes silver\ncolor is three post junior to U. S is just junior to the one who\nlikes yellow color."
+  },
+  {
+   "id": "2025-q91",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons purchase between R and L?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "More than four"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (91-95): Read the given information\ncarefully and answer the given questions:\nNine persons purchase different products one after the\nother. Either four or five persons purchase after K. Three\npersons purchase between K and L. M purchases just after\nL. Number of persons purchase before M is same as after N.\nO purchases between N and K. Q purchases just after P but\nbefore O. R purchases before S but after O."
+  },
+  {
+   "id": "2025-q92",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who purchases the product four persons after M?",
+   "options": {
+    "A": "S",
+    "B": "O",
+    "C": "R",
+    "D": "P",
+    "E": "K"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (91-95): Read the given information\ncarefully and answer the given questions:\nNine persons purchase different products one after the\nother. Either four or five persons purchase after K. Three\npersons purchase between K and L. M purchases just after\nL. Number of persons purchase before M is same as after N.\nO purchases between N and K. Q purchases just after P but\nbefore O. R purchases before S but after O."
+  },
+  {
+   "id": "2025-q93",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are similar in a certain\nmanner and related to a group, who among the\nfollowing is dissimilar to others?",
+   "options": {
+    "A": "N-S",
+    "B": "O-R",
+    "C": "Q-K",
+    "D": "M-P",
+    "E": "L-Q"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (91-95): Read the given information\ncarefully and answer the given questions:\nNine persons purchase different products one after the\nother. Either four or five persons purchase after K. Three\npersons purchase between K and L. M purchases just after\nL. Number of persons purchase before M is same as after N.\nO purchases between N and K. Q purchases just after P but\nbefore O. R purchases before S but after O."
+  },
+  {
+   "id": "2025-q94",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is second last person to\npurchase the product?",
+   "options": {
+    "A": "O",
+    "B": "L",
+    "C": "N",
+    "D": "S",
+    "E": "R"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (91-95): Read the given information\ncarefully and answer the given questions:\nNine persons purchase different products one after the\nother. Either four or five persons purchase after K. Three\npersons purchase between K and L. M purchases just after\nL. Number of persons purchase before M is same as after N.\nO purchases between N and K. Q purchases just after P but\nbefore O. R purchases before S but after O."
+  },
+  {
+   "id": "2025-q95",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following purchase the product\nexactly between S and K?",
+   "options": {
+    "A": "R",
+    "B": "Q",
+    "C": "P",
+    "D": "N",
+    "E": "M"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (91-95): Read the given information\ncarefully and answer the given questions:\nNine persons purchase different products one after the\nother. Either four or five persons purchase after K. Three\npersons purchase between K and L. M purchases just after\nL. Number of persons purchase before M is same as after N.\nO purchases between N and K. Q purchases just after P but\nbefore O. R purchases before S but after O."
+  },
+  {
+   "id": "2025-q96",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "C have which of the following element?",
+   "options": {
+    "A": "Aluminum",
+    "B": "Mercury",
+    "C": "Nickel",
+    "D": "Copper",
+    "E": "Silver"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (96-100): Read the given information\ncarefully to answer the related question:\nSeven persons A, B, C, D, E, F and G sit in a row facing north.\nThey have different elements named copper, nickel, gold,\nmercury, aluminum, silver and iron. The information is not\nused in the same order as given.\nThe one who have gold sits third to the left of D, none of\nthem sits at any of the extreme ends. E sits immediate right\nof the one who have gold. B and E sit adjacent to each other.\nThe one who have iron sits second to the left of B. Two\npersons sit between G and F. The one who has mercury sits\nfourth to the right of G. The one who have copper sits\nimmediate right of the one who has silver. The one who\nhave nickel sits to the left of F and to the right of A."
+  },
+  {
+   "id": "2025-q97",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Who among the following have silver?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "D",
+    "D": "E",
+    "E": "C"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (96-100): Read the given information\ncarefully to answer the related question:\nSeven persons A, B, C, D, E, F and G sit in a row facing north.\nThey have different elements named copper, nickel, gold,\nmercury, aluminum, silver and iron. The information is not\nused in the same order as given.\nThe one who have gold sits third to the left of D, none of\nthem sits at any of the extreme ends. E sits immediate right\nof the one who have gold. B and E sit adjacent to each other.\nThe one who have iron sits second to the left of B. Two\npersons sit between G and F. The one who has mercury sits\nfourth to the right of G. The one who have copper sits\nimmediate right of the one who has silver. The one who\nhave nickel sits to the left of F and to the right of A."
+  },
+  {
+   "id": "2025-q98",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "What is the position of G with respect to A?",
+   "options": {
+    "A": "Second to the right",
+    "B": "Third to the left",
+    "C": "Immediate right",
+    "D": "Immediate left",
+    "E": "Third to the right"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (96-100): Read the given information\ncarefully to answer the related question:\nSeven persons A, B, C, D, E, F and G sit in a row facing north.\nThey have different elements named copper, nickel, gold,\nmercury, aluminum, silver and iron. The information is not\nused in the same order as given.\nThe one who have gold sits third to the left of D, none of\nthem sits at any of the extreme ends. E sits immediate right\nof the one who have gold. B and E sit adjacent to each other.\nThe one who have iron sits second to the left of B. Two\npersons sit between G and F. The one who has mercury sits\nfourth to the right of G. The one who have copper sits\nimmediate right of the one who has silver. The one who\nhave nickel sits to the left of F and to the right of A."
+  },
+  {
+   "id": "2025-q99",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "How many persons sit to the left of the one who\nhave copper?",
+   "options": {
+    "A": "Two\nSolut\nS1. Ans.(c)\nSol. This is a case of a third conditional sentence, which\ndescribes a hypothetical past situation.\nCorrect form:\nIf + past perfect, would/might have + past participle\n• “If he had studied harder, he might have passed the\nexam”\n• The original sentence incorrectly uses “would have” in\nthe if-clause, which is grammatically wrong.\nCorrect answer: (c)\nS2. Ans.(a)\nSol. This sentence requires the subjunctive mood, often\nused after verbs like suggest, recommend, demand, etc.\nCorrect subjunctive structure:\nSubject + suggest that + subject + base verb\n→ She suggested that he go, not goes\nCorrect answer: (a)\nS3. Ans.(b)\nSol. The passage states:\n“...comprehension dropped when regional variations or\ncomplex grammatical structures were used...”\nOnly (b) reflects this accurately. Other options are either\nfalse or not mentioned.\nThe passage states that in the 2017 study, \"Findings revealed\nthat while basic signs were widely understood comprehension\ndropped when regional variations or complex grammatical\nstructures were used.\"\nThis directly matches option (b).\nOption (a) is wrong because the passage says basic signs\nwere widely understood, meaning most participants were\nfamiliar with them.\nOption (c) is incorrect — the study’s focus was on sign\nlanguage comprehension, not preference for music therapy.\nOption (d) is not mentioned anywhere in the passage.\nOption (e) is wrong because comprehension was not\nentirely absent; basic signs were understood.",
+    "B": "Three",
+    "C": "Four",
+    "D": "Five",
+    "E": "None of the above"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (96-100): Read the given information\ncarefully to answer the related question:\nSeven persons A, B, C, D, E, F and G sit in a row facing north.\nThey have different elements named copper, nickel, gold,\nmercury, aluminum, silver and iron. The information is not\nused in the same order as given.\nThe one who have gold sits third to the left of D, none of\nthem sits at any of the extreme ends. E sits immediate right\nof the one who have gold. B and E sit adjacent to each other.\nThe one who have iron sits second to the left of B. Two\npersons sit between G and F. The one who has mercury sits\nfourth to the right of G. The one who have copper sits\nimmediate right of the one who has silver. The one who\nhave nickel sits to the left of F and to the right of A."
+  },
+  {
+   "id": "2025-q100",
+   "section": "Reasoning Ability",
+   "topic": "Seating Arrangement",
+   "question": "Choose the correct combination.",
+   "options": {
+    "A": "A contains the grammatical error.\nS28. Ans.(d)\nSol. “Developing emotional intelligence helps in building\nstronger conflicts and managing relationships effectively\nin professional and personal life.”\n• The phrase “building stronger conflicts” is illogical.\nEmotional intelligence does not aim to create or\nstrengthen conflicts.\n• The correct phrase should be: “building stronger\nrelationships”, which fits perfectly with the theme of\nemotional intelligence.\nSo, we need to interchange B (conflicts) and C\n(relationships).\nCorrect sentence after the swap:\n“Developing emotional intelligence helps in building\nstronger relationships and managing conflicts effectively\nin professional and personal life.”\nThis version is both grammatically and contextually\naccurate.\nCorrect answer: (d) B-C\nRestructured sentence:\nDeveloping emotional intelligence helps in building\nstronger relationships and managing conflicts effectively\nin professional and personal life.\nS29. Ans.(d)\nSol. This construction is grammatically incorrect and\nawkward. Let’s focus on the bold words:\n• (B) achieving – this is a verb/participle, but it’s being\nused where a noun like \"understanding\" should be.\n• (C) understanding – a noun being used to describe a\ngoal, which is okay, but placing \"achieving\" there would\nmake more sense in the phrase \"toward achieving\nshared goals.\"\nLet’s swap B and C:\nRevised sentence:\n\"Effective communication and a clear understanding\npromote teamwork toward achieving shared goals and\nensure progress.\"\nNow, this version is grammatically correct and\ncontextually meaningful.\n• \"a clear understanding\" – correct usage.\n• \"toward achieving shared goals\" – also correct.\nCorrect answer: (d) B-C\nRestructured sentence:\nEffective communication and a clear understanding\npromote teamwork toward achieving shared goals and\nensure progress.\nS30. Ans.(e)\nSol. The placement of the words in the given sentence is\ncorrect. Hence no rearrangement is required.\nConsistent effort and disciplined practice are vital for\nmastering complex skills and achieving long-term\nprofessional success.\nS31. Ans.(a)\nSol. \"Staying adaptable and open to learning prepares\ngrowth and fosters individuals for unexpected\nopportunities and challenges.\"\nThis is awkward and incorrect. The phrase \"learning\nprepares growth\" doesn’t make sense, while \"fosters\nindividuals\" is fine.\nLet’s test interchanging B (prepares) and C (fosters)**:\nNew sentence:\n\"Staying adaptable and open to learning fosters growth\nand prepares individuals for unexpected opportunities and\nchallenges.\"\nNow this reads smoothly and logically:\n• \"learning fosters growth\" – correct\n• \"prepares individuals for opportunities and\nchallenges\" – also correct\nThe other pairs are unrelated or disrupt meaning.\nCorrect answer: (a) B-C\nRestructured sentence:\nStaying adaptable and open to learning fosters growth and\nprepares individuals for unexpected opportunities and\nchallenges.\nS32. Ans.(d)\nSol. There are two awkward phrases here:\n• \"execution in strategies\" → sounds incorrect. The\nusual phrase is \"execution of strategies.\"\n• \"productivity of challenging situations\" → this is\nillogical. You improve productivity in situations, not\nproductivity of situations.\nLet’s swap B (in) and D (of)** and read the corrected\nversion:\n\"Careful planning and timely execution of strategies can\nsignificantly improve efficiency and productivity in\nchallenging situations.\"\nThis version is both grammatically correct and\ncontextually appropriate.\n• \"execution of strategies\" – correct idiomatic\nexpression\n• \"productivity in challenging situations\" – logical\nusage\nCorrect answer: (d) B-D\nRestructured sentence:\nCareful planning and timely execution of strategies can\nsignificantly improve efficiency and productivity in\nchallenging situations.\nS33. Ans.(c)\nSol. Word: Incessant\nMeaning in English: Continuing without interruption;\nnever-ending (often used with a negative or irritating\nconnotation).\nMeaning in Hindi: ननरंतर / लगातार\nSentence-wise Evaluation:\n(A) Correct – \"Incessant rain\" appropriately describes rain\nthat continues without stopping, which fits the meaning\nperfectly.\n(B) Correct – \"Incessant dedication\" conveys dedication\nthat is continuous and unceasing, making it contextually\naccurate.\n(C) Incorrect – \"Incessant\" means continuous; the phrase\n\"incessant for only five minutes\" is contradictory and\nillogical.\nS34. Ans.(e)\nSol. Word: Break\nMeaning in English:\n• (Verb) To separate into pieces as a result of force; to\ninterrupt or stop something.\n• (Noun) A pause in work or activity; an interruption.\nMeaning in Hindi: तोड़ना / निराम / अिर्ाश\nSentence-wise Evaluation:\n(A) Correct – \"Break\" is used as a noun meaning a pause\nfrom work, which is grammatically and contextually\naccurate.\n(B) Correct – \"Break into\" is a phrasal verb meaning to\nenter illegally or by force, fitting the sentence context.\n(C) Incorrect – \"Break\" is incorrectly used; the sentence is\nillogical as “break beauty” has no proper meaning in\nEnglish.\nS35. Ans.(a)\nSol. Word: Borne out\nMeaning in English: Proven true or confirmed by evidence\nor facts.\nMeaning in Hindi: प्रमानित होना / साक्ष्य से नसद्ध होना\nSentence-wise Evaluation:\n(A) Correct – \"Borne out\" is correctly used to mean that the\nclaims were proven true by evidence.\n(B) Incorrect – This should use \"borne\" (meaning carried\nor supported), not \"borne out\" (meaning proven true).\n(C) Incorrect – The correct phrase here would be \"borne\nout of\" meaning \"resulting from,\" but \"borne out\" alone in\nthis structure is inaccurate.\nS36. Ans.(c)\nSol. Word: Essence\nMeaning in English:\n• The fundamental nature or most important quality of\nsomething.\n• A concentrated extract of a substance, often used for\nfragrance or flavor.\nMeaning in Hindi: सार / मलू तत्ि / सुगंनधत अर्क\nSentence-wise Evaluation:\n(A) Correct – \"Essence\" is used to mean the core or most\nimportant part of her argument, which is contextually\naccurate.\n(B) Correct – Refers to a concentrated fragrance from\nflowers, fitting the meaning of the word.\n(C) Incorrect – Grammatically wrong (\"essence\" is a noun;\nhere it is wrongly used as a verb).\nS37. Ans.(a)\nSol. The correct sequence is RPQS.\nR introduces the subject (Hari) and his reputation.\nP supports it with more detail about his lifestyle.\nQ shows the effect—people seeking his advice.\nS deepens this trust by comparing it to officials.\nS38. Ans.(c)\nSol. The correct sequence is RSPQ.\nR begins the narrative—tiger enters the field.\nS tells us someone spotted it and raised alarm.\nP shows the response—the villagers came rushing.\nQ concludes the scene—the noise made the tiger flee.\nS39. Ans.(b)\nSol. The correct sequence is QRSP.\nQ introduces the goal (dream of becoming a civil servant).\nR shows the struggle and challenges.\nS presents her resilience and determination.\nP is the natural ending—success achieved.\nS40. Ans.(a)\nSol. The correct sequence is RSPQ.\nR starts with Meera’s warnings about climate.\nS shows her active efforts urging people to act.\nP introduces the response—people ignored her.\nQ wraps up with validation—her predictions were right.\nS41. Ans.(b)\nSol. Information Given:\nA and B started a business in the ratio 7 : 9\nC joined after 6 months with capital = 2 × A's capital\nTotal time = 1 year\nTotal profit = Rs. 92,000\nWe need: Profit share of B + C\nFormula Used:\nProfit is divided in the ratio of Capital × Time invested\nExplanation:\nLet A's capital = 7x, B's = 9x\nC's capital = 2 × 7x = 14x (joined after 6 months)\nTime:\nA and B invested for 12 months\nC invested for 6 months\nSo effective investments:\nA = 7x × 12 = 84x\nB = 9x × 12 = 108x\nC = 14x × 6 = 84x\nTotal ratio = 84x : 108x : 84x\nDivide each by 12x → 7 : 9 : 7\nTotal parts = 7 + 9 + 7 = 23\nTotal profit = Rs. 92000\nSo:\nA’s share = (7/23) × 92000 = ₹28000\nB’s share = (9/23) × 92000 = ₹36000\nC’s share = (7/23) × 92000 = ₹28000\nRequired: B + C = ₹36000 + ₹28000 = ₹64000\nS42. Ans.(c)\nSol. Information Given:\nArea of rectangle = 216 m²\nRatio of length : breadth = 3 : 2\nDiameter of a circle = 7/6 of the breadth of the rectangle\nRequired: Difference between area of rectangle and circle\nFormula Used:\nIf length : breadth = 3:2, then\nLet length = 3x and breadth = 2x\nArea of rectangle = length × breadth = 3x × 2x = 6x²\nArea of circle = πr², where r = (diameter/2)\nExplanation:\nUse area to find x\nArea = 6x² = 216\nx² = 36\nx = 6\nFind actual dimensions\nLength = 3x = 18 m\nBreadth = 2x = 12 m\nFind diameter of circle\nDiameter = (7/6) × Breadth = (7/6) × 12 = 14 m\nRadius = 14 / 2 = 7 m\nArea of circle = πr² = (22/7) × 7² = (22/7) × 49 = 154 m²\nDifference = Area of rectangle - Area of circle = 216 - 154 =\n62 m²\nS43. Ans.(b)\nSol. Given:\na > b\na > 4\nb < 5\nWe are comparing:\nQuantity I: 1/a + 1/b\nQuantity II: (1/b - 1/a)²\nQuantity I = 0 only if 1/a = -1/b ⇒ a = -b, which is not\npossible because both a and b are positive (a > 4, b < 5).\nSo, Quantity I > 0\nQuantity II = 0 only if 1/b = 1/a ⇒ a = b, but we’re given a >\nb ⇒ Quantity II > 0\nNow, try real values to compare:\nExample 1: a = 6, b = 3\nQuantity I = 1/6 + 1/3 = 0.166 + 0.333 = 0.5\nQuantity II = (1/3 - 1/6)² = (0.333 - 0.166)² = 0.167² = 0.027\nExample 2: a = 10, b = 4.9\nQuantity I = 1/10 + 1/4.9 ≈ 0.1 + 0.204 = 0.304\nQuantity II = (1/4.9 - 1/10)² = (0.204 - 0.1)² = 0.104² ≈ 0.011\nIn both cases, Quantity I > Quantity II\nS44. Ans.(e)\nSol. For, x2 – 5x + 6 = 0\nx2 – 3x -2x+6 = 0\nx(x-3) – 2(x-3)=0\n(x-3) (x-2) =0\nx = 3 & 2\nlargest root = 3\nFor, 2y2 – 9y + 9 =0\n2y2 – 6y – 3y + 9 = 0\n2y(y-3) –3(y-3) = 0\n(y-3) (2y-3)\ny = 3 & 1.5\nlargest root = 3\nQuantity I- Product of largest root of both equations = 3×3\n= 9\nQuantity II- ∛729 =9\nSo, Quantity I = Quantity II\nS45. Ans.(d)\nSol. Pattern of the series –\n14 + 2 = 16\n16 – 4 = 12\n12 + 6 = 18\n18 – 8 = 10\n10 + 10 = 20\n20 – 12 = 8\nS46. Ans.(e)\nSol. Pattern of the series –\n204800 ÷ 32 = 6400\n6400 ÷ 16 = 400\n400 ÷ 8 = 50\n50 ÷ 4 = 12.5\n12.5 ÷ 2 = 6.25\n6.25 ÷ 1 = 6.25\nS47. Ans.(c)\nSol. Pattern of the series –\n19 + 22 = 23\n23 + 32 = 32\n32 + 42 = 48\n48 + 52 = 73\n73 + 62 = 109\n109 + 72 = 158\nS48. Ans.(e)\nSol. Information Given:\nVessel A: Milk : Water = 3 : 1\n20 liters of mixture taken out from A and added to vessel B\nVessel B contains:\nx liters of milk and 30 liters of water\nResultant milk : water ratio in vessel B = 11 : 7\nNeed to find x\nFormula Used:\nIn a ratio 3:1, milk = (3/4) of mixture, water = (1/4)\nTotal milk in B = milk from A + existing milk = (3/4)×20 + x\nTotal water in B = water from A + existing water = (1/4)×20\n+ 30\nUse given ratio to form an equation:\nExplanation:\nFrom vessel A:\nMilk taken = (3/4) × 20 = 15 liters\nWater taken = (1/4) × 20 = 5 liters\nIn vessel B:\nMilk = x + 15\nWater = 30 + 5 = 35\nNow apply ratio:\nCross-multiply:\n7(x+15)=11×35\n7x+105=385\n7x=280\nx=40\nS49. Ans.(b)\nSol. Information Given:\nMarkup = 40% above Cost Price (CP)\nDiscount = 10% on Marked Price (MP)\nProfit earned = Rs. 364\nNeed to find the difference in profit if sold at 25% profit\ninstead\nFormula Used:\nMarked Price (MP) = CP × (1 + Markup%)\nSelling Price (SP) = MP × (1 - Discount%)\nProfit = SP - CP\nAlso, Profit = (Profit%) × CP\nUse profit = 364 to find CP\nThen find new profit when profit% = 25%\nDifference = New Profit - 364\nExplanation:\nLet CP = x\nThen, MP = x × 1.40\nSP = 1.40x × 0.90 = 1.26x\nProfit = 1.26x - x = 0.26x\nGiven: 0.26x = 364\nx = 364 / 0.26 = 1400\nProfit at 25%\nNew profit = 25% of 1400 = 0.25 × 1400 = ₹350\nDifference = 364 - 350 = Rs. 14\nShort Exam Hall Approach:\nLet CP = x\n40% markup & 10% discount → SP = x × 1.26\nProfit = 0.26x = 364 ⇒ x = 1400\n25% profit = 0.25 × 1400 = 350\nDifference = 364 - 350 = Rs. 14\nS50. Ans.(d)\nSol. Information Given:\nLength of Train A = 300 meters\nPlatform length = 500 meters\nTrain A crosses platform in 30 seconds\nLength of Train B = 2 × 300 = 600 meters\nSpeed of Train B = 198 km/hr\nNeed to find time taken by Train B to cross the same\nplatform\nFormula Used:\nSpeed = Distance / Time\nDistance covered when crossing a platform = Train length +\nPlatform length\nExplanation:\nSpeed = 198 km/hr × 5/18 = 55 m/s\nDistance = 600 + 500 = 1100\nTime = 1100 / 55 = 20 seconds\nS51. Ans.(d)\nSol. Information Given:\nA can do the work in 12 days → A’s 1-day work = 1/12\nB can do the work in 30 days → B’s 1-day work = 1/30\nA and B work together for 6 days\nC then replaces both and completes 50% of the remaining\nwork\nNeed to find: What percentage of total work is done by C?\nFormula Used:\nTotal work = 1 unit\nWork done = Efficiency × Time\nRemaining work = 1 - (work done by A & B in 6 days)\nC completes 50% of remaining work → (1 - previous work)\n× 50%\nExplanation:\nS52. Ans.(d)\nSol. Information Given:\nInitial cakes = 140\nAdditional cakes = 80\nTotal cakes = 140 + 80 = 220\nCakes distributed between males and females in ratio\n= 7 : 4\nNeed to find: Difference in number of cakes received by\nmales and females\nFormula Used:\nIn a ratio a : b, total parts = a + b\nShare of a group = (respective ratio part / total parts) × total\nquantity\nDifference = Male's share − Female's share\nExplanation:\nTotal = 220, ratio = 7:4\nDifference = (7 - 4)/11 × 220 = 3/11 × 220 = 60\nS53. Ans.(a)\nSol. (35+15+X+30)% = 100%\nX = 20\nFor A,\nTotal goods manufactured = 35% of 200 =70\nGoods sold = 90% of 70 = 63\nUnsold goods = 7\nSimilarly for others,\nS54. Ans.(b)\nSol. (35+15+X+30)% = 100%\nX = 20\nFor A,\nTotal goods manufactured = 35% of 200 =70\nGoods sold = 90% of 70 = 63\nUnsold goods = 7\nSimilarly for others,\nS55. Ans.(a)\nSol. (35+15+X+30)% = 100%\nX = 20\nFor A,\nTotal goods manufactured = 35% of 200 =70\nGoods sold = 90% of 70 = 63\nUnsold goods = 7\nSimilarly for others,\nRequired answer = 6+12: 48 = 18 : 48 = 3:8\nS56. Ans.(d)\nSol. (35+15+X+30)% = 100%\nX = 20\nFor A,\nTotal goods manufactured = 35% of 200 =70\nGoods sold = 90% of 70 = 63\nUnsold goods = 7\nSimilarly for others,\nTotal goods sold by A = 63\nDefective goods sold by A = 53\nNon - Defective goods sold by A = 63 – 53 = 10\nnon-defective goods unsold by A is = 10/2 = 5\nDefective unsold goods of A = 7 – 5 = 2\nS57. Ans.(e)\nSol. (35+15+X+30)% = 100%\nX = 20\nFor A,\nTotal goods manufactured = 35% of 200 =70\nGoods sold = 90% of 70 = 63\nUnsold goods = 7\nSimilarly for others,\nS58. Ans.(b)\nSol. (35+15+X+30)% = 100%\nX = 20\nFor A,\nTotal goods manufactured = 35% of 200 =70\nGoods sold = 90% of 70 = 63\nUnsold goods = 7\nSimilarly for others,\nS59. Ans.(a)\nSol. In school A,\nBoys + girls = 72\nBoys – Girls = 48\nBoys = (72+48)/2 = 60\nGirls = 12\nSimilarly, for others\nS60. Ans.(a)\nSol. In school A,\nBoys + girls = 72\nBoys – Girls = 48\nBoys = (72+48)/2 = 60\nGirls = 12\nSimilarly, for others\nS61. Ans.(b)\nSol. In school A,\nBoys + girls = 72\nBoys – Girls = 48\nBoys = (72+48)/2 = 60\nGirls = 12\nSimilarly, for others\nRequired answer = 125% of 28 + 50% of 24 = 35 + 12 = 47\nS62. Ans.(e)\nSol. In school A,\nBoys + girls = 72\nBoys – Girls = 48\nBoys = (72+48)/2 = 60\nGirls = 12\nSimilarly, for others\nRequired answer = 50% of (60+48): 60 + 28 = 54: 88 = 27:44\nS63. Ans.(b)\nSol. In school A,\nBoys + girls = 72\nBoys – Girls = 48\nBoys = (72+48)/2 = 60\nGirls = 12\nSimilarly, for others\nBoys in E = 150% of (12 + 16) = 42\nS64. Ans.(b)\nSol. In school A,\nBoys + girls = 72\nBoys – Girls = 48\nBoys = (72+48)/2 = 60\nGirls = 12\nSimilarly, for others\nAbsent students in C = 25% of 48 = 12\nAbsent girls = 10\nAbsent boys = 2\nRequired answer = 24 – 2= 22\nS65. Ans.(a)\nSol. Total people visit to museum = 135\nMales visit on Sunday and females visit on Monday be 2x\nand 5x respectively.\nfemales visit on Sunday = 5x – 5\nMales and females visit on Tuesday = 60\nMales and females visit on Sunday\n2x + 5x – 5 = 30\n7x = 35\n5 = x\n135 – (30 + 60) – 5x = males visit on Monday\nMales visit on Monday = 20\nRequired answer = 85\nS66. Ans.(c)\nSol. Total people visit to museum = 135\nMales visit on Sunday and females visit on Monday be 2x\nand 5x respectively.\nfemales visit on Sunday = 5x – 5\nMales and females visit on Tuesday = 60\nMales and females visit on Sunday\n2x + 5x – 5 = 30\n7x = 35\n5 = x\n135 – (30 + 60) – 5x = males visit on Monday\nMales visit on Monday = 20\nRequired answer = 25 + 20 = 45\nS67. Ans.(e)\nSol. Total people visit to museum = 135\nMales visit on Sunday and females visit on Monday be 2x\nand 5x respectively.\nfemales visit on Sunday = 5x – 5\nMales and females visit on Tuesday = 60\nMales and females visit on Sunday\n2x + 5x – 5 = 30\n7x = 35\n5 = x\n135 – (30 + 60) – 5x = males visit on Monday\nMales visit on Monday = 20\n220 = 5×40+x×20\n20 = 20x\n1 = x\nS68. Ans.(d)\nSol. Total people visit to museum = 135\nMales visit on Sunday and females visit on Monday be 2x\nand 5x respectively.\nfemales visit on Sunday = 5x – 5\nMales and females visit on Tuesday = 60\nMales and females visit on Sunday\n2x + 5x – 5 = 30\n7x = 35\n5 = x\n135 – (30 + 60) – 5x = males visit on Monday\nMales visit on Monday = 20\nRequired answer = 30 : 45 = 2:3\nS69. Ans.(d)\nSol.\n96y + 576 = 105y\n9y = 576\ny = 64\nWeight of heavier student out of two students who joined =\n(64 – 24) = 40 kg\nWeight of lighter student out of two students who joined =\n40 – (72-40)= 8 kg\nS70. Ans.(b)\nSol.\nS71. Ans.(d)\nSol.\nC sits immediate right of R\nS72. Ans.(b)\nSol.\nQ sits between B and S when counted from the left of B\nS73. Ans.(e)\nSol.\nB sits immediate right of D\nS74. Ans.(a)\nSol.\nP sits second to the left of R – is correct\nS75. Ans.(e)\nSol.\nBoth P and R sit adjacent to A\nS76. Ans.(b)\nSol. Three pairs found\nS77. Ans.(a)\nSol.\nS78. Ans.(e)\nSol.\nS79. Ans.(b)\nSol.\nS80. Ans.(a)\nSol.\nS81. Ans.(d)\nSol.\nS82. Ans.(b)\nS83. Ans.(c)\nSol.\nS84. Ans.(d)\nSol.\nS85. Ans.(e)\nSol.\nS86. Ans.(b)\nSol.\nS87. Ans.(b)\nSol.\nS88. Ans.(c)\nSol.\nS89. Ans.(a)\nSol.\nS90. Ans.(b)\nSol.\nS91. Ans.(e)\nSol.\nS92. Ans.(b)\nSol.\nS93. Ans.(e)\nSol.\nS94. Ans.(c)\nSol.\nS95. Ans.(a)\nSol.\nS96. Ans.(a)\nSol.\nS97. Ans.(d)\nSol.\nS98. Ans.(c)\nSol.\nS99. Ans.(c)\nSol.\nS100. Ans.(b)\nSol.",
+    "B": "B is the segment with the grammatical error.\nS27. Ans.(a)\nSol. The correct answer is: (a) A\nError Explanation:\nIncorrect segment: (A) Nobody saw\nGrammatical Rule:\nThe sentence refers to an action that started in the past\nand continues into the present—i.e., no one has seen\nhim since the balcony collapsed.\nIn such cases, the present perfect tense should be used:\nSubject + has/have + past participle (V3)\nIncorrect:\n• Nobody saw him since the balcony collapsed.\n\"Saw\" is simple past tense, which is incorrect here.\nCorrect form:\n• Nobody has seen him since the balcony collapsed.\nCorrected Sentence:\n\"Nobody has seen him since the balcony collapsed\nduring the heavy storm.\"\nExample for Reference:\n• I saw her since last week. (incorrect)\n• I have seen her since last week. (correct)\nAnswer:",
+    "C": "Lack of trained interpreters in communities – The\npassage states that a shortage of trained interpreters\nremains a barrier. This is mentioned.",
+    "D": "Limited public awareness of sign communication –\nThe passage highlights limited public awareness as a\nproblem. This is mentioned.",
+    "E": "Difficulty understanding complex grammar in signs\n– Also mentioned in the 2017 study findings, where\ncomprehension declined due to complex grammatical\nstructures.\nCorrect answer: (a)\nS7. Ans.(e)\nSol. In the passage, “bold” refers to brave, confident, or\ncourageous actions taken by organizations.\nLet’s examine each option:\n• (a) Cautious – Opposite of bold; means careful or\nhesitant.\n• Hindi meaning: सतर्क\n• (b) Timid – Means lacking courage; opposite of bold.\n• Hindi meaning: डरपोर् / संर्ोची\n• (c) Selective – Means choosing carefully; unrelated to\ncourage or boldness.\n• Hindi meaning: चयनशील\n• (d) Highlight – Is a verb, meaning to emphasize; it’s not\na synonym for the adjective “bold.”\n• Hindi meaning: प्रमखु ता देना\n• (e) Fearless – Correct; it means courageous, brave, or\nunafraid, which matches the context of taking strong,\ndecisive action.\n• Hindi meaning: ननडर / साहसी\nCorrect answer: (e) Fearless\nS8. Ans.(d)\nSol. In this context, “direct” means clear, straightforward,\nand focused.\nAnalysis:\n• (a) Right – Means correct or morally just; not a\nsynonym of “direct” in this context.\n• Hindi meaning: सही / उनचत\n• (b) Indirect – Opposite of direct.\n• Hindi meaning: परोक्ष / घमु ा-फिरा र्र\n• (c) Confused – Unclear or disorganized; not related to\n“direct.”\n• Hindi meaning: भ्रनमत\n• (d) Straightforward – Correct answer. It means\nhonest, clear, and direct in manner or approach.\n• Hindi meaning: सीधा-सादा / स्पष्ट\n• (e) Subtle – Delicate or not obvious; opposite of\nstraightforward.\n• Hindi meaning: सूक्ष्म / जटिल\nCorrect answer: (d) Straightforward\nS9. Ans.(d)\nSol. In this context, “joined” means to become part of or\ntake part in something.\nAnalysis:\n• (a) United – Means to come together; synonym, not\nantonym.\n• Hindi meaning: एर्जुि होना\n• (b) Participated – Also similar to “joined”; means to\ntake part.\n• Hindi meaning: भाग नलया\n• (c) Engaged – Involved in something; also a synonym.\n• Hindi meaning: संलग्न\n• (d) Separated – Correct answer. It means to stay\napart or not be part of a group or activity.\n• Hindi meaning: अलग होना / अलग फर्या हुआ\n• (e) Combined – Again, a synonym; means to come\ntogether.\n• Hindi meaning: नमलाया हुआ / संयुक्त फर्या गया\nCorrect answer: (d) Separated\nS10. Ans.(b)\nSol. The passage clearly states:\n\"In 2017, a targeted study involving 20 individuals with\nhearing impairments investigated the challenges in\nunderstanding sign language...\"\nOnly option (b) directly reflects this idea and maintains the\nlogical connection with the second sentence in the question.\n• (a) shifts focus to music therapy, which is not relevant\nhere.\n• (c) introduces a detail about facial expressions that is\nnot mentioned.\n• (d) is unrelated to this specific study.\n• (e) talks about bilingualism and vocabulary retention,\nwhich is not the study’s focus.\nCorrect answer: (b)\nS11. Ans.(d)\nSol. Let’s evaluate each statement:\n• (I) False\n• The passage refutes this idea. It clearly states that\nmusic therapy uses vibration, rhythm, and\nmovement, and that people with hearing\nimpairments can feel and enjoy tactile vibrations,\nespecially from percussion instruments.\n• (II) True\n• The passage says:\n“Findings revealed that while basic signs were widely\nunderstood, comprehension dropped when regional\nvariations or complex grammatical structures were used...”\nSo, this is correct.\n• (III) True\n• The passage states:\n“...large-scale sign language training for both disabled and\nnon-disabled individuals... fosters mutual understanding...”\nSo, this is also correct.\nS12. Ans.(b)\nSol. Let’s assess each statement:\n• (I) False\n• The passage contradicts this:\n“Music therapy extends beyond passive listening...\nencourages active engagement...”\nSo, this is false.\n• (II) False\n• The passage states:\n“...over 1.3 billion people globally live with some form of\ndisability...”\nIt refers to disabilities, not just communication\ndisorders. Therefore, the number and scope are\nmisrepresented. This is false.\n• (III) True\n• The passage says:\n“...comprehension dropped when regional variations or\ncomplex grammatical structures were used...”\nThis is a true statement.\nS13. Ans.(e)\nSol. Correct Sequence: C – F – B – D – A – E\nStep-by-step reasoning:\n1. C introduces the topic by defining Alzheimer’s as a\nbrain disorder that damages memory and thinking over\ntime.\n2. F logically follows, explaining that the decline worsens\nbecause treatments only manage symptoms.\n3. B comes next, presenting a recent scientific discovery\nthat offers a possible breakthrough.\n4. D connects directly to B by showing that Rohan acted\non this discovery through a study in 48 states.\n5. A follows, revealing the key finding from his research —\nmany patients were diagnosed before 65.\n6. E concludes, showing the implication of this finding —\nthe need for early detection and prevention.\nS14. Ans.(d)\nSol. Correct Sequence: C – F – B – D – A – E\nStep-by-step reasoning:\n1. C introduces the topic by defining Alzheimer’s as a\nbrain disorder that damages memory and thinking over\ntime.\n2. F logically follows, explaining that the decline worsens\nbecause treatments only manage symptoms.\n3. B comes next, presenting a recent scientific discovery\nthat offers a possible breakthrough.\n4. D connects directly to B by showing that Rohan acted\non this discovery through a study in 48 states.\n5. A follows, revealing the key finding from his research —\nmany patients were diagnosed before 65.\n6. E concludes, showing the implication of this finding —\nthe need for early detection and prevention.\nS15. Ans.(d)\nSol. Correct Sequence: C – F – B – D – A – E\nStep-by-step reasoning:\n1. C introduces the topic by defining Alzheimer’s as a\nbrain disorder that damages memory and thinking over\ntime.\n2. F logically follows, explaining that the decline worsens\nbecause treatments only manage symptoms.\n3. B comes next, presenting a recent scientific discovery\nthat offers a possible breakthrough.\n4. D connects directly to B by showing that Rohan acted\non this discovery through a study in 48 states.\n5. A follows, revealing the key finding from his research —\nmany patients were diagnosed before 65.\n6. E concludes, showing the implication of this finding —\nthe need for early detection and prevention.\nS16. Ans.(a)\nSol. Correct Sequence: C – F – B – D – A – E\nStep-by-step reasoning:\n1. C introduces the topic by defining Alzheimer’s as a\nbrain disorder that damages memory and thinking over\ntime.\n2. F logically follows, explaining that the decline worsens\nbecause treatments only manage symptoms.\n3. B comes next, presenting a recent scientific discovery\nthat offers a possible breakthrough.\n4. D connects directly to B by showing that Rohan acted\non this discovery through a study in 48 states.\n5. A follows, revealing the key finding from his research —\nmany patients were diagnosed before 65.\n6. E concludes, showing the implication of this finding —\nthe need for early detection and prevention.\nS17. Ans.(a)\nSol. Correct Sequence: C – F – B – D – A – E\nStep-by-step reasoning:\n1. C introduces the topic by defining Alzheimer’s as a\nbrain disorder that damages memory and thinking over\ntime.\n2. F logically follows, explaining that the decline worsens\nbecause treatments only manage symptoms.\n3. B comes next, presenting a recent scientific discovery\nthat offers a possible breakthrough.\n4. D connects directly to B by showing that Rohan acted\non this discovery through a study in 48 states.\n5. A follows, revealing the key finding from his research —\nmany patients were diagnosed before 65.\n6. E concludes, showing the implication of this finding —\nthe need for early detection and prevention.\nS18. Ans.(b)\nSol. The word that can be filled in the blank is ‘colossal’ to\nmake the sentence grammatically and contextually correct.\n‘Colossal’ means extremely large or great in size, degree,\nor extent.\nAs per the context, the sentence is describing the\noverwhelming success of Rayan’s debut concert—“tickets\nsold out within minutes”, indicating a massive or\nmonumental event. So, ‘colossal’ fits perfectly.\nMeanings of other given words and why they are\nincorrect:\nMediocre – (average in quality; neither good nor bad) –\ndoesn’t match the idea of instant, grand success.\nTrivial – (of little value or importance) – contradicts the idea\nof “tickets sold out”.\nObscure – (not well-known or unclear) – opposite of being\nfamous or celebrated.\nPredictable – (able to be foretold or expected) – irrelevant\nto describing the scale of success.\nS19. Ans.(c)\nSol. The word that can be filled in the blank is ‘prodigy’ to\nmake the sentence grammatically and contextually correct.\n‘Prodigy’ means a young person with exceptional\nqualities or abilities, especially in music, arts, etc.\nAs per the context, Rayan is described as an instant\nsensation whose voice was praised by critics—indicating\nsomeone highly talented and exceptional. Hence, ‘prodigy’\nis the correct fit.\nMeanings of other given words and why they are\nincorrect:\nRecluse – (a person who lives a solitary life and avoids\npeople) – unrelated to a rising public figure.\nVeteran – (someone with long experience) – Rayan is new,\nnot experienced.\nNovice – (a beginner) – does not match the idea of someone\nbeing an instant star.\nUnderstudy – (a backup actor or performer) – irrelevant in\nthe context of fame.\nS20. Ans.(d)\nSol. The word that can be filled in the blank is ‘ego’ to make\nthe sentence grammatically and contextually correct.\n‘Ego’ refers to a person’s sense of self-importance, often\nto an exaggerated level.\nAs per the context, Rayan becomes arrogant—“arriving\nlate… dismissing bandmates”, etc.—showing rising self-\ncenteredness. So, ‘ego’ fits naturally.\nMeanings of other given words and why they are\nincorrect:\nDiscipline – (controlled behavior or training) – opposite of\nwhat’s implied.\nDiligence – (careful and persistent work or effort) – again,\nnot matching his decline in behavior.\nHumility – (modesty, absence of ego) – the opposite of what\nis growing.\nGratitude – (thankfulness) – not relevant to the context of\narrogance.\nS21. Ans.(b)\nSol. The word that can be filled in the blank is ‘resonance’ to\nmake the sentence grammatically and contextually correct.\n‘Resonance’ means the ability to evoke emotion or\nmeaning; depth and connection in a sound or idea.\nThe context says his new songs \"lacked emotional ________”,\nimplying a lack of emotional depth or impact. So, ‘resonance’\nfits perfectly.\nMeanings of other given words and why they are\nincorrect:\nDetachment – (lack of emotional involvement) – the\nopposite of what is desired.\nMonotony – (dull repetition) – a symptom, not a missing\nquality.\nVolume – (loudness) – not related to emotional content.\nDistortion – (twisting out of shape or meaning) – negative\nand doesn’t convey emotional connection.\nS22. Ans.(d)\nSol. The word that can be filled in the blank is ‘patch up’ to\nmake the sentence grammatically and contextually correct.\n‘Patch up’ is a phrasal verb meaning to repair or improve\na damaged situation or relationship.\nThe sentence talks about PR efforts to improve Rayan’s\ndamaged image, so “patch up” fits very well.\nMeanings of other given words and why they are\nincorrect:\nLook down – (to consider inferior) – contextually incorrect.\nTear up – (rip into pieces or become emotional) – irrelevant\nto PR.\nBrush off – (dismiss something lightly) – opposite of\nrepairing image.\nGive away – (reveal or distribute freely) – not suitable for\nimage repair.\nS23. Ans.(b)\nSol. The word that can be filled in the blank is ‘dismantled’\nto make the sentence grammatically and contextually\ncorrect.\n‘Dismantled’ means taken apart, ruined, or\ndisassembled, usually applied to systems, organizations, or\nin this case, a career.\nThe sentence suggests that pride ruined his once-\npromising musical journey. Thus, ‘dismantled’ is the best fit.\nMeanings of other given words and why they are\nincorrect:\nNurtured – (supported or developed) – contradicts the idea\nof destruction.\nElevated – (raised or improved) – opposite of what pride\ndid.\nInspired – (motivated positively) – doesn’t show the\nnegative result.\nAdored – (loved deeply) – unrelated to the act of downfall.\nS24. Ans.(c)\nSol. The correct answer is: (c) C\nExplanation:\nLet’s analyze each segment:\n(A) \"He had scarcely\" –\nCorrect. The word \"scarcely\" is used with the past perfect\ntense (\"had + past participle\"), which is appropriately\nused here.\n(B) \"stepped out of the\" –\nCorrect. The verb “stepped out” is the past participle form\nand fits with the helping verb “had.”\n(C) \"house than it began\" –\nIncorrect.\nThis part should use \"when\" instead of \"than\" after\n\"scarcely.\"\nRule:\nWhen using correlative adverbs such as:\n• Scarcely,\n• Hardly,\n• No sooner,\nThey follow specific pairs:\n• Scarcely / Hardly ... when\n• No sooner ... than\nSo:\n• Incorrect: He had scarcely stepped out of the house\nthan it began to rain.\n• Correct: He had scarcely stepped out of the house\nwhen it began to rain.\n(D) \"to rain heavily.\" –\nCorrect. No issue with the verb or adverb here.\nCorrected Sentence:\nHe had scarcely stepped out of the house when it began\nto rain heavily.\nOne More Example:\n• Hardly had he left the room when the phone rang.\n• No sooner had she sat down than the doorbell rang.\nS25. Ans.(a)\nSol. The correct answer is: (a) A\nError Explanation:\nIncorrect segment:\n(A) By the time we will finish\nGrammatical Rule:\nIn complex future time clauses (introduced by time\nexpressions such as by the time, when, after, before, as soon\nas, etc.), we do not use \"will\" in the subordinate clause,\neven if the action refers to the future.\nInstead, we use the present simple tense in the time clause\nand the future perfect or future simple in the main clause.\nCorrect Sentence Structure:\n• Subordinate clause (time clause) → present simple\n• Main clause → future perfect\nCorrect Sentence:\n\"By the time we finish our breakfast and leave the\nhouse, the movie will have already started.\"\nExample for Clarity:\n• By the time she will arrive, we will leave. (incorrect)\n• By the time she arrives, we will leave. (correct)\nAnswer:"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (96-100): Read the given information\ncarefully to answer the related question:\nSeven persons A, B, C, D, E, F and G sit in a row facing north.\nThey have different elements named copper, nickel, gold,\nmercury, aluminum, silver and iron. The information is not\nused in the same order as given.\nThe one who have gold sits third to the left of D, none of\nthem sits at any of the extreme ends. E sits immediate right\nof the one who have gold. B and E sit adjacent to each other.\nThe one who have iron sits second to the left of B. Two\npersons sit between G and F. The one who has mercury sits\nfourth to the right of G. The one who have copper sits\nimmediate right of the one who has silver. The one who\nhave nickel sits to the left of F and to the right of A."
+  }
+ ]
+}

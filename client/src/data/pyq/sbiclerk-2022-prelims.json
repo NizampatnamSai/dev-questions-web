@@ -1,0 +1,1562 @@
+{
+ "id": "sbiclerk-2022-prelims",
+ "questions": [
+  {
+   "id": "2022-q1",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit in the linear row?",
+   "options": {
+    "A": "22",
+    "B": "21",
+    "C": "20",
+    "D": "23",
+    "E": "19"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q2",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following sits fifth to the left of\nK?",
+   "options": {
+    "A": "E",
+    "B": "C",
+    "C": "R",
+    "D": "A",
+    "E": "None of these"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q3",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the position of E with respect to T?",
+   "options": {
+    "A": "Sixth to the left",
+    "B": "Fifth to the right",
+    "C": "Sixth to the right",
+    "D": "Fourth to the left",
+    "E": "Immediate left\nYear Paper - 2022"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2022-q4",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain\nway and hence form a group. Who among the\nfollowing does not belong to that group?",
+   "options": {
+    "A": "B",
+    "B": "E",
+    "C": "C",
+    "D": "T",
+    "E": "R"
+   },
+   "correctAnswer": "D",
+   "explanation": "ution (5-8):"
+  },
+  {
+   "id": "2022-q5",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If all the symbols are dropped from the series,\nwhich element will be 10th from the right end of\nthe new arrangement?",
+   "options": {
+    "A": "4",
+    "B": "6",
+    "C": "N",
+    "D": "Z",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (5-8): Study the following information\ncarefully and answer the given questions.\n7 9 8 X E & M S 4 6 R © 5 U # N Q 2 € H % 6 1 P K\n3 A @"
+  },
+  {
+   "id": "2022-q6",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such symbols are there in the given\nseries which are immediately preceded by a\nconsonant and immediately followed by a\nnumber?",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Two",
+    "D": "Three",
+    "E": "Four"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (5-8): Study the following information\ncarefully and answer the given questions.\n7 9 8 X E & M S 4 6 R © 5 U # N Q 2 € H % 6 1 P K\n3 A @",
+   "explanation": "Two - R © 5, H % 6"
+  },
+  {
+   "id": "2022-q7",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many such numbers are there in the\ngiven series which are immediately preceded by a\nnumber and immediately followed by a\nconsonant?",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Two",
+    "D": "Three",
+    "E": "Four"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (5-8): Study the following information\ncarefully and answer the given questions.\n7 9 8 X E & M S 4 6 R © 5 U # N Q 2 € H % 6 1 P K\n3 A @",
+   "explanation": "98X, 46R, 61P\nQ98. Without any solitude (A) a/an crazy (B) is\nbound to go a bit introvert (C)\n(a) BCA\n(b) CBA\n(c) ACB\n(d) BAC\n(e) No rearrangement needed\nQ99. The allowed(A) material permeable (B)a\nlarge amount of water to seep (C)through.\n(a) BCA\n(b) CBA\n(c) ACB\n(d) BAC\n(e) No rearrangement needed\nQ100. The astronomer observation (A)a new star\nduring a/an discover(B) recent(C)\n(a) BCA\n(b) CBA\n(c) ACB\n(d) BAC\n(e) No rearrangement needed\ntions"
+  },
+  {
+   "id": "2022-q8",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following letter will be 3rd to\nthe left of 11th letter from the left end?",
+   "options": {
+    "A": "K",
+    "B": "Q",
+    "C": "M",
+    "D": "A",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (5-8): Study the following information\ncarefully and answer the given questions.\n7 9 8 X E & M S 4 6 R © 5 U # N Q 2 € H % 6 1 P K\n3 A @",
+   "explanation": "ution (9-13):"
+  },
+  {
+   "id": "2022-q9",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following sits third to the right\nof Q?",
+   "options": {
+    "A": "S",
+    "B": "P",
+    "C": "R",
+    "D": "Either R or S",
+    "E": "Either P or S"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (9-13): Study the following information\ncarefully to answer the given questions:\nTen persons sit in a parallel row such that five\npersons sit in each row. In row 1- P, Q, R, S and T\nsit and face south while in row 2- A, B, C, D and E\nsit and face north. The persons sit in row 1 face the\npersons sit in row 2 and vice versa.\nA faces the one who sits third to the right of T. Two\npersons sit between A and B. The one who sits\nsecond to the left of B faces the one who sits\nimmediate left of P. More than two persons sit\nbetween T and R. D sits second to the left of C who\ndoesn’t face Q."
+  },
+  {
+   "id": "2022-q10",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following statement(s)\nis/are true?",
+   "options": {
+    "A": "More than one person sits to the right of B",
+    "B": "C sits exactly in the middle of A and B",
+    "C": "P sits adjacent to Q",
+    "D": "No one sits between B and E",
+    "E": "All are true"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (9-13): Study the following information\ncarefully to answer the given questions:\nTen persons sit in a parallel row such that five\npersons sit in each row. In row 1- P, Q, R, S and T\nsit and face south while in row 2- A, B, C, D and E\nsit and face north. The persons sit in row 1 face the\npersons sit in row 2 and vice versa.\nA faces the one who sits third to the right of T. Two\npersons sit between A and B. The one who sits\nsecond to the left of B faces the one who sits\nimmediate left of P. More than two persons sit\nbetween T and R. D sits second to the left of C who\ndoesn’t face Q."
+  },
+  {
+   "id": "2022-q11",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a\ncertain way and hence form a group. Who among\nthe following does not belong to that group?",
+   "options": {
+    "A": "P",
+    "B": "Q",
+    "C": "A",
+    "D": "E",
+    "E": "T"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (9-13): Study the following information\ncarefully to answer the given questions:\nTen persons sit in a parallel row such that five\npersons sit in each row. In row 1- P, Q, R, S and T\nsit and face south while in row 2- A, B, C, D and E\nsit and face north. The persons sit in row 1 face the\npersons sit in row 2 and vice versa.\nA faces the one who sits third to the right of T. Two\npersons sit between A and B. The one who sits\nsecond to the left of B faces the one who sits\nimmediate left of P. More than two persons sit\nbetween T and R. D sits second to the left of C who\ndoesn’t face Q."
+  },
+  {
+   "id": "2022-q12",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following faces R?",
+   "options": {
+    "A": "D",
+    "B": "A",
+    "C": "C",
+    "D": "E",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (9-13): Study the following information\ncarefully to answer the given questions:\nTen persons sit in a parallel row such that five\npersons sit in each row. In row 1- P, Q, R, S and T\nsit and face south while in row 2- A, B, C, D and E\nsit and face north. The persons sit in row 1 face the\npersons sit in row 2 and vice versa.\nA faces the one who sits third to the right of T. Two\npersons sit between A and B. The one who sits\nsecond to the left of B faces the one who sits\nimmediate left of P. More than two persons sit\nbetween T and R. D sits second to the left of C who\ndoesn’t face Q."
+  },
+  {
+   "id": "2022-q13",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit between Q and the\none who faces A?",
+   "options": {
+    "A": "None",
+    "B": "Two",
+    "C": "Three",
+    "D": "One",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (9-13): Study the following information\ncarefully to answer the given questions:\nTen persons sit in a parallel row such that five\npersons sit in each row. In row 1- P, Q, R, S and T\nsit and face south while in row 2- A, B, C, D and E\nsit and face north. The persons sit in row 1 face the\npersons sit in row 2 and vice versa.\nA faces the one who sits third to the right of T. Two\npersons sit between A and B. The one who sits\nsecond to the left of B faces the one who sits\nimmediate left of P. More than two persons sit\nbetween T and R. D sits second to the left of C who\ndoesn’t face Q."
+  },
+  {
+   "id": "2022-q14",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In which direction is point K with respect to\npoint S?",
+   "options": {
+    "A": "North -east",
+    "B": "South",
+    "C": "North-west",
+    "D": "South -west",
+    "E": "West"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (14-15): Study the following\ninformation carefully to answer the given\nquestions:\nA person starts walking from point X in east\ndirection after walking 10m he stops at point T.\nFrom point T, he walks 8m in north and reaches at\npoint M. Now, from point M he walks 5m in west\ndirection and reaches at point U. From there he\nwalks 12m in east direction and reaches at point K\nwhich is 13m in north of point R. From point R he\nwalks 9m in east direction and reaches at point S."
+  },
+  {
+   "id": "2022-q15",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the shortest distance between point\nU and point T?",
+   "options": {
+    "A": "13m",
+    "B": "5√13m",
+    "C": "89m",
+    "D": "√89m",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (14-15): Study the following\ninformation carefully to answer the given\nquestions:\nA person starts walking from point X in east\ndirection after walking 10m he stops at point T.\nFrom point T, he walks 8m in north and reaches at\npoint M. Now, from point M he walks 5m in west\ndirection and reaches at point U. From there he\nwalks 12m in east direction and reaches at point K\nwhich is 13m in north of point R. From point R he\nwalks 9m in east direction and reaches at point S."
+  },
+  {
+   "id": "2022-q16",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If 1 is added to each even digit and 2 is\nsubtracted from each odd digit in the number\n“32547685”, then how many digits will appear\nmore than once in the new number thus formed?",
+   "options": {
+    "A": "One",
+    "B": "Three",
+    "C": "Two",
+    "D": "None",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "explanation": "32547685\n13355793\nSolution (17-18):"
+  },
+  {
+   "id": "2022-q17",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: M > B ≥ V; C ≤ B = Z; K ≥ J < Z\nConclusions: I: V≤Z II: J<C",
+   "options": {
+    "A": "If only conclusion I is true",
+    "B": "If only conclusion II is true",
+    "C": "If either conclusion I or II is true",
+    "D": "If neither conclusion I nor II is true",
+    "E": "If both conclusions I and II are true"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (17-18): In this question, relationship\nbetween different elements is shown in the\nstatements. The statements are followed by\nconclusions. Study the conclusions based on the\ngiven statement and select the appropriate\nanswer.",
+   "explanation": "I: V≤Z (True) II: J<C (False)"
+  },
+  {
+   "id": "2022-q18",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: Q ≥ E ≤ T ; Y = I < T ; D > I ≥ F\nConclusions: I: I<Q II: D>Y",
+   "options": {
+    "A": "If only conclusion I is true",
+    "B": "If only conclusion II is true",
+    "C": "If either conclusion I or II is true",
+    "D": "If neither conclusion I nor II is true",
+    "E": "If both conclusions I and II are true"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (17-18): In this question, relationship\nbetween different elements is shown in the\nstatements. The statements are followed by\nconclusions. Study the conclusions based on the\ngiven statement and select the appropriate\nanswer.",
+   "explanation": "I: I<Q (False) II: D>Y (True)\nSolution (19-23):\nFloors Persons\n7 Q\n6 T\n5 P\n4 V\n3 S\n2 R\n1 U"
+  },
+  {
+   "id": "2022-q19",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many floors gap between P and Q?",
+   "options": {
+    "A": "One",
+    "B": "None",
+    "C": "Two",
+    "D": "Three",
+    "E": "More than three"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (19-23): Study the following\ninformation carefully and answer the questions\ngiven below:\nSeven persons P, Q, R, S, T, U and V live on separate\nfloors of 7-floor building but not necessarily in the\nsame order such as ground floor is numbered as\n1st floor, just above floor is numbered as 2nd floor\nand so on until the topmost floor is numbered as\n7th floor.\nP lives on an odd numbered floor but above the 4th\nfloor. Three persons live between P and U. No one\nlives between R and U. T lives two floors above V\nwho lives just above S’s floor."
+  },
+  {
+   "id": "2022-q20",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a\ncertain way and hence they form a group. Who\namong the following does not belong to that\ngroup?",
+   "options": {
+    "A": "Q",
+    "B": "U",
+    "C": "T",
+    "D": "P",
+    "E": "S"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (19-23): Study the following\ninformation carefully and answer the questions\ngiven below:\nSeven persons P, Q, R, S, T, U and V live on separate\nfloors of 7-floor building but not necessarily in the\nsame order such as ground floor is numbered as\n1st floor, just above floor is numbered as 2nd floor\nand so on until the topmost floor is numbered as\n7th floor.\nP lives on an odd numbered floor but above the 4th\nfloor. Three persons live between P and U. No one\nlives between R and U. T lives two floors above V\nwho lives just above S’s floor."
+  },
+  {
+   "id": "2022-q21",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following statement is\ntrue?\nI. V lives below U’s floor\nII. No one lives below Q\nIII. Two floors gap between U and V",
+   "options": {
+    "A": "Only III",
+    "B": "Both II and III",
+    "C": "All I, II and III",
+    "D": "Only II",
+    "E": "None is true"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (19-23): Study the following\ninformation carefully and answer the questions\ngiven below:\nSeven persons P, Q, R, S, T, U and V live on separate\nfloors of 7-floor building but not necessarily in the\nsame order such as ground floor is numbered as\n1st floor, just above floor is numbered as 2nd floor\nand so on until the topmost floor is numbered as\n7th floor.\nP lives on an odd numbered floor but above the 4th\nfloor. Three persons live between P and U. No one\nlives between R and U. T lives two floors above V\nwho lives just above S’s floor."
+  },
+  {
+   "id": "2022-q22",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons live below V?",
+   "options": {
+    "A": "Three",
+    "B": "Two",
+    "C": "Four",
+    "D": "Five",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (19-23): Study the following\ninformation carefully and answer the questions\ngiven below:\nSeven persons P, Q, R, S, T, U and V live on separate\nfloors of 7-floor building but not necessarily in the\nsame order such as ground floor is numbered as\n1st floor, just above floor is numbered as 2nd floor\nand so on until the topmost floor is numbered as\n7th floor.\nP lives on an odd numbered floor but above the 4th\nfloor. Three persons live between P and U. No one\nlives between R and U. T lives two floors above V\nwho lives just above S’s floor."
+  },
+  {
+   "id": "2022-q23",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following pair of persons\nlive on an even numbered floor?",
+   "options": {
+    "A": "Q, V",
+    "B": "R, Q",
+    "C": "T, V",
+    "D": "R, P",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (19-23): Study the following\ninformation carefully and answer the questions\ngiven below:\nSeven persons P, Q, R, S, T, U and V live on separate\nfloors of 7-floor building but not necessarily in the\nsame order such as ground floor is numbered as\n1st floor, just above floor is numbered as 2nd floor\nand so on until the topmost floor is numbered as\n7th floor.\nP lives on an odd numbered floor but above the 4th\nfloor. Three persons live between P and U. No one\nlives between R and U. T lives two floors above V\nwho lives just above S’s floor.",
+   "explanation": "ution (24-26):"
+  },
+  {
+   "id": "2022-q24",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: Only a few book is copy\nSome copy is pen\nNo ink is pen\nConclusions: I. Some book is not ink\nII. All copy can never be ink",
+   "options": {
+    "A": "Either conclusion I or II follows",
+    "B": "Only conclusion II follows",
+    "C": "Only conclusion I follows",
+    "D": "Both conclusions I and II follow",
+    "E": "Neither conclusion I nor II follows"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (24-26): In the question below some\nstatements are given followed by some\nconclusions. You have to take the given statements\nto be true even if they seem to be at variance with\ncommonly known facts. Read all the conclusions\nand then decide which of the given conclusions\nlogically follow from the given statements\ndisregarding commonly known facts."
+  },
+  {
+   "id": "2022-q25",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: Some bank is not money\nOnly a few interest is money\nSome loan is interest\nConclusions: I. Some interest is not money\nII. Some loan can be bank",
+   "options": {
+    "A": "Either conclusion I or II follows",
+    "B": "Only conclusion II follows",
+    "C": "Only conclusion I follows",
+    "D": "Both conclusions I and II follow",
+    "E": "Neither conclusion I nor II follows"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (24-26): In the question below some\nstatements are given followed by some\nconclusions. You have to take the given statements\nto be true even if they seem to be at variance with\ncommonly known facts. Read all the conclusions\nand then decide which of the given conclusions\nlogically follow from the given statements\ndisregarding commonly known facts."
+  },
+  {
+   "id": "2022-q26",
+   "section": "Reasoning Ability",
+   "topic": "Syllogism",
+   "question": "Statements: Only a few black is blue\nOnly a few blue is yellow\nNo white is yellow\nConclusions: I. No blue is white\nII. All white is blue",
+   "options": {
+    "A": "Either conclusion I or II follows",
+    "B": "Only conclusion II follows",
+    "C": "Only conclusion I follows",
+    "D": "Both conclusions I and II follow",
+    "E": "Neither conclusion I nor II follows"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (24-26): In the question below some\nstatements are given followed by some\nconclusions. You have to take the given statements\nto be true even if they seem to be at variance with\ncommonly known facts. Read all the conclusions\nand then decide which of the given conclusions\nlogically follow from the given statements\ndisregarding commonly known facts.",
+   "explanation": "Solution (27-31):"
+  },
+  {
+   "id": "2022-q27",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following person is an\nimmediate neighbour of B?",
+   "options": {
+    "A": "G",
+    "B": "C",
+    "C": "E",
+    "D": "F",
+    "E": "A"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (27-31): Study the following\ninformation carefully and answer the questions\ngiven below:\nSeven persons A, B, C, D, E, F and G are sitting\naround a circular table and all are facing towards\nthe centre but not necessarily in the same order.\nF sits two places away from A. C sits 2nd to the left\nof B who does not sit near A and F. G sits 2nd to the\nright of D who does not sit near C. More than one\nperson sits between A and E (From both sides)."
+  },
+  {
+   "id": "2022-q28",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons sit between G and E,\nwhen counted from right of E?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "None",
+    "D": "Four",
+    "E": "Three"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (27-31): Study the following\ninformation carefully and answer the questions\ngiven below:\nSeven persons A, B, C, D, E, F and G are sitting\naround a circular table and all are facing towards\nthe centre but not necessarily in the same order.\nF sits two places away from A. C sits 2nd to the left\nof B who does not sit near A and F. G sits 2nd to the\nright of D who does not sit near C. More than one\nperson sits between A and E (From both sides)."
+  },
+  {
+   "id": "2022-q29",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following person sits 4th to\nthe right of G?",
+   "options": {
+    "A": "E",
+    "B": "B",
+    "C": "A",
+    "D": "C",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (27-31): Study the following\ninformation carefully and answer the questions\ngiven below:\nSeven persons A, B, C, D, E, F and G are sitting\naround a circular table and all are facing towards\nthe centre but not necessarily in the same order.\nF sits two places away from A. C sits 2nd to the left\nof B who does not sit near A and F. G sits 2nd to the\nright of D who does not sit near C. More than one\nperson sits between A and E (From both sides)."
+  },
+  {
+   "id": "2022-q30",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the position of F with respect to D?",
+   "options": {
+    "A": "3rd to the left",
+    "B": "2nd to the left",
+    "C": "3rd to the right",
+    "D": "2nd to the right",
+    "E": "Immediate left"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (27-31): Study the following\ninformation carefully and answer the questions\ngiven below:\nSeven persons A, B, C, D, E, F and G are sitting\naround a circular table and all are facing towards\nthe centre but not necessarily in the same order.\nF sits two places away from A. C sits 2nd to the left\nof B who does not sit near A and F. G sits 2nd to the\nright of D who does not sit near C. More than one\nperson sits between A and E (From both sides)."
+  },
+  {
+   "id": "2022-q31",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a\ncertain way and hence they form a group. Which\none of the following does not belong to that group?",
+   "options": {
+    "A": "D, F",
+    "B": "A, C",
+    "C": "G, B",
+    "D": "E, C",
+    "E": "F, B"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (27-31): Study the following\ninformation carefully and answer the questions\ngiven below:\nSeven persons A, B, C, D, E, F and G are sitting\naround a circular table and all are facing towards\nthe centre but not necessarily in the same order.\nF sits two places away from A. C sits 2nd to the left\nof B who does not sit near A and F. G sits 2nd to the\nright of D who does not sit near C. More than one\nperson sits between A and E (From both sides).",
+   "explanation": "ution (32-33):"
+  },
+  {
+   "id": "2022-q32",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How T is related to E?",
+   "options": {
+    "A": "Sister",
+    "B": "Aunt",
+    "C": "Uncle",
+    "D": "Brother",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (32-33): Study the following\ninformation carefully to answer the given\nquestions:\nA family has three generation. F is son in law of D\nwho has only one sibling. H is brother-in-law of T\nand spouse of D. H has no siblings. S is niece of E\nwho is brother of G. G is daughter of T’s sibling."
+  },
+  {
+   "id": "2022-q33",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following is daughter of F?",
+   "options": {
+    "A": "D",
+    "B": "G",
+    "C": "S",
+    "D": "Either D or S",
+    "E": "Either G or S"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (32-33): Study the following\ninformation carefully to answer the given\nquestions:\nA family has three generation. F is son in law of D\nwho has only one sibling. H is brother-in-law of T\nand spouse of D. H has no siblings. S is niece of E\nwho is brother of G. G is daughter of T’s sibling."
+  },
+  {
+   "id": "2022-q34",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In the word ‘DRAWINGS’, how many pairs of\nthe letters have the same number of letters between\nthem (both forward and backward direction) in the\nword as in the alphabetical series?",
+   "options": {
+    "A": "Four",
+    "B": "Two",
+    "C": "One",
+    "D": "Three",
+    "E": "More than four"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q35",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If we form a four-letter meaningful word by\nusing the first, second, fifth and eighth letter from\nthe left end of the word ‘NECESSITY’, then which\nof the following will be the fourth letter of the\nmeaningful word thus formed. If more than one\nword is formed mark Z as your answer. If no\nmeaningful word is formed, mark X as your\nanswer?",
+   "options": {
+    "A": "N",
+    "B": "E",
+    "C": "S",
+    "D": "X",
+    "E": "Z"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2022-q36",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A can do a work in 24 days and B can do the\nsame work in 18 days. If A starts work alone and\nafter four days B joined him, then find in how\nmany days total work will be completed?\n4",
+   "options": {
+    "A": "10 days\n7\n4",
+    "B": "12 days\n7\n4",
+    "C": "14 days\n7\n3",
+    "D": "12 𝑑𝑎𝑦𝑠\n7\n2",
+    "E": "12 𝑑𝑎𝑦𝑠\n7"
+   },
+   "correctAnswer": "B",
+   "explanation": "Total work = 72 unit (LCM of 24 & 18)\n72\nEfficiency of A = = 3 unit/day\n24\n72\nEfficiency of B = = 4 unit/day\n18\nTotal work done by A in four days = 3 ×4 = 12\nunits\nRemaining work = 72 −12 = 60 units\n60 4\nRequired days = + 4 = 12 days\n(4+3) 7"
+  },
+  {
+   "id": "2022-q37",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "P invested Rs.21000 in a business and after\nfew months Q joined him with Rs.28000. At the\nend of a year profit share of P and Q is equal. Find\nafter how many months B joined the business.",
+   "options": {
+    "A": "4",
+    "B": "2",
+    "C": "3",
+    "D": "5",
+    "E": "6"
+   },
+   "correctAnswer": "C",
+   "explanation": "Let Q joined business after ‘t’ months\nATQ –\n21000×12 1\n=\n28000×(12−𝑡) 1\n9 =12-t\nt = 3\nt = 3 months"
+  },
+  {
+   "id": "2022-q38",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Marked price of an article is Rs.800 and\nshopkeeper allow a discount of 10% on it. If\nshopkeeper made a profit of 20% on selling the\narticle, then find the cost price of the article.",
+   "options": {
+    "A": "720 Rs.",
+    "B": "640 Rs.",
+    "C": "700 Rs.",
+    "D": "600 Rs.",
+    "E": "400 Rs."
+   },
+   "correctAnswer": "D",
+   "explanation": "Selling price of the article\n90\n= 800 × = 720 𝑅𝑠.\n100\n100\nCost price of the article = 720× = 600 𝑅𝑠.\n120"
+  },
+  {
+   "id": "2022-q39",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "In a school total 360 students passed the\nexam, while 60% of total boys passed the exam\n2\nand 40% of total girls passed the exam. If 66 % of\n3\ntotal passed boys is 160, then find total students in\nthe school.",
+   "options": {
+    "A": "960",
+    "B": "720",
+    "C": "800",
+    "D": "600",
+    "E": "700"
+   },
+   "correctAnswer": "E",
+   "explanation": "Let total boys in school be X\n60 3𝑋\nSo, total passed boys in school = 𝑋 × =\n100 5\nATQ –\n3𝑋 2\n× = 160\n5 3\n2𝑋\n= 160\n5\nX = 400\nTotal girls passed in school\n3\n= (360 – 160 × ) = 120\n2\n100\nTotal girls in school = 120× = 300\n40\nSo, total students in school = (400 + 300) = 700"
+  },
+  {
+   "id": "2022-q40",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Sum of squares of three consecutive numbers\nis 1085. Find the largest number.",
+   "options": {
+    "A": "19",
+    "B": "20",
+    "C": "18",
+    "D": "21",
+    "E": "22"
+   },
+   "correctAnswer": "B",
+   "explanation": "Let three consecutive numbers be (n – 1), n\nand (n+1) respectively\nATQ –\n(n-1)2 + n2 + (n+1)2 = 1085\n3n2 + 2 = 1085\n3n2 = 1083\nn2 = 361\nso, n = 19\nlargest number = (19+1) =20"
+  },
+  {
+   "id": "2022-q41",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Three students Ria, Ram and Pooja got total\n74 marks in an exam. The ratio of marks obtained\nby Ria to Pooja is 4 : 5 and the ratio of marks\nobtained by Pooja to Ram is 3 : 2. Find the total\nmarks score by Ram.",
+   "options": {
+    "A": "30",
+    "B": "20",
+    "C": "24",
+    "D": "28",
+    "E": "40"
+   },
+   "correctAnswer": "B",
+   "explanation": "The ratio of marks obtained by Ria, Pooja and\nRam respectively\nRia : Pooja = 4 : 5\nPooja : Ram = 3 : 2\nRia : Pooja : Ram = 12 : 15 : 10\n10\nSo, marks score by Ram = 74 × = 20\n(12+15+10)"
+  },
+  {
+   "id": "2022-q42",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The speed of a boat in still water is 12 km\n/hr. If time taken by the boat to cover 20 km in\ndownstream is equal to time taken by the boat to\ncover 10 km in upstream, then find speed (in\nkm/hr.) of stream.",
+   "options": {
+    "A": "2",
+    "B": "4",
+    "C": "6",
+    "D": "3",
+    "E": "5"
+   },
+   "correctAnswer": "B",
+   "explanation": "Let speed of stream be ‘y’ km/hr.\nATQ –\n20 10\n=\n(12+𝑦) (12−𝑦)\n24 – 2y = 12 + y\n3y = 12\ny = 4"
+  },
+  {
+   "id": "2022-q43",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The present age of A is 14 years more than B.\n12 years ago, the ratio of age of A to that of B was 2\n: 1, then find the present age (in years) of A.",
+   "options": {
+    "A": "40",
+    "B": "30",
+    "C": "32",
+    "D": "44",
+    "E": "48"
+   },
+   "correctAnswer": "A",
+   "explanation": "Let present age of A and B be ‘a’ & ‘b’\nrespectively\nGiven, a – b = 14\na = 14 + b --- (i)\nATQ –\n𝑎−12 2\n=\n𝑏−12 1\na – 12 = 2b – 24\na = 2b – 12 ----- (ii)\nForm (i) & (ii) we get\n14 + b = 2b – 12\nb = 26\nSo, present age of A = 26 + 14 = 40 years"
+  },
+  {
+   "id": "2022-q44",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A shopkeeper marked price of an article at\nRs. 2450 and he allows two successive discounts of\n20% & x% on it. If selling price of the article is Rs.\n1470, then find the value of x?",
+   "options": {
+    "A": "12.5",
+    "B": "25",
+    "C": "15",
+    "D": "10",
+    "E": "24"
+   },
+   "correctAnswer": "B",
+   "explanation": "ATQ –\n(100−20) (100−𝑥)\n2450 × × = 1470\n100 100\n(100−𝑥)\n1960 × = 1470\n100\n(100−𝑥) 3\n=\n100 4\nx = 25"
+  },
+  {
+   "id": "2022-q45",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A and B invested same amount in two\ndifferent schemes on simple interest for five years.\nA invested at the rate of 12% p.a. and B invested at\nthe rate of 18% p.a. If difference between interest\nreceived by A and B is Rs. 1440, then find the total\namount invested by A and B together.",
+   "options": {
+    "A": "Rs. 5400",
+    "B": "Rs. 9000",
+    "C": "Rs. 4800",
+    "D": "Rs. 9600",
+    "E": "Rs. 4500"
+   },
+   "correctAnswer": "D",
+   "explanation": "Let each A and B invested Rs. X\nATQ –\n18×5 12×5\nX × −𝑋× = 1440\n100 100\n30\nX × = 1440\n100\nX = 4800 Rs.\nSo, total amount invested by A and B = 4800 +\n4800 = 9600 Rs."
+  },
+  {
+   "id": "2022-q46",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The average of 25 number is 90 and when\none new number added in these 25 numbers, then\naverage increased by 5. Find the new number.",
+   "options": {
+    "A": "220",
+    "B": "240",
+    "C": "280",
+    "D": "300",
+    "E": "320"
+   },
+   "correctAnswer": "A",
+   "explanation": "Sum of the 25 numbers = 25 ×90 = 2250\nWhen a new number added then total = (90 +5)\n×26 = 2470\nSo, new number = 2470 – 2250 = 220"
+  },
+  {
+   "id": "2022-q47",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Total patients admitted in A in March is what\npercent (approximate) of total patients admitted\nin all three hospitals in May.",
+   "options": {
+    "A": "25%",
+    "B": "20%",
+    "C": "15%",
+    "D": "30%",
+    "E": "5%\n1"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (47–51): The table given below shows\ntotal number of patients admitted in three (A, B\nand C) different hospitals in three different\nmonths. Read the data carefully and answer the\nquestions.\nHospitals March April May\nA 1505 2800 2864\nB 3676 1976 2228\nC 2456 2804 2408",
+   "explanation": "Required percentage = ×100\n(2864+2228+2408)\n1505\n= ×100 = 20.06 ≈ 20%\n7500"
+  },
+  {
+   "id": "2022-q48",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "If 𝑡ℎ of total patients admitted in B in March\n4\nare female and 60% of total patients admitted in A\nin April are female, then find the difference\nbetween total male patients admitted in A in April\nand in B in March together and total patients\nadmitted in C in May.",
+   "options": {
+    "A": "1369",
+    "B": "1459",
+    "C": "1469",
+    "D": "1419",
+    "E": "1449"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (47–51): The table given below shows\ntotal number of patients admitted in three (A, B\nand C) different hospitals in three different\nmonths. Read the data carefully and answer the\nquestions.\nHospitals March April May\nA 1505 2800 2864\nB 3676 1976 2228\nC 2456 2804 2408",
+   "explanation": "Total male patients admitted in A in April\n40\n= 2800 × = 1120\n100\nTotal male patients admitted in B in March\n3\n= 3676 × = 2757\n4\nRequired difference\n= (1120 + 2757) −2408 = 1469"
+  },
+  {
+   "id": "2022-q49",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Out of total patients admitted in C in March,\n956 are female. If total male patients admitted in C\nin June are 20% more than total male patients\nadmitted in C in March and total patients admitted\nin June in C are 872 more than total patients\nadmitted in B in May, then find total female\npatients admitted in C in June.",
+   "options": {
+    "A": "1700",
+    "B": "900",
+    "C": "1300",
+    "D": "1100",
+    "E": "1500"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (47–51): The table given below shows\ntotal number of patients admitted in three (A, B\nand C) different hospitals in three different\nmonths. Read the data carefully and answer the\nquestions.\nHospitals March April May\nA 1505 2800 2864\nB 3676 1976 2228\nC 2456 2804 2408",
+   "explanation": "Total male patients admitted in C in March =\n2456 – 956 = 1500\nSo, total male patients admitted in C in June = 1500\n120\n× = 1800\n100\nTotal female patients admitted in C in June = (2228\n+ 872) – 1800 = 1300"
+  },
+  {
+   "id": "2022-q50",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Find ratio of total patients admitted in A in\nApril to total number of patients admitted in all\nthree hospitals in May?",
+   "options": {
+    "A": "14 : 37",
+    "B": "28 : 73",
+    "C": "28 : 75",
+    "D": "28 : 77",
+    "E": "75 : 28"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (47–51): The table given below shows\ntotal number of patients admitted in three (A, B\nand C) different hospitals in three different\nmonths. Read the data carefully and answer the\nquestions.\nHospitals March April May\nA 1505 2800 2864\nB 3676 1976 2228\nC 2456 2804 2408",
+   "explanation": "Required ratio = 2800 : (2864+2228+\n2408)= 2800∶ 7500 = 28 ∶ 75"
+  },
+  {
+   "id": "2022-q51",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "Total patients admitted in A in May is what\npercent (Approximate) of total patients admitted\nin B & C in April?",
+   "options": {
+    "A": "55%",
+    "B": "65%",
+    "C": "70%",
+    "D": "50%",
+    "E": "60%"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (47–51): The table given below shows\ntotal number of patients admitted in three (A, B\nand C) different hospitals in three different\nmonths. Read the data carefully and answer the\nquestions.\nHospitals March April May\nA 1505 2800 2864\nB 3676 1976 2228\nC 2456 2804 2408",
+   "explanation": "Total patients admitted in B & C in April\n= (1976 + 2804) = 4780\n2864\nRequired percentage = ×100 = 59.91≈ 60%\n4780"
+  },
+  {
+   "id": "2022-q52",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "27, 48, 80, 134, 221, 355, 538",
+   "options": {
+    "A": "27",
+    "B": "355",
+    "C": "80",
+    "D": "134",
+    "E": "538"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (52–56): Find the wrong number in the\nfollowing number series:",
+   "explanation": "Wrong number = 355\nPattern of series –"
+  },
+  {
+   "id": "2022-q53",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "215, 200, 250, 175, 275, 150, 300",
+   "options": {
+    "A": "150",
+    "B": "300",
+    "C": "250",
+    "D": "200",
+    "E": "215"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (52–56): Find the wrong number in the\nfollowing number series:",
+   "explanation": "Wrong number = 215\nPattern of series –\nThere are two alternate series\nOne is - 225 + 25 = 250\n250 + 25 = 275\n275 + 25 = 300\nSecond is - 200 – 25 = 175\n175 – 25 = 150"
+  },
+  {
+   "id": "2022-q54",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "550, 4400, 110, 440, 24, 44, 4.4",
+   "options": {
+    "A": "24",
+    "B": "550",
+    "C": "4400",
+    "D": "4.4",
+    "E": "44"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (52–56): Find the wrong number in the\nfollowing number series:",
+   "explanation": "Wrong number = 24\nPattern of series –\nThere are two alternate series\nOne is – 550 ÷ 5 = 110\n110 ÷5 = 22\n22 ÷5 = 4.4\nSecond is – 4400 ÷10 = 440\n440 ÷10 = 44"
+  },
+  {
+   "id": "2022-q55",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "146, 145, 149, 122, 138, 15, 49",
+   "options": {
+    "A": "138",
+    "B": "122",
+    "C": "15",
+    "D": "146",
+    "E": "149"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (52–56): Find the wrong number in the\nfollowing number series:",
+   "explanation": "Wrong number = 15\nPattern of series –\n146 – 13 = 145\n145 + 22 = 149\n149 – 33 = 122\n122 + 42 = 138\n138 – 53 = 13\n13 + 62 = 49"
+  },
+  {
+   "id": "2022-q56",
+   "section": "Quantitative Aptitude",
+   "topic": "Number Series",
+   "question": "1.7, 3.0, 5.6, 9.5, 14.7, 21.8, 29",
+   "options": {
+    "A": "3.0",
+    "B": "9.5",
+    "C": "21.8",
+    "D": "14.7",
+    "E": "29"
+   },
+   "correctAnswer": "C",
+   "passage": "Direction (52–56): Find the wrong number in the\nfollowing number series:",
+   "explanation": "Wrong number = 21.8\nPattern of series –\n1.7 + 1.3 = 3.0\n3.0 + 2.6 = 5.6\n5.6 + 3.9 = 9.5\n9.5 + 5.2 =14.7\n14.7 + 6.5 =21.2\n21.2+7.8 = 29"
+  },
+  {
+   "id": "2022-q57",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "25 % of 256+ ×8 = ?+10\n4",
+   "options": {
+    "A": "64",
+    "B": "62",
+    "C": "60",
+    "D": "56",
+    "E": "82"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "+ ×8 =?+10\n4 4\n64 + 8 =? + 10\n? = 62"
+  },
+  {
+   "id": "2022-q58",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "274 – 141 = ? + 98",
+   "options": {
+    "A": "39",
+    "B": "31",
+    "C": "37",
+    "D": "33",
+    "E": "35"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "? = 274 −141−98\n?= 35"
+  },
+  {
+   "id": "2022-q59",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "36% of 250 + 26 ÷2× ? = 207",
+   "options": {
+    "A": "8",
+    "B": "5",
+    "C": "6",
+    "D": "9",
+    "E": "7\n2"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "×250+ ×?= 207\n100 2\n13 ×?= 207−90\n? = 9"
+  },
+  {
+   "id": "2022-q60",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "240 ×2.5+65 × = ?2 − √225\n13",
+   "options": {
+    "A": "22",
+    "B": "24",
+    "C": "23",
+    "D": "27",
+    "E": "25"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "600 + 10 +15 = ?2\n? = 25"
+  },
+  {
+   "id": "2022-q61",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "4080 ÷ (? + 17) = 102 + 2",
+   "options": {
+    "A": "23",
+    "B": "42",
+    "C": "51",
+    "D": "15",
+    "E": "16"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "4080 ÷ (? + 17) = 102 + 2\n4080\n= (?+17)\n100+2\n?= 23"
+  },
+  {
+   "id": "2022-q62",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "31.5 ÷ 3.5 × 12 – 8 = ?2",
+   "options": {
+    "A": "10",
+    "B": "25",
+    "C": "75",
+    "D": "100",
+    "E": "50"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "31.5 ÷ 3.5 × 12 – 8 = ?2\n31.5×12\n−8 =?2\n3.5\n100 =?2\n?=10"
+  },
+  {
+   "id": "2022-q63",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "945 ÷ 35 × 20 =?",
+   "options": {
+    "A": "540",
+    "B": "550",
+    "C": "560",
+    "D": "570",
+    "E": "580"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "×20 =?\n35\n?= 540"
+  },
+  {
+   "id": "2022-q64",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "60% of 700 – 450 =? – 85% of 120",
+   "options": {
+    "A": "84",
+    "B": "48",
+    "C": "64",
+    "D": "36",
+    "E": "72\n5"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "×700−450+ ×120 =?\n100 100\n420−450+102 =?\n?= 72"
+  },
+  {
+   "id": "2022-q65",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "30÷ +√144 ×20 = ?\n12",
+   "options": {
+    "A": "118",
+    "B": "156",
+    "C": "208",
+    "D": "256",
+    "E": "312\n4 1 2 16"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "30× + 12×20 = ?\n5\n? = 312"
+  },
+  {
+   "id": "2022-q66",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "2 +4 −3 + =?\n7 3 3 21",
+   "options": {
+    "A": "4",
+    "B": "5",
+    "C": "3",
+    "D": "7",
+    "E": "6"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "?= (2+4−3)+( + − + )\n7 3 3 21\n?= 3+1\n?= 4"
+  },
+  {
+   "id": "2022-q67",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "(0.9)2 × 10 + 2.9 = ? + 132 ÷ 12",
+   "options": {
+    "A": "4",
+    "B": "3",
+    "C": "2",
+    "D": "1",
+    "E": "0"
+   },
+   "correctAnswer": "E",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "8.1 + 2.9=? +11\n? = 0"
+  },
+  {
+   "id": "2022-q68",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "26% of 50 of 5 ÷ 26 =?",
+   "options": {
+    "A": "2.5",
+    "B": "2.25",
+    "C": "3.5",
+    "D": "1.5",
+    "E": "2"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "×50×5× =?\n100 26\n?= 2.5"
+  },
+  {
+   "id": "2022-q69",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "(132+72)÷12×17 =?+92",
+   "options": {
+    "A": "208",
+    "B": "287",
+    "C": "370",
+    "D": "179",
+    "E": "168/"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "×17 =?+81\n12\n289 =?+81\n?= 208"
+  },
+  {
+   "id": "2022-q70",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "0.26×50 + 132 =?",
+   "options": {
+    "A": "182",
+    "B": "181",
+    "C": "180",
+    "D": "189",
+    "E": "188"
+   },
+   "correctAnswer": "A",
+   "passage": "Direction (57–70): What will come in the place of\nquestion 9?) mark in following questions.\n4\n√256",
+   "explanation": "×50+169=?\n100\n13+169 =?\n?= 182"
+  },
+  {
+   "id": "2022-q71",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What effect of the pandemic on restaurants\nhas been mentioned by the author in the passage?",
+   "options": {
+    "A": "A severe lack of essential items has hindered\nthe supply chain of restaurants.",
+    "B": "The period during the pandemic led to a stop\nin the growth of restaurants.",
+    "C": "The pandemic has made people realise the\nallure of eating out at restaurants.",
+    "D": "Restaurants observe less customers due to a\nfear of lack of social distancing measures.",
+    "E": "Due to the continuous waves of the pandemic,\nrestaurants struggle to remain open."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-79): Read the passage given\nbelow and answer the following questions.\nThe onset of Covid-19 has brought to a halt an\nastonishing expansion of restaurants observed in\nthe past decade. But being deprived of restaurants\nhas made people realise how much they value\nthem. Eating out fulfils needs which seem\nfundamental to human nature. People need to\nsocialise, to seal deals and to peer at their fellow\nhumans.\nPeople have long feasted outside the home. Before\nthe use of coal became widespread in England in\nthe 17th century, preparing food at home involved\nspending a lot on wood or peat. Today dining out\nis seen as an indulgence, but it was the cheapest\nway to eat for most of human history. But by the\n18th century, capitalism took off, public spaces\nbecame sites of rational dialogue which were open\nto all. Eating out became less of a communal\nactivity focused on calorie intake and more of a\ncultural experience—and a place where people\ncould show off their wealth.\nBy the 20th century, however, cooking at home was\nbecoming ever easier. Average house sizes grew\nand appliances such as the food processor and the\ndishwasher reduced preparation and clean-up\ntimes. Dining out became relatively more\nexpensive. And yet, a few economic changes\nensured that demand for restaurants grew despite\nrising prices.\nOne of them is immigration. Over the last century\nthe net flow of migrants into rich countries,\nrelative to population, more than quadrupled.\nStarting a restaurant is a good career move for\nnew arrivals. Migrants also tend to improve the\nquality of an area’s restaurants. Another factor\nwas changing working patterns. Historically poor\npeople have tended to work longer hours than rich\nones. But in the latter half of the 20th century the\nopposite became true. The upshot was that the\npeople with the most money to spend on dining\nout increasingly needed it most, since they had the\nleast free time.\nThe pandemic has led to many people buying more\ntakeout than before, while others have a newfound\nlove of cooking. That means _______________ still\nfurther from the utilitarian model of the 18th\ncentury and before, and instead doubling down on\nwhat they do best: offering those who need to eat a\ntaste of romance, glamour, and love.",
+   "explanation": "Refer to the first line of the first paragraph in\nthe passage for justification. “The onset of Covid-\n19 has brought to a halt an astonishing expansion\nof restaurants observed in the past decade.”\nAlthough the statement given by option (c) is a\ncorrect statement according to the passage, it does\nnot answer the question, which only asks about\nthe effect of the pandemic on restaurants. The\nother statements are simply not mentioned as an\nissue faced by restaurants in the passage."
+  },
+  {
+   "id": "2022-q72",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What compelled rich people to start eating\nout?",
+   "options": {
+    "A": "Public spaces becoming safer for citizens",
+    "B": "The rise of capitalism in the market",
+    "C": "Being able to show off wealth to society",
+    "D": "Both (b) and (c)",
+    "E": "All of the above"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-79): Read the passage given\nbelow and answer the following questions.\nThe onset of Covid-19 has brought to a halt an\nastonishing expansion of restaurants observed in\nthe past decade. But being deprived of restaurants\nhas made people realise how much they value\nthem. Eating out fulfils needs which seem\nfundamental to human nature. People need to\nsocialise, to seal deals and to peer at their fellow\nhumans.\nPeople have long feasted outside the home. Before\nthe use of coal became widespread in England in\nthe 17th century, preparing food at home involved\nspending a lot on wood or peat. Today dining out\nis seen as an indulgence, but it was the cheapest\nway to eat for most of human history. But by the\n18th century, capitalism took off, public spaces\nbecame sites of rational dialogue which were open\nto all. Eating out became less of a communal\nactivity focused on calorie intake and more of a\ncultural experience—and a place where people\ncould show off their wealth.\nBy the 20th century, however, cooking at home was\nbecoming ever easier. Average house sizes grew\nand appliances such as the food processor and the\ndishwasher reduced preparation and clean-up\ntimes. Dining out became relatively more\nexpensive. And yet, a few economic changes\nensured that demand for restaurants grew despite\nrising prices.\nOne of them is immigration. Over the last century\nthe net flow of migrants into rich countries,\nrelative to population, more than quadrupled.\nStarting a restaurant is a good career move for\nnew arrivals. Migrants also tend to improve the\nquality of an area’s restaurants. Another factor\nwas changing working patterns. Historically poor\npeople have tended to work longer hours than rich\nones. But in the latter half of the 20th century the\nopposite became true. The upshot was that the\npeople with the most money to spend on dining\nout increasingly needed it most, since they had the\nleast free time.\nThe pandemic has led to many people buying more\ntakeout than before, while others have a newfound\nlove of cooking. That means _______________ still\nfurther from the utilitarian model of the 18th\ncentury and before, and instead doubling down on\nwhat they do best: offering those who need to eat a\ntaste of romance, glamour, and love.",
+   "explanation": "Refer to the following lines in the second\npassage for justification of the answer. “But by the\n18th century, capitalism took off… people could\nshow off their wealth.”\nThe statements given by option (b) and (c) can be\ncorroborated from these lines, but the statement\ngiven by option (a) cannot find a reference in the\npassage. Thus, option (d) is the correct answer."
+  },
+  {
+   "id": "2022-q73",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the passage, why did people\nprefer eating out before the 17th century?",
+   "options": {
+    "A": "Eating at restaurants was cheaper for people\nthan cooking food.",
+    "B": "Restaurants provided a convenient way for\npeople to have food.",
+    "C": "Restaurants catered to all classes of society\nwhile avoiding conflict",
+    "D": "Both (a) and (b)",
+    "E": "All of the above"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-79): Read the passage given\nbelow and answer the following questions.\nThe onset of Covid-19 has brought to a halt an\nastonishing expansion of restaurants observed in\nthe past decade. But being deprived of restaurants\nhas made people realise how much they value\nthem. Eating out fulfils needs which seem\nfundamental to human nature. People need to\nsocialise, to seal deals and to peer at their fellow\nhumans.\nPeople have long feasted outside the home. Before\nthe use of coal became widespread in England in\nthe 17th century, preparing food at home involved\nspending a lot on wood or peat. Today dining out\nis seen as an indulgence, but it was the cheapest\nway to eat for most of human history. But by the\n18th century, capitalism took off, public spaces\nbecame sites of rational dialogue which were open\nto all. Eating out became less of a communal\nactivity focused on calorie intake and more of a\ncultural experience—and a place where people\ncould show off their wealth.\nBy the 20th century, however, cooking at home was\nbecoming ever easier. Average house sizes grew\nand appliances such as the food processor and the\ndishwasher reduced preparation and clean-up\ntimes. Dining out became relatively more\nexpensive. And yet, a few economic changes\nensured that demand for restaurants grew despite\nrising prices.\nOne of them is immigration. Over the last century\nthe net flow of migrants into rich countries,\nrelative to population, more than quadrupled.\nStarting a restaurant is a good career move for\nnew arrivals. Migrants also tend to improve the\nquality of an area’s restaurants. Another factor\nwas changing working patterns. Historically poor\npeople have tended to work longer hours than rich\nones. But in the latter half of the 20th century the\nopposite became true. The upshot was that the\npeople with the most money to spend on dining\nout increasingly needed it most, since they had the\nleast free time.\nThe pandemic has led to many people buying more\ntakeout than before, while others have a newfound\nlove of cooking. That means _______________ still\nfurther from the utilitarian model of the 18th\ncentury and before, and instead doubling down on\nwhat they do best: offering those who need to eat a\ntaste of romance, glamour, and love.",
+   "explanation": "Refer to the following lines in the second\nparagraph for justification of option (a) as answer.\n“People have long feasted outside the home… to\neat for most of human history.” Options (b) and (c)\nfind no mention in the passage as reasons for\nchoosing restaurants over cooking during the time,\nand thus, are eliminated."
+  },
+  {
+   "id": "2022-q74",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What conundrum does the author present\nagainst the growth of restaurants the past\ncentury?",
+   "options": {
+    "A": "Despite the economic instability during the\nperiod, restaurants continued to grow.",
+    "B": "Restaurants were popular despite\nindustrialisation leading to many people becoming\npoor.",
+    "C": "The interest in restaurants piqued in the period\ndespite many nations being war-ridden.",
+    "D": "The growth of restaurants despite cooking\nbecoming cheaper and more convenient.",
+    "E": "The deadly plagues during the period did not\ndissuade people from going out to eat."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-79): Read the passage given\nbelow and answer the following questions.\nThe onset of Covid-19 has brought to a halt an\nastonishing expansion of restaurants observed in\nthe past decade. But being deprived of restaurants\nhas made people realise how much they value\nthem. Eating out fulfils needs which seem\nfundamental to human nature. People need to\nsocialise, to seal deals and to peer at their fellow\nhumans.\nPeople have long feasted outside the home. Before\nthe use of coal became widespread in England in\nthe 17th century, preparing food at home involved\nspending a lot on wood or peat. Today dining out\nis seen as an indulgence, but it was the cheapest\nway to eat for most of human history. But by the\n18th century, capitalism took off, public spaces\nbecame sites of rational dialogue which were open\nto all. Eating out became less of a communal\nactivity focused on calorie intake and more of a\ncultural experience—and a place where people\ncould show off their wealth.\nBy the 20th century, however, cooking at home was\nbecoming ever easier. Average house sizes grew\nand appliances such as the food processor and the\ndishwasher reduced preparation and clean-up\ntimes. Dining out became relatively more\nexpensive. And yet, a few economic changes\nensured that demand for restaurants grew despite\nrising prices.\nOne of them is immigration. Over the last century\nthe net flow of migrants into rich countries,\nrelative to population, more than quadrupled.\nStarting a restaurant is a good career move for\nnew arrivals. Migrants also tend to improve the\nquality of an area’s restaurants. Another factor\nwas changing working patterns. Historically poor\npeople have tended to work longer hours than rich\nones. But in the latter half of the 20th century the\nopposite became true. The upshot was that the\npeople with the most money to spend on dining\nout increasingly needed it most, since they had the\nleast free time.\nThe pandemic has led to many people buying more\ntakeout than before, while others have a newfound\nlove of cooking. That means _______________ still\nfurther from the utilitarian model of the 18th\ncentury and before, and instead doubling down on\nwhat they do best: offering those who need to eat a\ntaste of romance, glamour, and love.",
+   "explanation": "Refer to the entirety of the third paragraph for\njustification of option (d) as the answer. None of\nthe other options give a suitable answer to the\nquestion."
+  },
+  {
+   "id": "2022-q75",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How did migrants contribute to a rise in the\ngrowth of restaurants?",
+   "options": {
+    "A": "Migrants added to the population of a country\nand thus contributed to increased consumption.",
+    "B": "A significant portion of the migrant population\nstarted restaurants in the countries they came to.",
+    "C": "Countries with a high rate of immigration gave\nrelaxations on items of necessity for the public.",
+    "D": "An immigrant population brought with it a\ndifferent culture, thus reviving interest in cuisine.",
+    "E": "Restaurants cashed up on the opportunity to\nserve food to an immigrant population for\nrevenues."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-79): Read the passage given\nbelow and answer the following questions.\nThe onset of Covid-19 has brought to a halt an\nastonishing expansion of restaurants observed in\nthe past decade. But being deprived of restaurants\nhas made people realise how much they value\nthem. Eating out fulfils needs which seem\nfundamental to human nature. People need to\nsocialise, to seal deals and to peer at their fellow\nhumans.\nPeople have long feasted outside the home. Before\nthe use of coal became widespread in England in\nthe 17th century, preparing food at home involved\nspending a lot on wood or peat. Today dining out\nis seen as an indulgence, but it was the cheapest\nway to eat for most of human history. But by the\n18th century, capitalism took off, public spaces\nbecame sites of rational dialogue which were open\nto all. Eating out became less of a communal\nactivity focused on calorie intake and more of a\ncultural experience—and a place where people\ncould show off their wealth.\nBy the 20th century, however, cooking at home was\nbecoming ever easier. Average house sizes grew\nand appliances such as the food processor and the\ndishwasher reduced preparation and clean-up\ntimes. Dining out became relatively more\nexpensive. And yet, a few economic changes\nensured that demand for restaurants grew despite\nrising prices.\nOne of them is immigration. Over the last century\nthe net flow of migrants into rich countries,\nrelative to population, more than quadrupled.\nStarting a restaurant is a good career move for\nnew arrivals. Migrants also tend to improve the\nquality of an area’s restaurants. Another factor\nwas changing working patterns. Historically poor\npeople have tended to work longer hours than rich\nones. But in the latter half of the 20th century the\nopposite became true. The upshot was that the\npeople with the most money to spend on dining\nout increasingly needed it most, since they had the\nleast free time.\nThe pandemic has led to many people buying more\ntakeout than before, while others have a newfound\nlove of cooking. That means _______________ still\nfurther from the utilitarian model of the 18th\ncentury and before, and instead doubling down on\nwhat they do best: offering those who need to eat a\ntaste of romance, glamour, and love.",
+   "explanation": "Refer to the following lines in the fourth\nparagraph for justification of option (b).\n“One of them is immigration. Over the last century\nthe net flow of migrants… the quality of an area’s\nrestaurants.”"
+  },
+  {
+   "id": "2022-q76",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to the passage, which of the\nfollowing is true regarding the influence of\nchanging work patterns in the past century?",
+   "options": {
+    "A": "Poor people stopped eating out as much as\nthey would in the past.",
+    "B": "Restaurants improved their services to cater to\nmore people for a longer time.",
+    "C": "Rich people having more money would want to\nspend more on their indulgences.",
+    "D": "People earning more often had less tome to\ncook food at home.",
+    "E": "Eating out for luxury became difficult for\npeople due to lack of time."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-79): Read the passage given\nbelow and answer the following questions.\nThe onset of Covid-19 has brought to a halt an\nastonishing expansion of restaurants observed in\nthe past decade. But being deprived of restaurants\nhas made people realise how much they value\nthem. Eating out fulfils needs which seem\nfundamental to human nature. People need to\nsocialise, to seal deals and to peer at their fellow\nhumans.\nPeople have long feasted outside the home. Before\nthe use of coal became widespread in England in\nthe 17th century, preparing food at home involved\nspending a lot on wood or peat. Today dining out\nis seen as an indulgence, but it was the cheapest\nway to eat for most of human history. But by the\n18th century, capitalism took off, public spaces\nbecame sites of rational dialogue which were open\nto all. Eating out became less of a communal\nactivity focused on calorie intake and more of a\ncultural experience—and a place where people\ncould show off their wealth.\nBy the 20th century, however, cooking at home was\nbecoming ever easier. Average house sizes grew\nand appliances such as the food processor and the\ndishwasher reduced preparation and clean-up\ntimes. Dining out became relatively more\nexpensive. And yet, a few economic changes\nensured that demand for restaurants grew despite\nrising prices.\nOne of them is immigration. Over the last century\nthe net flow of migrants into rich countries,\nrelative to population, more than quadrupled.\nStarting a restaurant is a good career move for\nnew arrivals. Migrants also tend to improve the\nquality of an area’s restaurants. Another factor\nwas changing working patterns. Historically poor\npeople have tended to work longer hours than rich\nones. But in the latter half of the 20th century the\nopposite became true. The upshot was that the\npeople with the most money to spend on dining\nout increasingly needed it most, since they had the\nleast free time.\nThe pandemic has led to many people buying more\ntakeout than before, while others have a newfound\nlove of cooking. That means _______________ still\nfurther from the utilitarian model of the 18th\ncentury and before, and instead doubling down on\nwhat they do best: offering those who need to eat a\ntaste of romance, glamour, and love.",
+   "explanation": "Refer to the following lines in the fourth\nparagraph for justification of option (d).\n“Another factor was changing working patterns.\nHistorically poor people… since they had the least\nfree time”"
+  },
+  {
+   "id": "2022-q77",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words can most\nappropriately fill the blank given in the passage?",
+   "options": {
+    "A": "coping",
+    "B": "closing",
+    "C": "making",
+    "D": "moving",
+    "E": "living"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-79): Read the passage given\nbelow and answer the following questions.\nThe onset of Covid-19 has brought to a halt an\nastonishing expansion of restaurants observed in\nthe past decade. But being deprived of restaurants\nhas made people realise how much they value\nthem. Eating out fulfils needs which seem\nfundamental to human nature. People need to\nsocialise, to seal deals and to peer at their fellow\nhumans.\nPeople have long feasted outside the home. Before\nthe use of coal became widespread in England in\nthe 17th century, preparing food at home involved\nspending a lot on wood or peat. Today dining out\nis seen as an indulgence, but it was the cheapest\nway to eat for most of human history. But by the\n18th century, capitalism took off, public spaces\nbecame sites of rational dialogue which were open\nto all. Eating out became less of a communal\nactivity focused on calorie intake and more of a\ncultural experience—and a place where people\ncould show off their wealth.\nBy the 20th century, however, cooking at home was\nbecoming ever easier. Average house sizes grew\nand appliances such as the food processor and the\ndishwasher reduced preparation and clean-up\ntimes. Dining out became relatively more\nexpensive. And yet, a few economic changes\nensured that demand for restaurants grew despite\nrising prices.\nOne of them is immigration. Over the last century\nthe net flow of migrants into rich countries,\nrelative to population, more than quadrupled.\nStarting a restaurant is a good career move for\nnew arrivals. Migrants also tend to improve the\nquality of an area’s restaurants. Another factor\nwas changing working patterns. Historically poor\npeople have tended to work longer hours than rich\nones. But in the latter half of the 20th century the\nopposite became true. The upshot was that the\npeople with the most money to spend on dining\nout increasingly needed it most, since they had the\nleast free time.\nThe pandemic has led to many people buying more\ntakeout than before, while others have a newfound\nlove of cooking. That means _______________ still\nfurther from the utilitarian model of the 18th\ncentury and before, and instead doubling down on\nwhat they do best: offering those who need to eat a\ntaste of romance, glamour, and love.",
+   "explanation": "cope – to deal with and attempt to overcome\nproblems and difficulties\nclose – to move so as to bar passage through\nsomething\nmake – to bring into being by forming, shaping, or\naltering material\nmove – to proceed toward a certain state or\ncondition\nlive – to maintain oneself"
+  },
+  {
+   "id": "2022-q78",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words is most similar\nin meaning to the word “flow” as is highlighted in\nthe passage?",
+   "options": {
+    "A": "movement",
+    "B": "implication",
+    "C": "obstruction",
+    "D": "deduction",
+    "E": "increase"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (71-79): Read the passage given\nbelow and answer the following questions.\nThe onset of Covid-19 has brought to a halt an\nastonishing expansion of restaurants observed in\nthe past decade. But being deprived of restaurants\nhas made people realise how much they value\nthem. Eating out fulfils needs which seem\nfundamental to human nature. People need to\nsocialise, to seal deals and to peer at their fellow\nhumans.\nPeople have long feasted outside the home. Before\nthe use of coal became widespread in England in\nthe 17th century, preparing food at home involved\nspending a lot on wood or peat. Today dining out\nis seen as an indulgence, but it was the cheapest\nway to eat for most of human history. But by the\n18th century, capitalism took off, public spaces\nbecame sites of rational dialogue which were open\nto all. Eating out became less of a communal\nactivity focused on calorie intake and more of a\ncultural experience—and a place where people\ncould show off their wealth.\nBy the 20th century, however, cooking at home was\nbecoming ever easier. Average house sizes grew\nand appliances such as the food processor and the\ndishwasher reduced preparation and clean-up\ntimes. Dining out became relatively more\nexpensive. And yet, a few economic changes\nensured that demand for restaurants grew despite\nrising prices.\nOne of them is immigration. Over the last century\nthe net flow of migrants into rich countries,\nrelative to population, more than quadrupled.\nStarting a restaurant is a good career move for\nnew arrivals. Migrants also tend to improve the\nquality of an area’s restaurants. Another factor\nwas changing working patterns. Historically poor\npeople have tended to work longer hours than rich\nones. But in the latter half of the 20th century the\nopposite became true. The upshot was that the\npeople with the most money to spend on dining\nout increasingly needed it most, since they had the\nleast free time.\nThe pandemic has led to many people buying more\ntakeout than before, while others have a newfound\nlove of cooking. That means _______________ still\nfurther from the utilitarian model of the 18th\ncentury and before, and instead doubling down on\nwhat they do best: offering those who need to eat a\ntaste of romance, glamour, and love.",
+   "explanation": "flow – a smooth uninterrupted movement or\nprogress\nmovement – the act or process of moving\nimplication – something implied: such as\nobstruction – the state of being obstructed\ndeduction – the state or fact of being destroyed\nincrease – made or become greater"
+  },
+  {
+   "id": "2022-q79",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the word that can most appropriately\nreplace the highlighted word “upshot” in the\npassage?",
+   "options": {
+    "A": "reminder",
+    "B": "history",
+    "C": "requirement",
+    "D": "consequence",
+    "E": "condition"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-79): Read the passage given\nbelow and answer the following questions.\nThe onset of Covid-19 has brought to a halt an\nastonishing expansion of restaurants observed in\nthe past decade. But being deprived of restaurants\nhas made people realise how much they value\nthem. Eating out fulfils needs which seem\nfundamental to human nature. People need to\nsocialise, to seal deals and to peer at their fellow\nhumans.\nPeople have long feasted outside the home. Before\nthe use of coal became widespread in England in\nthe 17th century, preparing food at home involved\nspending a lot on wood or peat. Today dining out\nis seen as an indulgence, but it was the cheapest\nway to eat for most of human history. But by the\n18th century, capitalism took off, public spaces\nbecame sites of rational dialogue which were open\nto all. Eating out became less of a communal\nactivity focused on calorie intake and more of a\ncultural experience—and a place where people\ncould show off their wealth.\nBy the 20th century, however, cooking at home was\nbecoming ever easier. Average house sizes grew\nand appliances such as the food processor and the\ndishwasher reduced preparation and clean-up\ntimes. Dining out became relatively more\nexpensive. And yet, a few economic changes\nensured that demand for restaurants grew despite\nrising prices.\nOne of them is immigration. Over the last century\nthe net flow of migrants into rich countries,\nrelative to population, more than quadrupled.\nStarting a restaurant is a good career move for\nnew arrivals. Migrants also tend to improve the\nquality of an area’s restaurants. Another factor\nwas changing working patterns. Historically poor\npeople have tended to work longer hours than rich\nones. But in the latter half of the 20th century the\nopposite became true. The upshot was that the\npeople with the most money to spend on dining\nout increasingly needed it most, since they had the\nleast free time.\nThe pandemic has led to many people buying more\ntakeout than before, while others have a newfound\nlove of cooking. That means _______________ still\nfurther from the utilitarian model of the 18th\ncentury and before, and instead doubling down on\nwhat they do best: offering those who need to eat a\ntaste of romance, glamour, and love.",
+   "explanation": "upshot – the final result\nreminder – something that calls a memory or\nthought to the mind\nhistory – an established record\nrequirement – something wanted or needed\nconsequence – a result or effect\ncondition – a premise upon which the fulfilment of\nan agreement depends"
+  },
+  {
+   "id": "2022-q80",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Because the man is angry on the teacher, he\nwrote a complaining letter to the principal.",
+   "options": {
+    "A": "is angry at the teacher",
+    "B": "was angry with the teacher",
+    "C": "were angry to the teacher",
+    "D": "is angry with the teacher",
+    "E": "No replacement needed"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (80-81): In the given question a part\nof the sentence is given in bold, which may or may\nnot be grammatically correct. Choose the correct\nalternative for the highlighted phrase to make the\nsentence grammatically and logically correct.",
+   "explanation": "The correct replacement for the highlighted\nphrase is (b)\nThe given sentence is in past tense, thus ‘was’\nshould be the correct helping verb. “Angry with” is\nthe correct phrasal verb as when directed at a\nperson \"angry with\" should always be used. If\ndirected at a situation or thing, \"angry at\" would\nalso be acceptable."
+  },
+  {
+   "id": "2022-q81",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "A fall in demand is enough to demonstrate\nthat consumers have forget about the product\nand moved on to other products.",
+   "options": {
+    "A": "has forgot about the product",
+    "B": "had forgotten of the product",
+    "C": "have forgotten about the product",
+    "D": "has forgotten for the product",
+    "E": "No replacement needed"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (80-81): In the given question a part\nof the sentence is given in bold, which may or may\nnot be grammatically correct. Choose the correct\nalternative for the highlighted phrase to make the\nsentence grammatically and logically correct.",
+   "explanation": "The correct replacement for the given phrase\nis option (c)\nHere, ‘consumers’ is plural thus plural verb ‘have’\nshould be used. Also, the structure for present\nperfect tense is ‘has/have+ V3’."
+  },
+  {
+   "id": "2022-q82",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Jeff faced many hardships in life, but he\nalways found a way to be _____________________.",
+   "options": {
+    "A": "lethargy",
+    "B": "gloomy",
+    "C": "desperate",
+    "D": "resilient",
+    "E": "pervasive"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (82- 85): In each sentence, a word is\nomitted. Choose the word from the given options\nthat can fit into the blank without changing the\nintended meaning.",
+   "explanation": "The correct word that can fit into the given\nblank is ‘resilient’.\nLethargy: a lack of energy and enthusiasm.\nGloomy: causing or feeling depression or\ndespondency.\nDesperate: feeling or showing a hopeless sense\nthat a situation is so bad as to be impossible to\ndeal with.\nResilient: able to withstand or recover quickly\nfrom difficult conditions.\nPervasive: spreading widely throughout an area or\na group of people."
+  },
+  {
+   "id": "2022-q83",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "With this _______________ rainfall, we might get\nflooded out.",
+   "options": {
+    "A": "incessant",
+    "B": "irreversible",
+    "C": "indecisive",
+    "D": "amiable",
+    "E": "dormant"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (82- 85): In each sentence, a word is\nomitted. Choose the word from the given options\nthat can fit into the blank without changing the\nintended meaning.",
+   "explanation": "The correct word that can fit into the given\nblank is ‘incessant’\nIncessant: continuing without pause or\ninterruption\nIrreversible: not able to be undone or altered.\nIndecisive: not providing a clear and definite\nresult.\nAmiable: having or displaying a friendly and\npleasant manner.\nDormant: having normal physical functions\nsuspended or slowed down for a period of time"
+  },
+  {
+   "id": "2022-q84",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The plant has a pungent smell which makes it\nvery ________________________ to bees.",
+   "options": {
+    "A": "valiant",
+    "B": "vigorous",
+    "C": "appealing",
+    "D": "robust",
+    "E": "diffusing"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (82- 85): In each sentence, a word is\nomitted. Choose the word from the given options\nthat can fit into the blank without changing the\nintended meaning.",
+   "explanation": "The correct word for the blank is ‘appealing’\nValiant: possessing or showing courage or\ndetermination.\nVigorous: strong, healthy, and full of energy.\nAppealing: attractive or interesting\nRobust: strong and healthy; vigorous.\nDiffusing: spread over a wide area or between a\nlarge number of people."
+  },
+  {
+   "id": "2022-q85",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "If the thermostat does not\n______________________the temperature properly, it\nmay not trigger the heating unit.",
+   "options": {
+    "A": "ramble",
+    "B": "gauge",
+    "C": "transit",
+    "D": "flush",
+    "E": "rejig"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (82- 85): In each sentence, a word is\nomitted. Choose the word from the given options\nthat can fit into the blank without changing the\nintended meaning.",
+   "explanation": "The correct word for the given blank is ‘gauge’\nRamble: walk for pleasure in the countryside.\nGauge: an instrument that measures and gives a\nvisual display of the amount, level, or contents of\nsomething.\nTransit: an act, process, or example of passing\nthrough or over\nFlush: become red and hot, typically as the result\nof illness or strong emotion.\nRejig: organize (something) differently; rearrange."
+  },
+  {
+   "id": "2022-q86",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "The hospital has receive (A)/ funding for\nmedical (B)/ devices and (B)/ clinical studies (D)/\nNo Error (E).",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (86-90): In each of the following\nquestions, a sentence has been divided into four\nparts in which one part has an error. Identify the\npart that has an error and mark that part as your\nanswer. If all parts are error-free then choose ‘No\nError’ as your correct choice.",
+   "explanation": "In part (A), ‘receive’ should be replaced with\n‘received’ as we use third form of the verb after\n‘has/have/had’."
+  },
+  {
+   "id": "2022-q87",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Aryabhata noted that (A)/ the luminosity of\nthe (B)/ Moon and other planets are (C)/ due to\nreflected sunlight (D)/ No Error (E)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (86-90): In each of the following\nquestions, a sentence has been divided into four\nparts in which one part has an error. Identify the\npart that has an error and mark that part as your\nanswer. If all parts are error-free then choose ‘No\nError’ as your correct choice.",
+   "explanation": "In part (C), helping verbs ‘are’ should be\nreplaced with ‘is’ for noun ‘luminosity’."
+  },
+  {
+   "id": "2022-q88",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Rainbows can been (A)/ observed whenever\nthere (B)/ are water drops in the (C)/ air and\nsunlight shining (D)/ No Error (E).",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (86-90): In each of the following\nquestions, a sentence has been divided into four\nparts in which one part has an error. Identify the\npart that has an error and mark that part as your\nanswer. If all parts are error-free then choose ‘No\nError’ as your correct choice.",
+   "explanation": "In part (A), ‘been’ should be replaced with ‘be’\nbecause ‘can’ is a model verb which is always\nfollowed by infinitive."
+  },
+  {
+   "id": "2022-q89",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Indraprastha was one (A)/ of the five place\ndemanded (B)/ for the sake of peace and (C)/ to\navert a disastrous war (D)/ No Error (E).",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (86-90): In each of the following\nquestions, a sentence has been divided into four\nparts in which one part has an error. Identify the\npart that has an error and mark that part as your\nanswer. If all parts are error-free then choose ‘No\nError’ as your correct choice.",
+   "explanation": "In part (B), ‘place’ should be in plural form\nbecause phrase ‘one of’ is always followed by\nplural noun."
+  },
+  {
+   "id": "2022-q90",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "Due to climate change, (A)/ deserts are\nexpanding, (B)/ while heat waves (C)/ are\nbecoming more commons (D)/ No Error.",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (86-90): In each of the following\nquestions, a sentence has been divided into four\nparts in which one part has an error. Identify the\npart that has an error and mark that part as your\nanswer. If all parts are error-free then choose ‘No\nError’ as your correct choice.",
+   "explanation": "In part (D), ‘commons’ should be replaced\nwith ‘common’ because we need an adjective here\nwhich is always used in a singular form.\nCommons: the cultural and natural resources\naccessible to all members of a society"
+  },
+  {
+   "id": "2022-q91",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which is the SECOND sentence after\nrearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (91-95): In the following questions,\nfive sentences are given. Rearrange these\nsentences to make a contextually meaningful\nparagraph then, answer the following questions.\n(A) An insufficient amount of sleep can lead to\nserious repercussions.\n(B) Also, it loses the abilities to concentrate, think\nclearly, and process memories.\n(C) Sleep is an essential function that allows your\nbody and mind to recharge and leaves you\nrefreshed.\n(D) For instance, without enough sleep, the brain\ncannot function properly\n(E) Healthy sleep also helps the body to remain\nhealthy and stave off diseases.",
+   "explanation": "The passage is mentioning the importance of\nsleep. Therefore, statement (C) will be the first\nstatement of the paragraph as it introduces the\ntheme and is an independent statement. Next will\nbe statement (E), which mentions the benefits of\nproper sleep. Statement (E) then will be followed\nby statement (A), which mentions that insufficient\nsleep has serious repercussions. The fourth\nsentence of the paragraph will be statement (D),\nwhich mentions the consequences of improper\nsleep. In statement (B), the word ‘also’, states that\nit will follow statement (D) and mentions further\nside-effects of improper sleep. Hence the correct\nsequence of the statement will be ‘CEADB’."
+  },
+  {
+   "id": "2022-q92",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which is the LAST sentence after\nrearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (91-95): In the following questions,\nfive sentences are given. Rearrange these\nsentences to make a contextually meaningful\nparagraph then, answer the following questions.\n(A) An insufficient amount of sleep can lead to\nserious repercussions.\n(B) Also, it loses the abilities to concentrate, think\nclearly, and process memories.\n(C) Sleep is an essential function that allows your\nbody and mind to recharge and leaves you\nrefreshed.\n(D) For instance, without enough sleep, the brain\ncannot function properly\n(E) Healthy sleep also helps the body to remain\nhealthy and stave off diseases.",
+   "explanation": "The passage is mentioning the importance of\nsleep. Therefore, statement (C) will be the first\nstatement of the paragraph as it introduces the\ntheme and is an independent statement. Next will\nbe statement (E), which mentions the benefits of\nproper sleep. Statement (E) then will be followed\nby statement (A), which mentions that insufficient\nsleep has serious repercussions. The fourth\nsentence of the paragraph will be statement (D),\nwhich mentions the consequences of improper\nsleep. In statement (B), the word ‘also’, states that\nit will follow statement (D) and mentions further\nside-effects of improper sleep. Hence the correct\nsequence of the statement will be ‘CEADB’."
+  },
+  {
+   "id": "2022-q93",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which is the THIRD sentence after\nrearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (91-95): In the following questions,\nfive sentences are given. Rearrange these\nsentences to make a contextually meaningful\nparagraph then, answer the following questions.\n(A) An insufficient amount of sleep can lead to\nserious repercussions.\n(B) Also, it loses the abilities to concentrate, think\nclearly, and process memories.\n(C) Sleep is an essential function that allows your\nbody and mind to recharge and leaves you\nrefreshed.\n(D) For instance, without enough sleep, the brain\ncannot function properly\n(E) Healthy sleep also helps the body to remain\nhealthy and stave off diseases.",
+   "explanation": "The passage is mentioning the importance of\nsleep. Therefore, statement (C) will be the first\nstatement of the paragraph as it introduces the\ntheme and is an independent statement. Next will\nbe statement (E), which mentions the benefits of\nproper sleep. Statement (E) then will be followed\nby statement (A), which mentions that insufficient\nsleep has serious repercussions. The fourth\nsentence of the paragraph will be statement (D),\nwhich mentions the consequences of improper\nsleep. In statement (B), the word ‘also’, states that\nit will follow statement (D) and mentions further\nside-effects of improper sleep. Hence the correct\nsequence of the statement will be ‘CEADB’."
+  },
+  {
+   "id": "2022-q94",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which is the FIRST sentence after\nrearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (91-95): In the following questions,\nfive sentences are given. Rearrange these\nsentences to make a contextually meaningful\nparagraph then, answer the following questions.\n(A) An insufficient amount of sleep can lead to\nserious repercussions.\n(B) Also, it loses the abilities to concentrate, think\nclearly, and process memories.\n(C) Sleep is an essential function that allows your\nbody and mind to recharge and leaves you\nrefreshed.\n(D) For instance, without enough sleep, the brain\ncannot function properly\n(E) Healthy sleep also helps the body to remain\nhealthy and stave off diseases.",
+   "explanation": "The passage is mentioning the importance of\nsleep. Therefore, statement (C) will be the first\nstatement of the paragraph as it introduces the\ntheme and is an independent statement. Next will\nbe statement (E), which mentions the benefits of\nproper sleep. Statement (E) then will be followed\nby statement (A), which mentions that insufficient\nsleep has serious repercussions. The fourth\nsentence of the paragraph will be statement (D),\nwhich mentions the consequences of improper\nsleep. In statement (B), the word ‘also’, states that\nit will follow statement (D) and mentions further\nside-effects of improper sleep. Hence the correct\nsequence of the statement will be ‘CEADB’."
+  },
+  {
+   "id": "2022-q95",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Which is the FOURTH sentence after\nrearrangement?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "E"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (91-95): In the following questions,\nfive sentences are given. Rearrange these\nsentences to make a contextually meaningful\nparagraph then, answer the following questions.\n(A) An insufficient amount of sleep can lead to\nserious repercussions.\n(B) Also, it loses the abilities to concentrate, think\nclearly, and process memories.\n(C) Sleep is an essential function that allows your\nbody and mind to recharge and leaves you\nrefreshed.\n(D) For instance, without enough sleep, the brain\ncannot function properly\n(E) Healthy sleep also helps the body to remain\nhealthy and stave off diseases.",
+   "explanation": "The passage is mentioning the importance of\nsleep. Therefore, statement (C) will be the first\nstatement of the paragraph as it introduces the\ntheme and is an independent statement. Next will\nbe statement (E), which mentions the benefits of\nproper sleep. Statement (E) then will be followed\nby statement (A), which mentions that insufficient\nsleep has serious repercussions. The fourth\nsentence of the paragraph will be statement (D),\nwhich mentions the consequences of improper\nsleep. In statement (B), the word ‘also’, states that\nit will follow statement (D) and mentions further\nside-effects of improper sleep. Hence the correct\nsequence of the statement will be ‘CEADB’."
+  },
+  {
+   "id": "2022-q96",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "A wildlife (A)of an eagle was carved (B)out\nof wood for the sculpture (C)event.",
+   "options": {
+    "A": "BCA",
+    "B": "CBA",
+    "C": "ACB",
+    "D": "BAC",
+    "E": "No rearrangement needed"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (96-100): In each question, three\nwords are given in bold, which may or may not be\nin their correct positions. Choose the correct\nsequence of words from the given options to make\nthe sentence grammatically correct and\nmeaningful.",
+   "explanation": "The correct rearrangement of the highlighted\nwords is CBA.\nThus, the correct sentence will be, “A sculpture of\nan eagle was carved out of wood for the wildlife\nevent.”"
+  },
+  {
+   "id": "2022-q97",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Blood was analyzed (A)through a/an\ndiagnostic (B)machine to figure out whether the\npatient was suffering (C)from cancer or the flu.",
+   "options": {
+    "A": "BCA",
+    "B": "CBA",
+    "C": "ACB",
+    "D": "BAC",
+    "E": "No rearrangement needed\nSolut\nSolution (1-4):\nS1. Ans.(b)\nS2. Ans.(d)\nS3. Ans.(c)\nS4. Ans.(d)\nSolution (5-8):\nS5. Ans.(c)\nS6. Ans.(c)\nSol. Two - R © 5, H % 6\nS7. Ans.(d)\nSol. 98X, 46R, 61P"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (96-100): In each question, three\nwords are given in bold, which may or may not be\nin their correct positions. Choose the correct\nsequence of words from the given options to make\nthe sentence grammatically correct and\nmeaningful.",
+   "explanation": "All the highlighted words in the given\nsentence are correctly placed. Hence, no\nrearrangement needed."
+  },
+  {
+   "id": "2022-q98",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Without any solitude (A) a/an crazy (B) is\nbound to go a bit introvert (C)",
+   "options": {
+    "A": "BCA",
+    "B": "CBA",
+    "C": "ACB",
+    "D": "BAC",
+    "E": "No rearrangement needed"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (96-100): In each question, three\nwords are given in bold, which may or may not be\nin their correct positions. Choose the correct\nsequence of words from the given options to make\nthe sentence grammatically correct and\nmeaningful.",
+   "explanation": "The correct rearrangement of the highlighted\nwords is ACB\nThus, the correct sentence will be, “Without any\nsolitude, an introvert is bound to go a bit crazy.”"
+  },
+  {
+   "id": "2022-q99",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The allowed(A) material permeable (B)a\nlarge amount of water to seep (C)through.",
+   "options": {
+    "A": "BCA",
+    "B": "CBA",
+    "C": "ACB",
+    "D": "BAC",
+    "E": "No rearrangement needed"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (96-100): In each question, three\nwords are given in bold, which may or may not be\nin their correct positions. Choose the correct\nsequence of words from the given options to make\nthe sentence grammatically correct and\nmeaningful.",
+   "explanation": "The correct rearrangement of the highlighted\nwords is BAC\nThus, the correct sentence will be, ‘The permeable\nmaterial allowed a large amount of water to seep\nthrough.”"
+  },
+  {
+   "id": "2022-q100",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The astronomer observation (A)a new star\nduring a/an discover(B) recent(C)",
+   "options": {
+    "A": "BCA",
+    "B": "CBA",
+    "C": "ACB",
+    "D": "BAC",
+    "E": "No rearrangement needed\ntions\nS8. Ans.(b)\nSolution (9-13):\nS9. Ans.(c)\nS10. Ans.(d)\nS11. Ans.(e)\nS12. Ans.(a)\nS13. Ans.(d)"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (96-100): In each question, three\nwords are given in bold, which may or may not be\nin their correct positions. Choose the correct\nsequence of words from the given options to make\nthe sentence grammatically correct and\nmeaningful.",
+   "explanation": "The correct rearrangement of the highlighted\nwords is BCA\nThus, the correct sentence will be, “The\nastronomer discovered a new star during a recent\nobservation”"
+  }
+ ]
+}

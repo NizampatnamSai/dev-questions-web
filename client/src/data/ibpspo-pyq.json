@@ -286,54 +286,6 @@
    ]
   },
   {
-   "id": "sbipo-2026-prelims-aug01",
-   "name": "SBI PO Prelims 2026 — 1 Aug (Shift 1)",
-   "year": "2026",
-   "shift": "Memory-based · 1 Aug 2026",
-   "exam": "ibps",
-   "source": "memory-based",
-   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own.",
-   "total": 100,
-   "sections": [
-    {
-     "name": "English Language",
-     "count": 30
-    },
-    {
-     "name": "Quantitative Aptitude",
-     "count": 35
-    },
-    {
-     "name": "Reasoning Ability",
-     "count": 35
-    }
-   ]
-  },
-  {
-   "id": "sbipo-2026-prelims-aug02",
-   "name": "SBI PO Prelims 2026 — 2 Aug (Shift 1)",
-   "year": "2026",
-   "shift": "Memory-based · 2 Aug 2026",
-   "exam": "ibps",
-   "source": "memory-based",
-   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 11 chart-based questions are marked — their charts are images in the source.",
-   "total": 99,
-   "sections": [
-    {
-     "name": "English Language",
-     "count": 29
-    },
-    {
-     "name": "Quantitative Aptitude",
-     "count": 35
-    },
-    {
-     "name": "Reasoning Ability",
-     "count": 35
-    }
-   ]
-  },
-  {
    "id": "rrbpo-2025-nov23",
    "name": "IBPS RRB PO Prelims 2025 — 23 Nov (Shift 1)",
    "year": "2025",
@@ -485,6 +437,2039 @@
    "sections": [
     {
      "name": "Reasoning Ability",
+     "count": 39
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2020-prelims",
+   "name": "SBI PO Prelims 2020",
+   "year": "2020",
+   "shift": "Memory-based reconstruction",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 93,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 28
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2021-prelims",
+   "name": "SBI PO Prelims 2021",
+   "year": "2021",
+   "shift": "Memory-based reconstruction",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 99,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 29
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 35
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2022-prelims",
+   "name": "SBI PO Prelims 2022",
+   "year": "2022",
+   "shift": "Memory-based reconstruction",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2022-prelims-p2",
+   "name": "SBI PO Prelims 2022 — Paper 2",
+   "year": "2022",
+   "shift": "Shift-wise memory-based paper",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 20 questions were left out because their chart, expression or options are images in the source.",
+   "total": 80,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 18
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 32
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2022-prelims-p3",
+   "name": "SBI PO Prelims 2022 — Paper 3",
+   "year": "2022",
+   "shift": "Shift-wise memory-based paper",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 19 questions were left out because their chart, expression or options are images in the source.",
+   "total": 81,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 16
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2022-prelims-dec19a",
+   "name": "SBI PO Prelims 2022 — 19 Dec (Paper 4)",
+   "year": "2022",
+   "shift": "Memory-based · 19 Dec 2022",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 10 questions were left out because their chart, expression or options are images in the source.",
+   "total": 90,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 25
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2022-prelims-dec19b",
+   "name": "SBI PO Prelims 2022 — 19 Dec (Paper 5)",
+   "year": "2022",
+   "shift": "Memory-based · 19 Dec 2022",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 9 questions were left out because their chart, expression or options are images in the source.",
+   "total": 91,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 26
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2022-prelims-dec20",
+   "name": "SBI PO Prelims 2022 — 20 Dec",
+   "year": "2022",
+   "shift": "Memory-based · 20 Dec 2022",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 16 questions were left out because their chart, expression or options are images in the source.",
+   "total": 84,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 19
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2023-prelims-nov01",
+   "name": "SBI PO Prelims 2023 — 1 Nov",
+   "year": "2023",
+   "shift": "Memory-based · 1 Nov 2023",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 10 questions were left out because their chart, expression or options are images in the source.",
+   "total": 89,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 24
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2025-prelims-mar08-s1",
+   "name": "SBI PO Prelims 2024-25 — 8 Mar (Shift 1)",
+   "year": "2025",
+   "shift": "Memory-based · 8 Mar 2025",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 25
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2025-prelims-mar08-s2",
+   "name": "SBI PO Prelims 2024-25 — 8 Mar (Shift 2)",
+   "year": "2025",
+   "shift": "Memory-based · 8 Mar 2025",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 6 questions were left out because their chart, expression or options are images in the source.",
+   "total": 94,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 24
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2025-prelims-mar08-s3",
+   "name": "SBI PO Prelims 2024-25 — 8 Mar (Shift 3)",
+   "year": "2025",
+   "shift": "Memory-based · 8 Mar 2025",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 10 questions were left out because their chart, expression or options are images in the source.",
+   "total": 90,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 20
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2025-prelims-mar08-s4",
+   "name": "SBI PO Prelims 2024-25 — 8 Mar (Shift 4)",
+   "year": "2025",
+   "shift": "Memory-based · 8 Mar 2025",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 100,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2025-prelims-mar16",
+   "name": "SBI PO Prelims 2024-25 — 16 Mar (Shift 1)",
+   "year": "2025",
+   "shift": "Memory-based · 16 Mar 2025",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 25
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2025-prelims-mar24",
+   "name": "SBI PO Prelims 2024-25 — 24 Mar (Shift 1)",
+   "year": "2025",
+   "shift": "Memory-based · 24 Mar 2025",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 7 questions were left out because their chart, expression or options are images in the source.",
+   "total": 93,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 23
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2025-prelims-aug04-s1",
+   "name": "SBI PO Prelims 2025 — 4 Aug (Shift 1)",
+   "year": "2025",
+   "shift": "Memory-based · 4 Aug 2025",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 6 questions were left out because their chart, expression or options are images in the source.",
+   "total": 94,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 24
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2025-prelims-aug04-s2",
+   "name": "SBI PO Prelims 2025 — 4 Aug (Shift 2)",
+   "year": "2025",
+   "shift": "Memory-based · 4 Aug 2025",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 6 questions were left out because their chart, expression or options are images in the source.",
+   "total": 94,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 24
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2025-prelims-aug05",
+   "name": "SBI PO Prelims 2025 — 5 Aug",
+   "year": "2025",
+   "shift": "Memory-based · 5 Aug 2025",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 18 questions were left out because their chart, expression or options are images in the source.",
+   "total": 81,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 22
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 29
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2026-prelims-aug01",
+   "name": "SBI PO Prelims 2026 — 1 Aug (Shift 1)",
+   "year": "2026",
+   "shift": "Memory-based · 1 Aug 2026",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 100,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2026-prelims-aug02",
+   "name": "SBI PO Prelims 2026 — 2 Aug (Shift 1)",
+   "year": "2026",
+   "shift": "Memory-based · 2 Aug 2026",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 11 questions were left out because their chart, expression or options are images in the source.",
+   "total": 88,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 39
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 19
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2026-prelims-aug01-s2",
+   "name": "SBI PO Prelims 2026 — 1 Aug (Shift 2)",
+   "year": "2026",
+   "shift": "Memory-based · 1 Aug 2026",
+   "exam": "sbi-po",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 100,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2018-prelims",
+   "name": "SBI Clerk Prelims 2018",
+   "year": "2018",
+   "shift": "Memory-based · English section only",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 30,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2021-prelims",
+   "name": "SBI Clerk Prelims 2021",
+   "year": "2021",
+   "shift": "Memory-based reconstruction",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 7 questions were left out because their chart, expression or options are images in the source.",
+   "total": 92,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 27
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2022-prelims",
+   "name": "SBI Clerk Prelims 2022",
+   "year": "2022",
+   "shift": "Memory-based reconstruction",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 100,
+   "sections": [
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 35
+    },
+    {
+     "name": "English Language",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2022-prelims-p2",
+   "name": "SBI Clerk Prelims 2022 — Paper 2",
+   "year": "2022",
+   "shift": "Shift-wise memory-based paper",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 17 questions were left out because their chart, expression or options are images in the source.",
+   "total": 83,
+   "sections": [
+    {
+     "name": "Reasoning Ability",
+     "count": 33
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 20
+    },
+    {
+     "name": "English Language",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2022-prelims-p5",
+   "name": "SBI Clerk Prelims 2022 — Paper 5",
+   "year": "2022",
+   "shift": "Shift-wise memory-based paper",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 17 questions were left out because their chart, expression or options are images in the source.",
+   "total": 83,
+   "sections": [
+    {
+     "name": "Reasoning Ability",
+     "count": 31
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 22
+    },
+    {
+     "name": "English Language",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2022-prelims-nov19",
+   "name": "SBI Clerk Prelims 2022 — 19 Nov",
+   "year": "2022",
+   "shift": "Memory-based · 19 Nov 2022",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 22 questions were left out because their chart, expression or options are images in the source.",
+   "total": 78,
+   "sections": [
+    {
+     "name": "Reasoning Ability",
+     "count": 32
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 16
+    },
+    {
+     "name": "English Language",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2022-prelims-nov20",
+   "name": "SBI Clerk Prelims 2022 — 20 Nov",
+   "year": "2022",
+   "shift": "Memory-based · 20 Nov 2022",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 23 questions were left out because their chart, expression or options are images in the source.",
+   "total": 75,
+   "sections": [
+    {
+     "name": "Reasoning Ability",
+     "count": 33
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 12
+    },
+    {
+     "name": "English Language",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2023-prelims",
+   "name": "SBI Clerk Prelims 2023",
+   "year": "2023",
+   "shift": "Memory-based reconstruction",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 15 questions were left out because their chart, expression or options are images in the source.",
+   "total": 85,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 20
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2023-prelims-p3",
+   "name": "SBI Clerk Prelims 2023 — Paper 3",
+   "year": "2023",
+   "shift": "Shift-wise memory-based paper",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 22 questions were left out because their chart, expression or options are images in the source.",
+   "total": 77,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 15
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 32
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2025-prelims-feb22-s1",
+   "name": "SBI Clerk Prelims 2024-25 — 22 Feb (Shift 1)",
+   "year": "2025",
+   "shift": "Memory-based · 22 Feb 2025",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 6 questions were left out because their chart, expression or options are images in the source.",
+   "total": 94,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 29
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2025-prelims-feb22-s3",
+   "name": "SBI Clerk Prelims 2024-25 — 22 Feb (Shift 3)",
+   "year": "2025",
+   "shift": "Memory-based · 22 Feb 2025",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 10 questions were left out because their chart, expression or options are images in the source.",
+   "total": 90,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 25
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2025-prelims-feb22-s4",
+   "name": "SBI Clerk Prelims 2024-25 — 22 Feb (Shift 4)",
+   "year": "2025",
+   "shift": "Memory-based · 22 Feb 2025",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 7 questions were left out because their chart, expression or options are images in the source.",
+   "total": 93,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 28
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2025-prelims-feb27-s1",
+   "name": "SBI Clerk Prelims 2024-25 — 27 Feb (Shift 1)",
+   "year": "2025",
+   "shift": "Memory-based · 27 Feb 2025",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 10 questions were left out because their chart, expression or options are images in the source.",
+   "total": 89,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 24
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2025-prelims-feb27-s2",
+   "name": "SBI Clerk Prelims 2024-25 — 27 Feb (Shift 2)",
+   "year": "2025",
+   "shift": "Memory-based · 27 Feb 2025",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 10 questions were left out because their chart, expression or options are images in the source.",
+   "total": 90,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 25
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2025-prelims-feb28-s1",
+   "name": "SBI Clerk Prelims 2024-25 — 28 Feb (Shift 1)",
+   "year": "2025",
+   "shift": "Memory-based · 28 Feb 2025",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 10 questions were left out because their chart, expression or options are images in the source.",
+   "total": 90,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 25
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2025-prelims-feb28-s2",
+   "name": "SBI Clerk Prelims 2024-25 — 28 Feb (Shift 2)",
+   "year": "2025",
+   "shift": "Memory-based · 28 Feb 2025",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 9 questions were left out because their chart, expression or options are images in the source.",
+   "total": 91,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 26
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2025-prelims-mar01",
+   "name": "SBI Clerk Prelims 2024-25 — 1 Mar (Shift 1)",
+   "year": "2025",
+   "shift": "Memory-based · 1 Mar 2025",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 8 questions were left out because their chart, expression or options are images in the source.",
+   "total": 92,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 27
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2025-prelims-sep20-s1",
+   "name": "SBI Clerk Prelims 2025 — 20 Sep (Shift 1)",
+   "year": "2025",
+   "shift": "Memory-based · 20 Sep 2025",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 100,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 35
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2025-prelims-sep20-s2",
+   "name": "SBI Clerk Prelims 2025 — 20 Sep (Shift 2)",
+   "year": "2025",
+   "shift": "Memory-based · 20 Sep 2025",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2025-prelims-sep21",
+   "name": "SBI Clerk Prelims 2025 — 21 Sep (Shift 1)",
+   "year": "2025",
+   "shift": "Memory-based · 21 Sep 2025",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 7 questions were left out because their chart, expression or options are images in the source.",
+   "total": 93,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 28
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2026-prelims-sep26-s1",
+   "name": "SBI Clerk Prelims 2026 — 26 Sep (Shift 1)",
+   "year": "2026",
+   "shift": "Memory-based · 26 Sep 2026",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2026-prelims-sep26-s2",
+   "name": "SBI Clerk Prelims 2026 — 26 Sep (Shift 2)",
+   "year": "2026",
+   "shift": "Memory-based · 26 Sep 2026",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 6 questions were left out because their chart, expression or options are images in the source.",
+   "total": 94,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 29
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2026-prelims-sep27-s1",
+   "name": "SBI Clerk Prelims 2026 — 27 Sep (Shift 1)",
+   "year": "2026",
+   "shift": "Memory-based · 27 Sep 2026",
+   "exam": "sbi-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2017-prelims",
+   "name": "IBPS Clerk Prelims 2017",
+   "year": "2017",
+   "shift": "Memory-based · English and Reasoning only",
+   "exam": "ibps-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 64,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 34
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2020-prelims",
+   "name": "IBPS Clerk Prelims 2020",
+   "year": "2020",
+   "shift": "Memory-based · 5 Dec 2020",
+   "exam": "ibps-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2021-prelims",
+   "name": "IBPS Clerk Prelims 2021",
+   "year": "2021",
+   "shift": "Memory-based reconstruction",
+   "exam": "ibps-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 9 questions were left out because their chart, expression or options are images in the source.",
+   "total": 91,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 29
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 27
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2022-prelims",
+   "name": "IBPS Clerk Prelims 2022",
+   "year": "2022",
+   "shift": "Memory-based reconstruction",
+   "exam": "ibps-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 100,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 35
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2023-prelims",
+   "name": "IBPS Clerk Prelims 2023",
+   "year": "2023",
+   "shift": "Memory-based reconstruction",
+   "exam": "ibps-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 14 questions were left out because their chart, expression or options are images in the source.",
+   "total": 85,
+   "sections": [
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 20
+    },
+    {
+     "name": "English Language",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2024-prelims",
+   "name": "IBPS Clerk Prelims 2024",
+   "year": "2024",
+   "shift": "Memory-based reconstruction",
+   "exam": "ibps-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 15 questions were left out because their chart, expression or options are images in the source.",
+   "total": 84,
+   "sections": [
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    },
+    {
+     "name": "English Language",
+     "count": 29
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 20
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2025-prelims-oct04-s1",
+   "name": "IBPS Clerk Prelims 2025 — 4 Oct (Shift 1)",
+   "year": "2025",
+   "shift": "Memory-based · 4 Oct 2025",
+   "exam": "ibps-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "Quantitative Aptitude",
+     "count": 30
+    },
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2025-prelims-oct04-s2",
+   "name": "IBPS Clerk Prelims 2025 — 4 Oct (Shift 2)",
+   "year": "2025",
+   "shift": "Memory-based · 4 Oct 2025",
+   "exam": "ibps-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 1 questions were left out because their chart, expression or options are images in the source.",
+   "total": 99,
+   "sections": [
+    {
+     "name": "Quantitative Aptitude",
+     "count": 34
+    },
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2025-prelims-oct04-s3",
+   "name": "IBPS Clerk Prelims 2025 — 4 Oct (Shift 3)",
+   "year": "2025",
+   "shift": "Memory-based · 4 Oct 2025",
+   "exam": "ibps-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 100,
+   "sections": [
+    {
+     "name": "Quantitative Aptitude",
+     "count": 35
+    },
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2025-prelims-oct04-s4",
+   "name": "IBPS Clerk Prelims 2025 — 4 Oct (Shift 4)",
+   "year": "2025",
+   "shift": "Memory-based · 4 Oct 2025",
+   "exam": "ibps-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "Quantitative Aptitude",
+     "count": 30
+    },
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2025-prelims-oct05",
+   "name": "IBPS Clerk Prelims 2025 — 5 Oct",
+   "year": "2025",
+   "shift": "Memory-based · 5 Oct 2025",
+   "exam": "ibps-clerk",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 11 questions were left out because their chart, expression or options are images in the source.",
+   "total": 89,
+   "sections": [
+    {
+     "name": "Quantitative Aptitude",
+     "count": 24
+    },
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "rbiasst-2016-prelims",
+   "name": "RBI Assistant Prelims 2016",
+   "year": "2016",
+   "shift": "Memory-based reconstruction",
+   "exam": "rbi-assistant",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — RBI never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 84,
+   "sections": [
+    {
+     "name": "Reasoning Ability",
+     "count": 31
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 35
+    },
+    {
+     "name": "English Language",
+     "count": 18
+    }
+   ]
+  },
+  {
+   "id": "rbiasst-2017-prelims",
+   "name": "RBI Assistant Prelims 2017",
+   "year": "2017",
+   "shift": "Memory-based reconstruction",
+   "exam": "rbi-assistant",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — RBI never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 35
+    },
+    {
+     "name": "English Language",
+     "count": 25
+    }
+   ]
+  },
+  {
+   "id": "rbiasst-2020-prelims",
+   "name": "RBI Assistant Prelims 2020",
+   "year": "2020",
+   "shift": "Memory-based reconstruction",
+   "exam": "rbi-assistant",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — RBI never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 30
+    },
+    {
+     "name": "English Language",
+     "count": 30
+    }
+   ]
+  },
+  {
+   "id": "rbiasst-2023-prelims",
+   "name": "RBI Assistant Prelims 2023 — 18 Nov",
+   "year": "2023",
+   "shift": "Memory-based · 18 Nov 2023",
+   "exam": "rbi-assistant",
+   "stage": "prelims",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — RBI never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 100,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 30
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 35
+    },
+    {
+     "name": "Reasoning Ability",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "ibpspo-2017-mains",
+   "name": "IBPS PO Mains 2017",
+   "year": "2017",
+   "shift": "Memory-based · Reasoning, Quant and English",
+   "exam": "ibps:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 124,
+   "sections": [
+    {
+     "name": "Reasoning & Computer Aptitude",
+     "count": 45
+    },
+    {
+     "name": "Data Analysis & Interpretation",
+     "count": 45
+    },
+    {
+     "name": "English Language",
+     "count": 34
+    }
+   ]
+  },
+  {
+   "id": "ibpspo-2018-mains",
+   "name": "IBPS PO Mains 2018",
+   "year": "2018",
+   "shift": "Memory-based · partial Reasoning, GA and English",
+   "exam": "ibps:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "Reasoning & Computer Aptitude",
+     "count": 20
+    },
+    {
+     "name": "General / Economy / Banking Awareness",
+     "count": 40
+    },
+    {
+     "name": "English Language",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "ibpspo-2021-mains",
+   "name": "IBPS PO Mains 2021",
+   "year": "2021",
+   "shift": "Memory-based reconstruction",
+   "exam": "ibps:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 155,
+   "sections": [
+    {
+     "name": "Reasoning & Computer Aptitude",
+     "count": 45
+    },
+    {
+     "name": "English Language",
+     "count": 35
+    },
+    {
+     "name": "Data Analysis & Interpretation",
+     "count": 35
+    },
+    {
+     "name": "General / Economy / Banking Awareness",
+     "count": 40
+    }
+   ]
+  },
+  {
+   "id": "ibpspo-2022-mains",
+   "name": "IBPS PO Mains 2022",
+   "year": "2022",
+   "shift": "Memory-based · objective sections without GA",
+   "exam": "ibps:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 10 questions were left out because their chart, expression or options are images in the source.",
+   "total": 103,
+   "sections": [
+    {
+     "name": "Reasoning & Computer Aptitude",
+     "count": 42
+    },
+    {
+     "name": "Data Analysis & Interpretation",
+     "count": 26
+    },
+    {
+     "name": "English Language",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "ibpspo-2023-mains",
+   "name": "IBPS PO Mains 2023",
+   "year": "2023",
+   "shift": "Memory-based · objective sections without GA",
+   "exam": "ibps:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 13 questions were left out because their chart, expression or options are images in the source.",
+   "total": 101,
+   "sections": [
+    {
+     "name": "Reasoning & Computer Aptitude",
+     "count": 45
+    },
+    {
+     "name": "English Language",
+     "count": 35
+    },
+    {
+     "name": "Data Analysis & Interpretation",
+     "count": 21
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2021-mains",
+   "name": "SBI PO Mains 2021",
+   "year": "2021",
+   "shift": "Memory-based · objective sections without GA",
+   "exam": "sbi-po:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 10 questions were left out because their chart, expression or options are images in the source.",
+   "total": 105,
+   "sections": [
+    {
+     "name": "Reasoning & Computer Aptitude",
+     "count": 45
+    },
+    {
+     "name": "Data Analysis & Interpretation",
+     "count": 25
+    },
+    {
+     "name": "English Language",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2022-mains",
+   "name": "SBI PO Mains 2022",
+   "year": "2022",
+   "shift": "Memory-based · objective sections without GA",
+   "exam": "sbi-po:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 12 questions were left out because their chart, expression or options are images in the source.",
+   "total": 92,
+   "sections": [
+    {
+     "name": "Reasoning & Computer Aptitude",
+     "count": 38
+    },
+    {
+     "name": "Data Analysis & Interpretation",
+     "count": 19
+    },
+    {
+     "name": "English Language",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2023-mains",
+   "name": "SBI PO Mains 2023",
+   "year": "2023",
+   "shift": "Memory-based · objective sections without GA",
+   "exam": "sbi-po:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 10 questions were left out because their chart, expression or options are images in the source.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "Reasoning & Computer Aptitude",
+     "count": 40
+    },
+    {
+     "name": "Data Analysis & Interpretation",
+     "count": 20
+    },
+    {
+     "name": "English Language",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "sbipo-2025-mains-may05",
+   "name": "SBI PO Mains 2024-25 — 5 May",
+   "year": "2025",
+   "shift": "Memory-based · 5 May 2025",
+   "exam": "sbi-po:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 5 questions were left out because their chart, expression or options are images in the source.",
+   "total": 95,
+   "sections": [
+    {
+     "name": "Reasoning & Computer Aptitude",
+     "count": 30
+    },
+    {
+     "name": "Data Analysis & Interpretation",
+     "count": 25
+    },
+    {
+     "name": "English Language",
+     "count": 40
+    }
+   ]
+  },
+  {
+   "id": "rrbpo-2022-mains",
+   "name": "IBPS RRB PO Mains 2022",
+   "year": "2022",
+   "shift": "Memory-based reconstruction",
+   "exam": "rrb:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 10 questions were left out because their chart, expression or options are images in the source.",
+   "total": 110,
+   "sections": [
+    {
+     "name": "Reasoning Ability",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 31
+    },
+    {
+     "name": "English Language",
+     "count": 39
+    }
+   ]
+  },
+  {
+   "id": "rrbpo-2023-mains",
+   "name": "IBPS RRB PO Mains 2023",
+   "year": "2023",
+   "shift": "Memory-based reconstruction",
+   "exam": "rrb:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 13 questions were left out because their chart, expression or options are images in the source.",
+   "total": 107,
+   "sections": [
+    {
+     "name": "Reasoning Ability",
+     "count": 40
+    },
+    {
+     "name": "English Language",
+     "count": 39
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 28
+    }
+   ]
+  },
+  {
+   "id": "rrbpo-2024-mains",
+   "name": "IBPS RRB PO Mains 2024",
+   "year": "2024",
+   "shift": "Memory-based · all five sections",
+   "exam": "rrb:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 13 questions were left out because their chart, expression or options are images in the source.",
+   "total": 186,
+   "sections": [
+    {
+     "name": "Reasoning Ability",
+     "count": 40
+    },
+    {
+     "name": "Computer Knowledge",
+     "count": 40
+    },
+    {
+     "name": "General Awareness",
+     "count": 40
+    },
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 26
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2021-mains",
+   "name": "SBI Clerk Mains 2021",
+   "year": "2021",
+   "shift": "Memory-based · objective sections without GA",
+   "exam": "sbi-clerk:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 25 questions were left out because their chart, expression or options are images in the source.",
+   "total": 115,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 26
+    },
+    {
+     "name": "Reasoning Ability & Computer Aptitude",
+     "count": 49
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2022-mains",
+   "name": "SBI Clerk Mains 2022",
+   "year": "2022",
+   "shift": "Memory-based · objective sections without GA",
+   "exam": "sbi-clerk:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 16 questions were left out because their chart, expression or options are images in the source.",
+   "total": 124,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 39
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 35
+    },
+    {
+     "name": "Reasoning Ability & Computer Aptitude",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2024-mains",
+   "name": "SBI Clerk Mains 2023-24",
+   "year": "2024",
+   "shift": "Memory-based · objective sections without GA",
+   "exam": "sbi-clerk:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 16 questions were left out because their chart, expression or options are images in the source.",
+   "total": 123,
+   "sections": [
+    {
+     "name": "Reasoning Ability & Computer Aptitude",
+     "count": 46
+    },
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 37
+    }
+   ]
+  },
+  {
+   "id": "sbiclerk-2025-mains-apr10",
+   "name": "SBI Clerk Mains 2024-25 — 10 Apr",
+   "year": "2025",
+   "shift": "Memory-based · 10 Apr 2025",
+   "exam": "sbi-clerk:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — SBI never released the original. Answer keys and worked solutions are the source's own. 14 questions were left out because their chart, expression or options are images in the source.",
+   "total": 126,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 36
+    },
+    {
+     "name": "Reasoning Ability & Computer Aptitude",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2017-mains",
+   "name": "IBPS Clerk Mains 2017",
+   "year": "2017",
+   "shift": "Memory-based · GA, Quant and Reasoning",
+   "exam": "ibps-clerk:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 10 questions were left out because their chart, expression or options are images in the source.",
+   "total": 129,
+   "sections": [
+    {
+     "name": "General / Financial Awareness",
+     "count": 50
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 29
+    },
+    {
+     "name": "Reasoning Ability & Computer Aptitude",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2018-mains",
+   "name": "IBPS Clerk Mains 2018",
+   "year": "2018",
+   "shift": "Memory-based reconstruction",
+   "exam": "ibps-clerk:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 12 questions were left out because their chart, expression or options are images in the source.",
+   "total": 178,
+   "sections": [
+    {
+     "name": "General / Financial Awareness",
+     "count": 50
+    },
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 38
+    },
+    {
+     "name": "Reasoning Ability & Computer Aptitude",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2021-mains",
+   "name": "IBPS Clerk Mains 2021",
+   "year": "2021",
+   "shift": "Memory-based · objective sections without GA",
+   "exam": "ibps-clerk:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own.",
+   "total": 140,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Reasoning Ability & Computer Aptitude",
+     "count": 50
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 50
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2022-mains",
+   "name": "IBPS Clerk Mains 2022",
+   "year": "2022",
+   "shift": "Memory-based · objective sections without GA",
+   "exam": "ibps-clerk:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 19 questions were left out because their chart, expression or options are images in the source.",
+   "total": 121,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Reasoning Ability & Computer Aptitude",
+     "count": 50
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 31
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2023-mains",
+   "name": "IBPS Clerk Mains 2023",
+   "year": "2023",
+   "shift": "Memory-based · objective sections without GA",
+   "exam": "ibps-clerk:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 14 questions were left out because their chart, expression or options are images in the source.",
+   "total": 125,
+   "sections": [
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Reasoning Ability & Computer Aptitude",
+     "count": 50
+    },
+    {
+     "name": "Quantitative Aptitude",
+     "count": 35
+    }
+   ]
+  },
+  {
+   "id": "ibpsclerk-2024-mains",
+   "name": "IBPS Clerk Mains 2024",
+   "year": "2024",
+   "shift": "Memory-based · all four sections",
+   "exam": "ibps-clerk:mains",
+   "stage": "mains",
+   "source": "memory-based",
+   "note": "Compiled from careerpower.in's memory-based paper — IBPS never released the original. Answer keys and worked solutions are the source's own. 11 questions were left out because their chart, expression or options are images in the source.",
+   "total": 179,
+   "sections": [
+    {
+     "name": "General / Financial Awareness",
+     "count": 50
+    },
+    {
+     "name": "English Language",
+     "count": 40
+    },
+    {
+     "name": "Reasoning Ability & Computer Aptitude",
+     "count": 50
+    },
+    {
+     "name": "Quantitative Aptitude",
      "count": 39
     }
    ]

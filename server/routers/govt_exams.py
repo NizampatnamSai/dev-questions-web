@@ -20,8 +20,9 @@ from pathlib import Path
 from fastapi import APIRouter, Depends, HTTPException, Response
 from pydantic import BaseModel
 
-from deps import current_user
+from deps import current_user, require_ai_enabled
 from utils import govt_exam_refresh as refresh
+from utils import govt_exam_chat as chat
 
 router = APIRouter(tags=["govt-exams"])
 
@@ -113,3 +114,33 @@ async def start_refresh(body: RefreshBody, user: dict = Depends(current_user)):
 @router.get("/refresh/status")
 async def refresh_status(_: dict = Depends(current_user)):
     return {"running": refresh.is_running(), "run": _run_summary(await refresh.latest_run())}
+
+
+class ChatTurn(BaseModel):
+    role: str
+    content: str
+
+
+class ChatBody(BaseModel):
+    question: str
+    context: str
+    history: list[ChatTurn] = []
+
+
+@router.post("/chat")
+async def tracker_chat(body: ChatBody, user: dict = Depends(require_ai_enabled)):
+    """Answer a question about the Jobs Tracker using ONLY the data the page sent.
+
+    The client builds `context` from the rows it is showing (eligibility,
+    estimates and all), so the answer matches what the user sees on screen.
+    """
+    question = body.question.strip()
+    if not question:
+        raise HTTPException(400, "Ask a question")
+    if len(question) > chat.MAX_QUESTION:
+        raise HTTPException(400, f"Keep the question under {chat.MAX_QUESTION} characters")
+    if not chat.allow(user.get("id") or user.get("email") or "anon"):
+        raise HTTPException(429, "Too many questions in a minute — wait a moment and try again.")
+    history = [{"role": t.role, "content": t.content} for t in body.history]
+    reply = await chat.answer(question, body.context, history)
+    return {"reply": reply}

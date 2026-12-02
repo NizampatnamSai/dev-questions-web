@@ -1,0 +1,1585 @@
+{
+ "id": "ibpspo-2022-mains",
+ "questions": [
+  {
+   "id": "2022-q1",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many persons are senior to V?",
+   "options": {
+    "A": "Three",
+    "B": "Five",
+    "C": "Four",
+    "D": "Six",
+    "E": "None of these"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q2",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many persons are transfer to Legal department?",
+   "options": {
+    "A": "Eight",
+    "B": "Seven",
+    "C": "Five",
+    "D": "Three",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2022-q3",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following statement is not true?\nI. The number of persons transfer to Marketing department is more\nthan the ones who transfer to Legal department.\nII. T is junior to O\nIII. P and T both are senior to Z",
+   "options": {
+    "A": "Both I and II",
+    "B": "Only II",
+    "C": "Both II and III",
+    "D": "Only III",
+    "E": "All I, II and III"
+   },
+   "correctAnswer": "B",
+   "explanation": "Solutions"
+  },
+  {
+   "id": "2022-q4",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following person/s is/are designated",
+   "options": {
+    "A": "Q, P, W",
+    "B": "M, E, H",
+    "C": "G, O, Y",
+    "D": "E, H, B",
+    "E": "L, M, Z"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2022-q5",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following is working with M?",
+   "options": {
+    "A": "Z",
+    "B": "H",
+    "C": "W",
+    "D": "Y",
+    "E": "Both Z and Y"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2022-q6",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Coding-Decoding",
+   "question": "What is the code for “Press”?",
+   "options": {
+    "A": "&#?",
+    "B": "&@?",
+    "C": "$#+",
+    "D": "&@+",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (6-9): Study the following information carefull\nIn a certain code language:"
+  },
+  {
+   "id": "2022-q7",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Coding-Decoding",
+   "question": "What is the code for “Blue”?",
+   "options": {
+    "A": "$@?",
+    "B": "&@+",
+    "C": "^#+",
+    "D": "^@+",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (6-9): Study the following information carefull\nIn a certain code language:"
+  },
+  {
+   "id": "2022-q8",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Coding-Decoding",
+   "question": "The code “&@+” is coded for?",
+   "options": {
+    "A": "Iron",
+    "B": "Europe",
+    "C": "Erase",
+    "D": "Trail",
+    "E": "Jail"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (6-9): Study the following information carefull\nIn a certain code language:"
+  },
+  {
+   "id": "2022-q9",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Coding-Decoding",
+   "question": "Which of the following is wrong combination?",
+   "options": {
+    "A": "Trail - &#*",
+    "B": "Real - #*",
+    "C": "June - &#?",
+    "D": "Jungle - %#+",
+    "E": "Freeze - %#+\nas Manager?\nly to answer the given questions:"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (6-9): Study the following information carefull\nIn a certain code language:"
+  },
+  {
+   "id": "2022-q10",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "I. TMC Party workers start celebration and there is some news of violence between BJP & TMC\nworkers.\nII. Out of 292 seats, TMC has marked a major victory by winning 225 seats and BJP has not touched the\ntriple figure.\nGive answer",
+   "options": {
+    "A": "If Statement I is the cause and Statement II is its effect.",
+    "B": "If Statement II is the cause and Statement, I is its effect.",
+    "C": "If both the Statements I and II are independent causes.",
+    "D": "If both the Statements I and II are effects of independent causes.",
+    "E": "If both the Statement I and II are effects of some common causes."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (10-11): After 8 phases of election in Bengal, on 2nd May the ‘khela’ becomes over. TMC lead by\nChief Minister Mamata Banerjee has got success to clean sweep Bengal election despite of strong\nopposition heavyweight Bhartiya Janata Party. Top Central Ministers and chief ministers of BJP ruled\nstates also participated in rallies. While seated in a wheelchair Didi with her injured left foot, rallies could\nnot have been easy. But Didi scored! And her supporters and TMC cheered.",
+   "explanation": "Statement II is the cause and Statement, I is its effect as a\nstarted celebration and if there is celebration of winning by\nopposition."
+  },
+  {
+   "id": "2022-q11",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following abrogates the news of winning by TMC party?\n(I) At one of the hottest seats in Bengal i.e. Nandigram. BJP has defeated TMC by 1952 votes.\n(II) Vote share of BJP has increased from 25% to 32% as compared to last year.\n(III) Out of 292 seats, TMC won 225 seats which is a record number.",
+   "options": {
+    "A": "Only II and III",
+    "B": "Only I and III",
+    "C": "Only I and II",
+    "D": "Only III",
+    "E": "Only II"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (10-11): After 8 phases of election in Bengal, on 2nd May the ‘khela’ becomes over. TMC lead by\nChief Minister Mamata Banerjee has got success to clean sweep Bengal election despite of strong\nopposition heavyweight Bhartiya Janata Party. Top Central Ministers and chief ministers of BJP ruled\nstates also participated in rallies. While seated in a wheelchair Didi with her injured left foot, rallies could\nnot have been easy. But Didi scored! And her supporters and TMC cheered.",
+   "explanation": "Statement I and II nullifies the news of win by TMS a\ncompared to last year and one of the hottest seats has won by"
+  },
+  {
+   "id": "2022-q12",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Find the odd one out?",
+   "options": {
+    "A": "Distance between stop 2 and stop 4",
+    "B": "Distance between stop 7 and stop 9",
+    "C": "Distance between stop 3 and bus depot",
+    "D": "Distance between stop 8 and stop 9",
+    "E": "Distance between stop 6 and bust depot"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (12-14): Study the following information carefully to answer the given questions:\nTwo buses P and Q start their journey from bus depot to different destinations. Bus P starts 12km in south and\nreach at point 1. Then turns left and travel 13km to reach at point 2. Then turns right and travel 14km to reach at\npoint 3. After that it turns left and travels 18km to reach at point 4. Then bus P turns to left and travel 9km to reach\nfinal stops 5. Bus Q travel 16km in east of depot to reach at point 6. Now turns right and travel 11km to reach at\npoint 7. Then turns left and travel 22km to reach at point 8. Then turns left and travel 14km to react at point 9.\nFinally turns left and travel 39km to reach at point 10.\nThese stops are assigned names according to the given below conditions:\n* If the distance between two consecutive points is prime number, then first stops is called ‘A’\n* If the stops (points) are in north-west and south-east of bus depot, then these points are called ‘B’\n* If the stops (points) are in north-east of bus depot, then these points are called ‘C’\n* If the distance between two consecutive points is even number, then first stops is called ‘D’",
+   "explanation": "Distance given in all option is even while in option (c) it’s odd"
+  },
+  {
+   "id": "2022-q13",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the shortest distance between point 1 and point 6?",
+   "options": {
+    "A": "28km",
+    "B": "20km",
+    "C": "24km",
+    "D": "32km",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (12-14): Study the following information carefully to answer the given questions:\nTwo buses P and Q start their journey from bus depot to different destinations. Bus P starts 12km in south and\nreach at point 1. Then turns left and travel 13km to reach at point 2. Then turns right and travel 14km to reach at\npoint 3. After that it turns left and travels 18km to reach at point 4. Then bus P turns to left and travel 9km to reach\nfinal stops 5. Bus Q travel 16km in east of depot to reach at point 6. Now turns right and travel 11km to reach at\npoint 7. Then turns left and travel 22km to reach at point 8. Then turns left and travel 14km to react at point 9.\nFinally turns left and travel 39km to reach at point 10.\nThese stops are assigned names according to the given below conditions:\n* If the distance between two consecutive points is prime number, then first stops is called ‘A’\n* If the stops (points) are in north-west and south-east of bus depot, then these points are called ‘B’\n* If the stops (points) are in north-east of bus depot, then these points are called ‘C’\n* If the distance between two consecutive points is even number, then first stops is called ‘D’",
+   "explanation": "after a landslide victory of TMC, workers has\none party there will be some conflict with\nas vote shared has been increased for BJP\nBJP."
+  },
+  {
+   "id": "2022-q14",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Ajay takes E-rikshaw from bus depot and goes 8km in west direction then takes left and goes 6km to\nreach his house. Find the shortest between Ajay’s house and stop 1?",
+   "options": {
+    "A": "12km",
+    "B": "10km",
+    "C": "Can’t be determined",
+    "D": "14km",
+    "E": "20km"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (12-14): Study the following information carefully to answer the given questions:\nTwo buses P and Q start their journey from bus depot to different destinations. Bus P starts 12km in south and\nreach at point 1. Then turns left and travel 13km to reach at point 2. Then turns right and travel 14km to reach at\npoint 3. After that it turns left and travels 18km to reach at point 4. Then bus P turns to left and travel 9km to reach\nfinal stops 5. Bus Q travel 16km in east of depot to reach at point 6. Now turns right and travel 11km to reach at\npoint 7. Then turns left and travel 22km to reach at point 8. Then turns left and travel 14km to react at point 9.\nFinally turns left and travel 39km to reach at point 10.\nThese stops are assigned names according to the given below conditions:\n* If the distance between two consecutive points is prime number, then first stops is called ‘A’\n* If the stops (points) are in north-west and south-east of bus depot, then these points are called ‘B’\n* If the stops (points) are in north-east of bus depot, then these points are called ‘C’\n* If the distance between two consecutive points is even number, then first stops is called ‘D’"
+  },
+  {
+   "id": "2022-q15",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Seating Arrangement",
+   "question": "How many minimum numbers of persons sit between Q and the one who sits just left of X?",
+   "options": {
+    "A": "Six",
+    "B": "Seven",
+    "C": "Two",
+    "D": "Eight",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (15-18): Study the following information carefully to answer the given questions:\nTen persons- M, N, O, P, Q, T, U, V, W and X sit around a circular table but not necessarily in the same order. Five of\nthem face inside and rest of them face outside. No two consecutive alphabetical named persons sit adjacent to each\nother. Not more than two neighbours face the same direction.\nTwo persons sit between W and N. M sits 3rd to the right of N. Immediate neighbour of M face opposite direction to\neach other. X and V sit immediate left to each other but not an immediate neighbour N. O and P sit 2nd to the right of\neach other. Immediate neighbours of U face the same direction but not same as U. No one sits between O and X\neither one of the sides. W and Q face the same direction. X does not face outside."
+  },
+  {
+   "id": "2022-q16",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Seating Arrangement",
+   "question": "Four of the following five are alike in a certain way and hence form a group. Who among the following\ndoes not belong to that group?",
+   "options": {
+    "A": "X",
+    "B": "W",
+    "C": "Q",
+    "D": "V",
+    "E": "M"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (15-18): Study the following information carefully to answer the given questions:\nTen persons- M, N, O, P, Q, T, U, V, W and X sit around a circular table but not necessarily in the same order. Five of\nthem face inside and rest of them face outside. No two consecutive alphabetical named persons sit adjacent to each\nother. Not more than two neighbours face the same direction.\nTwo persons sit between W and N. M sits 3rd to the right of N. Immediate neighbour of M face opposite direction to\neach other. X and V sit immediate left to each other but not an immediate neighbour N. O and P sit 2nd to the right of\neach other. Immediate neighbours of U face the same direction but not same as U. No one sits between O and X\neither one of the sides. W and Q face the same direction. X does not face outside."
+  },
+  {
+   "id": "2022-q17",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Seating Arrangement",
+   "question": "The number of persons sit between N and W when counted to the left of W is same as the numbers of\npersons sit between _____ and _____ when counted to the left of _____.",
+   "options": {
+    "A": "X, T",
+    "B": "Q, U",
+    "C": "U, O",
+    "D": "V, Q",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (15-18): Study the following information carefully to answer the given questions:\nTen persons- M, N, O, P, Q, T, U, V, W and X sit around a circular table but not necessarily in the same order. Five of\nthem face inside and rest of them face outside. No two consecutive alphabetical named persons sit adjacent to each\nother. Not more than two neighbours face the same direction.\nTwo persons sit between W and N. M sits 3rd to the right of N. Immediate neighbour of M face opposite direction to\neach other. X and V sit immediate left to each other but not an immediate neighbour N. O and P sit 2nd to the right of\neach other. Immediate neighbours of U face the same direction but not same as U. No one sits between O and X\neither one of the sides. W and Q face the same direction. X does not face outside."
+  },
+  {
+   "id": "2022-q18",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Seating Arrangement",
+   "question": "Which of the following statement is true?\nI. Both V and T face the same direction\nII. O and T are not an immediate neighbour\nIII. V sits 3rd to the left of W",
+   "options": {
+    "A": "Both I and III",
+    "B": "Only III",
+    "C": "Both II and III",
+    "D": "Only II",
+    "E": "Only I"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (15-18): Study the following information carefully to answer the given questions:\nTen persons- M, N, O, P, Q, T, U, V, W and X sit around a circular table but not necessarily in the same order. Five of\nthem face inside and rest of them face outside. No two consecutive alphabetical named persons sit adjacent to each\nother. Not more than two neighbours face the same direction.\nTwo persons sit between W and N. M sits 3rd to the right of N. Immediate neighbour of M face opposite direction to\neach other. X and V sit immediate left to each other but not an immediate neighbour N. O and P sit 2nd to the right of\neach other. Immediate neighbours of U face the same direction but not same as U. No one sits between O and X\neither one of the sides. W and Q face the same direction. X does not face outside."
+  },
+  {
+   "id": "2022-q19",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Statement: The current active wet spell over the two states A and B, the largest producer of wheat,\nbrought cheers to farmers, especially wheat growers.\nWhich of the following can be the reason of happiness of wheat growers from the given statement?\n(I) The rain will help in improving photosynthesis resulting in better growth of the crop, which will result in\nimproved yield.\n(II)The minimum temperature has also come down which is good for wheat crop as it thrives in cold conditions.\n(III) Rain will help in reducing pressure on groundwater and would also help in retaining soil moisture.\n(IV) As the both states A and B are biggest crop producer and completely dependent on farming as occupation so\nadequate amount of rain at right time is a matter of joy for them.",
+   "options": {
+    "A": "Only I and II are implicit",
+    "B": "Only III is implicit",
+    "C": "Only III and IV are implicit",
+    "D": "All are implicit",
+    "E": "Only I, II and III are implicit"
+   },
+   "correctAnswer": "E",
+   "explanation": "I, II and III can be the reason of the happiness as the rain\nextent and it will definitely be the essential resource of good\ndon’t have enough information regarding the occupation of sta"
+  },
+  {
+   "id": "2022-q20",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Statement: All State governments have been asked to create awareness about the testing and\nprevention of widely spread swine flu and also to ensure that there are enough beds and medicines to treat\nany cases of this contagious disease.\nWhich of the following can be assumed from the given statement?\n(I) H1N1 influenzas (or swine flu) is a highly contagious acute respiratory disease of pigs.\n(II) Swine flu viruses do not normally infect humans.\n(III) Even being contagious disease, the treatment of swine flu is possible.",
+   "options": {
+    "A": "Only I and II are implicit",
+    "B": "Only III is implicit",
+    "C": "Only III and I is implicit",
+    "D": "All are implicit",
+    "E": "None of the above"
+   },
+   "correctAnswer": "B",
+   "explanation": "Only III can be assumed from the given statement as it h\ngovernment is asked to ensure the availability of bed and\ntreatment is available. But I can’t be assumed as nothing is g\ncompletely false for the given statement."
+  },
+  {
+   "id": "2022-q21",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "How many persons are younger to the one who is just younger to T?",
+   "options": {
+    "A": "Seven",
+    "B": "Four",
+    "C": "Three",
+    "D": "Five",
+    "E": "More than seven"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (21-24): Study the following information carefully to answer the given questions:\n9 persons P, Q, R, S, T, U, V, W and X of different age belong to three different states viz. Assam, Manipur and\nTripura but not necessarily in the same order. Not less than two and not more than four persons belong to any\nstate.\nNote: If it is given that A and the one who is 12 years old belong to same state then it means A is not 12\nyears old.\nW and the one who is 51 years old belong to same state. Only Q and the one whose age is 18 years belong to same\nstate. P and V belong to different state. W is 7 years younger to V. S is twice older to Q. P and S belong to different\nstate. V who is 61 years old and the one whose age is 64 years belong to same state. S neither belongs to Assam nor\nTripura. The one whose age is 35 years belong to Tripura. No one’s age is less than 18 years and more than 68\nyears. T and the one who is 64 years old belong to the same state. W does not belong to Tripura. U and the one who\nis 29 years old belong to same state. P is not belonged to Assam. R is 29 years old and 3 years younger to Q. X is the\nyoungest one. P is 2 years older to U. P’s age is not multiple of 5.",
+   "explanation": "has an impact on wheat crop up to a large\nwheat crop yield. IV can’t be reason as we\nates and also their crop productivity.\nhas been stated in the statement that state\nmedicine which clearly indicates that its\ngiven about the cause of swine flu and II is"
+  },
+  {
+   "id": "2022-q22",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "Who among the following belongs to Manipur?",
+   "options": {
+    "A": "The one who is 37 years old",
+    "B": "U",
+    "C": "The youngest one",
+    "D": "T",
+    "E": "Both T and U"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (21-24): Study the following information carefully to answer the given questions:\n9 persons P, Q, R, S, T, U, V, W and X of different age belong to three different states viz. Assam, Manipur and\nTripura but not necessarily in the same order. Not less than two and not more than four persons belong to any\nstate.\nNote: If it is given that A and the one who is 12 years old belong to same state then it means A is not 12\nyears old.\nW and the one who is 51 years old belong to same state. Only Q and the one whose age is 18 years belong to same\nstate. P and V belong to different state. W is 7 years younger to V. S is twice older to Q. P and S belong to different\nstate. V who is 61 years old and the one whose age is 64 years belong to same state. S neither belongs to Assam nor\nTripura. The one whose age is 35 years belong to Tripura. No one’s age is less than 18 years and more than 68\nyears. T and the one who is 64 years old belong to the same state. W does not belong to Tripura. U and the one who\nis 29 years old belong to same state. P is not belonged to Assam. R is 29 years old and 3 years younger to Q. X is the\nyoungest one. P is 2 years older to U. P’s age is not multiple of 5."
+  },
+  {
+   "id": "2022-q23",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "What is the sum of the ages of T, P and W?",
+   "options": {
+    "A": "134 years",
+    "B": "142 years",
+    "C": "147 years",
+    "D": "98 years",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (21-24): Study the following information carefully to answer the given questions:\n9 persons P, Q, R, S, T, U, V, W and X of different age belong to three different states viz. Assam, Manipur and\nTripura but not necessarily in the same order. Not less than two and not more than four persons belong to any\nstate.\nNote: If it is given that A and the one who is 12 years old belong to same state then it means A is not 12\nyears old.\nW and the one who is 51 years old belong to same state. Only Q and the one whose age is 18 years belong to same\nstate. P and V belong to different state. W is 7 years younger to V. S is twice older to Q. P and S belong to different\nstate. V who is 61 years old and the one whose age is 64 years belong to same state. S neither belongs to Assam nor\nTripura. The one whose age is 35 years belong to Tripura. No one’s age is less than 18 years and more than 68\nyears. T and the one who is 64 years old belong to the same state. W does not belong to Tripura. U and the one who\nis 29 years old belong to same state. P is not belonged to Assam. R is 29 years old and 3 years younger to Q. X is the\nyoungest one. P is 2 years older to U. P’s age is not multiple of 5."
+  },
+  {
+   "id": "2022-q24",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "Which of the following statement is true?\nI. U is younger to W\nII. R does not belong to Manipur\nIII. Sum of the ages of Q and T is more than 35 years",
+   "options": {
+    "A": "Both I and II",
+    "B": "Only III",
+    "C": "All I, II and III",
+    "D": "Both II and III",
+    "E": "Only I"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (21-24): Study the following information carefully to answer the given questions:\n9 persons P, Q, R, S, T, U, V, W and X of different age belong to three different states viz. Assam, Manipur and\nTripura but not necessarily in the same order. Not less than two and not more than four persons belong to any\nstate.\nNote: If it is given that A and the one who is 12 years old belong to same state then it means A is not 12\nyears old.\nW and the one who is 51 years old belong to same state. Only Q and the one whose age is 18 years belong to same\nstate. P and V belong to different state. W is 7 years younger to V. S is twice older to Q. P and S belong to different\nstate. V who is 61 years old and the one whose age is 64 years belong to same state. S neither belongs to Assam nor\nTripura. The one whose age is 35 years belong to Tripura. No one’s age is less than 18 years and more than 68\nyears. T and the one who is 64 years old belong to the same state. W does not belong to Tripura. U and the one who\nis 29 years old belong to same state. P is not belonged to Assam. R is 29 years old and 3 years younger to Q. X is the\nyoungest one. P is 2 years older to U. P’s age is not multiple of 5."
+  },
+  {
+   "id": "2022-q25",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Seating Arrangement",
+   "question": "Eight persons sit around a circular table and face inside. Who among the following sits 3rd to the left of\nQ?\nStatement I: P and O are immediate neighbors. One person sits between P and Q. R does not sits 2nd to the right of\nO. Neither Q nor S is immediate neighbor of T.\nStatement II: One person sits between S and T. Two persons sit between S and R. Q neither sits near S nor R. Q sits\nnear T and O who does not sit just left of Q.",
+   "options": {
+    "A": "If the data in statement I alone are sufficient",
+    "B": "If the data in statement II alone are sufficient",
+    "C": "If the data either in statement I alone or statement II alone are sufficient to answer",
+    "D": "If the data given in both I and II together are not sufficient",
+    "E": "If the data given in both the statements I and II together are necessary to answer"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (25-28): Each of the questions below consists of a question and two statements numbered I, and\nII given below it. You have to decide whether the data provided in the statements are sufficient to answer\nthe question. Read all the statements and answer the following questions."
+  },
+  {
+   "id": "2022-q26",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Seating Arrangement",
+   "question": "Seven persons A-G sit in a row face north but not necessarily in the same order. Who among the\nfollowing sits exactly between B and E?\nStatement I: C is the only immediate neighbor of G. F sits 2nd to the left of B. E sits three places away from A.\nStatement II: D sits 3rd to the left of B but not sit at any extreme end. C sits 2nd to the right of A. B and G are not an\nimmediate neighbor.",
+   "options": {
+    "A": "If the data in statement I alone are sufficient",
+    "B": "If the data in statement II alone are sufficient",
+    "C": "If the data either in statement I alone or statement II alone are sufficient to answer",
+    "D": "If the data given in both I and II together are not sufficient",
+    "E": "If the data given in both the statements I and II together are necessary to answer"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (25-28): Each of the questions below consists of a question and two statements numbered I, and\nII given below it. You have to decide whether the data provided in the statements are sufficient to answer\nthe question. Read all the statements and answer the following questions.",
+   "explanation": "By combining the both we get that F sits exactly"
+  },
+  {
+   "id": "2022-q27",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Nine persons of different heights are arranged in descending order according to their height. Who\namong the following is the 3rd tallest?\nStatement I: Two persons are between Q and R. P is shorter than S but not just shorter. The number of persons\nbetween R and S is same as the number of persons between Q and R. T and U are not shorter to S. More than two\npersons between P and U. T is taller than R.\nStatement II: Only two persons are shorter to Q. One person is between Q and V. No one is between V and R. The\nnumber of persons between R and Q is same as the number of persons taller to T. U is taller than T and shorter\nthan S.",
+   "options": {
+    "A": "If the data in statement I alone are sufficient",
+    "B": "If the data in statement II alone are sufficient",
+    "C": "If the data either in statement I alone or statement II alone are sufficient to answer",
+    "D": "If the data given in both I and II together are not sufficient",
+    "E": "If the data given in both the statements I and II together are necessary to answer"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (25-28): Each of the questions below consists of a question and two statements numbered I, and\nII given below it. You have to decide whether the data provided in the statements are sufficient to answer\nthe question. Read all the statements and answer the following questions.",
+   "explanation": "From I. Can’t be determined.\nFrom II. T is the 3rd tallest.\nbetween B and E."
+  },
+  {
+   "id": "2022-q28",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Eight balls throw on the floor and now they are at some distance and direction from each other. In\nwhich direction is ball R with respect to ball O?\nStatement I: Ball R is in 15m west of ball P. Ball M is in 6m south of Ball R. Ball T is in 12m north of Ball Q.\nStatement II: Ball S is in 15m south of Ball P. Ball O is in 6m south of Ball N. Ball T is in 18m west of Ball O. Ball N is\nin 9m east of Ball S.",
+   "options": {
+    "A": "If the data in statement I alone are sufficient",
+    "B": "If the data in statement II alone are sufficient",
+    "C": "If the data either in statement I alone or statement II alone are sufficient to answer",
+    "D": "If the data given in both I and II together are not sufficient",
+    "E": "If the data given in both the statements I and II together are necessary to answer"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (25-28): Each of the questions below consists of a question and two statements numbered I, and\nII given below it. You have to decide whether the data provided in the statements are sufficient to answer\nthe question. Read all the statements and answer the following questions.",
+   "explanation": "By combining the both I and II we get that Ball R"
+  },
+  {
+   "id": "2022-q29",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "If the given expression “A^E+D; L+G ____ M÷L” is true then what will come in the blank so that the\nrelation “E is the mother of M” is true?",
+   "options": {
+    "A": "@",
+    "B": "+",
+    "C": "^",
+    "D": "=",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (29-31): Study the following information carefully and answer the questions that follow:\n‘P@Q’ means ‘P is the son of Q’\n‘P ^Q’ means ‘P is the father of Q’\n‘P ÷ Q’ means ‘P is the brother of Q’\n‘P+Q’ means ‘P is the daughter of Q’\n‘P - Q’ means ‘P is the mother of Q’\n‘P = Q’ means ‘P is the sister of Q’\n‘P%Q’ means ‘P is the husband of Q’"
+  },
+  {
+   "id": "2022-q30",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "Which of the following expression holds true that ‘E is the maternal grandmother of A’?",
+   "options": {
+    "A": "A-B÷C^D=E",
+    "B": "A-B÷C^D^E",
+    "C": "A-B+C^D÷E",
+    "D": "A=B+C÷D+E",
+    "E": "A+D=C@B%E"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (29-31): Study the following information carefully and answer the questions that follow:\n‘P@Q’ means ‘P is the son of Q’\n‘P ^Q’ means ‘P is the father of Q’\n‘P ÷ Q’ means ‘P is the brother of Q’\n‘P+Q’ means ‘P is the daughter of Q’\n‘P - Q’ means ‘P is the mother of Q’\n‘P = Q’ means ‘P is the sister of Q’\n‘P%Q’ means ‘P is the husband of Q’",
+   "explanation": "is in north-west of Ball O."
+  },
+  {
+   "id": "2022-q31",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "If the expression ‘Q÷O-K+D and N÷M-Q@L’ is true which of the following is definitely true?",
+   "options": {
+    "A": "M is the sister-in-law of D",
+    "B": "N is the son of L",
+    "C": "L is the mother of O",
+    "D": "Q is the brother-in-law of D",
+    "E": "N is the son of K"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (29-31): Study the following information carefully and answer the questions that follow:\n‘P@Q’ means ‘P is the son of Q’\n‘P ^Q’ means ‘P is the father of Q’\n‘P ÷ Q’ means ‘P is the brother of Q’\n‘P+Q’ means ‘P is the daughter of Q’\n‘P - Q’ means ‘P is the mother of Q’\n‘P = Q’ means ‘P is the sister of Q’\n‘P%Q’ means ‘P is the husband of Q’"
+  },
+  {
+   "id": "2022-q32",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Seating Arrangement",
+   "question": "How many persons sit between A’s father and T’s daughter?",
+   "options": {
+    "A": "Three",
+    "B": "One",
+    "C": "Two",
+    "D": "None",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (32-35): Study the following information carefully to answer the given questions:\nTen family members are sitting in two parallel rows containing five people each, in such a way that there is an\nequal distance between adjacent persons. In row–1 A, B, C, D and E are seated and all of them are facing north. In\nrow-2 P, Q, R, S and T are seated and all of them are facing south. Therefore, in the given seating arrangement each\nmember seated in a row faces another member of the other row.\nP faces the one who sits 2nd to the left of his nephew. One person sits between P’s nephew and P’s mother. A is the\nsister-in-law of D who is not married. S is the granddaughter of B who sits left of P’s mother but not just left. R is\nthe only brother of D who is the only immediate neighbour of B’s wife. Q is the husband of S and sits 2nd to the right\nof R’s father. A is the daughter of E and faces to the one who sits 2nd to the right of Q’s wife. P is the brother-in-law\nof R who is the father of C. T’s son sits just right of C’s brother-in-law. A’s father-in-law sits at one of the extreme\nends. Both D and A are of same gender but opposite to C’s gender. B is not father of R."
+  },
+  {
+   "id": "2022-q33",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Seating Arrangement",
+   "question": "How is R related to the one who sits exactly in the middle of the row-1?",
+   "options": {
+    "A": "Brother-in-law",
+    "B": "Son",
+    "C": "Father-in-law",
+    "D": "Father",
+    "E": "Son-in-law"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (32-35): Study the following information carefully to answer the given questions:\nTen family members are sitting in two parallel rows containing five people each, in such a way that there is an\nequal distance between adjacent persons. In row–1 A, B, C, D and E are seated and all of them are facing north. In\nrow-2 P, Q, R, S and T are seated and all of them are facing south. Therefore, in the given seating arrangement each\nmember seated in a row faces another member of the other row.\nP faces the one who sits 2nd to the left of his nephew. One person sits between P’s nephew and P’s mother. A is the\nsister-in-law of D who is not married. S is the granddaughter of B who sits left of P’s mother but not just left. R is\nthe only brother of D who is the only immediate neighbour of B’s wife. Q is the husband of S and sits 2nd to the right\nof R’s father. A is the daughter of E and faces to the one who sits 2nd to the right of Q’s wife. P is the brother-in-law\nof R who is the father of C. T’s son sits just right of C’s brother-in-law. A’s father-in-law sits at one of the extreme\nends. Both D and A are of same gender but opposite to C’s gender. B is not father of R."
+  },
+  {
+   "id": "2022-q34",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Seating Arrangement",
+   "question": "Which of the following statement is true?",
+   "options": {
+    "A": "A is the P’s spouse",
+    "B": "A’s father-in-law and E’s husband sits diagonally opposite to each other",
+    "C": "Two persons sit between D’s brother and Q",
+    "D": "S is sister of D",
+    "E": "None is true"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (32-35): Study the following information carefully to answer the given questions:\nTen family members are sitting in two parallel rows containing five people each, in such a way that there is an\nequal distance between adjacent persons. In row–1 A, B, C, D and E are seated and all of them are facing north. In\nrow-2 P, Q, R, S and T are seated and all of them are facing south. Therefore, in the given seating arrangement each\nmember seated in a row faces another member of the other row.\nP faces the one who sits 2nd to the left of his nephew. One person sits between P’s nephew and P’s mother. A is the\nsister-in-law of D who is not married. S is the granddaughter of B who sits left of P’s mother but not just left. R is\nthe only brother of D who is the only immediate neighbour of B’s wife. Q is the husband of S and sits 2nd to the right\nof R’s father. A is the daughter of E and faces to the one who sits 2nd to the right of Q’s wife. P is the brother-in-law\nof R who is the father of C. T’s son sits just right of C’s brother-in-law. A’s father-in-law sits at one of the extreme\nends. Both D and A are of same gender but opposite to C’s gender. B is not father of R."
+  },
+  {
+   "id": "2022-q35",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Seating Arrangement",
+   "question": "Four of the following five are alike in a certain way and hence form a group. Who among the following\ndoes not belong to that group?",
+   "options": {
+    "A": "P",
+    "B": "S",
+    "C": "R",
+    "D": "B",
+    "E": "T"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (32-35): Study the following information carefully to answer the given questions:\nTen family members are sitting in two parallel rows containing five people each, in such a way that there is an\nequal distance between adjacent persons. In row–1 A, B, C, D and E are seated and all of them are facing north. In\nrow-2 P, Q, R, S and T are seated and all of them are facing south. Therefore, in the given seating arrangement each\nmember seated in a row faces another member of the other row.\nP faces the one who sits 2nd to the left of his nephew. One person sits between P’s nephew and P’s mother. A is the\nsister-in-law of D who is not married. S is the granddaughter of B who sits left of P’s mother but not just left. R is\nthe only brother of D who is the only immediate neighbour of B’s wife. Q is the husband of S and sits 2nd to the right\nof R’s father. A is the daughter of E and faces to the one who sits 2nd to the right of Q’s wife. P is the brother-in-law\nof R who is the father of C. T’s son sits just right of C’s brother-in-law. A’s father-in-law sits at one of the extreme\nends. Both D and A are of same gender but opposite to C’s gender. B is not father of R."
+  },
+  {
+   "id": "2022-q36",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Statement: In a bid to assist visually impaired people to easily determine denomination of currency\nnotes, the Indian Institute of Technology at Ropar in Punjab has developed an Android App “Roshni”, using\nimage processing and analytics.\nWhich of the following can be inferred from the given statement?\n(I) The currency notes comprised of patterns and features embedded on the notes to differentiate and determine\nthe currency denomination.\n(II) Image Processing and Analytics is a technology helpful for visual impairment.\n(III) There is a large number of visually impaired people in Punjab.",
+   "options": {
+    "A": "Only I and II are implicit",
+    "B": "Only III is implicit",
+    "C": "Only III and I is implicit",
+    "D": "All are implicit",
+    "E": "None of the above"
+   },
+   "correctAnswer": "A",
+   "explanation": "I can be inferred from the given statement as only by having those features, the App can provide the\ninformation of denomination of currency to the visually impaired people. II can also be inferred as this\ntechnology is used in the app. III cannot be inferred as the statement states that the app has been\ndeveloped by the IIT, Punjab but not about people of Punjab."
+  },
+  {
+   "id": "2022-q37",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "The Supreme Court belongs to everyone. The independence of the judiciary rests on public trust, and\npublic trust is not maintained by one-sided inquiries.\nWhich of the following can be assumed from the given statement?\n(I) One sided inquiry leads to flaw in supreme court’s decisions.\n(II) Defamation of Supreme court is the result of broken public trust.\n(III) Independence of Judiciary implies the decisions are not based on one sided inquiry.",
+   "options": {
+    "A": "Only I and II are implicit",
+    "B": "Only III is implicit",
+    "C": "Only I and III are implicit",
+    "D": "All are implicit",
+    "E": "None is implicit"
+   },
+   "correctAnswer": "C",
+   "explanation": "Only I and III follows as it is clear from the statement that one sided inquiry is not a trusted one by\nthe public so I can be assumed and also Supreme Court’s decision is a matter of public trust so it should\nnot be taken one sided so III also follows. II cannot be assumed as defamation of Supreme court is against\nthe law and even broken public trust may not lead to defamation."
+  },
+  {
+   "id": "2022-q38",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many persons live below the one who lives just above G?",
+   "options": {
+    "A": "Three",
+    "B": "Four",
+    "C": "Two",
+    "D": "One",
+    "E": "More than four"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (38-42): Study the following information carefully to answer the given questions:\nNine persons - A, B, C, D, E, F, G, H and I live on different floors of nine storey building. Ground floor is numbered as\n1st floor and just above the ground floor is numbered as 2nd floor and so on till the topmost floor is numbered as 9th\nfloor. They speak different languages i.e., Marathi, Hindi, Gujrati, Tamil, Malayalam, Telugu, Kannad, Punjabi and\nBengali. All the data is not necessarily in the same order.\nD speaks Telugu. Three persons live between A and the one who speaks Malayalam. The number of persons live\nabove A is same as the number of persons live below H.A does not speak Kannad. Three persons live between H\nand the one who speaks Bengali. The number of persons live above G is same as the number of persons live below\nthe one who speaks Bengali. Two persons live between E and the one who speaks Kannad. E does not speak\nBengali. The one who speaks Hindi lives just above the one who speaks Gujrati. Neither A nor E speaks Hindi. C\nlives just below the one who speaks Marathi but lives above the 4th floor. The number of persons live above I is\nsame as the number of persons live below the one who speaks Tamil. F lives above I’s floor. The one who speaks\nPunjabi doesn’t live on the bottommost floor."
+  },
+  {
+   "id": "2022-q39",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following statement is not true?\nI. E lives more than two floors above the one who speaks Telugu\nII. The number of persons live between the ones who speaks Gujrati and Malayalam is same as the number\nof persons live above H\nIII. B lives below the one who speaks Kannad",
+   "options": {
+    "A": "Both II and III",
+    "B": "Only I",
+    "C": "Both I and II",
+    "D": "Only III",
+    "E": "None is true"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (38-42): Study the following information carefully to answer the given questions:\nNine persons - A, B, C, D, E, F, G, H and I live on different floors of nine storey building. Ground floor is numbered as\n1st floor and just above the ground floor is numbered as 2nd floor and so on till the topmost floor is numbered as 9th\nfloor. They speak different languages i.e., Marathi, Hindi, Gujrati, Tamil, Malayalam, Telugu, Kannad, Punjabi and\nBengali. All the data is not necessarily in the same order.\nD speaks Telugu. Three persons live between A and the one who speaks Malayalam. The number of persons live\nabove A is same as the number of persons live below H.A does not speak Kannad. Three persons live between H\nand the one who speaks Bengali. The number of persons live above G is same as the number of persons live below\nthe one who speaks Bengali. Two persons live between E and the one who speaks Kannad. E does not speak\nBengali. The one who speaks Hindi lives just above the one who speaks Gujrati. Neither A nor E speaks Hindi. C\nlives just below the one who speaks Marathi but lives above the 4th floor. The number of persons live above I is\nsame as the number of persons live below the one who speaks Tamil. F lives above I’s floor. The one who speaks\nPunjabi doesn’t live on the bottommost floor."
+  },
+  {
+   "id": "2022-q40",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and hence form a group. Who among the following\ndoes not belong to that group?",
+   "options": {
+    "A": "H",
+    "B": "B",
+    "C": "I",
+    "D": "A",
+    "E": "E"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (38-42): Study the following information carefully to answer the given questions:\nNine persons - A, B, C, D, E, F, G, H and I live on different floors of nine storey building. Ground floor is numbered as\n1st floor and just above the ground floor is numbered as 2nd floor and so on till the topmost floor is numbered as 9th\nfloor. They speak different languages i.e., Marathi, Hindi, Gujrati, Tamil, Malayalam, Telugu, Kannad, Punjabi and\nBengali. All the data is not necessarily in the same order.\nD speaks Telugu. Three persons live between A and the one who speaks Malayalam. The number of persons live\nabove A is same as the number of persons live below H.A does not speak Kannad. Three persons live between H\nand the one who speaks Bengali. The number of persons live above G is same as the number of persons live below\nthe one who speaks Bengali. Two persons live between E and the one who speaks Kannad. E does not speak\nBengali. The one who speaks Hindi lives just above the one who speaks Gujrati. Neither A nor E speaks Hindi. C\nlives just below the one who speaks Marathi but lives above the 4th floor. The number of persons live above I is\nsame as the number of persons live below the one who speaks Tamil. F lives above I’s floor. The one who speaks\nPunjabi doesn’t live on the bottommost floor.",
+   "explanation": "Except A all of them lives on prime numbered floor"
+  },
+  {
+   "id": "2022-q41",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following speaks Punjabi?",
+   "options": {
+    "A": "A",
+    "B": "E",
+    "C": "B",
+    "D": "H",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (38-42): Study the following information carefully to answer the given questions:\nNine persons - A, B, C, D, E, F, G, H and I live on different floors of nine storey building. Ground floor is numbered as\n1st floor and just above the ground floor is numbered as 2nd floor and so on till the topmost floor is numbered as 9th\nfloor. They speak different languages i.e., Marathi, Hindi, Gujrati, Tamil, Malayalam, Telugu, Kannad, Punjabi and\nBengali. All the data is not necessarily in the same order.\nD speaks Telugu. Three persons live between A and the one who speaks Malayalam. The number of persons live\nabove A is same as the number of persons live below H.A does not speak Kannad. Three persons live between H\nand the one who speaks Bengali. The number of persons live above G is same as the number of persons live below\nthe one who speaks Bengali. Two persons live between E and the one who speaks Kannad. E does not speak\nBengali. The one who speaks Hindi lives just above the one who speaks Gujrati. Neither A nor E speaks Hindi. C\nlives just below the one who speaks Marathi but lives above the 4th floor. The number of persons live above I is\nsame as the number of persons live below the one who speaks Tamil. F lives above I’s floor. The one who speaks\nPunjabi doesn’t live on the bottommost floor."
+  },
+  {
+   "id": "2022-q42",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "If all the persons are arranged in alphabetical order from top to bottom then the position of how\nmany persons remains unchanged?",
+   "options": {
+    "A": "One",
+    "B": "Four",
+    "C": "Two",
+    "D": "Three",
+    "E": "None"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (38-42): Study the following information carefully to answer the given questions:\nNine persons - A, B, C, D, E, F, G, H and I live on different floors of nine storey building. Ground floor is numbered as\n1st floor and just above the ground floor is numbered as 2nd floor and so on till the topmost floor is numbered as 9th\nfloor. They speak different languages i.e., Marathi, Hindi, Gujrati, Tamil, Malayalam, Telugu, Kannad, Punjabi and\nBengali. All the data is not necessarily in the same order.\nD speaks Telugu. Three persons live between A and the one who speaks Malayalam. The number of persons live\nabove A is same as the number of persons live below H.A does not speak Kannad. Three persons live between H\nand the one who speaks Bengali. The number of persons live above G is same as the number of persons live below\nthe one who speaks Bengali. Two persons live between E and the one who speaks Kannad. E does not speak\nBengali. The one who speaks Hindi lives just above the one who speaks Gujrati. Neither A nor E speaks Hindi. C\nlives just below the one who speaks Marathi but lives above the 4th floor. The number of persons live above I is\nsame as the number of persons live below the one who speaks Tamil. F lives above I’s floor. The one who speaks\nPunjabi doesn’t live on the bottommost floor."
+  },
+  {
+   "id": "2022-q46",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "A right circular cylindrical tank of radius ‘r’ cm and height ‘r+12’ cm contains milk. The\nentire quantity of milk is taken out from the cylindrical tank and poured into ’N’ number of\nhemispherical bowls such that each bowl is filled up to its maximum capacity. If the maximum\ncapacity of each bowl is Which among the following (I, II, III & IV) is /are the possible\nvalue/s of ‘N’. (R & N are positive integers)\nI. 6\nII. 34\nIII. 25\nIV. 19",
+   "options": {
+    "A": "Both I & II",
+    "B": "Both III & IV",
+    "C": "Both I & III",
+    "D": "Both II & III",
+    "E": "None of these"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q47",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "R is the elder to Q?\n(i) The present age of P is half of the age of R twelve years hence.\n(ii) Age of P six years hence is equal to the sum of 2/3rd of the present age of R and 1/5th of the present\nage of Q.\n(iii) P is 12 years elder to Q’s daughter and Q is 18 years elder to his daughter.",
+   "options": {
+    "A": "Only (i) & (iii) together",
+    "B": "Only (ii) & (iii) together",
+    "C": "Only (iii)",
+    "D": "All of the three together",
+    "E": "Only (ii)"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q50",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Reading Comprehension",
+   "question": "If the speed of Q is 4 km/hr, then Q is how much distance far from the starting point in five\nhours.",
+   "options": {
+    "A": "20 km",
+    "B": "5 km",
+    "C": "15 km",
+    "D": "12 km",
+    "E": "8 km"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (50-52): Read the following passage carefully and answer the questions given below.\nP, Q and R started their journey at 8 am, 9 am & 10 am respectively and the ratio of speed of P, Q & R is x :\n1.25x : 0.5x respectively. After four hours Q meets P and after meeting each other both of them started\nreturning towards initial position."
+  },
+  {
+   "id": "2022-q51",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Reading Comprehension",
+   "question": "At what time Q will meet R?",
+   "options": {
+    "A": "2 pm",
+    "B": "3 pm",
+    "C": "1:20 pm",
+    "D": "3:40 pm",
+    "E": "2.50 pm"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (50-52): Read the following passage carefully and answer the questions given below.\nP, Q and R started their journey at 8 am, 9 am & 10 am respectively and the ratio of speed of P, Q & R is x :\n1.25x : 0.5x respectively. After four hours Q meets P and after meeting each other both of them started\nreturning towards initial position."
+  },
+  {
+   "id": "2022-q52",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Reading Comprehension",
+   "question": "Find the difference between the central angle o\nballs faced by Q.",
+   "options": {
+    "A": "36°",
+    "B": "48°",
+    "C": "18°",
+    "D": "54°",
+    "E": "12°"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (50-52): Read the following passage carefully and answer the questions given below.\nP, Q and R started their journey at 8 am, 9 am & 10 am respectively and the ratio of speed of P, Q & R is x :\n1.25x : 0.5x respectively. After four hours Q meets P and after meeting each other both of them started\nreturning towards initial position."
+  },
+  {
+   "id": "2022-q55",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Reading Comprehension",
+   "question": "20 men & 24 women started working together and they did work for 0.6x days and y number\nof boys did the remaining work in 0.45x days. If the whole work is completed in x days by y\nnumber of boys, then find the value of x.",
+   "options": {
+    "A": "28",
+    "B": "50",
+    "C": "45",
+    "D": "25",
+    "E": "40"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (55-57): Read the following passage carefully and answer the questions given below.\np men can do a work in q days and q women can do the same work in p days. If 20 men & 16 women can\n1\ndo the work together, they can complete the whole work in 53 days.\n3"
+  },
+  {
+   "id": "2022-q57",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Reading Comprehension",
+   "question": "(z+24) girls and 10 men & 14 women together can do the same work in 16 days. If z girls\nworked together the same work completed in 26 days, then find the value of z.",
+   "options": {
+    "A": "55",
+    "B": "80",
+    "C": "95",
+    "D": "100",
+    "E": "75"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (55-57): Read the following passage carefully and answer the questions given below.\np men can do a work in q days and q women can do the same work in p days. If 20 men & 16 women can\n1\ndo the work together, they can complete the whole work in 53 days.\n3"
+  },
+  {
+   "id": "2022-q58",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "X, Y and Z started a business with investment of Rs. (a-1200), & Rs. (a+1800)\nrespectively. Profit of Y is invested in a scheme which offers simple interest at the rate of 18% p.a.\nfor five years and interest received is Rs.3600. If the total profit in the business is Rs.4800 more\nthan the double of the profit of Y, then which of the following statement/s is/are correct.\n(A) value of ‘a’ is multiple of 12.\n(B) Z gets 37.5% of the total profit.\n(C) Sum of the investment of X & Y is completely divisible of by 8.",
+   "options": {
+    "A": "None of these",
+    "B": "Only (C)",
+    "C": "Both (C) & (B)",
+    "D": "Only (B)",
+    "E": "Both (A) & (C)"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2022-q59",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "x, y, and z are three integers and sum of x & y is 61. If y is divided by x, then the quotient is 2\n& the remainder is 7 and is a largest negative integers and z >1, then which of the following\nvalues exists and ‘y-a’.",
+   "options": {
+    "A": "21",
+    "B": "18",
+    "C": "26",
+    "D": "24",
+    "E": "Both (a) & (d)"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2022-q60",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Two boats P & Q are rowing in two different rivers X & Y respectively. Find the distance\ncovered by boat Q in 15 hours downstream.\n(i) Sum of speed of stream in X and Y is 12 km/hr.\n(ii) Distance covered by boat Q in Z hours in downstream is 120 km more than the distance covered by\nboat Q in (Z+2) hours in upstream.\n(iii) Boat P can cover 420 km downstream in 8 hours while boat Q can cover 120 km upstream in six\nhours.",
+   "options": {
+    "A": "Both (ii) & (iii)",
+    "B": "Only (iii)",
+    "C": "Both (i) & (ii)",
+    "D": "Both (i) & (iii)",
+    "E": "None"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2022-q62",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Difference between number of stories published in 2012 and 2013.",
+   "options": {
+    "A": "9X+15",
+    "B": "6Y-12",
+    "C": "17Z-12",
+    "D": "Both (a) & (c)",
+    "E": "Both (b) & (c)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (61-63): Read the following table carefully and answer the questions given below.\nTable shows the percentage distribution of poems published out of total poems & stories published\nstarting from 2011 to till 2013. Table also shows number of poems published starting from 2011 to till\n2013.\nNote: (a) Y+X=115\n(b) Z=Y-X\n(c) Y+Z=95"
+  },
+  {
+   "id": "2022-q64",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Reading Comprehension",
+   "question": "If speed of A is 25% less than speed of B, then in what time A reached the destination?\n(A) 2 hours 40 min more than B.\n(B) A will reached the destination at 8:10 pm.\n(C) Total time taken by A and B to reaching the destination is 19 hours 40 min.",
+   "options": {
+    "A": "Both (A) & (B)",
+    "B": "Only (B)",
+    "C": "Both (B) & (C)",
+    "D": "Only (C)",
+    "E": "Both (A) & (C)"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (64-65): Read the following passage carefully and answer the questions given below.\nThree people A, B & C started their journey at 9:30 am, 11:30 am & 2 pm respectively from point X t o Y.\nThe speed of B is and B reached the destination at 7:30 pm of the same day. B is fastest and C is\nnot the slowest."
+  },
+  {
+   "id": "2022-q65",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following statement/s is/are correct?\n(A) C reached the destination in 6 hours and A reached the destination\n(B) C reached the destination in 5 hours and A reached the destination\n(C) If distance increased by 180 km and speed of C is 1/6th of the sp\ndestination at 4:20 pm.",
+   "options": {
+    "A": "Both (B) & (C)",
+    "B": "None of these",
+    "C": "Both (A) & (B)",
+    "D": "Only (B)",
+    "E": "Only (A)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (64-65): Read the following passage carefully and answer the questions given below.\nThree people A, B & C started their journey at 9:30 am, 11:30 am & 2 pm respectively from point X t o Y.\nThe speed of B is and B reached the destination at 7:30 pm of the same day. B is fastest and C is\nnot the slowest."
+  },
+  {
+   "id": "2022-q66",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the L.C.M. of the larger roots of x, y, z and p.",
+   "options": {
+    "A": "840",
+    "B": "650",
+    "C": "780",
+    "D": "980",
+    "E": "1010"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (66-68): Read the following quadratic equation care\ngiven below.",
+   "explanation": "From (i)\nLarger roots of x, y, z & p is 3, 5, 7 & 8 respectively\nL.C.M. of 3, 5, 7 & 8 = 840"
+  },
+  {
+   "id": "2022-q67",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the difference between the larger root of equation (iv)\n(iii).",
+   "options": {
+    "A": "10.4",
+    "B": "9.5",
+    "C": "4.3",
+    "D": "7.2",
+    "E": "5.9"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (66-68): Read the following quadratic equation care\ngiven below.",
+   "explanation": "From (i)"
+  },
+  {
+   "id": "2022-q68",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "In which of the following equation/s the difference between l",
+   "options": {
+    "A": "Only (i), (ii) & (iii)",
+    "B": "Only (i), (ii) & (iv)",
+    "C": "Only (ii) & (iv)",
+    "D": "Only (ii), (iii) (iv)",
+    "E": "Only (i) & (ii)\nin 4.5 hours.\nin 9 hours.\npeed of B, then A reached the new\nefully and answer the questions\nand the smaller root of equation\nlarger and smaller root is one."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (66-68): Read the following quadratic equation care\ngiven below.",
+   "explanation": "From (i)\nDifference between larger root and smaller root of\nDifference between larger root and smaller root of\nDifference between larger root and smaller root of\nDifference between larger root and smaller root of"
+  },
+  {
+   "id": "2022-q69",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Two mixture P and Q are in the ratio of 3:2 respectively. Mixture P contains a% of milk & b%\nof water and mixture Q contains d% of milk & e% of water. If mixture Q is mixed with mixture P,\nthen the final quantity of milk becomes 23% of the total mixture. To find the final quantity of milk\nwhich statement/s is/are necessary. (If a + d =45).\n(I) a-d=10\n(II) Initial quantity of mixture P is 60 liters out of which 15 liters is milk.\n(III) If 15 liters of the mixture is taken out from mixture P and mixed with mixture Q, then the total\nquantity of water in the mixture Q becomes 40 liters.",
+   "options": {
+    "A": "Only (I) & (III)",
+    "B": "Only (II)",
+    "C": "Only (II) & (III)",
+    "D": "Only (III)",
+    "E": "Only (I)"
+   },
+   "correctAnswer": "B",
+   "explanation": "equation (i) = 3-2 = 1\nequation (ii) = 5-4 = 1\nequation (iii) = 7-0.8 = 6.2\nequation (iv) = 8-7 = 1"
+  },
+  {
+   "id": "2022-q70",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Reading Comprehension",
+   "question": "Find the height of the cylinder (in cm).",
+   "options": {
+    "A": "18",
+    "B": "12",
+    "C": "20",
+    "D": "25",
+    "E": "10"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (70-72): Read the following passage carefully and answer the questions given below.\nA hollow cylinder A of radius 14cm is full with water and a solid cylinder B with radius 7cm is put inside\nthe hollow cylinder, then the remaining quantity of water is 9240 cm³. The height of both the cylinder is\nsame."
+  },
+  {
+   "id": "2022-q72",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Reading Comprehension",
+   "question": "If the radius of cylinder B is increased by 3.5 cm, then find the excessive amount of water that\nwould have spilled from the cylinder A.",
+   "options": {
+    "A": "3050 cm³",
+    "B": "4870 cm³",
+    "C": "3800 cm³",
+    "D": "3850 cm³",
+    "E": "4550 cm³"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (70-72): Read the following passage carefully and answer the questions given below.\nA hollow cylinder A of radius 14cm is full with water and a solid cylinder B with radius 7cm is put inside\nthe hollow cylinder, then the remaining quantity of water is 9240 cm³. The height of both the cylinder is\nsame."
+  },
+  {
+   "id": "2022-q73",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the difference between selling price of article Y and marked price of article X. To find\nthe difference which statement/s is/are required.\n(A) Selling price of article X is Rs.140 more than that of article Y and article X is markup by Rs.264.\n(B) Discount given on article Y is Rs. 56 more than the profit earned on article X.\n(C) Selling price of article Y is Rs.224 more than the cost price of article Y. Discount given on article X is\n30% and profit earned on article Y is 40%.",
+   "options": {
+    "A": "Only (A)",
+    "B": "Both (A) & (C) together",
+    "C": "Only (C)",
+    "D": "Both (B) & (C) together",
+    "E": "Both (A) & (B) together"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q74",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Which of the statement/s is/are sufficient/necessary to find the ratio between speed of the\nboat in still water to speed of the stream.\nThe speed of the boat while travelling upstream is 24 km/hr. The boat can travel X km in Y hours while\ntravelling upstream and 144 km in Y hours while travelling downstream. Time taken (in hours) by boat\nto travel 216 km upstream is Z hours more than that while travelling the same distance in downstream.",
+   "options": {
+    "A": "Either (A) or (B)",
+    "B": "Only (C)",
+    "C": "None",
+    "D": "Either (B) & (C) together",
+    "E": "Only (B)"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2022-q76",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If series D is following the pattern of series C. If first term of series D is 23 and P & Q being\nthe third & sixth term respectively of series D, then find the difference between P & Q.",
+   "options": {
+    "A": "540",
+    "B": "195",
+    "C": "298",
+    "D": "402",
+    "E": "338"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (75-77): There is a wrong number in these series. Find the wrong number & pattern of\nthe given series and answer the questions given below.\nSeries A: 24, 31.5, 46.5, 69, 98, 136.5, 181.5\nSeries B: 5926, 886, 166, 46, 22, 18, 14\nSeries C: 11, 18, 44, 107, 231, 445, 788"
+  },
+  {
+   "id": "2022-q77",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "P & Q are the correct terms of series A & series B respectively. If R is equal to the square of\nthe larger root of the equation then which of the following statement/s is/are\ncorrect?",
+   "options": {
+    "A": "Only (i) & (ii)",
+    "B": "Only (ii) & (iii)",
+    "C": "Only (i)",
+    "D": "Only (ii)",
+    "E": "Only (iii)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (75-77): There is a wrong number in these series. Find the wrong number & pattern of\nthe given series and answer the questions given below.\nSeries A: 24, 31.5, 46.5, 69, 98, 136.5, 181.5\nSeries B: 5926, 886, 166, 46, 22, 18, 14\nSeries C: 11, 18, 44, 107, 231, 445, 788"
+  },
+  {
+   "id": "2022-q78",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "The profit percentage earned by shop X on selling article R at 1:30 pm is 42.5%. Find the\nprofit percentage by the same shop on selling the article T at 2:30 pm.",
+   "options": {
+    "A": "125.45%",
+    "B": "110.50%",
+    "C": "92.33%",
+    "D": "87.50%",
+    "E": "115.25%"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (78-79): Read the following table carefully and answer the questions given below.\nTwo shops X & Y sell two (R & T) different articles and each article is marked up and then sold after\ngiving a certain discount. Table shows the cost price, marked price and relation between ‘a’ & ‘b’ variables\nfor both shops and the discount given by them at different times.\nNote: Relationship between ‘a’ & ‘b’ variable for both shops are different."
+  },
+  {
+   "id": "2022-q79",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Shop Y sold article T at 3:30 pm at a profit of Rs. (2a+b-120). If difference between the price\nby which articles R & T were marked up by shop Y is ‘C’, then which of the following statement/s\nis/are correct?",
+   "options": {
+    "A": "Only (A) & (C)",
+    "B": "Only (A) & (B)",
+    "C": "Only (B) & (C)",
+    "D": "Only (A)",
+    "E": "Only (B)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (78-79): Read the following table carefully and answer the questions given below.\nTwo shops X & Y sell two (R & T) different articles and each article is marked up and then sold after\ngiving a certain discount. Table shows the cost price, marked price and relation between ‘a’ & ‘b’ variables\nfor both shops and the discount given by them at different times.\nNote: Relationship between ‘a’ & ‘b’ variable for both shops are different."
+  },
+  {
+   "id": "2022-q80",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "A man invested Rs.7500 for two years at rate of X% p.a. on compound interest and received\ntotal interest of Rs.3300. He invested Rs.4800 in scheme A, which offer simple interest for two\nyears at the rate of _____% p.a. and he also invested Rs. _______ in scheme B, which offers simple\ninterest for two years at the rate of 12% p.a. Total interest received from scheme A is Rs. ______\nmore than that from scheme B. Which of the following option/s is/are come in blank space.\n(i) (X-5), 200X, 480\n(ii) X, 4800, 360\n(iii) 1.5X, 4000, 500",
+   "options": {
+    "A": "None of these",
+    "B": "Only (i)",
+    "C": "Only (iii)",
+    "D": "Only (i) & (ii)",
+    "E": "Only (i) & (iii)"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q81",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why is the work of seventeenth-century Dutch artist Rembrandt a matter of scrutiny?",
+   "options": {
+    "A": "The authenticity of major portion of Rembrandt work is being disputed and believed to be counterfeits.",
+    "B": "The relatable of Rembrandt arts have raised series of questions over their originality.",
+    "C": "The huge age gap between the art, when arranged chronologically, has questioned the validity the artwork of being\nthe original Rembrandt.",
+    "D": "Only (b) and (c)",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (81-83): Read the passage and answer the following questions based on that\nIt has recently been discovered that many attributions of paintings to the seventeenth-century Dutch artist Rembrandt\nmay be false. The contested paintings are not minor works, whose removal from the Rembrandt corpus would leave it\nrelatively unaffected: they are at its very center. In her recent book, Svetlana Alpers uses these cases of disputed\nattribution as a point of departure for her provocative discussion of the radical distinctiveness of Rembrandt's approach\nto painting.\nAlpers argues that Rembrandt exercised an unprecedentedly firm control over his art, his students, and the distribution\nof his works. Despite Gary Schwartz's brilliant documentation of Rembrandt's complicated relations with a wide circle of\npatrons, Alpers takes the view that Rembrandt refused to submit to the prevailing patronage system. He preferred, she\nclaims, to sell his works on the open market and to play the entrepreneur. At a time when Dutch artists were organizing\ninto professional brotherhoods and academies, Rembrandt stood up. In fact, Alpers portrait of Rembrandt shows\nvirtually every aspect of his art pervaded by economic motives. Indeed, so complete was Rembrandt's involvement with\nthe market, she argues, that he even presented himself as commodity, viewing his studio's products as extensions of\nhimself, sent out into the world to earn money. Alpers asserts that Rembrandt's enterprise is found not just in his\npaintings, but in his refusal to limit his enterprise to those paintings he actually painted.",
+   "explanation": "On referring to the first few lines of the paragraph we can conclude that\nbeen discovered that many attributions of paintings to the seventeenth-cen\nThe contested paintings are not minor works, whose removal from the R\nunaffected: they are at its very center.”"
+  },
+  {
+   "id": "2022-q82",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following is /are the argument(s) given by Svetlana Alpers about Rembrandt?",
+   "options": {
+    "A": "Alpers had a firm belief in the originality of each Rembrandt artwork.",
+    "B": "Alpers argued that Rembrandt submitted to the prevailing patronage system.",
+    "C": "Alpers argued that Rembrandt’s art was largely determined by his view of the art’s marketplace.",
+    "D": "Only (a) and (b)",
+    "E": "Only (b) and (c)"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (81-83): Read the passage and answer the following questions based on that\nIt has recently been discovered that many attributions of paintings to the seventeenth-century Dutch artist Rembrandt\nmay be false. The contested paintings are not minor works, whose removal from the Rembrandt corpus would leave it\nrelatively unaffected: they are at its very center. In her recent book, Svetlana Alpers uses these cases of disputed\nattribution as a point of departure for her provocative discussion of the radical distinctiveness of Rembrandt's approach\nto painting.\nAlpers argues that Rembrandt exercised an unprecedentedly firm control over his art, his students, and the distribution\nof his works. Despite Gary Schwartz's brilliant documentation of Rembrandt's complicated relations with a wide circle of\npatrons, Alpers takes the view that Rembrandt refused to submit to the prevailing patronage system. He preferred, she\nclaims, to sell his works on the open market and to play the entrepreneur. At a time when Dutch artists were organizing\ninto professional brotherhoods and academies, Rembrandt stood up. In fact, Alpers portrait of Rembrandt shows\nvirtually every aspect of his art pervaded by economic motives. Indeed, so complete was Rembrandt's involvement with\nthe market, she argues, that he even presented himself as commodity, viewing his studio's products as extensions of\nhimself, sent out into the world to earn money. Alpers asserts that Rembrandt's enterprise is found not just in his\npaintings, but in his refusal to limit his enterprise to those paintings he actually painted.",
+   "explanation": "On referring to the complete second paragraph we can say that only optio"
+  },
+  {
+   "id": "2022-q83",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "In the given passage a phrasal verb is given in bold, which may or may not be correct to its position. Choose the\nalternative that is most appropriate with the context of the statement. If the highlighted phrasal verb is correctly placed,\nchoose ‘no replacement is needed’ as your answer choice.",
+   "options": {
+    "A": "stood away",
+    "B": "stood apart",
+    "C": "stood by",
+    "D": "stood in",
+    "E": "no replacement is needed"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (81-83): Read the passage and answer the following questions based on that\nIt has recently been discovered that many attributions of paintings to the seventeenth-century Dutch artist Rembrandt\nmay be false. The contested paintings are not minor works, whose removal from the Rembrandt corpus would leave it\nrelatively unaffected: they are at its very center. In her recent book, Svetlana Alpers uses these cases of disputed\nattribution as a point of departure for her provocative discussion of the radical distinctiveness of Rembrandt's approach\nto painting.\nAlpers argues that Rembrandt exercised an unprecedentedly firm control over his art, his students, and the distribution\nof his works. Despite Gary Schwartz's brilliant documentation of Rembrandt's complicated relations with a wide circle of\npatrons, Alpers takes the view that Rembrandt refused to submit to the prevailing patronage system. He preferred, she\nclaims, to sell his works on the open market and to play the entrepreneur. At a time when Dutch artists were organizing\ninto professional brotherhoods and academies, Rembrandt stood up. In fact, Alpers portrait of Rembrandt shows\nvirtually every aspect of his art pervaded by economic motives. Indeed, so complete was Rembrandt's involvement with\nthe market, she argues, that he even presented himself as commodity, viewing his studio's products as extensions of\nhimself, sent out into the world to earn money. Alpers asserts that Rembrandt's enterprise is found not just in his\npaintings, but in his refusal to limit his enterprise to those paintings he actually painted.",
+   "explanation": "The correct replacement for the given phrasal verb is ‘stood apart’.\nStood away: to not go near someone or something; avoid\nStood apart: to be obviously different from somebody/something\nStood by: be ready to deal or assist with something\nStood in: deputize.\nStood up: involving direct confrontation"
+  },
+  {
+   "id": "2022-q84",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "By this law a tenant-farmer is able to __________________________ his farm, that is to say, he holds his lease in\n____________________.\nCOLUMN I\n(i) perpetuity\n(ii)bequeath\n(iii)legitimize\nCOLUMN II\n(iv) transience\n(v) aberration\n(vi)perpetuity",
+   "options": {
+    "A": "(i) and (v)",
+    "B": "(ii) and (vi)",
+    "C": "(i) and (iv)",
+    "D": "(iii) and (vi)",
+    "E": "(iii) and (v)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (84-88): In each of the given question two blanks are given and with respect to that two columns each\ncontaining three words are provided. Choose the correct set of words from the given options that can correctly\nfit into those blanks.",
+   "explanation": "Perpetuate: make (something) continue indefinitely\nBequeath: leave (property) to a person or other beneficiary by a will\nLegitimize: make legitimate\nTransience: the state or fact of lasting only for a short time; transitoriness\nAberration: a departure from what is normal, usual, or expected, typically an\nPerpetuity: the state or quality of lasting forever"
+  },
+  {
+   "id": "2022-q85",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "Since Trump lost to Biden in November, he, and his allies have spent more than two months ____________________\nwidespread voter fraud despite repeated failures to __________________ their claim.\nCOLUMN I\n(i) corroborating\n(ii)retaining\n(iii)alleging\nCOLUMN II\n(iv) substantiate\n(v) culminate\n(vi) abate",
+   "options": {
+    "A": "(i) and (v)",
+    "B": "(ii) and (vi)",
+    "C": "(i) and (iii)",
+    "D": "(iii) and (vi)",
+    "E": "(iii) and (iv)"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (84-88): In each of the given question two blanks are given and with respect to that two columns each\ncontaining three words are provided. Choose the correct set of words from the given options that can correctly\nfit into those blanks.",
+   "explanation": "Corroborating: confirm or give support to\nRetaining: serving to hold an object in place.\nAlleging: claim or assert that someone has done something illegal or wrong\nSubstantiate: provide evidence to support or prove the truth of\nCulminate: reach a climax or point of highest development\nAbate: to become less active"
+  },
+  {
+   "id": "2022-q86",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "Personally, Daniel was reserved and somewhat __________________,\n______________________ and monk.\nCOLUMN I\n(i) austere\n(ii)treacherous\n(iii)taut\nCOLUMN II\n(iv)bourgeois\n(v) eerie\n(vi)perverse",
+   "options": {
+    "A": "(i) and (v)",
+    "B": "(ii) and (vi)",
+    "C": "(i) and (iv)",
+    "D": "(iii) and (v)",
+    "E": "(iii) and (iv)"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (84-88): In each of the given question two blanks are given and with respect to that two columns each\ncontaining three words are provided. Choose the correct set of words from the given options that can correctly\nfit into those blanks.",
+   "explanation": "Austere: having no comforts or luxuries.\nTreacherous: guilty of or involving betrayal or deception\nTaut: pulled tight\nBourgeois: the middle class\nEerie: strange and frightening\nPerverse: contrary to the accepted or expected standard or practice.\nonly option (a) is true. Refer “It has recently\nntury Dutch artist Rembrandt may be false.\nRembrandt corpus would leave it relatively\non (c) is true.\nunwelcome one"
+  },
+  {
+   "id": "2022-q87",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "The indications of will were __________________ obeyed, or translated\nor interest indicated.\nCOLUMN I\n(i) judiciously\n(ii)implicitly\n(iii) succinctly\nCOLUMN II\n(iv) convenient\n(v) caprice\n(vi)accretion",
+   "options": {
+    "A": "(i) and (vi)",
+    "B": "(ii) and (v)",
+    "C": "(i) and (iv)",
+    "D": "(iii) and (v)",
+    "E": "(ii) and (iv)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (84-88): In each of the given question two blanks are given and with respect to that two columns each\ncontaining three words are provided. Choose the correct set of words from the given options that can correctly\nfit into those blanks.",
+   "explanation": "Judiciously: with good judgement or sense\nImplicitly: in a way that is not directly expressed; tacitly\nSuccinctly: in a brief and clearly expressed manner\nConvenience: the state of being able to proceed with something without difficulty.\nCaprice: a sudden and unaccountable change of mood or behaviour\nAccretion: growth or increase by the gradual accumulation of additional layers or matter."
+  },
+  {
+   "id": "2022-q88",
+   "section": "English Language",
+   "topic": "Double Fillers",
+   "question": "When Alexander invaded the interior of the Eastern world, which\nhe came as the champion of Hellenism.\nCOLUMN I\n(i) hitherto\n(ii)whereby\n(iii)elsewhere\nCOLUMN II\n(iv) fallible\n(v) exercisable\n(vi)inviolable",
+   "options": {
+    "A": "(i) and (vi)",
+    "B": "(ii) and (v)",
+    "C": "(i) and (iv)",
+    "D": "(iii) and (v)",
+    "E": "(ii) and (iv)\npreserving in his habits a strange mixture of\nby the worshippers as their own ________________\nhad __________________ remained ___________________,"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (84-88): In each of the given question two blanks are given and with respect to that two columns each\ncontaining three words are provided. Choose the correct set of words from the given options that can correctly\nfit into those blanks.",
+   "explanation": "Hitherto: until now or until the point in time under discussion.\nWhereby: by which\nElsewhere: in, at, or to some other place or other places\nFallible: capable of making mistakes or being wrong.\nExercisable: Capable of being exercised\nInviolable: never to be broken, infringed, or dishonored"
+  },
+  {
+   "id": "2022-q89",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How new generation consumers are different from traditional ones?",
+   "options": {
+    "A": "The current generation of consumers is less predictable in comparison to the traditional ones.",
+    "B": "The new consumers are more mindful and sensible than the later ones",
+    "C": "The new consumers are more informed and discerned comparative to their previous ones",
+    "D": "Only (b) and (c)",
+    "E": "All of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (89-95): Read the given passage and answer the questions based on that\nMarketing is all about connecting with the customer. And in today’s marketplace, customers are changing. Their needs,\ndemands, wants, attitudes, mindsets, behavior, habits, consumption are changing. Especially given the rapid change not\nonly in technological development and tools, but also their adoption into normal everyday life, marketing is — or needs\nto — change along with the times. It has been seen that the traditional consumers are more predictable a creature of\nhabit. The new ones are more socially aware, and thus often more responsive to socially responsible consumption of\ngoods and services. Having more information at their fingertips, many customers are much more judicious giving them\nmore confidence — and also less inclined to blindly consume spoon-fed information from brands and companies. This\nmeans they are the new _______________ for growth.\nMillennials may seem like an overused term nowadays, but there is no denying the importance these customers have on\nthe way companies do business. Keeping this in mind, brands should be more conscious and wiser in the way they\ninteract with their clients and customers. Part of this is developing marketing that does not lose touch with customers;\nmarketing that the customers of today can relate to. Companies’ survival will thus be contingent on better\nunderstanding this new crop of customers, as well as how the current environment — one that is largely digital in\nnature — factors into how these customers think, behave and consume. And thus, Marketing 4.0 was born.\nBut you cannot talk about Marketing 4.0 without tackling what came before. Marketing 1.0 was largely productional\nbased and the most basic, born out of the manufacturing boom in the 1950’s. But the crisis in the 70’s and 80’s created\nMarketing 2.0, which is also called relational marketing. Here, consumers started becoming more smarter in their\nspending (given the economic hardship prevalent at that time), meaning companies needed to find things customers\ncould relate to in order to prompt a positive, beneficial response. Marketing departments now classified customers\nthrough basic profiling, and companies were beginning to understand the importance and impact of customer loyalty,\nengagement, and advocacy. The evolution of the old approach gave birth to Marketing 3.0, where the objective was to\nmeet both the rational and emotional needs of customers. It’s also called the “appeal to emotion,” or “emotional\nmarketing.” As opposed to the two previous approaches where the market was seen as product driven (Marketing 1.0),\nmass market with smarter customers (Marketing 2.0), Marketing 3.0 saw customers as people, instead of just segments.",
+   "explanation": "On referring to the first paragraph of the passage, we can say that all the given options are true. Refer to the section,\n“It has been seen that the traditional consumers are more predictable a creature of habit. The new ones are more\nsocially aware, and thus often more responsive to socially responsible consumption of goods and services. Having more\ninformation at their fingertips, many customers are much more judicious giving them more confidence — and also less\ninclined to blindly consume spoon-fed information from brands and companies.”"
+  },
+  {
+   "id": "2022-q90",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How brands should interact with the new aged customers?",
+   "options": {
+    "A": "Brands should position their marketing strategies according to new-age customers’ evolved needs",
+    "B": "Brands should recognize the consumer behavior and their digital presence",
+    "C": "Brands should be decisive and aware of their interaction and behavior with their consumers.",
+    "D": "Only (a) and (c)",
+    "E": "All of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (89-95): Read the given passage and answer the questions based on that\nMarketing is all about connecting with the customer. And in today’s marketplace, customers are changing. Their needs,\ndemands, wants, attitudes, mindsets, behavior, habits, consumption are changing. Especially given the rapid change not\nonly in technological development and tools, but also their adoption into normal everyday life, marketing is — or needs\nto — change along with the times. It has been seen that the traditional consumers are more predictable a creature of\nhabit. The new ones are more socially aware, and thus often more responsive to socially responsible consumption of\ngoods and services. Having more information at their fingertips, many customers are much more judicious giving them\nmore confidence — and also less inclined to blindly consume spoon-fed information from brands and companies. This\nmeans they are the new _______________ for growth.\nMillennials may seem like an overused term nowadays, but there is no denying the importance these customers have on\nthe way companies do business. Keeping this in mind, brands should be more conscious and wiser in the way they\ninteract with their clients and customers. Part of this is developing marketing that does not lose touch with customers;\nmarketing that the customers of today can relate to. Companies’ survival will thus be contingent on better\nunderstanding this new crop of customers, as well as how the current environment — one that is largely digital in\nnature — factors into how these customers think, behave and consume. And thus, Marketing 4.0 was born.\nBut you cannot talk about Marketing 4.0 without tackling what came before. Marketing 1.0 was largely productional\nbased and the most basic, born out of the manufacturing boom in the 1950’s. But the crisis in the 70’s and 80’s created\nMarketing 2.0, which is also called relational marketing. Here, consumers started becoming more smarter in their\nspending (given the economic hardship prevalent at that time), meaning companies needed to find things customers\ncould relate to in order to prompt a positive, beneficial response. Marketing departments now classified customers\nthrough basic profiling, and companies were beginning to understand the importance and impact of customer loyalty,\nengagement, and advocacy. The evolution of the old approach gave birth to Marketing 3.0, where the objective was to\nmeet both the rational and emotional needs of customers. It’s also called the “appeal to emotion,” or “emotional\nmarketing.” As opposed to the two previous approaches where the market was seen as product driven (Marketing 1.0),\nmass market with smarter customers (Marketing 2.0), Marketing 3.0 saw customers as people, instead of just segments.",
+   "explanation": "Refer to the second paragraph to answer the given question, “Keeping this in mind, brands should be more\nconscious and wiser in the way they interact with their clients and customers. Part of this is developing marketing that\ndoes not lose touch with customers; marketing that the customers of today can relate to. Companies’ survival will thus\nbe contingent on better understanding this new crop of customers, as well as how the current environment — one that\nis largely digital in nature — factors into how these customers think, behave and consume.”"
+  },
+  {
+   "id": "2022-q91",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following options is FALSE with respect to the data given in the passage?",
+   "options": {
+    "A": "Many consumers now demonstrate marked differences in their shopping style from the traditional customer.",
+    "B": "Marketing 1.0 was based and revolved around the concept of product and production",
+    "C": "Marketing 1.0 was born before the onset of 1950 manufacturing revolution.",
+    "D": "Marketing 2.0 was the service that capitalized through understanding the behavior and nature of users to which the\nproducts were selling to",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (89-95): Read the given passage and answer the questions based on that\nMarketing is all about connecting with the customer. And in today’s marketplace, customers are changing. Their needs,\ndemands, wants, attitudes, mindsets, behavior, habits, consumption are changing. Especially given the rapid change not\nonly in technological development and tools, but also their adoption into normal everyday life, marketing is — or needs\nto — change along with the times. It has been seen that the traditional consumers are more predictable a creature of\nhabit. The new ones are more socially aware, and thus often more responsive to socially responsible consumption of\ngoods and services. Having more information at their fingertips, many customers are much more judicious giving them\nmore confidence — and also less inclined to blindly consume spoon-fed information from brands and companies. This\nmeans they are the new _______________ for growth.\nMillennials may seem like an overused term nowadays, but there is no denying the importance these customers have on\nthe way companies do business. Keeping this in mind, brands should be more conscious and wiser in the way they\ninteract with their clients and customers. Part of this is developing marketing that does not lose touch with customers;\nmarketing that the customers of today can relate to. Companies’ survival will thus be contingent on better\nunderstanding this new crop of customers, as well as how the current environment — one that is largely digital in\nnature — factors into how these customers think, behave and consume. And thus, Marketing 4.0 was born.\nBut you cannot talk about Marketing 4.0 without tackling what came before. Marketing 1.0 was largely productional\nbased and the most basic, born out of the manufacturing boom in the 1950’s. But the crisis in the 70’s and 80’s created\nMarketing 2.0, which is also called relational marketing. Here, consumers started becoming more smarter in their\nspending (given the economic hardship prevalent at that time), meaning companies needed to find things customers\ncould relate to in order to prompt a positive, beneficial response. Marketing departments now classified customers\nthrough basic profiling, and companies were beginning to understand the importance and impact of customer loyalty,\nengagement, and advocacy. The evolution of the old approach gave birth to Marketing 3.0, where the objective was to\nmeet both the rational and emotional needs of customers. It’s also called the “appeal to emotion,” or “emotional\nmarketing.” As opposed to the two previous approaches where the market was seen as product driven (Marketing 1.0),\nmass market with smarter customers (Marketing 2.0), Marketing 3.0 saw customers as people, instead of just segments.",
+   "explanation": "For option (a): Refer to the complete first paragraph\nFor option (b) and (c): Refer to the third paragraph, “Marketing 1.0 was largely productional based and the most basic,\nborn out of the manufacturing boom in the 1950’s.”\nFor option (d): Refer to the third paragraph, “But the crisis in the 70’s and 80’s created Marketing 2.0, which is also\ncalled relational marketing. Here, consumers started becoming more smarter in their spending (given the economic\nhardship prevalent at that time), meaning companies needed to find things customers could relate to in order to prompt\na positive, beneficial response.”"
+  },
+  {
+   "id": "2022-q92",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What hardships marketing 2.0 had brought to the brands?",
+   "options": {
+    "A": "Companies were given challenges in terms of a more aware and discerned market base.",
+    "B": "In order to sustain, companies were forced to synchronize their products according to the market requirement",
+    "C": "The nationalization of various private entities had created a cloud of uncertainty for the small companies.",
+    "D": "only (a) and (b)",
+    "E": "All of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (89-95): Read the given passage and answer the questions based on that\nMarketing is all about connecting with the customer. And in today’s marketplace, customers are changing. Their needs,\ndemands, wants, attitudes, mindsets, behavior, habits, consumption are changing. Especially given the rapid change not\nonly in technological development and tools, but also their adoption into normal everyday life, marketing is — or needs\nto — change along with the times. It has been seen that the traditional consumers are more predictable a creature of\nhabit. The new ones are more socially aware, and thus often more responsive to socially responsible consumption of\ngoods and services. Having more information at their fingertips, many customers are much more judicious giving them\nmore confidence — and also less inclined to blindly consume spoon-fed information from brands and companies. This\nmeans they are the new _______________ for growth.\nMillennials may seem like an overused term nowadays, but there is no denying the importance these customers have on\nthe way companies do business. Keeping this in mind, brands should be more conscious and wiser in the way they\ninteract with their clients and customers. Part of this is developing marketing that does not lose touch with customers;\nmarketing that the customers of today can relate to. Companies’ survival will thus be contingent on better\nunderstanding this new crop of customers, as well as how the current environment — one that is largely digital in\nnature — factors into how these customers think, behave and consume. And thus, Marketing 4.0 was born.\nBut you cannot talk about Marketing 4.0 without tackling what came before. Marketing 1.0 was largely productional\nbased and the most basic, born out of the manufacturing boom in the 1950’s. But the crisis in the 70’s and 80’s created\nMarketing 2.0, which is also called relational marketing. Here, consumers started becoming more smarter in their\nspending (given the economic hardship prevalent at that time), meaning companies needed to find things customers\ncould relate to in order to prompt a positive, beneficial response. Marketing departments now classified customers\nthrough basic profiling, and companies were beginning to understand the importance and impact of customer loyalty,\nengagement, and advocacy. The evolution of the old approach gave birth to Marketing 3.0, where the objective was to\nmeet both the rational and emotional needs of customers. It’s also called the “appeal to emotion,” or “emotional\nmarketing.” As opposed to the two previous approaches where the market was seen as product driven (Marketing 1.0),\nmass market with smarter customers (Marketing 2.0), Marketing 3.0 saw customers as people, instead of just segments.",
+   "explanation": "Refer to the second paragraph to answer the given question, “Keeping this in mind, brands should be more\nconscious and wiser in the way they interact with their clients and customers. Part of this is developing marketing that\ndoes not lose touch with customers; marketing that the customers of today can relate to. Companies’ survival will thus\nbe contingent on better understanding this new crop of customers, as well as how the current environment — one that\nis largely digital in nature — factors into how these customers think, behave and consume.”"
+  },
+  {
+   "id": "2022-q93",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words will fit into the blank given in the passage?",
+   "options": {
+    "A": "stumper",
+    "B": "yielder",
+    "C": "grinder",
+    "D": "drivers",
+    "E": "collectors"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (89-95): Read the given passage and answer the questions based on that\nMarketing is all about connecting with the customer. And in today’s marketplace, customers are changing. Their needs,\ndemands, wants, attitudes, mindsets, behavior, habits, consumption are changing. Especially given the rapid change not\nonly in technological development and tools, but also their adoption into normal everyday life, marketing is — or needs\nto — change along with the times. It has been seen that the traditional consumers are more predictable a creature of\nhabit. The new ones are more socially aware, and thus often more responsive to socially responsible consumption of\ngoods and services. Having more information at their fingertips, many customers are much more judicious giving them\nmore confidence — and also less inclined to blindly consume spoon-fed information from brands and companies. This\nmeans they are the new _______________ for growth.\nMillennials may seem like an overused term nowadays, but there is no denying the importance these customers have on\nthe way companies do business. Keeping this in mind, brands should be more conscious and wiser in the way they\ninteract with their clients and customers. Part of this is developing marketing that does not lose touch with customers;\nmarketing that the customers of today can relate to. Companies’ survival will thus be contingent on better\nunderstanding this new crop of customers, as well as how the current environment — one that is largely digital in\nnature — factors into how these customers think, behave and consume. And thus, Marketing 4.0 was born.\nBut you cannot talk about Marketing 4.0 without tackling what came before. Marketing 1.0 was largely productional\nbased and the most basic, born out of the manufacturing boom in the 1950’s. But the crisis in the 70’s and 80’s created\nMarketing 2.0, which is also called relational marketing. Here, consumers started becoming more smarter in their\nspending (given the economic hardship prevalent at that time), meaning companies needed to find things customers\ncould relate to in order to prompt a positive, beneficial response. Marketing departments now classified customers\nthrough basic profiling, and companies were beginning to understand the importance and impact of customer loyalty,\nengagement, and advocacy. The evolution of the old approach gave birth to Marketing 3.0, where the objective was to\nmeet both the rational and emotional needs of customers. It’s also called the “appeal to emotion,” or “emotional\nmarketing.” As opposed to the two previous approaches where the market was seen as product driven (Marketing 1.0),\nmass market with smarter customers (Marketing 2.0), Marketing 3.0 saw customers as people, instead of just segments.",
+   "explanation": "The correct word for the given is ‘driver’\nStumper: a puzzling question.\nYielder: a stock, company, etc., that produces or generates a specified level of gain or financial return.\nGrinder: a machine used for grinding something\nDriver: a factor which causes a particular phenomenon to happen or develop\nCollector: a person who collects things of a specified type, professionally or as a hobby."
+  },
+  {
+   "id": "2022-q94",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why had marketing 2.0 seen a transition in customer behavior?",
+   "options": {
+    "A": "In 90’s Indian market started flooding with indigenous goods which had also attracted attention of the local\nconsumers",
+    "B": "Adverse economy of that time had sparked a sense of monitorial awareness among people",
+    "C": "Newly introduced concept of globalization had triggered curiosity among people to try different things.",
+    "D": "The era of internet has shortened the world thus letting consumers to have many alternate options.",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (89-95): Read the given passage and answer the questions based on that\nMarketing is all about connecting with the customer. And in today’s marketplace, customers are changing. Their needs,\ndemands, wants, attitudes, mindsets, behavior, habits, consumption are changing. Especially given the rapid change not\nonly in technological development and tools, but also their adoption into normal everyday life, marketing is — or needs\nto — change along with the times. It has been seen that the traditional consumers are more predictable a creature of\nhabit. The new ones are more socially aware, and thus often more responsive to socially responsible consumption of\ngoods and services. Having more information at their fingertips, many customers are much more judicious giving them\nmore confidence — and also less inclined to blindly consume spoon-fed information from brands and companies. This\nmeans they are the new _______________ for growth.\nMillennials may seem like an overused term nowadays, but there is no denying the importance these customers have on\nthe way companies do business. Keeping this in mind, brands should be more conscious and wiser in the way they\ninteract with their clients and customers. Part of this is developing marketing that does not lose touch with customers;\nmarketing that the customers of today can relate to. Companies’ survival will thus be contingent on better\nunderstanding this new crop of customers, as well as how the current environment — one that is largely digital in\nnature — factors into how these customers think, behave and consume. And thus, Marketing 4.0 was born.\nBut you cannot talk about Marketing 4.0 without tackling what came before. Marketing 1.0 was largely productional\nbased and the most basic, born out of the manufacturing boom in the 1950’s. But the crisis in the 70’s and 80’s created\nMarketing 2.0, which is also called relational marketing. Here, consumers started becoming more smarter in their\nspending (given the economic hardship prevalent at that time), meaning companies needed to find things customers\ncould relate to in order to prompt a positive, beneficial response. Marketing departments now classified customers\nthrough basic profiling, and companies were beginning to understand the importance and impact of customer loyalty,\nengagement, and advocacy. The evolution of the old approach gave birth to Marketing 3.0, where the objective was to\nmeet both the rational and emotional needs of customers. It’s also called the “appeal to emotion,” or “emotional\nmarketing.” As opposed to the two previous approaches where the market was seen as product driven (Marketing 1.0),\nmass market with smarter customers (Marketing 2.0), Marketing 3.0 saw customers as people, instead of just segments.",
+   "explanation": "Refer to the last paragraph to answer the following question, “But the crisis in the 70’s and 80’s created Marketing\n2.0, which is also called relational marketing. Here, consumers started becoming more smarter in their spending (given\nthe economic hardship prevalent at that time), meaning companies needed to find things customers could relate to in\norder to prompt a positive, beneficial response.”"
+  },
+  {
+   "id": "2022-q95",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What was/were the characteristic(s) of Marketing 3.0?\n(A) This focuses on the customer as a human being in its entirety\n(B) This marketing strategy had imbibed emotion driven approach into the other preexisting characteristics of previous\nmarketing strategies.\n(C) This strategy customized products for every segments thus make a ground level change to the previous marketing\nstrategies.",
+   "options": {
+    "A": "Only (A)",
+    "B": "Only (B)",
+    "C": "Only (C)",
+    "D": "Only (A) and (B)",
+    "E": "Only (B) and (C)"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (89-95): Read the given passage and answer the questions based on that\nMarketing is all about connecting with the customer. And in today’s marketplace, customers are changing. Their needs,\ndemands, wants, attitudes, mindsets, behavior, habits, consumption are changing. Especially given the rapid change not\nonly in technological development and tools, but also their adoption into normal everyday life, marketing is — or needs\nto — change along with the times. It has been seen that the traditional consumers are more predictable a creature of\nhabit. The new ones are more socially aware, and thus often more responsive to socially responsible consumption of\ngoods and services. Having more information at their fingertips, many customers are much more judicious giving them\nmore confidence — and also less inclined to blindly consume spoon-fed information from brands and companies. This\nmeans they are the new _______________ for growth.\nMillennials may seem like an overused term nowadays, but there is no denying the importance these customers have on\nthe way companies do business. Keeping this in mind, brands should be more conscious and wiser in the way they\ninteract with their clients and customers. Part of this is developing marketing that does not lose touch with customers;\nmarketing that the customers of today can relate to. Companies’ survival will thus be contingent on better\nunderstanding this new crop of customers, as well as how the current environment — one that is largely digital in\nnature — factors into how these customers think, behave and consume. And thus, Marketing 4.0 was born.\nBut you cannot talk about Marketing 4.0 without tackling what came before. Marketing 1.0 was largely productional\nbased and the most basic, born out of the manufacturing boom in the 1950’s. But the crisis in the 70’s and 80’s created\nMarketing 2.0, which is also called relational marketing. Here, consumers started becoming more smarter in their\nspending (given the economic hardship prevalent at that time), meaning companies needed to find things customers\ncould relate to in order to prompt a positive, beneficial response. Marketing departments now classified customers\nthrough basic profiling, and companies were beginning to understand the importance and impact of customer loyalty,\nengagement, and advocacy. The evolution of the old approach gave birth to Marketing 3.0, where the objective was to\nmeet both the rational and emotional needs of customers. It’s also called the “appeal to emotion,” or “emotional\nmarketing.” As opposed to the two previous approaches where the market was seen as product driven (Marketing 1.0),\nmass market with smarter customers (Marketing 2.0), Marketing 3.0 saw customers as people, instead of just segments.",
+   "explanation": "Only option (A) and (B) are correct. Refer to the last paragraph, “The evolution of the old approach gave birth to\nMarketing 3.0, where the objective was to meet both the rational and emotional needs of customers. It’s also called the\n“appeal to emotion,” or “emotional marketing.” As opposed to the two previous approaches where the market was seen\nas product driven (Marketing 1.0), mass market with smarter customers (Marketing 2.0), Marketing 3.0 saw customers\nas people, instead of just segments”"
+  },
+  {
+   "id": "2022-q96",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following is the synonym of ‘rational’ as is highlighted in the passage?",
+   "options": {
+    "A": "analytical",
+    "B": "lethargically",
+    "C": "cynical",
+    "D": "abysmal",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "explanation": "Analytical: relating to or using analysis or logical reasoning.\nLethargically: affected by lethargy; sluggish and apathetic.\nCynical: concerned only with one's own interests and typically disregarding accepted standards in order to achieve them\nAbysmal: extremely bad; appalling."
+  },
+  {
+   "id": "2022-q97",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Cooperative banking in India was initially (A)started as a movement to credit (B)issues of rural cooperative\n(C)and the Cooperative Societies Act, 1904 gave a _____________________ shape to the handle (D)movement.",
+   "options": {
+    "A": "CDAB, repressive",
+    "B": "ADBC, defined",
+    "C": "ACDB, fugitive",
+    "D": "BDCA, gradual",
+    "E": "No rearrangement needed, legitimize"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (97-100): In each question a blank and five highlighted words are given, which thereby are needed to\nbe rearranged. Choose the correct order of rearrangement and the correct word that will fit into the blank by\nsatisfying the intended meaning.",
+   "explanation": "The sentence thus formed will be, “Cooperative banking in India was initially started as a movement to handle\nissues of rural credit and the Cooperative Societies Act, 1904 gave a defined shape to the cooperative movement.”\nRepressive: inhibiting or restraining personal freedom.\nFugitive: a person who has escaped from captivity or is in hiding."
+  },
+  {
+   "id": "2022-q98",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Even when a telecommuting employee is ___________________ to provides (A) to fixed work hours, the arrangement\nstill significant (B)a/an socializing (C)savings in time spent dressing for work, commuting, and adhere (D)with other\nemployees.",
+   "options": {
+    "A": "DBCA, exercised",
+    "B": "ACDB, adapted",
+    "C": "BCDA, forced",
+    "D": "DABC, expected",
+    "E": "No rearrangement needed, flourished"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (97-100): In each question a blank and five highlighted words are given, which thereby are needed to\nbe rearranged. Choose the correct order of rearrangement and the correct word that will fit into the blank by\nsatisfying the intended meaning.",
+   "explanation": "The sentence thus formed will be, “Even when a telecommuting employee is expected to adhere to fixed work hours,\nthe arrangement still provides a significant savings in time spent dressing for work, commuting, and socializing with\nother employees.”"
+  },
+  {
+   "id": "2022-q99",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Some fashion stickler (A)still ___________________ white in winter, so if you're not a/an traditionalists (B)for style\nrules, instead (C)winter white, cream or ivory tops consider (D).",
+   "options": {
+    "A": "BADC, eschew",
+    "B": "No rearrangement needed, glued",
+    "C": "ACBD, provoked",
+    "D": "CDBA, embraced",
+    "E": "BCDA, shunned"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (97-100): In each question a blank and five highlighted words are given, which thereby are needed to\nbe rearranged. Choose the correct order of rearrangement and the correct word that will fit into the blank by\nsatisfying the intended meaning.",
+   "explanation": "The sentence thus formed will be, “Some fashion traditionalists still eschew white in winter, so if you're a stickler for\nstyle rules, consider winter white, cream or ivory tops instead.”\nEschew: deliberately avoid using; abstain from.\nShunned: persistently avoided, ignored, or rejected."
+  },
+  {
+   "id": "2022-q100",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "After hundred and fifty years of foreign war and civil ________________, at ardently (A)when order and unity were\naspirations (B)desired, an absolute monarchy had appeared the only power period (C)of realizing such capable (D).",
+   "options": {
+    "A": "No rearrangement needed, conclusion",
+    "B": "BDCA, fragility",
+    "C": "ABDC, revolution",
+    "D": "ACBD, discern",
+    "E": "CADB, discord"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (97-100): In each question a blank and five highlighted words are given, which thereby are needed to\nbe rearranged. Choose the correct order of rearrangement and the correct word that will fit into the blank by\nsatisfying the intended meaning.",
+   "explanation": "The sentence thus formed will be, “Alter hundred and fifty years of foreign war and civil discord, at period when\norder and unity were ardently desired, an absolute monarchy had appeared the only power capable of realizing such\naspirations.”\nDiscern: recognize or find out.\nDiscord: disagreement between people."
+  },
+  {
+   "id": "2022-q101",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Colors bounced around in her head. They mixed and threaded themselves together. Even colors that had no\nbusiness being together. They were all one, yet distinctly separate at the same time. Her mind was forming\n___________________________vision on her head.",
+   "options": {
+    "A": "delusional",
+    "B": "transfusion",
+    "C": "kaleidoscopic",
+    "D": "emmetropic",
+    "E": "astigmatic"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (101-104): In each question a paragraph is given ad based on that paragraph a question is asked.\nChoose the correct answer from the given options that best describes the passage.",
+   "explanation": "Here the woman was seeing many colors and their formations inside her head. This clearly signifies a condition of\nkaleidoscopic vision.\nDelusional: based on or having faulty judgement; mistaken\nTransfusion: an act of transferring donated blood, blood products, or other fluid into the circulatory system of a person\nor animal.\nKaleidoscopic: having complex patterns of colors; multicolored.\nEmmetropic: If you have emmetropia it means you have ideal distance vision and don't need lenses to correct your\nvision\nAstigmatic: a common and generally treatable imperfection in the curvature of the eye that causes blurred distance and\nnear vision"
+  },
+  {
+   "id": "2022-q102",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "The wave crashed and hit the sandcastle head-on. The sandcastle began to melt under the waves force and as the\nwave receded, half the sandcastle was gone. The next wave hit, not quite as strong, but still managed to cover the\nremains of the sandcastle and take more of it away. The third wave, a big one, crashed over the sandcastle completely\ncovering and engulfing it. When it receded, there was no trace the sandcastle ever existed and hours of hard work\ndisappeared forever. The above-mentioned event symbolizes the _____________________________ nature of things.",
+   "options": {
+    "A": "illusive",
+    "B": "ephemeral",
+    "C": "obtrusive",
+    "D": "bizarre",
+    "E": "boundless"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (101-104): In each question a paragraph is given ad based on that paragraph a question is asked.\nChoose the correct answer from the given options that best describes the passage.",
+   "explanation": "Though the paragraph is mentioning a sand castle which is easy to damage, it symbolizes the ephemera nature of\nthings, i.e., now or later everything will be going to disappear.\nIllusive: deceptive; illusory.\nEphemeral: lasting for a very short time.\nObtrusive: noticeable or prominent in an unwelcome or intrusive way.\nBizarre: very strange or unusual.\nBoundless: unlimited or immense."
+  },
+  {
+   "id": "2022-q103",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "She nervously peered over the edge. She understood in her mind that the view was supposed to be beautiful, but\nall she felt was fear. There had always been something about heights that disturbed her, and now she could feel the full\nforce of this unease. She reluctantly crept a little closer with the encouragement of her friends as the fear continued to\nbuild. The girl seemed to have _______________________.",
+   "options": {
+    "A": "microphobia",
+    "B": "entomophobia",
+    "C": "androphobia",
+    "D": "technophobia",
+    "E": "acrophobia"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (101-104): In each question a paragraph is given ad based on that paragraph a question is asked.\nChoose the correct answer from the given options that best describes the passage.",
+   "explanation": "Microphobia: fear of small things\nEntomophobia: fear of insects\nAndrophobia: fear of men\nTechnophobia: fear of technology\nAcrophobia: fear of heights"
+  },
+  {
+   "id": "2022-q104",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "The headphones were on. They had been utilized on purpose. She could hear her mom yelling in the background,\nbut couldn't make out exactly what the yelling was about. That was exactly why she had put them on. She knew her mom\nwould enter her room at any minute, and she could pretend that she hadn't heard any of the previous yelling. The girl\ndecided to ___________________ on her mother’s order.",
+   "options": {
+    "A": "Play dumb",
+    "B": "see eye to eye",
+    "C": "cut corners",
+    "D": "bite the bullet",
+    "E": "call it a day"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (101-104): In each question a paragraph is given ad based on that paragraph a question is asked.\nChoose the correct answer from the given options that best describes the passage.",
+   "explanation": "Play dumb: pretend not to notice.\nSee eye to eye: agreeing with someone\nCut corners: to do something badly or cheaply\nBite the bullet: Decide to do something unpleasant that you have avoiding doing.\nCall it a day: Stop working on something"
+  },
+  {
+   "id": "2022-q105",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "In the given passage, a word is omitted and replaced by a blank and (I) written before it. Choose the word from\nthe given options that can logically and grammatically fit into the blank (I) and also the two sentences that are given in\nthis question.\n(A) The dark sky stretched far _____________________, no sign of morning yet visible\n(B) The system was powered by _____________________ transmission of 3500 volts dc with power taken from the public\nelectric service.",
+   "options": {
+    "A": "overhaul",
+    "B": "overhead",
+    "C": "impediment",
+    "D": "accede",
+    "E": "undercut"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (105-109): Read the given passage and answer the questions based on that\nOnline has become the “New Normal” in the world hard hit by the Covid pandemic where every part of the life including\nwork, education, and play has been impacted in some manner. In this new normal, online work and education have not\nonly saved many jobs but also helped in continuous study progress of millions across the world.\nOnline learning has proved to be a paradigm-shifting revolution in the field of education. It has not only improved the\neducation(A)/ and learning process during the Covid-19 period, (B)/yet has also helped in introduction of\nnumerous(C)/ fresh concepts and inventions in the field (D). It has significantly improved the standard of education\nand has also helped in skills development in rural and isolated regions. Additionally, it has guaranteed that getting\nquality education is affordable, ______________________(II) and easier to access. But now in the post-Covid era, many are\nwondering what to pick -- online or offline studies -- or balance the both.\nThe blended learning can overcome one of the biggest obstacles in the India's inaccessible education system. India’s\nhigher education system is the third-largest after China and the US, but access to higher education, especially equitable\nhigher education, remains difficult for reasons ranging from unaffordability to lack of opportunity. The blended learning\ncan provide quick solution to this problem. In terms of benefits, students not only saves course fees, but also on\nnumerous other benefits like physical relocation and other (I)______________________.",
+   "explanation": "Overhaul: overtake (someone), especially in a sporting event\nOverhead: it does not include depreciation or the cost of financing\nImpediment: a hindrance or obstruction in doing something\nAccede: agree to a demand, request, or treaty.\nUndercut: the material removed by a cut made underneath"
+  },
+  {
+   "id": "2022-q106",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "In the given passage a sentence is given in bold which is divided into four parts. Choose the segment that has the\nerror, if any.",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (105-109): Read the given passage and answer the questions based on that\nOnline has become the “New Normal” in the world hard hit by the Covid pandemic where every part of the life including\nwork, education, and play has been impacted in some manner. In this new normal, online work and education have not\nonly saved many jobs but also helped in continuous study progress of millions across the world.\nOnline learning has proved to be a paradigm-shifting revolution in the field of education. It has not only improved the\neducation(A)/ and learning process during the Covid-19 period, (B)/yet has also helped in introduction of\nnumerous(C)/ fresh concepts and inventions in the field (D). It has significantly improved the standard of education\nand has also helped in skills development in rural and isolated regions. Additionally, it has guaranteed that getting\nquality education is affordable, ______________________(II) and easier to access. But now in the post-Covid era, many are\nwondering what to pick -- online or offline studies -- or balance the both.\nThe blended learning can overcome one of the biggest obstacles in the India's inaccessible education system. India’s\nhigher education system is the third-largest after China and the US, but access to higher education, especially equitable\nhigher education, remains difficult for reasons ranging from unaffordability to lack of opportunity. The blended learning\ncan provide quick solution to this problem. In terms of benefits, students not only saves course fees, but also on\nnumerous other benefits like physical relocation and other (I)______________________.",
+   "explanation": "In the section (C), ‘yet’ must be changed with ‘but’, as the correct phrase is ‘not only ….but also’. This is used for\nemphasizing the fact that there is something more to add."
+  },
+  {
+   "id": "2022-q107",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words can fit into the blank numbered (II) given in the passage?",
+   "options": {
+    "A": "rational",
+    "B": "reliable",
+    "C": "convenience",
+    "D": "prudence",
+    "E": "analytical"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (105-109): Read the given passage and answer the questions based on that\nOnline has become the “New Normal” in the world hard hit by the Covid pandemic where every part of the life including\nwork, education, and play has been impacted in some manner. In this new normal, online work and education have not\nonly saved many jobs but also helped in continuous study progress of millions across the world.\nOnline learning has proved to be a paradigm-shifting revolution in the field of education. It has not only improved the\neducation(A)/ and learning process during the Covid-19 period, (B)/yet has also helped in introduction of\nnumerous(C)/ fresh concepts and inventions in the field (D). It has significantly improved the standard of education\nand has also helped in skills development in rural and isolated regions. Additionally, it has guaranteed that getting\nquality education is affordable, ______________________(II) and easier to access. But now in the post-Covid era, many are\nwondering what to pick -- online or offline studies -- or balance the both.\nThe blended learning can overcome one of the biggest obstacles in the India's inaccessible education system. India’s\nhigher education system is the third-largest after China and the US, but access to higher education, especially equitable\nhigher education, remains difficult for reasons ranging from unaffordability to lack of opportunity. The blended learning\ncan provide quick solution to this problem. In terms of benefits, students not only saves course fees, but also on\nnumerous other benefits like physical relocation and other (I)______________________.",
+   "explanation": "Convenience: the state of being able to proceed with something without difficulty\nPrudence: the quality of being prudent; cautiousness"
+  },
+  {
+   "id": "2022-q108",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How did online learning change the dynamic of education system in the covid hit world?",
+   "options": {
+    "A": "It had penetrated even to the furthest and most obscure region of the country",
+    "B": "It had imparted quality education in an affordable rate",
+    "C": "Many debutant concepts and learnings are being introduced through online education mode.",
+    "D": "Only (a) and (b)",
+    "E": "All of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (105-109): Read the given passage and answer the questions based on that\nOnline has become the “New Normal” in the world hard hit by the Covid pandemic where every part of the life including\nwork, education, and play has been impacted in some manner. In this new normal, online work and education have not\nonly saved many jobs but also helped in continuous study progress of millions across the world.\nOnline learning has proved to be a paradigm-shifting revolution in the field of education. It has not only improved the\neducation(A)/ and learning process during the Covid-19 period, (B)/yet has also helped in introduction of\nnumerous(C)/ fresh concepts and inventions in the field (D). It has significantly improved the standard of education\nand has also helped in skills development in rural and isolated regions. Additionally, it has guaranteed that getting\nquality education is affordable, ______________________(II) and easier to access. But now in the post-Covid era, many are\nwondering what to pick -- online or offline studies -- or balance the both.\nThe blended learning can overcome one of the biggest obstacles in the India's inaccessible education system. India’s\nhigher education system is the third-largest after China and the US, but access to higher education, especially equitable\nhigher education, remains difficult for reasons ranging from unaffordability to lack of opportunity. The blended learning\ncan provide quick solution to this problem. In terms of benefits, students not only saves course fees, but also on\nnumerous other benefits like physical relocation and other (I)______________________.",
+   "explanation": "On referring to the complete second paragraph we can understand all the points are true."
+  },
+  {
+   "id": "2022-q109",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following will be the antonym of ‘equitable’ as is highlighted in the passage?",
+   "options": {
+    "A": "discriminatory",
+    "B": "judicious",
+    "C": "jubilant",
+    "D": "sporadic",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (105-109): Read the given passage and answer the questions based on that\nOnline has become the “New Normal” in the world hard hit by the Covid pandemic where every part of the life including\nwork, education, and play has been impacted in some manner. In this new normal, online work and education have not\nonly saved many jobs but also helped in continuous study progress of millions across the world.\nOnline learning has proved to be a paradigm-shifting revolution in the field of education. It has not only improved the\neducation(A)/ and learning process during the Covid-19 period, (B)/yet has also helped in introduction of\nnumerous(C)/ fresh concepts and inventions in the field (D). It has significantly improved the standard of education\nand has also helped in skills development in rural and isolated regions. Additionally, it has guaranteed that getting\nquality education is affordable, ______________________(II) and easier to access. But now in the post-Covid era, many are\nwondering what to pick -- online or offline studies -- or balance the both.\nThe blended learning can overcome one of the biggest obstacles in the India's inaccessible education system. India’s\nhigher education system is the third-largest after China and the US, but access to higher education, especially equitable\nhigher education, remains difficult for reasons ranging from unaffordability to lack of opportunity. The blended learning\ncan provide quick solution to this problem. In terms of benefits, students not only saves course fees, but also on\nnumerous other benefits like physical relocation and other (I)______________________.",
+   "explanation": "Erratic: not even or regular in pattern or movement; unpredictable.\nJudicious: having, showing, or done with good judgement or sense\nJubilant: feeling or expressing great joy\nSporadic: occurring at irregular intervals or only in a few places; scattered or isolated."
+  },
+  {
+   "id": "2022-q110",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why mathematics is considered as a language by some experts?",
+   "options": {
+    "A": "Similar to a language, mathematics uses syntax and sign within a discipline",
+    "B": "Mathematics can accurately describe real-world problems and abstract concepts.",
+    "C": "Mathematics is widely used subject, universal to everyone.",
+    "D": "Only (a) and (b)",
+    "E": "All of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (110-115): Read the given passage and answer the questions based on that\nWhat it means to \"explain\" something in science often comes down to the application of mathematics. Some thinkers\nhold that mathematics is a kind of language--a systematic contrivance of signs, the criteria for the authority of which are\ninternal coherence, elegance, and depth. The application of such a highly artificial system to the physical world, they\nclaim, results in the creation of a kind of statement about the world. Accordingly, what matters in the sciences is finding\na mathematical concept that attempts, as other language does, to describe the functioning of some aspect of the world.\nAt the center of the issue of scientific knowledge can thus be found questions about the relationship between language\nand what it refers to. A discussion about the role played by language in the pursuit of knowledge has been going on\namong linguists for several decades. The debate is on whether language corresponds in some essential way to objects\nand behaviors, making knowledge a solid and reliable commodity; or, on the other hand, whether the relationship\nbetween language and things is purely a matter of agreed-upon conventions, making knowledge tenuous, relative, and\ninexact.\nLately the latter theory has been gaining wider acceptance. According to linguists who support this theory, the way\nlanguage is used varies depending upon changes in accepted practices and theories among those who work in particular\ndiscipline. These linguists argue that, in the pursuit of knowledge, a statement is true only when there are no promising\nalternatives that might lead one to question it. Certainly, this characterization would seem to be applicable to the\nsciences. In science, a mathematical statement may be taken to account for every aspect of a phenomenon it is applied to,\nbut some would argue, there is nothing inherent in mathematical language. Under this view, acceptance of a\nmathematical statement by the scientific community--by virtue of the statement's predictive power or methodological\nefficiency--transforms what is basically an analogy or metaphor into an explanation of the physical process in question,\nto be held as true until another, more compelling analogy takes its place.",
+   "explanation": "Refer to the first paragraph to answer the given question, “Some thinkers\nhold that mathematics is a kind of language--a systematic contrivance of signs,\nthe criteria for the authority of which are internal coherence, elegance, and\ndepth. The application of such a highly artificial system to the physical world,\nthey claim, results in the creation of a kind of statement about the world.\nAccordingly, what matters in the sciences is finding a mathematical concept\nthat attempts, as other language does, to describe the functioning of some\naspect of the world.”"
+  },
+  {
+   "id": "2022-q111",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is the reason of contention among the linguists?",
+   "options": {
+    "A": "The debate is centered around language’s reachability in providing a reliable communication over being just an\nagreed-upon convention.",
+    "B": "The discussion is over whether language is an effective medium of connecting all section of society irrespective\nfinancial status.",
+    "C": "The debate is on giving mathematics the universal language status.",
+    "D": "The discussion is on creating a single language effective in all countries.",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (110-115): Read the given passage and answer the questions based on that\nWhat it means to \"explain\" something in science often comes down to the application of mathematics. Some thinkers\nhold that mathematics is a kind of language--a systematic contrivance of signs, the criteria for the authority of which are\ninternal coherence, elegance, and depth. The application of such a highly artificial system to the physical world, they\nclaim, results in the creation of a kind of statement about the world. Accordingly, what matters in the sciences is finding\na mathematical concept that attempts, as other language does, to describe the functioning of some aspect of the world.\nAt the center of the issue of scientific knowledge can thus be found questions about the relationship between language\nand what it refers to. A discussion about the role played by language in the pursuit of knowledge has been going on\namong linguists for several decades. The debate is on whether language corresponds in some essential way to objects\nand behaviors, making knowledge a solid and reliable commodity; or, on the other hand, whether the relationship\nbetween language and things is purely a matter of agreed-upon conventions, making knowledge tenuous, relative, and\ninexact.\nLately the latter theory has been gaining wider acceptance. According to linguists who support this theory, the way\nlanguage is used varies depending upon changes in accepted practices and theories among those who work in particular\ndiscipline. These linguists argue that, in the pursuit of knowledge, a statement is true only when there are no promising\nalternatives that might lead one to question it. Certainly, this characterization would seem to be applicable to the\nsciences. In science, a mathematical statement may be taken to account for every aspect of a phenomenon it is applied to,\nbut some would argue, there is nothing inherent in mathematical language. Under this view, acceptance of a\nmathematical statement by the scientific community--by virtue of the statement's predictive power or methodological\nefficiency--transforms what is basically an analogy or metaphor into an explanation of the physical process in question,\nto be held as true until another, more compelling analogy takes its place.",
+   "explanation": "Refer to the second paragraph to answer the given question, “The debate\nis on whether language corresponds in some essential way to objects and\nbehaviors, making knowledge a solid and reliable commodity; or, on the other hand, whether the relationship between\nlanguage and things is purely a matter of agreed-upon conventions, making knowledge tenuous, relative, and inexact.”"
+  },
+  {
+   "id": "2022-q112",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following can be best inferred from the third paragraph of the given passage?",
+   "options": {
+    "A": "Mathematics isn’t so much a precise statement, as an imprecise metaphor or analogy that will work until a better one\ncomes along.",
+    "B": "Some linguists argue that the intrinsic nature of mathematics does not corresponds the conclusive idea of language.",
+    "C": "Mathematics lacks the syntax and logic that a general language hold.",
+    "D": "only (a) and (b)",
+    "E": "All of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (110-115): Read the given passage and answer the questions based on that\nWhat it means to \"explain\" something in science often comes down to the application of mathematics. Some thinkers\nhold that mathematics is a kind of language--a systematic contrivance of signs, the criteria for the authority of which are\ninternal coherence, elegance, and depth. The application of such a highly artificial system to the physical world, they\nclaim, results in the creation of a kind of statement about the world. Accordingly, what matters in the sciences is finding\na mathematical concept that attempts, as other language does, to describe the functioning of some aspect of the world.\nAt the center of the issue of scientific knowledge can thus be found questions about the relationship between language\nand what it refers to. A discussion about the role played by language in the pursuit of knowledge has been going on\namong linguists for several decades. The debate is on whether language corresponds in some essential way to objects\nand behaviors, making knowledge a solid and reliable commodity; or, on the other hand, whether the relationship\nbetween language and things is purely a matter of agreed-upon conventions, making knowledge tenuous, relative, and\ninexact.\nLately the latter theory has been gaining wider acceptance. According to linguists who support this theory, the way\nlanguage is used varies depending upon changes in accepted practices and theories among those who work in particular\ndiscipline. These linguists argue that, in the pursuit of knowledge, a statement is true only when there are no promising\nalternatives that might lead one to question it. Certainly, this characterization would seem to be applicable to the\nsciences. In science, a mathematical statement may be taken to account for every aspect of a phenomenon it is applied to,\nbut some would argue, there is nothing inherent in mathematical language. Under this view, acceptance of a\nmathematical statement by the scientific community--by virtue of the statement's predictive power or methodological\nefficiency--transforms what is basically an analogy or metaphor into an explanation of the physical process in question,\nto be held as true until another, more compelling analogy takes its place.",
+   "explanation": "By going through the complete third paragraph we can conclude that only options (a) and (b) are true."
+  },
+  {
+   "id": "2022-q113",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following is the main idea of the passage?",
+   "options": {
+    "A": "Claiming mathematics a language is an obtrusive idea.",
+    "B": "The fundamental of mathematics is in complete in line with the concept of language",
+    "C": "Though being argued, perceiving mathematics as a language cannot be ruled out.",
+    "D": "Only (a) and (b)",
+    "E": "Only (b) and (c)"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (110-115): Read the given passage and answer the questions based on that\nWhat it means to \"explain\" something in science often comes down to the application of mathematics. Some thinkers\nhold that mathematics is a kind of language--a systematic contrivance of signs, the criteria for the authority of which are\ninternal coherence, elegance, and depth. The application of such a highly artificial system to the physical world, they\nclaim, results in the creation of a kind of statement about the world. Accordingly, what matters in the sciences is finding\na mathematical concept that attempts, as other language does, to describe the functioning of some aspect of the world.\nAt the center of the issue of scientific knowledge can thus be found questions about the relationship between language\nand what it refers to. A discussion about the role played by language in the pursuit of knowledge has been going on\namong linguists for several decades. The debate is on whether language corresponds in some essential way to objects\nand behaviors, making knowledge a solid and reliable commodity; or, on the other hand, whether the relationship\nbetween language and things is purely a matter of agreed-upon conventions, making knowledge tenuous, relative, and\ninexact.\nLately the latter theory has been gaining wider acceptance. According to linguists who support this theory, the way\nlanguage is used varies depending upon changes in accepted practices and theories among those who work in particular\ndiscipline. These linguists argue that, in the pursuit of knowledge, a statement is true only when there are no promising\nalternatives that might lead one to question it. Certainly, this characterization would seem to be applicable to the\nsciences. In science, a mathematical statement may be taken to account for every aspect of a phenomenon it is applied to,\nbut some would argue, there is nothing inherent in mathematical language. Under this view, acceptance of a\nmathematical statement by the scientific community--by virtue of the statement's predictive power or methodological\nefficiency--transforms what is basically an analogy or metaphor into an explanation of the physical process in question,\nto be held as true until another, more compelling analogy takes its place.",
+   "explanation": "Going through the complete passage it is seen that although mathematics bridges the requirement needed for a\nlanguage, it is also argued as it lacks the inherent nature. But, the idea of giving mathematics a universal language status\ncannot be ruled out."
+  },
+  {
+   "id": "2022-q114",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following can clearly justifies the tone of the passage?",
+   "options": {
+    "A": "inquisitive",
+    "B": "ecstatic",
+    "C": "encouraging",
+    "D": "contemplative",
+    "E": "cooperative"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (110-115): Read the given passage and answer the questions based on that\nWhat it means to \"explain\" something in science often comes down to the application of mathematics. Some thinkers\nhold that mathematics is a kind of language--a systematic contrivance of signs, the criteria for the authority of which are\ninternal coherence, elegance, and depth. The application of such a highly artificial system to the physical world, they\nclaim, results in the creation of a kind of statement about the world. Accordingly, what matters in the sciences is finding\na mathematical concept that attempts, as other language does, to describe the functioning of some aspect of the world.\nAt the center of the issue of scientific knowledge can thus be found questions about the relationship between language\nand what it refers to. A discussion about the role played by language in the pursuit of knowledge has been going on\namong linguists for several decades. The debate is on whether language corresponds in some essential way to objects\nand behaviors, making knowledge a solid and reliable commodity; or, on the other hand, whether the relationship\nbetween language and things is purely a matter of agreed-upon conventions, making knowledge tenuous, relative, and\ninexact.\nLately the latter theory has been gaining wider acceptance. According to linguists who support this theory, the way\nlanguage is used varies depending upon changes in accepted practices and theories among those who work in particular\ndiscipline. These linguists argue that, in the pursuit of knowledge, a statement is true only when there are no promising\nalternatives that might lead one to question it. Certainly, this characterization would seem to be applicable to the\nsciences. In science, a mathematical statement may be taken to account for every aspect of a phenomenon it is applied to,\nbut some would argue, there is nothing inherent in mathematical language. Under this view, acceptance of a\nmathematical statement by the scientific community--by virtue of the statement's predictive power or methodological\nefficiency--transforms what is basically an analogy or metaphor into an explanation of the physical process in question,\nto be held as true until another, more compelling analogy takes its place.",
+   "explanation": "The tone of the passage is better described as contemplative. It reflects a thoughtful and reflective tone as it\ndiscusses the ongoing debate about the relationship between mathematics and language. So, the correct answer is (d)\ncontemplative. Thank you for your understanding.\nEcstatic: cheerful\nEncouraging: giving someone support or confidence; supportive\nCooperative: evokes positivity and collaboration"
+  },
+  {
+   "id": "2022-q115",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following is the synonym of ‘tenuous’ as highlighted in the passage?",
+   "options": {
+    "A": "insubstantial",
+    "B": "rigid",
+    "C": "foisting",
+    "D": "vitriolic",
+    "E": "None of these\nS1. Ans.(a)\nSol.\nS2. Ans.(c)\nSol.\nS3. Ans.(b)\nSol.\nSolutions\nS4. Ans.(e)\nSol.\nS5. Ans.(e)\nSol.\nS6. Ans.(a)\nSol.\n\nS7. Ans.(c)\nSol.\nS8. Ans.(c)\nSol.\nS9. Ans.(c)\nSol.\n\nS10. Ans.(b)\nSol. Statement II is the cause and Statement, I is its effect as a\nstarted celebration and if there is celebration of winning by\nopposition.\nS11. Ans.(c)\nSol. Statement I and II nullifies the news of win by TMS a\ncompared to last year and one of the hottest seats has won by\nS12. Ans.(c)\nSol.\nDistance given in all option is even while in option (c) it’s odd\nS13. Ans.(b)\nSol.\nafter a landslide victory of TMC, workers has\none party there will be some conflict with\nas vote shared has been increased for BJP\nBJP.\nS14. Ans.(b)\nSol.\nS15. Ans.(c)\nSol.\nS16. Ans.(a)\nSol.\n\nS17. Ans.(d)\nSol.\nS18. Ans.(d)\nSol.\nS19. Ans.(e)\nSol. I, II and III can be the reason of the happiness as the rain\nextent and it will definitely be the essential resource of good\ndon’t have enough information regarding the occupation of sta\nS20. Ans.(b)\nSol. Only III can be assumed from the given statement as it h\ngovernment is asked to ensure the availability of bed and\ntreatment is available. But I can’t be assumed as nothing is g\ncompletely false for the given statement.\nS21. Ans.(b)\nSol.\nhas an impact on wheat crop up to a large\nwheat crop yield. IV can’t be reason as we\nates and also their crop productivity.\nhas been stated in the statement that state\nmedicine which clearly indicates that its\ngiven about the cause of swine flu and II is\nS22. Ans.(d)\nSol.\nS23. Ans.(b)\nSol.\nS24. Ans.(c)\nSol.\nS25. Ans.(b)\nSol.\nS26. Ans.(e)\nSol. By combining the both we get that F sits exactly\nS27. Ans.(b)\nSol. From I. Can’t be determined.\nFrom II. T is the 3rd tallest.\nbetween B and E.\nS28. Ans.(e)\nSol. By combining the both I and II we get that Ball R\nS29. Ans.(c)\nSol.\nS30. Ans.(e)\nSol.\nis in north-west of Ball O.\nS31. Ans.(d)\nSol.\nS32. Ans.(c)\nSol.\nS33. Ans.(d)\nSol.\nS34. Ans.(b)\nSol.\nS35. Ans.(b)\nSol.\n\nS36. Ans.(a)\nSol. I can be inferred from the given statement as only by having those features, the App can provide the\ninformation of denomination of currency to the visually impaired people. II can also be inferred as this\ntechnology is used in the app. III cannot be inferred as the statement states that the app has been\ndeveloped by the IIT, Punjab but not about people of Punjab.\nS37. Ans.(c)\nSol. Only I and III follows as it is clear from the statement that one sided inquiry is not a trusted one by\nthe public so I can be assumed and also Supreme Court’s decision is a matter of public trust so it should\nnot be taken one sided so III also follows. II cannot be assumed as defamation of Supreme court is against\nthe law and even broken public trust may not lead to defamation.\nS38. Ans.(b)\nSol.\nS39. Ans.(a)\nSol.\nS40. Ans.(d)\nSol. Except A all of them lives on prime numbered floor\nS41. Ans.(b)\nSol.\nS42. Ans.(c)\nSol.\nS43. Ans.(c)\nSol.\nS44. Ans.(b)\nSol.\nS45. Ans.(e)\nSol.\n\nS46. Ans.(d)\nSol.\n\nS47. Ans.(b)\nSol.\nS48. Ans.(e)\nSol.\n\nOR\nS49. Ans.(a)\nSol.\n\nS50. Ans.(d)\nSol.\n\nS51. Ans.(b)\nSol.\nS52. Ans.(a)\nSol.\n\nS53. Ans.(d)\nSol.\n\nS54. Ans.(b)\nSol.\n\nS55. Ans.(e)\nSol.\nS56. Ans.(a)\nSol.\n\nS57. Ans.(b)\nSol.\nS58. Ans.(e)\nSol.\n\nS59. Ans.(e)\nSol.\nS60. Ans.(e)\nSol.\n\nS61. Ans.(b)\nSol.\n\nS62. Ans.(b)\nSol.\nS63. Ans.(b)\nSol.\n\nS64. Ans.(a)\nSol.\n\nS65. Ans.(b)\nSol.\n\nS66. Ans.(a)\nSol. From (i)\nLarger roots of x, y, z & p is 3, 5, 7 & 8 respectively\nL.C.M. of 3, 5, 7 & 8 = 840\nS67. Ans.(d)\nSol. From (i)\n\nS68. Ans.(b)\nSol. From (i)\nDifference between larger root and smaller root of\nDifference between larger root and smaller root of\nDifference between larger root and smaller root of\nDifference between larger root and smaller root of\nS69. Ans.(b)\nSol.\nequation (i) = 3-2 = 1\nequation (ii) = 5-4 = 1\nequation (iii) = 7-0.8 = 6.2\nequation (iv) = 8-7 = 1\nS70. Ans.(c)\nSol.\nS71. Ans.(e)\nSol.\nS72. Ans.(d)\nSol.\n\nS73. Ans.(b)\nSol.\nS74. Ans.(c)\nSol.\nS75. Ans.(a)\nSol.\n\nS76. Ans.(d)\nSol.\n\nS77. Ans.(b)\nSol.\n\nS78. Ans.(a)\nSol.\nS79. Ans.(b)\nSol.\n\nS80. Ans.(b)\nSol.\n\nS81. Ans.(a)\nSol. On referring to the first few lines of the paragraph we can conclude that\nbeen discovered that many attributions of paintings to the seventeenth-cen\nThe contested paintings are not minor works, whose removal from the R\nunaffected: they are at its very center.”\nS82. Ans.(c)\nSol. On referring to the complete second paragraph we can say that only optio\nS83. Ans.(b)\nSol. The correct replacement for the given phrasal verb is ‘stood apart’.\nStood away: to not go near someone or something; avoid\nStood apart: to be obviously different from somebody/something\nStood by: be ready to deal or assist with something\nStood in: deputize.\nStood up: involving direct confrontation\nS84. Ans.(b)\nSol. Perpetuate: make (something) continue indefinitely\nBequeath: leave (property) to a person or other beneficiary by a will\nLegitimize: make legitimate\nTransience: the state or fact of lasting only for a short time; transitoriness\nAberration: a departure from what is normal, usual, or expected, typically an\nPerpetuity: the state or quality of lasting forever\nS85. Ans.(e)\nSol. Corroborating: confirm or give support to\nRetaining: serving to hold an object in place.\nAlleging: claim or assert that someone has done something illegal or wrong\nSubstantiate: provide evidence to support or prove the truth of\nCulminate: reach a climax or point of highest development\nAbate: to become less active\nS86. Ans.(c)\nSol. Austere: having no comforts or luxuries.\nTreacherous: guilty of or involving betrayal or deception\nTaut: pulled tight\nBourgeois: the middle class\nEerie: strange and frightening\nPerverse: contrary to the accepted or expected standard or practice.\nonly option (a) is true. Refer “It has recently\nntury Dutch artist Rembrandt may be false.\nRembrandt corpus would leave it relatively\non (c) is true.\nunwelcome one\nS87. Ans.(b)\nSol. Judiciously: with good judgement or sense\nImplicitly: in a way that is not directly expressed; tacitly\nSuccinctly: in a brief and clearly expressed manner\nConvenience: the state of being able to proceed with something without difficulty.\nCaprice: a sudden and unaccountable change of mood or behaviour\nAccretion: growth or increase by the gradual accumulation of additional layers or matter.\nS88. Ans.(a)\nSol. Hitherto: until now or until the point in time under discussion.\nWhereby: by which\nElsewhere: in, at, or to some other place or other places\nFallible: capable of making mistakes or being wrong.\nExercisable: Capable of being exercised\nInviolable: never to be broken, infringed, or dishonored\nS89. Ans.(e)\nSol. On referring to the first paragraph of the passage, we can say that all the given options are true. Refer to the section,\n“It has been seen that the traditional consumers are more predictable a creature of habit. The new ones are more\nsocially aware, and thus often more responsive to socially responsible consumption of goods and services. Having more\ninformation at their fingertips, many customers are much more judicious giving them more confidence — and also less\ninclined to blindly consume spoon-fed information from brands and companies.”\nS90. Ans.(e)\nSol. Refer to the second paragraph to answer the given question, “Keeping this in mind, brands should be more\nconscious and wiser in the way they interact with their clients and customers. Part of this is developing marketing that\ndoes not lose touch with customers; marketing that the customers of today can relate to. Companies’ survival will thus\nbe contingent on better understanding this new crop of customers, as well as how the current environment — one that\nis largely digital in nature — factors into how these customers think, behave and consume.”\nS91. Ans.(c)\nSol. For option (a): Refer to the complete first paragraph\nFor option (b) and (c): Refer to the third paragraph, “Marketing 1.0 was largely productional based and the most basic,\nborn out of the manufacturing boom in the 1950’s.”\nFor option (d): Refer to the third paragraph, “But the crisis in the 70’s and 80’s created Marketing 2.0, which is also\ncalled relational marketing. Here, consumers started becoming more smarter in their spending (given the economic\nhardship prevalent at that time), meaning companies needed to find things customers could relate to in order to prompt\na positive, beneficial response.”\nS92. Ans.(d)\nSol. Refer to the second paragraph to answer the given question, “Keeping this in mind, brands should be more\nconscious and wiser in the way they interact with their clients and customers. Part of this is developing marketing that\ndoes not lose touch with customers; marketing that the customers of today can relate to. Companies’ survival will thus\nbe contingent on better understanding this new crop of customers, as well as how the current environment — one that\nis largely digital in nature — factors into how these customers think, behave and consume.”\nS93. Ans.(d)\nSol. The correct word for the given is ‘driver’\nStumper: a puzzling question.\nYielder: a stock, company, etc., that produces or generates a specified level of gain or financial return.\nGrinder: a machine used for grinding something\nDriver: a factor which causes a particular phenomenon to happen or develop\nCollector: a person who collects things of a specified type, professionally or as a hobby.\nS94. Ans.(b)\nSol. Refer to the last paragraph to answer the following question, “But the crisis in the 70’s and 80’s created Marketing\n2.0, which is also called relational marketing. Here, consumers started becoming more smarter in their spending (given\nthe economic hardship prevalent at that time), meaning companies needed to find things customers could relate to in\norder to prompt a positive, beneficial response.”\nS95. Ans.(d)\nSol. Only option (A) and (B) are correct. Refer to the last paragraph, “The evolution of the old approach gave birth to\nMarketing 3.0, where the objective was to meet both the rational and emotional needs of customers. It’s also called the\n“appeal to emotion,” or “emotional marketing.” As opposed to the two previous approaches where the market was seen\nas product driven (Marketing 1.0), mass market with smarter customers (Marketing 2.0), Marketing 3.0 saw customers\nas people, instead of just segments”\nS96. Ans.(a)\nSol. Analytical: relating to or using analysis or logical reasoning.\nLethargically: affected by lethargy; sluggish and apathetic.\nCynical: concerned only with one's own interests and typically disregarding accepted standards in order to achieve them\nAbysmal: extremely bad; appalling.\nS97. Ans.(b)\nSol. The sentence thus formed will be, “Cooperative banking in India was initially started as a movement to handle\nissues of rural credit and the Cooperative Societies Act, 1904 gave a defined shape to the cooperative movement.”\nRepressive: inhibiting or restraining personal freedom.\nFugitive: a person who has escaped from captivity or is in hiding.\nS98. Ans.(d)\nSol. The sentence thus formed will be, “Even when a telecommuting employee is expected to adhere to fixed work hours,\nthe arrangement still provides a significant savings in time spent dressing for work, commuting, and socializing with\nother employees.”\nS99. Ans.(a)\nSol. The sentence thus formed will be, “Some fashion traditionalists still eschew white in winter, so if you're a stickler for\nstyle rules, consider winter white, cream or ivory tops instead.”\nEschew: deliberately avoid using; abstain from.\nShunned: persistently avoided, ignored, or rejected.\nS100. Ans.(e)\nSol. The sentence thus formed will be, “Alter hundred and fifty years of foreign war and civil discord, at period when\norder and unity were ardently desired, an absolute monarchy had appeared the only power capable of realizing such\naspirations.”\nDiscern: recognize or find out.\nDiscord: disagreement between people.\nS101. Ans.(c)\nSol. Here the woman was seeing many colors and their formations inside her head. This clearly signifies a condition of\nkaleidoscopic vision.\nDelusional: based on or having faulty judgement; mistaken\nTransfusion: an act of transferring donated blood, blood products, or other fluid into the circulatory system of a person\nor animal.\nKaleidoscopic: having complex patterns of colors; multicolored.\nEmmetropic: If you have emmetropia it means you have ideal distance vision and don't need lenses to correct your\nvision\nAstigmatic: a common and generally treatable imperfection in the curvature of the eye that causes blurred distance and\nnear vision\nS102. Ans.(b)\nSol. Though the paragraph is mentioning a sand castle which is easy to damage, it symbolizes the ephemera nature of\nthings, i.e., now or later everything will be going to disappear.\nIllusive: deceptive; illusory.\nEphemeral: lasting for a very short time.\nObtrusive: noticeable or prominent in an unwelcome or intrusive way.\nBizarre: very strange or unusual.\nBoundless: unlimited or immense.\nS103. Ans.(e)\nSol. Microphobia: fear of small things\nEntomophobia: fear of insects\nAndrophobia: fear of men\nTechnophobia: fear of technology\nAcrophobia: fear of heights\nS104. Ans.(a)\nSol. Play dumb: pretend not to notice.\nSee eye to eye: agreeing with someone\nCut corners: to do something badly or cheaply\nBite the bullet: Decide to do something unpleasant that you have avoiding doing.\nCall it a day: Stop working on something\nS105. Ans.(b)\nSol. Overhaul: overtake (someone), especially in a sporting event\nOverhead: it does not include depreciation or the cost of financing\nImpediment: a hindrance or obstruction in doing something\nAccede: agree to a demand, request, or treaty.\nUndercut: the material removed by a cut made underneath\nS106. Ans.(c)\nSol. In the section (C), ‘yet’ must be changed with ‘but’, as the correct phrase is ‘not only ….but also’. This is used for\nemphasizing the fact that there is something more to add.\nS107. Ans.(c)\nSol. Convenience: the state of being able to proceed with something without difficulty\nPrudence: the quality of being prudent; cautiousness\nS108. Ans.(e)\nSol. On referring to the complete second paragraph we can understand all the points are true.\nS109. Ans.(a)\nSol. Erratic: not even or regular in pattern or movement; unpredictable.\nJudicious: having, showing, or done with good judgement or sense\nJubilant: feeling or expressing great joy\nSporadic: occurring at irregular intervals or only in a few places; scattered or isolated.\nS110. Ans.(d)\nSol. Refer to the first paragraph to answer the given question, “Some thinkers\nhold that mathematics is a kind of language--a systematic contrivance of signs,\nthe criteria for the authority of which are internal coherence, elegance, and\ndepth. The application of such a highly artificial system to the physical world,\nthey claim, results in the creation of a kind of statement about the world.\nAccordingly, what matters in the sciences is finding a mathematical concept\nthat attempts, as other language does, to describe the functioning of some\naspect of the world.”\nS111. Ans.(a)\nSol. Refer to the second paragraph to answer the given question, “The debate\nis on whether language corresponds in some essential way to objects and\nbehaviors, making knowledge a solid and reliable commodity; or, on the other hand, whether the relationship between\nlanguage and things is purely a matter of agreed-upon conventions, making knowledge tenuous, relative, and inexact.”\nS112. Ans.(d)\nSol. By going through the complete third paragraph we can conclude that only options (a) and (b) are true.\nS113. Ans.(c)\nSol. Going through the complete passage it is seen that although mathematics bridges the requirement needed for a\nlanguage, it is also argued as it lacks the inherent nature. But, the idea of giving mathematics a universal language status\ncannot be ruled out.\nS114. Ans.(d)\nSol. The tone of the passage is better described as contemplative. It reflects a thoughtful and reflective tone as it\ndiscusses the ongoing debate about the relationship between mathematics and language. So, the correct answer is (d)\ncontemplative. Thank you for your understanding.\nEcstatic: cheerful\nEncouraging: giving someone support or confidence; supportive\nCooperative: evokes positivity and collaboration\nS115. Ans.(a)\nSol. Tenuous: very weak or slight.\nInsubstantial: lacking strength and solidity.\nRigid: unable to bend or be forced out of shape; not flexible\nFoisting: impose an unwelcome or unnecessary person or thing on.\nVitriolic: filled with bitter criticism"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (110-115): Read the given passage and answer the questions based on that\nWhat it means to \"explain\" something in science often comes down to the application of mathematics. Some thinkers\nhold that mathematics is a kind of language--a systematic contrivance of signs, the criteria for the authority of which are\ninternal coherence, elegance, and depth. The application of such a highly artificial system to the physical world, they\nclaim, results in the creation of a kind of statement about the world. Accordingly, what matters in the sciences is finding\na mathematical concept that attempts, as other language does, to describe the functioning of some aspect of the world.\nAt the center of the issue of scientific knowledge can thus be found questions about the relationship between language\nand what it refers to. A discussion about the role played by language in the pursuit of knowledge has been going on\namong linguists for several decades. The debate is on whether language corresponds in some essential way to objects\nand behaviors, making knowledge a solid and reliable commodity; or, on the other hand, whether the relationship\nbetween language and things is purely a matter of agreed-upon conventions, making knowledge tenuous, relative, and\ninexact.\nLately the latter theory has been gaining wider acceptance. According to linguists who support this theory, the way\nlanguage is used varies depending upon changes in accepted practices and theories among those who work in particular\ndiscipline. These linguists argue that, in the pursuit of knowledge, a statement is true only when there are no promising\nalternatives that might lead one to question it. Certainly, this characterization would seem to be applicable to the\nsciences. In science, a mathematical statement may be taken to account for every aspect of a phenomenon it is applied to,\nbut some would argue, there is nothing inherent in mathematical language. Under this view, acceptance of a\nmathematical statement by the scientific community--by virtue of the statement's predictive power or methodological\nefficiency--transforms what is basically an analogy or metaphor into an explanation of the physical process in question,\nto be held as true until another, more compelling analogy takes its place.",
+   "explanation": "Tenuous: very weak or slight.\nInsubstantial: lacking strength and solidity.\nRigid: unable to bend or be forced out of shape; not flexible\nFoisting: impose an unwelcome or unnecessary person or thing on.\nVitriolic: filled with bitter criticism"
+  }
+ ]
+}

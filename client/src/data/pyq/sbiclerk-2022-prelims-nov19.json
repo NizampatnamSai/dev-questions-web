@@ -1,0 +1,1217 @@
+{
+ "id": "sbiclerk-2022-prelims-nov19",
+ "questions": [
+  {
+   "id": "2022-q1",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following go on Wednesday?",
+   "options": {
+    "A": "U",
+    "B": "R",
+    "C": "S",
+    "D": "P",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "explanation": "From the given statements, only two persons go for shopping between U and V. V goes after U. P goes\nimmediately before R. Only two person goes between P and S who goes after V. From this there will be three\npossible cases- Case 1, Case 2 and Case 3.\nQ goes before T. More than three persons go in between T and S. So, from this case-1 and 2 gets eliminated.\nSo, the final arrangement is-"
+  },
+  {
+   "id": "2022-q2",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Who among the following go exactly between P and V?",
+   "options": {
+    "A": "S",
+    "B": "Q",
+    "C": "R",
+    "D": "T",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "explanation": "From the given statements, only two persons go\nimmediately before R. Only two person goes between\npossible cases- Case 1, Case 2 and Case 3.\nQ goes before T. More than three persons go in betwee\nSo, the final arrangement is-"
+  },
+  {
+   "id": "2022-q3",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "On which of the following day does T go?",
+   "options": {
+    "A": "Saturday",
+    "B": "Tuesday",
+    "C": "Friday",
+    "D": "Thursday",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "explanation": "From the given statements, only two persons go\nimmediately before R. Only two person goes between\npossible cases- Case 1, Case 2 and Case 3.\nQ goes before T. More than three persons go in betwee\nSo, the final arrangement is-\nfor shopping between U and V. V goes after U. P goes\nP and S who goes after V. From this there will be three\nen T and S. So, from this case-1 and 2 gets eliminated.\nfor shopping between U and V. V goes after U. P goes\nP and S who goes after V. From this there will be three\nen T and S. So, from this case-1 and 2 gets eliminated."
+  },
+  {
+   "id": "2022-q4",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Which among the following combination is true?",
+   "options": {
+    "A": "U- Thursday",
+    "B": "V- Saturday",
+    "C": "Q- Friday",
+    "D": "P- Wednesday",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "explanation": "From the given statements, only two persons go\nimmediately before R. Only two person goes between\npossible cases- Case 1, Case 2 and Case 3.\nQ goes before T. More than three persons go in betwee\nSo, the final arrangement is-"
+  },
+  {
+   "id": "2022-q5",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "How many persons were going before R?",
+   "options": {
+    "A": "Two",
+    "B": "Six",
+    "C": "Five",
+    "D": "Four",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "explanation": "From the given statements, only two persons go\nimmediately before R. Only two person goes between\npossible cases- Case 1, Case 2 and Case 3.\nfor shopping between U and V. V goes after U. P goes\nP and S who goes after V. From this there will be three\nen T and S. So, from this case-1 and 2 gets eliminated.\nfor shopping between U and V. V goes after U. P goes\nP and S who goes after V. From this there will be three\nQ goes before T. More than three persons go in between\nSo, the final arrangement is-"
+  },
+  {
+   "id": "2022-q6",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Statements:\nNo tree is neem.\nNo neem is root.\nAll neem is fruit.\nConclusion\nI: No root is fruit.\nII: Some tree are not fruit.",
+   "options": {
+    "A": "If only conclusion I follows.",
+    "B": "If only conclusion II follows.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If neither conclusion I nor II follows.",
+    "E": "If both conclusions I and II follow."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-8): In each of the questions below\nconclusions. You have to take the given statements\ncommonly known facts. Read all the conclusions\nlogically follows from the given statements disrega"
+  },
+  {
+   "id": "2022-q7",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Statements:\nOnly hp is dell.\nOnly a few core is hp.\nOnly a few intel is core.\nConclusion\nI: No dell is core.\nII: Some intel can be hp.",
+   "options": {
+    "A": "If only conclusion I follows.",
+    "B": "If only conclusion II follows.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If neither conclusion I nor II follows.",
+    "E": "If both conclusions I and II follow."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (6-8): In each of the questions below\nconclusions. You have to take the given statements\ncommonly known facts. Read all the conclusions\nlogically follows from the given statements disrega"
+  },
+  {
+   "id": "2022-q8",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Statements:\nOnly a few A are B.\nAll B are C.\nNo B is D.\nConclusion\nI: Some C is not A.\nII: Some A is not B.",
+   "options": {
+    "A": "If only conclusion I follows.",
+    "B": "If only conclusion II follows.",
+    "C": "If either conclusion I or II follows.",
+    "D": "If neither conclusion I nor II follows.",
+    "E": "If both conclusions I and II follow.\nw some statements are given followed by some\nto be true even if they seem to be at variance with\nand then decide which of the given conclusions\narding commonly known facts."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (6-8): In each of the questions below\nconclusions. You have to take the given statements\ncommonly known facts. Read all the conclusions\nlogically follows from the given statements disrega",
+   "explanation": "T and S. So, from this case-1 and 2 gets eliminated."
+  },
+  {
+   "id": "2022-q9",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "How many boxes are placed below box M?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "Five"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (9-12): Read the following information and answer the question given below:\nSeven boxes are placed one above the other in a shelf. Either two or five boxes are placed above box T. Three\nboxes are placed between box T and box S. Box R is placed just above box S. The number of boxes placed\nabove box R is same as the number of boxes placed below box D. Box C is placed adjacent to box D. Box B is\nplaced above box M.",
+   "explanation": "Either two or five boxes are placed above box T. There\nbetween box T and box S.\nBox R is placed just above box S. The number of boxes place\nplaced below box D. Box C is placed adjacent to box D. Case\nBox B is placed above box M. So, the final arrangement is:\nTwo boxes are placed below box M."
+  },
+  {
+   "id": "2022-q10",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "How many boxes are placed between box C and box B?",
+   "options": {
+    "A": "Two",
+    "B": "One",
+    "C": "Three",
+    "D": "Four",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (9-12): Read the following information and answer the question given below:\nSeven boxes are placed one above the other in a shelf. Either two or five boxes are placed above box T. Three\nboxes are placed between box T and box S. Box R is placed just above box S. The number of boxes placed\nabove box R is same as the number of boxes placed below box D. Box C is placed adjacent to box D. Box B is\nplaced above box M.",
+   "explanation": "Either two or five boxes are placed above box T. There\nbetween box T and box S.\nare two possible cases. Three boxes are placed\ned above box R is same as the number of boxes\n2 will eliminate here.\nare two possible cases. Three boxes are placed\nBox R is placed just above box S. The number of boxes place\nplaced below box D. Box C is placed adjacent to box D. Case\nBox B is placed above box M. So, the final arrangement is:\nTwo boxes are placed between box C and box B."
+  },
+  {
+   "id": "2022-q11",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "If all the boxes are arranged in alphabetical order from bottom to top, then how many boxes\nwill remain same on their previous positions?",
+   "options": {
+    "A": "Four",
+    "B": "Three",
+    "C": "Two",
+    "D": "One",
+    "E": "None"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (9-12): Read the following information and answer the question given below:\nSeven boxes are placed one above the other in a shelf. Either two or five boxes are placed above box T. Three\nboxes are placed between box T and box S. Box R is placed just above box S. The number of boxes placed\nabove box R is same as the number of boxes placed below box D. Box C is placed adjacent to box D. Box B is\nplaced above box M.",
+   "explanation": "Either two or five boxes are placed above box T. There\nbetween box T and box S.\nBox R is placed just above box S. The number of boxes place\nplaced below box D. Box C is placed adjacent to box D. Case\ned above box R is same as the number of boxes\n2 will eliminate here.\nare two possible cases. Three boxes are placed\ned above box R is same as the number of boxes\n2 will eliminate here.\nBox B is placed above box M. So, the final arrangement is:\nAfter arranging in alphabetical order from bottom to top\npositions."
+  },
+  {
+   "id": "2022-q12",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Which among the following box is placed at the bottommost position in the shelf?",
+   "options": {
+    "A": "Box C",
+    "B": "Box D",
+    "C": "None of these",
+    "D": "Box S",
+    "E": "Box M"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (9-12): Read the following information and answer the question given below:\nSeven boxes are placed one above the other in a shelf. Either two or five boxes are placed above box T. Three\nboxes are placed between box T and box S. Box R is placed just above box S. The number of boxes placed\nabove box R is same as the number of boxes placed below box D. Box C is placed adjacent to box D. Box B is\nplaced above box M.",
+   "explanation": "Either two or five boxes are placed above box T. There\nbetween box T and box S.\nBox R is placed just above box S. The number of boxes place\nplaced below box D. Box C is placed adjacent to box D. Case\nBox B is placed above box M. So, the final arrangement is:\np, no box will remain same on their previous\nare two possible cases. Three boxes are placed\ned above box R is same as the number of boxes\n2 will eliminate here.\nBox S is placed at the bottommost position in the shelf."
+  },
+  {
+   "id": "2022-q13",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "In a class, Roma is 21st from the top and Sona is 17th from bottom. If three students are there\nbetween them, then find the total number of students in the class?",
+   "options": {
+    "A": "40",
+    "B": "38",
+    "C": "None of these",
+    "D": "Can’t be determined",
+    "E": "41"
+   },
+   "correctAnswer": "D",
+   "explanation": "we can’t define the exact number of students in the\nthe class."
+  },
+  {
+   "id": "2022-q14",
+   "section": "Reasoning Ability",
+   "topic": "Blood Relation",
+   "question": "According to the given information, B is the spouse of _____",
+   "options": {
+    "A": "Q",
+    "B": "X",
+    "C": "A",
+    "D": "Either Q or X",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (14-15): Read the following information and answer the given questions:\nIn a family of seven members with two generations, all males are married. The members are X, P, Q, Y, Z, A\nand B. X is brother-in-law of A. A has only two children and both are of different gender. Mother-in-law of\nQ is sister of X. Mother of P is sister-in-law of Y. P and B are of same gender.",
+   "explanation": "B is the spouse of A."
+  },
+  {
+   "id": "2022-q15",
+   "section": "Reasoning Ability",
+   "topic": "Blood Relation",
+   "question": "What is the relation of P with respect to B?",
+   "options": {
+    "A": "Daughter",
+    "B": "Sister-in-law",
+    "C": "Mother",
+    "D": "Daughter-in-law",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (14-15): Read the following information and answer the given questions:\nIn a family of seven members with two generations, all males are married. The members are X, P, Q, Y, Z, A\nand B. X is brother-in-law of A. A has only two children and both are of different gender. Mother-in-law of\nQ is sister of X. Mother of P is sister-in-law of Y. P and B are of same gender.",
+   "explanation": "P is the daughter of B."
+  },
+  {
+   "id": "2022-q19",
+   "section": "Reasoning Ability",
+   "topic": "Number Series",
+   "question": "If all the numbers are arranged in reverse order, then which of the following number will\nbecome 2nd from right end?",
+   "options": {
+    "A": "457",
+    "B": "523",
+    "C": "264",
+    "D": "945",
+    "E": "748"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (19-23): Read the following number series carefully\n264 945 748 457 523\n_.\ndifferent elements is shown in the\nto answer the given questions:",
+   "explanation": "Series in reverse order= 523 457 748 945"
+  },
+  {
+   "id": "2022-q20",
+   "section": "Reasoning Ability",
+   "topic": "Number Series",
+   "question": "What will be sum of all the digits of 3rd lowest number in the series?",
+   "options": {
+    "A": "10",
+    "B": "19",
+    "C": "9",
+    "D": "12",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (19-23): Read the following number series carefully\n264 945 748 457 523\n_.\ndifferent elements is shown in the\nto answer the given questions:",
+   "explanation": "Third lowest number= 523; Sum= 5+2+3= 10"
+  },
+  {
+   "id": "2022-q21",
+   "section": "Reasoning Ability",
+   "topic": "Word Swap",
+   "question": "If 1st digit is interchanged with 3rd digit within the numbers, then which among the following\nnumber will become the highest number?",
+   "options": {
+    "A": "457",
+    "B": "945",
+    "C": "523",
+    "D": "264",
+    "E": "748"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (19-23): Read the following number series carefully\n264 945 748 457 523\n_.\ndifferent elements is shown in the\nto answer the given questions:",
+   "explanation": "New series= 462 549 847 754 325"
+  },
+  {
+   "id": "2022-q22",
+   "section": "Reasoning Ability",
+   "topic": "Number Series",
+   "question": "If all the digits (within the number) are arranged in ascending order from left, then how many\nnumbers will become even numbers?",
+   "options": {
+    "A": "Three",
+    "B": "Four",
+    "C": "Two",
+    "D": "One",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (19-23): Read the following number series carefully\n264 945 748 457 523\n_.\ndifferent elements is shown in the\nto answer the given questions:",
+   "explanation": "New series= 246 459 478 457 235\nclass. Because either ‘41’ or ‘33’ students can be in\ns264"
+  },
+  {
+   "id": "2022-q23",
+   "section": "Reasoning Ability",
+   "topic": "Number Series",
+   "question": "What will be the resultant if we add 2nd digit of each number?",
+   "options": {
+    "A": "22",
+    "B": "21",
+    "C": "20",
+    "D": "31",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (19-23): Read the following number series carefully\n264 945 748 457 523\n_.\ndifferent elements is shown in the\nto answer the given questions:",
+   "explanation": "Sum= 6+4+4+5+2= 21"
+  },
+  {
+   "id": "2022-q24",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "Reem’s house is in which direction from Reem’s office?",
+   "options": {
+    "A": "South-west",
+    "B": "North-east",
+    "C": "South",
+    "D": "West",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (24-26): Study the given information and answer the questions accordingly:\nReem went 8m towards east from her house, then she took a right turn and walked 6m. Now, she went 14m\ntowards her left. From here, she took two consecutive left turns of 17m and 10m respectively and reached\nher office.",
+   "explanation": "Reem’s house is in south-west direction from Reem’s office."
+  },
+  {
+   "id": "2022-q25",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "What is the total distance between Reem’s office and Reem’s house?",
+   "options": {
+    "A": "54m",
+    "B": "56m",
+    "C": "35m",
+    "D": "55m",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (24-26): Study the given information and answer the questions accordingly:\nReem went 8m towards east from her house, then she took a right turn and walked 6m. Now, she went 14m\ntowards her left. From here, she took two consecutive left turns of 17m and 10m respectively and reached\nher office.",
+   "explanation": "Total distance= 8+6+14+17+10= 55m"
+  },
+  {
+   "id": "2022-q26",
+   "section": "Reasoning Ability",
+   "topic": "Reasoning",
+   "question": "If a cafe is 11m south from reem’s office, then what will be the shortest distance between\nReem’s house and cafe?",
+   "options": {
+    "A": "18m",
+    "B": "12m",
+    "C": "16m",
+    "D": "22m",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (24-26): Study the given information and answer the questions accordingly:\nReem went 8m towards east from her house, then she took a right turn and walked 6m. Now, she went 14m\ntowards her left. From here, she took two consecutive left turns of 17m and 10m respectively and reached\nher office.",
+   "explanation": "The shortest distance between Reem’s house and cafe will be 12m."
+  },
+  {
+   "id": "2022-q27",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Who joined just after C?",
+   "options": {
+    "A": "F",
+    "B": "E",
+    "C": "B",
+    "D": "D",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (27-31): Study the following information and answer the questions given below.\nEight persons from A to H have joined different offices in different months i.e., June, July, August and\nSeptember in the same year. They have joined on either 9th or 15th of the month. Only one person has\njoined the office on the given date. At most three and at least one person joined after C. A joined on 9th July.\nThree persons joined between H and D. B joined just before H but both joined in different months. E is the\n2nd person to join after G.",
+   "explanation": "At most three and at least one person joined after C. A joined on\n9th July. There are three possible cases:-\n\nThree persons joined between H and\ncase 1 is cancelled as there is no place\nE is the 2nd person to join after G, so c\nthis condition.\nWe know, F is one of the persons thus\nE joined just after C.\nD. B joined just before H but both joined in different months. Here,\nleft for D as per the condition.\ncase 2 is cancelled here because there is no place for E and G as per\nthe final arrangement is: -"
+  },
+  {
+   "id": "2022-q28",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "If all the persons are arranged in alphabetical order from June to September, then the position\nof how many persons will remain same?",
+   "options": {
+    "A": "None",
+    "B": "One",
+    "C": "Three",
+    "D": "Two",
+    "E": "Four"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (27-31): Study the following information and answer the questions given below.\nEight persons from A to H have joined different offices in different months i.e., June, July, August and\nSeptember in the same year. They have joined on either 9th or 15th of the month. Only one person has\njoined the office on the given date. At most three and at least one person joined after C. A joined on 9th July.\nThree persons joined between H and D. B joined just before H but both joined in different months. E is the\n2nd person to join after G.",
+   "explanation": "At most three and at least one person joined after C. A joined on 9th\nThree persons joined between H and D. B joined just before H but bo\ncase 1 is cancelled as there is no place left for D as per the condition.\nE is the 2nd person to join after G, so case 2 is cancelled here because\nthis condition.\nWe know, F is one of the persons thus the final arrangement is: -\nJuly. There are three possible cases:-\noth joined in different months. Here,\nthere is no place for E and G as per\nNo one remains at the same position."
+  },
+  {
+   "id": "2022-q29",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Four of the following five are alike in a cert\none that doesn’t belong to that group?",
+   "options": {
+    "A": "H",
+    "B": "A",
+    "C": "F",
+    "D": "D",
+    "E": "C"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (27-31): Study the following information and answer the questions given below.\nEight persons from A to H have joined different offices in different months i.e., June, July, August and\nSeptember in the same year. They have joined on either 9th or 15th of the month. Only one person has\njoined the office on the given date. At most three and at least one person joined after C. A joined on 9th July.\nThree persons joined between H and D. B joined just before H but both joined in different months. E is the\n2nd person to join after G.",
+   "explanation": "At most three and at least one person joined after C. A joined on 9th\nThree persons joined between H and D. B joined just before H but bo\ncase 1 is cancelled as there is no place left for D as per the condition.\nE is the 2nd person to join after G, so case 2 is cancelled here because\nthis condition.\nJuly. There are three possible cases:-\noth joined in different months. Here,\nthere is no place for E and G as per\nWe know, F is one of the persons thus the final arrangement is: -\nExcept F, all of them joined on 9th of different month."
+  },
+  {
+   "id": "2022-q30",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Who among the following person joined on",
+   "options": {
+    "A": "H",
+    "B": "B",
+    "C": "E",
+    "D": "D",
+    "E": "F"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (27-31): Study the following information and answer the questions given below.\nEight persons from A to H have joined different offices in different months i.e., June, July, August and\nSeptember in the same year. They have joined on either 9th or 15th of the month. Only one person has\njoined the office on the given date. At most three and at least one person joined after C. A joined on 9th July.\nThree persons joined between H and D. B joined just before H but both joined in different months. E is the\n2nd person to join after G.",
+   "explanation": "At most three and at least one person joined after C. A joined on 9th\nThree persons joined between H and D. B joined just before H but bo\ncase 1 is cancelled as there is no place left for D as per the condition.\nE is the 2nd person to join after G, so case 2 is cancelled here because\nthis condition.\nJuly. There are three possible cases:-\noth joined in different months. Here,\nthere is no place for E and G as per\nWe know, F is one of the persons thus the final arrangement is: -\nF joined on 15th June."
+  },
+  {
+   "id": "2022-q31",
+   "section": "Reasoning Ability",
+   "topic": "Puzzle",
+   "question": "Number of persons joined between D and G\n___ and ___.",
+   "options": {
+    "A": "F, E",
+    "B": "B, C",
+    "C": "A, C",
+    "D": "F, C",
+    "E": "B, E"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (27-31): Study the following information and answer the questions given below.\nEight persons from A to H have joined different offices in different months i.e., June, July, August and\nSeptember in the same year. They have joined on either 9th or 15th of the month. Only one person has\njoined the office on the given date. At most three and at least one person joined after C. A joined on 9th July.\nThree persons joined between H and D. B joined just before H but both joined in different months. E is the\n2nd person to join after G.",
+   "explanation": "At most three and at least one person joined after C. A joined on 9th\nThree persons joined between H and D. B joined just before H but bo\ncase 1 is cancelled as there is no place left for D as per the condition.\nE is the 2nd person to join after G, so case 2 is cancelled here because\nthis condition.\nJuly. There are three possible cases:-\noth joined in different months. Here,\nthere is no place for E and G as per\nWe know, F is one of the persons thus the final arran\nNumber of persons joined between D and G is same"
+  },
+  {
+   "id": "2022-q32",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "What is the code for the word ‘’ Good’’?",
+   "options": {
+    "A": "ap",
+    "B": "js",
+    "C": "ar",
+    "D": "lc",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (32-35): Study the following informati\nIn a certain code language: -\n‘’Commitment to quality product’’ is coded as ‘’tc lc\n“Quality must to good’’ is coded as ‘’lc js ar ap’’\n‘’Good product quality maintained’’ is coded as ‘’ar\n“Commitment to quality” is coded as “tc lc js”"
+  },
+  {
+   "id": "2022-q33",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "What is the code for the word ‘’must’’?",
+   "options": {
+    "A": "ap",
+    "B": "ar",
+    "C": "js",
+    "D": "Either ap or js",
+    "E": "Either ap or ar\ntain way and hence form a group. Who among the\n15th June?\nis same as the number of persons joined between\nion carefully and answer the questions given below.\nbd js’’\nbd qy lc’’"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (32-35): Study the following informati\nIn a certain code language: -\n‘’Commitment to quality product’’ is coded as ‘’tc lc\n“Quality must to good’’ is coded as ‘’lc js ar ap’’\n‘’Good product quality maintained’’ is coded as ‘’ar\n“Commitment to quality” is coded as “tc lc js”"
+  },
+  {
+   "id": "2022-q34",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "Which of the following word is coded as “bd",
+   "options": {
+    "A": "Good",
+    "B": "To",
+    "C": "Quality",
+    "D": "Product",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (32-35): Study the following informati\nIn a certain code language: -\n‘’Commitment to quality product’’ is coded as ‘’tc lc\n“Quality must to good’’ is coded as ‘’lc js ar ap’’\n‘’Good product quality maintained’’ is coded as ‘’ar\n“Commitment to quality” is coded as “tc lc js”",
+   "explanation": "ngement is: -\nas the number of persons joined between F and C."
+  },
+  {
+   "id": "2022-q35",
+   "section": "Reasoning Ability",
+   "topic": "Coding-Decoding",
+   "question": "What is the code for the word ‘’Maintained",
+   "options": {
+    "A": "qy lc",
+    "B": "js bd",
+    "C": "ar lc",
+    "D": "None of these",
+    "E": "qy js"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (32-35): Study the following informati\nIn a certain code language: -\n‘’Commitment to quality product’’ is coded as ‘’tc lc\n“Quality must to good’’ is coded as ‘’lc js ar ap’’\n‘’Good product quality maintained’’ is coded as ‘’ar\n“Commitment to quality” is coded as “tc lc js”"
+  },
+  {
+   "id": "2022-q51",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "What is the difference between avera\ntogether?",
+   "options": {
+    "A": "1650",
+    "B": "2650",
+    "C": "1750",
+    "D": "2250",
+    "E": "2500"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (51-55): The table given below shows\nof two-wheelers and number of buses in three\nfollowing questions.\nNote: Each city has vehicles of only these three types\nthe information about the number of cars, number\ncities A, B and C. Study the table and answer the\ns."
+  },
+  {
+   "id": "2022-q52",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "What is the ratio of number of four w\nwheelers in city C?",
+   "options": {
+    "A": "3:8",
+    "B": "5:8",
+    "C": "4:7",
+    "D": "3:5",
+    "E": "5:7"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (51-55): The table given below shows\nof two-wheelers and number of buses in three\nfollowing questions.\nNote: Each city has vehicles of only these three types\nthe information about the number of cars, number\ncities A, B and C. Study the table and answer the\ns."
+  },
+  {
+   "id": "2022-q53",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "The number of cars in city B is what p\n(approximate value)",
+   "options": {
+    "A": "25%",
+    "B": "30%",
+    "C": "36%",
+    "D": "40%",
+    "E": "48%"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (51-55): The table given below shows\nof two-wheelers and number of buses in three\nfollowing questions.\nNote: Each city has vehicles of only these three types\nthe information about the number of cars, number\ncities A, B and C. Study the table and answer the\ns."
+  },
+  {
+   "id": "2022-q54",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "If 200 new buses are added in city C, th",
+   "options": {
+    "A": "10%",
+    "B": "23%",
+    "C": "25%",
+    "D": "20%",
+    "E": "15%"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (51-55): The table given below shows\nof two-wheelers and number of buses in three\nfollowing questions.\nNote: Each city has vehicles of only these three types\nthe information about the number of cars, number\ncities A, B and C. Study the table and answer the\ns."
+  },
+  {
+   "id": "2022-q55",
+   "section": "Quantitative Aptitude",
+   "topic": "Data Interpretation",
+   "question": "The number of two-wheelers in cities\nof four-wheelers (car + buses) in cities B &",
+   "options": {
+    "A": "7600",
+    "B": "5600",
+    "C": "8600",
+    "D": "8500",
+    "E": "8000"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (51-55): The table given below shows\nof two-wheelers and number of buses in three\nfollowing questions.\nNote: Each city has vehicles of only these three types\nthe information about the number of cars, number\ncities A, B and C. Study the table and answer the\ns."
+  },
+  {
+   "id": "2022-q56",
+   "section": "Quantitative Aptitude",
+   "topic": "Quadratic Equations",
+   "question": "age number of buses in city A & B together and B & C\nwheelers (buses + cars) in city A to the number of two\npercent of the total number of vehicles in the same city?\nhen find the new percentage of buses in city C?\nA & C together is how much less/more than the number\nC together?\nquestions, two equations (I) and (II) are given. Solve the",
+   "options": {
+    "A": "if x>y",
+    "B": "if x≥y",
+    "C": "if x<y",
+    "D": "if x ≤y",
+    "E": "if x = y or no relation can be established between x"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (56-60): In each of the following\nequations and mark the correct option:"
+  },
+  {
+   "id": "2022-q61",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A garden is in the form a rectangle having\nrespectively and the area of the garden is 3500m².",
+   "options": {
+    "A": "240 m",
+    "B": "140 m",
+    "C": "180 m",
+    "D": "290 m",
+    "E": "320 m\nand y.\nand y.\nand y.\nand y.\nand y.\nits side (length and breadth) in the ratio 7:5\nThen find the perimeter of the garden."
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q62",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Average of eight numbers is 40 and average of first two numbers is 25. If the average of last\nfour number is 40, then find the sum of third and fourth number?",
+   "options": {
+    "A": "120",
+    "B": "110",
+    "C": "100",
+    "D": "90",
+    "E": "130"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q63",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "8 men and 5 women together can complete the work in 5 days and 4 men and 4 women can\ncomplete the work in 8 days. In how many days 2 men and 2 women can complete the work?",
+   "options": {
+    "A": "18 days",
+    "B": "8 days",
+    "C": "12 days",
+    "D": "16 days",
+    "E": "17 days"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q64",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "P, Q, and R started the business with the investment Rs.20,000, Rs. 25,000 and Rs.30,000\nrespectively. After 4 months P invested Rs.4,000 more and Q invested Rs. 3,000 more. At the end of\nthe year profit earned by Q is Rs. 3,240. Then find the amount earned by R.",
+   "options": {
+    "A": "Rs 3,500",
+    "B": "Rs 2,700",
+    "C": "Rs 3,600",
+    "D": "Rs 2,200",
+    "E": "Rs 4,500"
+   },
+   "correctAnswer": "C",
+   "explanation": "= Profit share ratio of P, Q and R\n= 20,000 x 4+24,000 x 8 : 25,000 x 4 +28,000 x 8 :\n= 68:81:90\n= 68u:81u:90u\n81u=3240\n1u = 40\nAmount earned by R = 90u = 90 x 40 = Rs.3600\n30,000 x 12"
+  },
+  {
+   "id": "2022-q65",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A boy is walking at a speed of 10 km/h along a railway track. If he is 800 m ahead of the train\nwhich is 400 m long and runs at a speed of 160 km/h in the same direction, then what is the time\nrequired to pass a boy?",
+   "options": {
+    "A": "15.2 sec",
+    "B": "18.3 sec",
+    "C": "12.5 sec",
+    "D": "28.8 sec",
+    "E": "8.6 sec"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q66",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Three pipes A, B and C are opened to fill a tank such that B and C can fill the tank alone 18\nhours and 12 hours respectively and pipe A can empty it 15 hours. If after 5 hours pipe A is closed,\nthen in how many hours the remaining tank will be filled?",
+   "options": {
+    "A": "None of these",
+    "B": "2 hours 50 min.",
+    "C": "1hours 45 min.",
+    "D": "1 hours 15 min.",
+    "E": "4 hours 36 min."
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2022-q67",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Neeraj buys an article for Rs. 3,000. He sold it at profit 20% & get some money and from that\nmoney he buys an article and got 25% loss. What was the profit / loss he got from the transaction?",
+   "options": {
+    "A": "Rs. 500 profits",
+    "B": "Rs. 300 losses",
+    "C": "Rs.300 profit",
+    "D": "Rs. 500 losses",
+    "E": "Neither profit nor loss"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q68",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "In an election between 2 candidates. If 10% of voter didn’t vote and 15% vote are declared\ninvalid out of total voters and the winner get 60% of the valid votes and gets 180 votes, then find\nthe no. of voters in the voting list.",
+   "options": {
+    "A": "400",
+    "B": "410",
+    "C": "435",
+    "D": "475",
+    "E": "480"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2022-q69",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A boat can travel with 60 km along the flow of a river in 6 hours. If it takes 10 hours to return\nthe same distance, then what is the speed of the flow of the river?",
+   "options": {
+    "A": "3.5 km/h",
+    "B": "2 km/h",
+    "C": "4 km/h",
+    "D": "1 km/h",
+    "E": "0.5 km/h"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2022-q70",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A mixture of milk and water containing 40 liters of water and y liters of milk. If 50 liters milk\nis added to the mixture. Then the ratio of milk and water in the resultant mixture become 3:2. Then\nfind the value of y?",
+   "options": {
+    "A": "5 liters",
+    "B": "15 liters",
+    "C": "25 liters",
+    "D": "10 liters",
+    "E": "20 liters"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2022-q71",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "How does technology play an important role in an economy?",
+   "options": {
+    "A": "Technology makes all economic transactions cost-efficient by including fewer resources",
+    "B": "Work can be done in a simple way and within less time using technology",
+    "C": "Technology helps to keep all necessary economic data and information for long term thus making\noperation hassle free",
+    "D": "Technology opens up new horizons in all fields of knowledge in economics",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nThe era of 21st century is often regarded as an era of technology. Technology, today, plays a very important\nrole in our life. It is seen as a basis of growth of an economy. An economy which is poor in technology can\nnever grow in today’s______________. This is because technology makes our work much easier and less time\nconsuming. The impact of technology can be felt in every possible field one such field is Education.\nAccording to the latest insights as to how exactly modern students of today prefer to use technology and\nhow does their learning get an impact if they use technology, it was revealed that the use of modern\nequipment technology and tools, the learning and interactivity of students increases. They also find it much\nmore interactive, as well as full of interesting areas, when aided by technology. The transfer of knowledge\nbecomes very easy and convenient, as well as effective. What this means is, that our minds now tend to\nwork faster when assisted with the use of modern technology, be it any part of life, here we talk about\neducation. The reliance and dependence of such an innovation, that simply makes life an easy, smooth\njourney is completely unavoidable these days even in schools, universities and colleges.\nStudents today can make use of technology in the following ways: Internet connection and round the clock\nconnectivity. The internet has grown in importance by many folds, over the process of decade. Its\nimportance in the education world can now never be undermined. Despite the chances of fraud and\ndrawbacks, the use of the internet is like a blessing for students. Today, the internet is something that is\npresent in almost everything we use. From television to gaming consoles, and our phones, the internet is\nliterally everywhere. The use of the internet allows students to find amazing convenience, they can find\nvarious kinds of help, tutorials and other kinds of assisting material which could be used to academically\nimprove and enhance their learning. Visual images always have a strong appeal compared to words.\nUsing projectors and visuals to aid in learning is another form of great technological use. Top institutions\naround the world, now rely on the use of amazing PowerPoint presentations and projections in order to\nkeep the learning interactive and interesting. Technological use such as projectors within the schools and\ncolleges can take the interaction and interest levels right up and also improve motivation. Students like to\nsee appealing visuals and something that entices them to think rather than just reading words. This way\nlearning part also becomes pretty efficient when it comes to technology.",
+   "explanation": "To validate the answer refer to the first paragraph which mentions,” This is because technology makes\nour work much easier and less time consuming.”"
+  },
+  {
+   "id": "2022-q72",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is/are the impression(s) of technology in the education field?",
+   "options": {
+    "A": "Providing education becomes facile as well as effective using technology",
+    "B": "Technology impels our minds to work faster",
+    "C": "Technology makes students inclined to many interesting areas",
+    "D": "Students’ learning and interactivity increase when they use technology",
+    "E": "All of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nThe era of 21st century is often regarded as an era of technology. Technology, today, plays a very important\nrole in our life. It is seen as a basis of growth of an economy. An economy which is poor in technology can\nnever grow in today’s______________. This is because technology makes our work much easier and less time\nconsuming. The impact of technology can be felt in every possible field one such field is Education.\nAccording to the latest insights as to how exactly modern students of today prefer to use technology and\nhow does their learning get an impact if they use technology, it was revealed that the use of modern\nequipment technology and tools, the learning and interactivity of students increases. They also find it much\nmore interactive, as well as full of interesting areas, when aided by technology. The transfer of knowledge\nbecomes very easy and convenient, as well as effective. What this means is, that our minds now tend to\nwork faster when assisted with the use of modern technology, be it any part of life, here we talk about\neducation. The reliance and dependence of such an innovation, that simply makes life an easy, smooth\njourney is completely unavoidable these days even in schools, universities and colleges.\nStudents today can make use of technology in the following ways: Internet connection and round the clock\nconnectivity. The internet has grown in importance by many folds, over the process of decade. Its\nimportance in the education world can now never be undermined. Despite the chances of fraud and\ndrawbacks, the use of the internet is like a blessing for students. Today, the internet is something that is\npresent in almost everything we use. From television to gaming consoles, and our phones, the internet is\nliterally everywhere. The use of the internet allows students to find amazing convenience, they can find\nvarious kinds of help, tutorials and other kinds of assisting material which could be used to academically\nimprove and enhance their learning. Visual images always have a strong appeal compared to words.\nUsing projectors and visuals to aid in learning is another form of great technological use. Top institutions\naround the world, now rely on the use of amazing PowerPoint presentations and projections in order to\nkeep the learning interactive and interesting. Technological use such as projectors within the schools and\ncolleges can take the interaction and interest levels right up and also improve motivation. Students like to\nsee appealing visuals and something that entices them to think rather than just reading words. This way\nlearning part also becomes pretty efficient when it comes to technology.",
+   "explanation": "To validate the answer, refer to the first paragraph which mentions,” According to the latest insights as\nto how exactly modern………………………. What this means is, that our minds now tend to work faster when\nassisted with the use of modern technology, be it any part of life, here we talk about education..”"
+  },
+  {
+   "id": "2022-q73",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "In what way(s) internet helps students in their activities?",
+   "options": {
+    "A": "Visualization of images helps students in better learning and understanding",
+    "B": "Internet is a means for students to get study notes which increase their learning",
+    "C": "Through the online study materials internet brings convenience in students’ life.",
+    "D": "Only (a) and (c)",
+    "E": "All of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nThe era of 21st century is often regarded as an era of technology. Technology, today, plays a very important\nrole in our life. It is seen as a basis of growth of an economy. An economy which is poor in technology can\nnever grow in today’s______________. This is because technology makes our work much easier and less time\nconsuming. The impact of technology can be felt in every possible field one such field is Education.\nAccording to the latest insights as to how exactly modern students of today prefer to use technology and\nhow does their learning get an impact if they use technology, it was revealed that the use of modern\nequipment technology and tools, the learning and interactivity of students increases. They also find it much\nmore interactive, as well as full of interesting areas, when aided by technology. The transfer of knowledge\nbecomes very easy and convenient, as well as effective. What this means is, that our minds now tend to\nwork faster when assisted with the use of modern technology, be it any part of life, here we talk about\neducation. The reliance and dependence of such an innovation, that simply makes life an easy, smooth\njourney is completely unavoidable these days even in schools, universities and colleges.\nStudents today can make use of technology in the following ways: Internet connection and round the clock\nconnectivity. The internet has grown in importance by many folds, over the process of decade. Its\nimportance in the education world can now never be undermined. Despite the chances of fraud and\ndrawbacks, the use of the internet is like a blessing for students. Today, the internet is something that is\npresent in almost everything we use. From television to gaming consoles, and our phones, the internet is\nliterally everywhere. The use of the internet allows students to find amazing convenience, they can find\nvarious kinds of help, tutorials and other kinds of assisting material which could be used to academically\nimprove and enhance their learning. Visual images always have a strong appeal compared to words.\nUsing projectors and visuals to aid in learning is another form of great technological use. Top institutions\naround the world, now rely on the use of amazing PowerPoint presentations and projections in order to\nkeep the learning interactive and interesting. Technological use such as projectors within the schools and\ncolleges can take the interaction and interest levels right up and also improve motivation. Students like to\nsee appealing visuals and something that entices them to think rather than just reading words. This way\nlearning part also becomes pretty efficient when it comes to technology.",
+   "explanation": "Refer to the second paragraph which mentions,” The use of the internet allows students to find amazing\nconvenience, they can find various kinds of help, tutorials and other kinds of assisting material which could\nbe used to academically improve and enhance their learning. Visual images always have a strong appeal\ncompared to words.”"
+  },
+  {
+   "id": "2022-q74",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why many institutions are preferring PPT for learning?",
+   "options": {
+    "A": "PowerPoint presentation is economical because it can be used many times unlike books",
+    "B": "Elite institutions are making learning engrossing and interactive for students",
+    "C": "They are trying to make learning accessible in rural and outskirts areas through PPT",
+    "D": "Because PowerPoint presentation is a great way to save trees throughout the world",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nThe era of 21st century is often regarded as an era of technology. Technology, today, plays a very important\nrole in our life. It is seen as a basis of growth of an economy. An economy which is poor in technology can\nnever grow in today’s______________. This is because technology makes our work much easier and less time\nconsuming. The impact of technology can be felt in every possible field one such field is Education.\nAccording to the latest insights as to how exactly modern students of today prefer to use technology and\nhow does their learning get an impact if they use technology, it was revealed that the use of modern\nequipment technology and tools, the learning and interactivity of students increases. They also find it much\nmore interactive, as well as full of interesting areas, when aided by technology. The transfer of knowledge\nbecomes very easy and convenient, as well as effective. What this means is, that our minds now tend to\nwork faster when assisted with the use of modern technology, be it any part of life, here we talk about\neducation. The reliance and dependence of such an innovation, that simply makes life an easy, smooth\njourney is completely unavoidable these days even in schools, universities and colleges.\nStudents today can make use of technology in the following ways: Internet connection and round the clock\nconnectivity. The internet has grown in importance by many folds, over the process of decade. Its\nimportance in the education world can now never be undermined. Despite the chances of fraud and\ndrawbacks, the use of the internet is like a blessing for students. Today, the internet is something that is\npresent in almost everything we use. From television to gaming consoles, and our phones, the internet is\nliterally everywhere. The use of the internet allows students to find amazing convenience, they can find\nvarious kinds of help, tutorials and other kinds of assisting material which could be used to academically\nimprove and enhance their learning. Visual images always have a strong appeal compared to words.\nUsing projectors and visuals to aid in learning is another form of great technological use. Top institutions\naround the world, now rely on the use of amazing PowerPoint presentations and projections in order to\nkeep the learning interactive and interesting. Technological use such as projectors within the schools and\ncolleges can take the interaction and interest levels right up and also improve motivation. Students like to\nsee appealing visuals and something that entices them to think rather than just reading words. This way\nlearning part also becomes pretty efficient when it comes to technology.",
+   "explanation": "Refer to the last paragraph which mentions,” Top institutions around the world, now rely on the use of\namazing PowerPoint presentations and projections in order to keep the learning interactive and\ninteresting.”"
+  },
+  {
+   "id": "2022-q75",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why does the author mention that technology is making the learning part also efficient?",
+   "options": {
+    "A": "For the reason that students can approach many teachers and institutions simultaneously using\ntechnology",
+    "B": "Since lockdown restricted students to their homes, technology emerged as a new medium of learning",
+    "C": "Because students can use search engines using technology for further information on the subject-matter",
+    "D": "Because students are looking forward to the way which persuades them to ponder\ninstead of just reading",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nThe era of 21st century is often regarded as an era of technology. Technology, today, plays a very important\nrole in our life. It is seen as a basis of growth of an economy. An economy which is poor in technology can\nnever grow in today’s______________. This is because technology makes our work much easier and less time\nconsuming. The impact of technology can be felt in every possible field one such field is Education.\nAccording to the latest insights as to how exactly modern students of today prefer to use technology and\nhow does their learning get an impact if they use technology, it was revealed that the use of modern\nequipment technology and tools, the learning and interactivity of students increases. They also find it much\nmore interactive, as well as full of interesting areas, when aided by technology. The transfer of knowledge\nbecomes very easy and convenient, as well as effective. What this means is, that our minds now tend to\nwork faster when assisted with the use of modern technology, be it any part of life, here we talk about\neducation. The reliance and dependence of such an innovation, that simply makes life an easy, smooth\njourney is completely unavoidable these days even in schools, universities and colleges.\nStudents today can make use of technology in the following ways: Internet connection and round the clock\nconnectivity. The internet has grown in importance by many folds, over the process of decade. Its\nimportance in the education world can now never be undermined. Despite the chances of fraud and\ndrawbacks, the use of the internet is like a blessing for students. Today, the internet is something that is\npresent in almost everything we use. From television to gaming consoles, and our phones, the internet is\nliterally everywhere. The use of the internet allows students to find amazing convenience, they can find\nvarious kinds of help, tutorials and other kinds of assisting material which could be used to academically\nimprove and enhance their learning. Visual images always have a strong appeal compared to words.\nUsing projectors and visuals to aid in learning is another form of great technological use. Top institutions\naround the world, now rely on the use of amazing PowerPoint presentations and projections in order to\nkeep the learning interactive and interesting. Technological use such as projectors within the schools and\ncolleges can take the interaction and interest levels right up and also improve motivation. Students like to\nsee appealing visuals and something that entices them to think rather than just reading words. This way\nlearning part also becomes pretty efficient when it comes to technology.",
+   "explanation": "Refer to the last paragraph which mentions,” Students like to see appealing visuals and something that\nentices them to think rather than just reading words. This way learning part also becomes pretty efficient\nwhen it comes to technology.”"
+  },
+  {
+   "id": "2022-q76",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following statements is/are NOT TRUE as per the passage?\n(i) With the assistance of modern technology, human brains work faster\n(ii) The emergence of the era of technology was witnessed in the 19th century\n(iii) Students can avail of internet connection 24*7 whenever they want",
+   "options": {
+    "A": "Both (i) & (iii)",
+    "B": "Only (ii)",
+    "C": "Both (ii) & (iii)",
+    "D": "Only (iii)",
+    "E": "Only (i)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nThe era of 21st century is often regarded as an era of technology. Technology, today, plays a very important\nrole in our life. It is seen as a basis of growth of an economy. An economy which is poor in technology can\nnever grow in today’s______________. This is because technology makes our work much easier and less time\nconsuming. The impact of technology can be felt in every possible field one such field is Education.\nAccording to the latest insights as to how exactly modern students of today prefer to use technology and\nhow does their learning get an impact if they use technology, it was revealed that the use of modern\nequipment technology and tools, the learning and interactivity of students increases. They also find it much\nmore interactive, as well as full of interesting areas, when aided by technology. The transfer of knowledge\nbecomes very easy and convenient, as well as effective. What this means is, that our minds now tend to\nwork faster when assisted with the use of modern technology, be it any part of life, here we talk about\neducation. The reliance and dependence of such an innovation, that simply makes life an easy, smooth\njourney is completely unavoidable these days even in schools, universities and colleges.\nStudents today can make use of technology in the following ways: Internet connection and round the clock\nconnectivity. The internet has grown in importance by many folds, over the process of decade. Its\nimportance in the education world can now never be undermined. Despite the chances of fraud and\ndrawbacks, the use of the internet is like a blessing for students. Today, the internet is something that is\npresent in almost everything we use. From television to gaming consoles, and our phones, the internet is\nliterally everywhere. The use of the internet allows students to find amazing convenience, they can find\nvarious kinds of help, tutorials and other kinds of assisting material which could be used to academically\nimprove and enhance their learning. Visual images always have a strong appeal compared to words.\nUsing projectors and visuals to aid in learning is another form of great technological use. Top institutions\naround the world, now rely on the use of amazing PowerPoint presentations and projections in order to\nkeep the learning interactive and interesting. Technological use such as projectors within the schools and\ncolleges can take the interaction and interest levels right up and also improve motivation. Students like to\nsee appealing visuals and something that entices them to think rather than just reading words. This way\nlearning part also becomes pretty efficient when it comes to technology.",
+   "explanation": "Both statements (i) and (iii) are true while statement (ii) is incorrect.\nFor statement (i), refer to the first paragraph which mentions,” What this means is, that our minds now\ntend to work faster when assisted with the use of modern technology, be it any part of life, here we talk\nabout education”\nFor statement (ii), refer to the first paragraph which mentions,” The era of 21st century is often regarded\nas an era of technology.”\nFor statement (iii), refer to the second paragraph which mentions,” Students today can make use of\ntechnology in the following ways: Internet connection and round the clock connectivity.”"
+  },
+  {
+   "id": "2022-q77",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words is the most suitable word for the given blank in the paragraph?",
+   "options": {
+    "A": "vindication",
+    "B": "scenario",
+    "C": "copious",
+    "D": "repulsive",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nThe era of 21st century is often regarded as an era of technology. Technology, today, plays a very important\nrole in our life. It is seen as a basis of growth of an economy. An economy which is poor in technology can\nnever grow in today’s______________. This is because technology makes our work much easier and less time\nconsuming. The impact of technology can be felt in every possible field one such field is Education.\nAccording to the latest insights as to how exactly modern students of today prefer to use technology and\nhow does their learning get an impact if they use technology, it was revealed that the use of modern\nequipment technology and tools, the learning and interactivity of students increases. They also find it much\nmore interactive, as well as full of interesting areas, when aided by technology. The transfer of knowledge\nbecomes very easy and convenient, as well as effective. What this means is, that our minds now tend to\nwork faster when assisted with the use of modern technology, be it any part of life, here we talk about\neducation. The reliance and dependence of such an innovation, that simply makes life an easy, smooth\njourney is completely unavoidable these days even in schools, universities and colleges.\nStudents today can make use of technology in the following ways: Internet connection and round the clock\nconnectivity. The internet has grown in importance by many folds, over the process of decade. Its\nimportance in the education world can now never be undermined. Despite the chances of fraud and\ndrawbacks, the use of the internet is like a blessing for students. Today, the internet is something that is\npresent in almost everything we use. From television to gaming consoles, and our phones, the internet is\nliterally everywhere. The use of the internet allows students to find amazing convenience, they can find\nvarious kinds of help, tutorials and other kinds of assisting material which could be used to academically\nimprove and enhance their learning. Visual images always have a strong appeal compared to words.\nUsing projectors and visuals to aid in learning is another form of great technological use. Top institutions\naround the world, now rely on the use of amazing PowerPoint presentations and projections in order to\nkeep the learning interactive and interesting. Technological use such as projectors within the schools and\ncolleges can take the interaction and interest levels right up and also improve motivation. Students like to\nsee appealing visuals and something that entices them to think rather than just reading words. This way\nlearning part also becomes pretty efficient when it comes to technology.",
+   "explanation": "The correct word for the given blank is ‘scenario’\nvindication means the action of clearing someone of blame or suspicion.\nscenario means a written outline of a film, novel, or stage work giving details of the plot and individual\nscenes.\ncopious means abundant in supply or quantity.\nrepulsive means arousing intense distaste or disgust."
+  },
+  {
+   "id": "2022-q78",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words is an antonym of ‘Innovation’ given in the passage?",
+   "options": {
+    "A": "forge",
+    "B": "tradition",
+    "C": "rebuke",
+    "D": "sullen",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nThe era of 21st century is often regarded as an era of technology. Technology, today, plays a very important\nrole in our life. It is seen as a basis of growth of an economy. An economy which is poor in technology can\nnever grow in today’s______________. This is because technology makes our work much easier and less time\nconsuming. The impact of technology can be felt in every possible field one such field is Education.\nAccording to the latest insights as to how exactly modern students of today prefer to use technology and\nhow does their learning get an impact if they use technology, it was revealed that the use of modern\nequipment technology and tools, the learning and interactivity of students increases. They also find it much\nmore interactive, as well as full of interesting areas, when aided by technology. The transfer of knowledge\nbecomes very easy and convenient, as well as effective. What this means is, that our minds now tend to\nwork faster when assisted with the use of modern technology, be it any part of life, here we talk about\neducation. The reliance and dependence of such an innovation, that simply makes life an easy, smooth\njourney is completely unavoidable these days even in schools, universities and colleges.\nStudents today can make use of technology in the following ways: Internet connection and round the clock\nconnectivity. The internet has grown in importance by many folds, over the process of decade. Its\nimportance in the education world can now never be undermined. Despite the chances of fraud and\ndrawbacks, the use of the internet is like a blessing for students. Today, the internet is something that is\npresent in almost everything we use. From television to gaming consoles, and our phones, the internet is\nliterally everywhere. The use of the internet allows students to find amazing convenience, they can find\nvarious kinds of help, tutorials and other kinds of assisting material which could be used to academically\nimprove and enhance their learning. Visual images always have a strong appeal compared to words.\nUsing projectors and visuals to aid in learning is another form of great technological use. Top institutions\naround the world, now rely on the use of amazing PowerPoint presentations and projections in order to\nkeep the learning interactive and interesting. Technological use such as projectors within the schools and\ncolleges can take the interaction and interest levels right up and also improve motivation. Students like to\nsee appealing visuals and something that entices them to think rather than just reading words. This way\nlearning part also becomes pretty efficient when it comes to technology.",
+   "explanation": "‘Tradition’ is an antonym of ‘innovation’\ninnovation means a new method, idea, product, etc.\nforge means make or shape (a metal object) by heating it in a fire or furnace and hammering it.\ntradition means a long-established custom or belief that has been passed on from one generation to\nanother.\nrebuke means express sharp disapproval or criticism of (someone) because of their behaviour or action\nsullen means bad-tempered and sulky."
+  },
+  {
+   "id": "2022-q79",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "A phrase is given in bold in the passage. Find out which of the following words can be used as\na one-word substitution of the given phrase?",
+   "options": {
+    "A": "pansophist",
+    "B": "omnipresent",
+    "C": "omnipotent",
+    "D": "omniscient",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (71-79): Read the given passage carefully and answer the following questions. Certain\nparts have been highlighted to help answer the questions.\nThe era of 21st century is often regarded as an era of technology. Technology, today, plays a very important\nrole in our life. It is seen as a basis of growth of an economy. An economy which is poor in technology can\nnever grow in today’s______________. This is because technology makes our work much easier and less time\nconsuming. The impact of technology can be felt in every possible field one such field is Education.\nAccording to the latest insights as to how exactly modern students of today prefer to use technology and\nhow does their learning get an impact if they use technology, it was revealed that the use of modern\nequipment technology and tools, the learning and interactivity of students increases. They also find it much\nmore interactive, as well as full of interesting areas, when aided by technology. The transfer of knowledge\nbecomes very easy and convenient, as well as effective. What this means is, that our minds now tend to\nwork faster when assisted with the use of modern technology, be it any part of life, here we talk about\neducation. The reliance and dependence of such an innovation, that simply makes life an easy, smooth\njourney is completely unavoidable these days even in schools, universities and colleges.\nStudents today can make use of technology in the following ways: Internet connection and round the clock\nconnectivity. The internet has grown in importance by many folds, over the process of decade. Its\nimportance in the education world can now never be undermined. Despite the chances of fraud and\ndrawbacks, the use of the internet is like a blessing for students. Today, the internet is something that is\npresent in almost everything we use. From television to gaming consoles, and our phones, the internet is\nliterally everywhere. The use of the internet allows students to find amazing convenience, they can find\nvarious kinds of help, tutorials and other kinds of assisting material which could be used to academically\nimprove and enhance their learning. Visual images always have a strong appeal compared to words.\nUsing projectors and visuals to aid in learning is another form of great technological use. Top institutions\naround the world, now rely on the use of amazing PowerPoint presentations and projections in order to\nkeep the learning interactive and interesting. Technological use such as projectors within the schools and\ncolleges can take the interaction and interest levels right up and also improve motivation. Students like to\nsee appealing visuals and something that entices them to think rather than just reading words. This way\nlearning part also becomes pretty efficient when it comes to technology.",
+   "explanation": "The correct word which can be used as a one-word substitution of the phrase is ‘omnipresent’ which\nmeans widely or constantly encountered; widespread.\npansophist means one claiming or pretending to universal knowledge.\nomnipotent means (of a deity) having unlimited power.\nomniscient means knowing everything."
+  },
+  {
+   "id": "2022-q80",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "If a theft has been commit (A)/ in a nationalised bank, (B)/ the local police station (C)/ will\nfirst investigate the crime (D)/ No Error (E)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (80-84): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The letter of that part is the answer.\nIf there is no error, then choose option “No error” as your answer choice. (Ignore errors of\npunctuation, if any.)",
+   "explanation": "The error lies in part (A). The sentence should follow the syntax of passive voice. Hence the correct\npassive voice structure of a sentence in present perfect tense is ‘has/have+ been + v3’. Therefore ‘commit’\nshould be ‘committed’."
+  },
+  {
+   "id": "2022-q81",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "State is already able (A)/ to provide mostly health services (B)/ in the public sector (C)/ with\ngood effect (D)/ No Error (E)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (80-84): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The letter of that part is the answer.\nIf there is no error, then choose option “No error” as your answer choice. (Ignore errors of\npunctuation, if any.)",
+   "explanation": "The error lies in past (B). Here ‘mostly’ (adverb) should be replaced with ‘most’ (determiner) to modify\nnoun ‘health services’"
+  },
+  {
+   "id": "2022-q82",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "The merger of services provide (A)/ an opportunity to redesign the training (B)/ for newly\nrecruited (C)/ officers to make them future ready (D)/ No Error (E)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (80-84): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The letter of that part is the answer.\nIf there is no error, then choose option “No error” as your answer choice. (Ignore errors of\npunctuation, if any.)",
+   "explanation": "The error lies in past (A). Here verb ‘provide’ should be replaced with ‘provides’ as we need singular\nverb here for the noun ‘merger’."
+  },
+  {
+   "id": "2022-q83",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "The pandemic has impacted (A)/ many young children across India (B)/due to the sporadic\nclosure (C)/ of Anganwadi centers and private schools (D)/ No Error (E)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (80-84): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The letter of that part is the answer.\nIf there is no error, then choose option “No error” as your answer choice. (Ignore errors of\npunctuation, if any.)",
+   "explanation": "The given sentence is error-free."
+  },
+  {
+   "id": "2022-q84",
+   "section": "English Language",
+   "topic": "Error Spotting",
+   "question": "There are different (A)/ kind of software (B)/ licenses that allow (C)/ free use of software (D)/\nNo Error (E)",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "C",
+    "D": "D",
+    "E": "No Error"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (80-84): Read each sentence to find out whether there is any grammatical or idiomatic\nerror in it. The error, if any, will be in one part of the sentence. The letter of that part is the answer.\nIf there is no error, then choose option “No error” as your answer choice. (Ignore errors of\npunctuation, if any.)",
+   "explanation": "The error is in part (B). Here ‘kind’ should be ‘kinds’ because the word ‘different’ indicates plural noun."
+  },
+  {
+   "id": "2022-q85",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "City life is very modern life. There are many luxuries and comfortable intensities (85) in the city’s\nlife. The city is the most charming place that beat (86) people from rural areas. In the city, many people live\ncomfortably because of cultural, economic, and commercial facilities. Lifestyle in the town attracts people\nto mitigate (87) from rural to urban life.\nThis is because when you live in the city, you have easy excess (88) to social amenities, entertainment\nfacilities, and excellent infrastructure. The charm of city life is the major reason for the top level of migration\nfrom rural areas. However, expelling (89) to what people believe, living in the city has its pros and cons.\nUndoubtedly, life in a large city is lovely to see, but the negative side behind it is much more terrifying. The\nnoise and bustle, smoke and dust, the air of haste and anxiety aids (90) the city life. A man living in the city\nlife the most unpleasant. Accustomed to all his days, to quickly take his own life, he feels a stranger. He loses\nhis hearing in constant noise and senses high voltage.",
+   "options": {
+    "A": "revival",
+    "B": "seizure",
+    "C": "amenities",
+    "D": "ruinous",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (85-90): In the following passage, there are some highlighted words, each of which has\nbeen numbered. The highlighted words may or may not be used correctly in the given passage.\nAgainst each number, four options are given. Find the most appropriate word from the given options\nwhich could replace the highlighted word. If the highlighted word has been used correctly then ‘No\nreplacement required’ will be your right answer choice.",
+   "explanation": "The given sentence is talking about comfortable facilities available in the city’s life. Therefore, the\nheighted word is incorrect and its correct replacement is ‘amenities’.\nintensities mean the measurable amount of a property, such as force, brightness, or a magnetic field.\namenities means a desirable or useful feature or facility of a building or place.\nrevival means an improvement in the condition, strength, or fortunes of someone or something.\nseizure means the action of capturing someone or something using force.\nruinous means disastrous or destructive."
+  },
+  {
+   "id": "2022-q86",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "City life is very modern life. There are many luxuries and comfortable intensities (85) in the city’s\nlife. The city is the most charming place that beat (86) people from rural areas. In the city, many people live\ncomfortably because of cultural, economic, and commercial facilities. Lifestyle in the town attracts people\nto mitigate (87) from rural to urban life.\nThis is because when you live in the city, you have easy excess (88) to social amenities, entertainment\nfacilities, and excellent infrastructure. The charm of city life is the major reason for the top level of migration\nfrom rural areas. However, expelling (89) to what people believe, living in the city has its pros and cons.\nUndoubtedly, life in a large city is lovely to see, but the negative side behind it is much more terrifying. The\nnoise and bustle, smoke and dust, the air of haste and anxiety aids (90) the city life. A man living in the city\nlife the most unpleasant. Accustomed to all his days, to quickly take his own life, he feels a stranger. He loses\nhis hearing in constant noise and senses high voltage.",
+   "options": {
+    "A": "attracts",
+    "B": "appalls",
+    "C": "invasions",
+    "D": "dissipates",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (85-90): In the following passage, there are some highlighted words, each of which has\nbeen numbered. The highlighted words may or may not be used correctly in the given passage.\nAgainst each number, four options are given. Find the most appropriate word from the given options\nwhich could replace the highlighted word. If the highlighted word has been used correctly then ‘No\nreplacement required’ will be your right answer choice.",
+   "explanation": "The given sentence is talking about the city which is a charming place and attracts many people from\nrural areas. Therefore, the highlighted word is incorrect and its correct replacement is ‘attracts’\nbeat means strike (an object) repeatedly so as to make a noise.\nappalls means greatly dismay or horrify.\ninvasions mean an instance of invading a country or region with an armed force.\ndissipates means disappear or cause to disappear"
+  },
+  {
+   "id": "2022-q87",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "City life is very modern life. There are many luxuries and comfortable intensities (85) in the city’s\nlife. The city is the most charming place that beat (86) people from rural areas. In the city, many people live\ncomfortably because of cultural, economic, and commercial facilities. Lifestyle in the town attracts people\nto mitigate (87) from rural to urban life.\nThis is because when you live in the city, you have easy excess (88) to social amenities, entertainment\nfacilities, and excellent infrastructure. The charm of city life is the major reason for the top level of migration\nfrom rural areas. However, expelling (89) to what people believe, living in the city has its pros and cons.\nUndoubtedly, life in a large city is lovely to see, but the negative side behind it is much more terrifying. The\nnoise and bustle, smoke and dust, the air of haste and anxiety aids (90) the city life. A man living in the city\nlife the most unpleasant. Accustomed to all his days, to quickly take his own life, he feels a stranger. He loses\nhis hearing in constant noise and senses high voltage.",
+   "options": {
+    "A": "assent",
+    "B": "migrate",
+    "C": "imperils",
+    "D": "conveys",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (85-90): In the following passage, there are some highlighted words, each of which has\nbeen numbered. The highlighted words may or may not be used correctly in the given passage.\nAgainst each number, four options are given. Find the most appropriate word from the given options\nwhich could replace the highlighted word. If the highlighted word has been used correctly then ‘No\nreplacement required’ will be your right answer choice.",
+   "explanation": "The given sentence is talking about lifestyle of towns which attracts people to move from rural to urban\nareas. Therefore the highlighted word is incorrect and its correct replacement is ‘migrate’\nmitigate means make (something bad) less severe, serious, or painful.\nmigrate means move to a new area or country in order to find work or better living conditions.\nassent means the expression of approval or agreement.\nimperils means put at risk of being harmed, injured, or destroyed.\nconveys means make (an idea, impression, or feeling) known or understandable."
+  },
+  {
+   "id": "2022-q88",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "City life is very modern life. There are many luxuries and comfortable intensities (85) in the city’s\nlife. The city is the most charming place that beat (86) people from rural areas. In the city, many people live\ncomfortably because of cultural, economic, and commercial facilities. Lifestyle in the town attracts people\nto mitigate (87) from rural to urban life.\nThis is because when you live in the city, you have easy excess (88) to social amenities, entertainment\nfacilities, and excellent infrastructure. The charm of city life is the major reason for the top level of migration\nfrom rural areas. However, expelling (89) to what people believe, living in the city has its pros and cons.\nUndoubtedly, life in a large city is lovely to see, but the negative side behind it is much more terrifying. The\nnoise and bustle, smoke and dust, the air of haste and anxiety aids (90) the city life. A man living in the city\nlife the most unpleasant. Accustomed to all his days, to quickly take his own life, he feels a stranger. He loses\nhis hearing in constant noise and senses high voltage.",
+   "options": {
+    "A": "resolute",
+    "B": "perturb",
+    "C": "access",
+    "D": "outrage",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (85-90): In the following passage, there are some highlighted words, each of which has\nbeen numbered. The highlighted words may or may not be used correctly in the given passage.\nAgainst each number, four options are given. Find the most appropriate word from the given options\nwhich could replace the highlighted word. If the highlighted word has been used correctly then ‘No\nreplacement required’ will be your right answer choice.",
+   "explanation": "The given sentence is talking about reachability to social amenities in cities. Therefore the highlighted\nword is incorrect and its correct replacement is ‘access’\naccess means the right or opportunity to use or benefit from something.\nexcess means an amount of something that is more than necessary, permitted, or desirable.\nresolute means admirably purposeful, determined, and unwavering.\nperturb means make (someone) anxious or unsettled.\noutrage means an extremely strong reaction of anger, shock, or indignation."
+  },
+  {
+   "id": "2022-q89",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "City life is very modern life. There are many luxuries and comfortable intensities (85) in the city’s\nlife. The city is the most charming place that beat (86) people from rural areas. In the city, many people live\ncomfortably because of cultural, economic, and commercial facilities. Lifestyle in the town attracts people\nto mitigate (87) from rural to urban life.\nThis is because when you live in the city, you have easy excess (88) to social amenities, entertainment\nfacilities, and excellent infrastructure. The charm of city life is the major reason for the top level of migration\nfrom rural areas. However, expelling (89) to what people believe, living in the city has its pros and cons.\nUndoubtedly, life in a large city is lovely to see, but the negative side behind it is much more terrifying. The\nnoise and bustle, smoke and dust, the air of haste and anxiety aids (90) the city life. A man living in the city\nlife the most unpleasant. Accustomed to all his days, to quickly take his own life, he feels a stranger. He loses\nhis hearing in constant noise and senses high voltage.",
+   "options": {
+    "A": "kudos",
+    "B": "contrary",
+    "C": "forbearance",
+    "D": "apathy",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (85-90): In the following passage, there are some highlighted words, each of which has\nbeen numbered. The highlighted words may or may not be used correctly in the given passage.\nAgainst each number, four options are given. Find the most appropriate word from the given options\nwhich could replace the highlighted word. If the highlighted word has been used correctly then ‘No\nreplacement required’ will be your right answer choice.",
+   "explanation": "The given sentence is talking about the fact that opposite to what people believe, living in the city has\nits pros and cons. Therefore the highlighted word is incorrect and its correct replacement is ‘contrary’\nexpelling means officially make (someone) leave a school or other organization.\nkudos means praise and honour received for an achievement.\ncontrary means perversely inclined to disagree or to do the opposite of what is expected or desired.\nforbearance means patient self-control; restraint and tolerance.\napathy means lack of interest, enthusiasm, or concern."
+  },
+  {
+   "id": "2022-q90",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "City life is very modern life. There are many luxuries and comfortable intensities (85) in the city’s\nlife. The city is the most charming place that beat (86) people from rural areas. In the city, many people live\ncomfortably because of cultural, economic, and commercial facilities. Lifestyle in the town attracts people\nto mitigate (87) from rural to urban life.\nThis is because when you live in the city, you have easy excess (88) to social amenities, entertainment\nfacilities, and excellent infrastructure. The charm of city life is the major reason for the top level of migration\nfrom rural areas. However, expelling (89) to what people believe, living in the city has its pros and cons.\nUndoubtedly, life in a large city is lovely to see, but the negative side behind it is much more terrifying. The\nnoise and bustle, smoke and dust, the air of haste and anxiety aids (90) the city life. A man living in the city\nlife the most unpleasant. Accustomed to all his days, to quickly take his own life, he feels a stranger. He loses\nhis hearing in constant noise and senses high voltage.",
+   "options": {
+    "A": "stung",
+    "B": "esteem",
+    "C": "convalesce",
+    "D": "jolt",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (85-90): In the following passage, there are some highlighted words, each of which has\nbeen numbered. The highlighted words may or may not be used correctly in the given passage.\nAgainst each number, four options are given. Find the most appropriate word from the given options\nwhich could replace the highlighted word. If the highlighted word has been used correctly then ‘No\nreplacement required’ will be your right answer choice.",
+   "explanation": "The given sentence is talking about the disturbances which upset the city life. Therefore the highlighted\nword is incorrect and its correct replacement is ‘stung’\nstung means (typically of something said) hurt or upset (someone).\naids means help or support (someone or something) in the achievement of something.\nesteem means respect and admiration.\nconvalescence means time spent recovering from an illness or medical treatment; recuperation.\njolt means push or shake (someone or something) abruptly and roughly."
+  },
+  {
+   "id": "2022-q91",
+   "section": "English Language",
+   "topic": "Phrase Replacement",
+   "question": "The nutrition labelling system for food packets will enables consumers to make healthy choices.",
+   "options": {
+    "A": "will enable consumers to make",
+    "B": "will enable consumers to made",
+    "C": "will enable consumers to making",
+    "D": "will enabling consumers to make",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (91-95): Which of the phrase/ word from the options (A), (B), (C) and (D) given below in\neach sentence should replace the phrase printed in bold letters to make the sentence grammatically\ncorrect? If the sentence is correct as it is, then mark option “No replacement required” as the\nanswer.",
+   "explanation": "The given highlighted phrase is incorrect because will is a modal verb. It is used with the base form of\nthe main verb (enable) therefore option (d) is also incorrect. Both options (b) and (c) are incorrect as ‘to’\nis always followed by ‘v1’."
+  },
+  {
+   "id": "2022-q92",
+   "section": "English Language",
+   "topic": "Phrase Replacement",
+   "question": "The growing concern over climate change has led to globally efforts to electrify the transportation\nsector.",
+   "options": {
+    "A": "have led to global efforts to electrify",
+    "B": "has lead to global efforts to electrify",
+    "C": "has led to global efforts to electrify",
+    "D": "having led to global efforts to electrify",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (91-95): Which of the phrase/ word from the options (A), (B), (C) and (D) given below in\neach sentence should replace the phrase printed in bold letters to make the sentence grammatically\ncorrect? If the sentence is correct as it is, then mark option “No replacement required” as the\nanswer.",
+   "explanation": "The given highlighted phrase is incorrect because we need adjective ‘global’ here to modify the noun\n‘efforts’. In option (a), ‘have’ is incorrect for singular noun ‘concern’. In option (b), ‘lead’ is incorrect as ‘has’\nis followed by ‘v3’. In option (d), ‘having’ is contextually incorrect as it means ‘possess, own, or hold’."
+  },
+  {
+   "id": "2022-q93",
+   "section": "English Language",
+   "topic": "Phrase Replacement",
+   "question": "The novel coronavirus is still lurking and it could triggers a\nfresh wave of infections",
+   "options": {
+    "A": "it could triggered a",
+    "B": "they could trigger a",
+    "C": "it could trigger a",
+    "D": "it could trigger many",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (91-95): Which of the phrase/ word from the options (A), (B), (C) and (D) given below in\neach sentence should replace the phrase printed in bold letters to make the sentence grammatically\ncorrect? If the sentence is correct as it is, then mark option “No replacement required” as the\nanswer.",
+   "explanation": "The given highlighted phrase is incorrect because modal verbs (can, could, may, might, shall, should,\nwill, would, and must) always accompany the base (infinitive) form of another verb therefore option (a) is\nalso incorrect. In option (b), ‘they’ are incorrect because noun ‘coronavirus’ is singular here. In option (d),\n‘many’ is incorrect because ‘fresh wave’ is singular ahead in sentence while ‘many’ is followed by plural\nnoun."
+  },
+  {
+   "id": "2022-q94",
+   "section": "English Language",
+   "topic": "Phrase Replacement",
+   "question": "RBI had decided to increase the policy interest rates in a bid to\ncurb accelerating inflation.",
+   "options": {
+    "A": "in a bid to curb accelerate",
+    "B": "in a bids to curb accelerating",
+    "C": "in a bid to curbing accelerating",
+    "D": "in a bid to curbs accelerating",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (91-95): Which of the phrase/ word from the options (A), (B), (C) and (D) given below in\neach sentence should replace the phrase printed in bold letters to make the sentence grammatically\ncorrect? If the sentence is correct as it is, then mark option “No replacement required” as the\nanswer.",
+   "explanation": "The given highlighted phrase is correct hence no improvement required."
+  },
+  {
+   "id": "2022-q95",
+   "section": "English Language",
+   "topic": "Phrase Replacement",
+   "question": "April services growth is at a five-month high despite of inflation",
+   "options": {
+    "A": "high in spite inflation",
+    "B": "high despite inflation",
+    "C": "high since inflation",
+    "D": "high in spite by inflation",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (91-95): Which of the phrase/ word from the options (A), (B), (C) and (D) given below in\neach sentence should replace the phrase printed in bold letters to make the sentence grammatically\ncorrect? If the sentence is correct as it is, then mark option “No replacement required” as the\nanswer.",
+   "explanation": "The given highlighted phrase is incorrect because ‘despite’ is never followed by preposition ‘of’. In\noption (a), ‘in spite’ should be ‘in spite of’ therefore option (d) is also incorrect. In option (c), ‘since’ in\ncontextually and grammatically incorrect."
+  },
+  {
+   "id": "2022-q96",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Mr. Naidu overhaul (A) the National Education Policy as a far-sighted blueprint that will praised (B)\nthe country's educational imparting (C) by stressing the importance of landscape (D) education in one's\nmother tongue.",
+   "options": {
+    "A": "ACBD",
+    "B": "BADC",
+    "C": "CBAD",
+    "D": "DACB",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (96-100): In each of the questions given below four words are given in bold. These words\nmay or may not be in their correct position. Following each sentence four sequences are provided.\nSelect the sequence of the words which will make the given sentence contextually meaningful. If the\nwords are correct at their current position, then choose option (No rearrangement required) as\nyour answer.",
+   "explanation": "The correct rearrangement of the highlighted words would be BADC."
+  },
+  {
+   "id": "2022-q97",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "The year-long participation (A) festivities of Delhi University began with a rise (B) of its founders'\nday, which highlighted the university's celebration (C) from three colleges in 1922 to 90 institutions today,\nas well as its centennial (D) in the war for independence.",
+   "options": {
+    "A": "CBAD",
+    "B": "ABDC",
+    "C": "BCAD",
+    "D": "DCBA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (96-100): In each of the questions given below four words are given in bold. These words\nmay or may not be in their correct position. Following each sentence four sequences are provided.\nSelect the sequence of the words which will make the given sentence contextually meaningful. If the\nwords are correct at their current position, then choose option (No rearrangement required) as\nyour answer.",
+   "explanation": "The correct rearrangement of the highlighted words would be DCBA."
+  },
+  {
+   "id": "2022-q98",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "In line with the transit (A) for rehabilitating the dwellers (B), the authorities directed residents to\nmove to a policy (C) camp at Anand Parbat till the completion (D) of redevelopment work.",
+   "options": {
+    "A": "CBAD",
+    "B": "ACDB",
+    "C": "ADCB",
+    "D": "DCBA",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (96-100): In each of the questions given below four words are given in bold. These words\nmay or may not be in their correct position. Following each sentence four sequences are provided.\nSelect the sequence of the words which will make the given sentence contextually meaningful. If the\nwords are correct at their current position, then choose option (No rearrangement required) as\nyour answer.",
+   "explanation": "The correct rearrangement of the highlighted words would be\nCBAD."
+  },
+  {
+   "id": "2022-q99",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "In India, the National Ayush Mission (NAM) was launched (A) in 2014 by the Department of Ayush,\nMinistry of Health and Family Welfare, to promote (B) Ayush systems and address (C) the needs of the\nsector in a comprehensive (D) way.",
+   "options": {
+    "A": "ACBD",
+    "B": "CADB",
+    "C": "DCAB",
+    "D": "BACD",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (96-100): In each of the questions given below four words are given in bold. These words\nmay or may not be in their correct position. Following each sentence four sequences are provided.\nSelect the sequence of the words which will make the given sentence contextually meaningful. If the\nwords are correct at their current position, then choose option (No rearrangement required) as\nyour answer.",
+   "explanation": "All of the highlighted words are placed in their correct positions.\nThus, no rearrangement is required."
+  },
+  {
+   "id": "2022-q100",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "In experimented (A) search of his second victory(B) of the year, David Cone has adjustment (C)\nwith every kind of desperate (D), from tempo to grip to stance.",
+   "options": {
+    "A": "ACBD",
+    "B": "BADC",
+    "C": "BDAC",
+    "D": "DBAC",
+    "E": "No rearrangement required\nSolutions\nS1. Ans.(a)\nSol. From the given statements, only two persons go for shopping between U and V. V goes after U. P goes\nimmediately before R. Only two person goes between P and S who goes after V. From this there will be three\npossible cases- Case 1, Case 2 and Case 3.\nQ goes before T. More than three persons go in between T and S. So, from this case-1 and 2 gets eliminated.\nSo, the final arrangement is-\nS2. Ans.(c)\nSol. From the given statements, only two persons go\nimmediately before R. Only two person goes between\npossible cases- Case 1, Case 2 and Case 3.\nQ goes before T. More than three persons go in betwee\nSo, the final arrangement is-\nS3. Ans.(b)\nSol. From the given statements, only two persons go\nimmediately before R. Only two person goes between\npossible cases- Case 1, Case 2 and Case 3.\nQ goes before T. More than three persons go in betwee\nSo, the final arrangement is-\nfor shopping between U and V. V goes after U. P goes\nP and S who goes after V. From this there will be three\nen T and S. So, from this case-1 and 2 gets eliminated.\nfor shopping between U and V. V goes after U. P goes\nP and S who goes after V. From this there will be three\nen T and S. So, from this case-1 and 2 gets eliminated.\nS4. Ans.(b)\nSol. From the given statements, only two persons go\nimmediately before R. Only two person goes between\npossible cases- Case 1, Case 2 and Case 3.\nQ goes before T. More than three persons go in betwee\nSo, the final arrangement is-\nS5. Ans.(d)\nSol. From the given statements, only two persons go\nimmediately before R. Only two person goes between\npossible cases- Case 1, Case 2 and Case 3.\nfor shopping between U and V. V goes after U. P goes\nP and S who goes after V. From this there will be three\nen T and S. So, from this case-1 and 2 gets eliminated.\nfor shopping between U and V. V goes after U. P goes\nP and S who goes after V. From this there will be three\nQ goes before T. More than three persons go in between\nSo, the final arrangement is-\nS6. Ans.(d)\nSol.\nS7. Ans.(e)\nSol.\nS8. Ans.(b)\nSol.\nT and S. So, from this case-1 and 2 gets eliminated.\nS9. Ans.(b)\nSol. Either two or five boxes are placed above box T. There\nbetween box T and box S.\nBox R is placed just above box S. The number of boxes place\nplaced below box D. Box C is placed adjacent to box D. Case\nBox B is placed above box M. So, the final arrangement is:\nTwo boxes are placed below box M.\nS10. Ans.(a)\nSol. Either two or five boxes are placed above box T. There\nbetween box T and box S.\nare two possible cases. Three boxes are placed\ned above box R is same as the number of boxes\n2 will eliminate here.\nare two possible cases. Three boxes are placed\nBox R is placed just above box S. The number of boxes place\nplaced below box D. Box C is placed adjacent to box D. Case\nBox B is placed above box M. So, the final arrangement is:\nTwo boxes are placed between box C and box B.\nS11. Ans.(e)\nSol. Either two or five boxes are placed above box T. There\nbetween box T and box S.\nBox R is placed just above box S. The number of boxes place\nplaced below box D. Box C is placed adjacent to box D. Case\ned above box R is same as the number of boxes\n2 will eliminate here.\nare two possible cases. Three boxes are placed\ned above box R is same as the number of boxes\n2 will eliminate here.\nBox B is placed above box M. So, the final arrangement is:\nAfter arranging in alphabetical order from bottom to top\npositions.\nS12. Ans.(d)\nSol. Either two or five boxes are placed above box T. There\nbetween box T and box S.\nBox R is placed just above box S. The number of boxes place\nplaced below box D. Box C is placed adjacent to box D. Case\nBox B is placed above box M. So, the final arrangement is:\np, no box will remain same on their previous\nare two possible cases. Three boxes are placed\ned above box R is same as the number of boxes\n2 will eliminate here.\nBox S is placed at the bottommost position in the shelf.\nS13. Ans.(d)\nSol. we can’t define the exact number of students in the\nthe class.\nS14. Ans.(c)\nSol.\nB is the spouse of A.\nS15. Ans.(a)\nSol.\nP is the daughter of B.\nS16. Ans.(e)\nSol.\nS17. Ans.(d)\nSol.\nS18. Ans.(a)\nSol.\nS19. Ans.(d)\nSol. Series in reverse order= 523 457 748 945\nS20. Ans.(a)\nSol. Third lowest number= 523; Sum= 5+2+3= 10\nS21. Ans.(e)\nSol. New series= 462 549 847 754 325\nS22. Ans.(c)\nSol. New series= 246 459 478 457 235\nclass. Because either ‘41’ or ‘33’ students can be in\ns264\nS23. Ans.(b)\nSol. Sum= 6+4+4+5+2= 21\nS24. Ans.(a)\nSol.\nReem’s house is in south-west direction from Reem’s office.\nS25. Ans.(d)\nSol.\nTotal distance= 8+6+14+17+10= 55m\nS26. Ans.(b)\nSol.\nThe shortest distance between Reem’s house and cafe will be 12m.\nS27. Ans.(b)\nSol. At most three and at least one person joined after C. A joined on\n9th July. There are three possible cases:-\n\nThree persons joined between H and\ncase 1 is cancelled as there is no place\nE is the 2nd person to join after G, so c\nthis condition.\nWe know, F is one of the persons thus\nE joined just after C.\nD. B joined just before H but both joined in different months. Here,\nleft for D as per the condition.\ncase 2 is cancelled here because there is no place for E and G as per\nthe final arrangement is: -\nS28. Ans.(a)\nSol. At most three and at least one person joined after C. A joined on 9th\nThree persons joined between H and D. B joined just before H but bo\ncase 1 is cancelled as there is no place left for D as per the condition.\nE is the 2nd person to join after G, so case 2 is cancelled here because\nthis condition.\nWe know, F is one of the persons thus the final arrangement is: -\nJuly. There are three possible cases:-\noth joined in different months. Here,\nthere is no place for E and G as per\nNo one remains at the same position.\nS29. Ans.(c)\nSol. At most three and at least one person joined after C. A joined on 9th\nThree persons joined between H and D. B joined just before H but bo\ncase 1 is cancelled as there is no place left for D as per the condition.\nE is the 2nd person to join after G, so case 2 is cancelled here because\nthis condition.\nJuly. There are three possible cases:-\noth joined in different months. Here,\nthere is no place for E and G as per\nWe know, F is one of the persons thus the final arrangement is: -\nExcept F, all of them joined on 9th of different month.\nS30. Ans.(e)\nSol. At most three and at least one person joined after C. A joined on 9th\nThree persons joined between H and D. B joined just before H but bo\ncase 1 is cancelled as there is no place left for D as per the condition.\nE is the 2nd person to join after G, so case 2 is cancelled here because\nthis condition.\nJuly. There are three possible cases:-\noth joined in different months. Here,\nthere is no place for E and G as per\nWe know, F is one of the persons thus the final arrangement is: -\nF joined on 15th June.\nS31. Ans.(d)\nSol. At most three and at least one person joined after C. A joined on 9th\nThree persons joined between H and D. B joined just before H but bo\ncase 1 is cancelled as there is no place left for D as per the condition.\nE is the 2nd person to join after G, so case 2 is cancelled here because\nthis condition.\nJuly. There are three possible cases:-\noth joined in different months. Here,\nthere is no place for E and G as per\nWe know, F is one of the persons thus the final arran\nNumber of persons joined between D and G is same\nS32. Ans.(c)\nSol.\nS33. Ans.(a)\nSol.\nS34. Ans.(d)\nSol.\nngement is: -\nas the number of persons joined between F and C.\nS35. Ans.(e)\nSol.\nS36. Ans.(c)\nSol.\nS37. Ans.(c)\nSol.\nS38. Ans.(a)\nSol.\nS39. Ans.(b)\nSol.\nS40. Ans.(c)\nSol.\n\nS41. Ans.(c)\nSol.\nS42. Ans.(b)\nSol.\nS43. Ans.(a)\nSol.\nS44. Ans.(a)\nSol.\nS45. Ans.(d)\nSol.\nS46. Ans.(b)\nSol.\nS47. Ans.(a)\nSol.\n\nS48. Ans.(e)\nSol.\nS49. Ans.(c)\nSol.\nS50. Ans.(d)\nSol.\nS51. Ans.(a)\nSol.\nS52. Ans.(b)\nSol.\nS53. Ans.(c)\nSol.\n\nS54. Ans.(d)\nSol.\nS55. Ans.(c)\nSol.\nS56. Ans.(a)\nSol.\nS57. Ans.(b)\nSol.\n\nS58. Ans.(e)\nSol.\nS59. Ans.(e)\nSol.\nS60. Ans.(a)\nSol.\n\nS61. Ans.(a)\nSol.\nS62. Ans.(b)\nSol.\nS63. Ans.(d)\nSol.\nS64. Ans.(c)\nSol.\n= Profit share ratio of P, Q and R\n= 20,000 x 4+24,000 x 8 : 25,000 x 4 +28,000 x 8 :\n= 68:81:90\n= 68u:81u:90u\n81u=3240\n1u = 40\nAmount earned by R = 90u = 90 x 40 = Rs.3600\n30,000 x 12\nS65. Ans.(d)\nSol.\nS66. Ans.(e)\nSol.\nS67. Ans.(b)\nSol.\nS68. Ans.(a)\nSol.\n\nS69. Ans.(b)\nSol.\nS70. Ans.(d)\nSol.\nS71. Ans.(b)\nSol. To validate the answer refer to the first paragraph which mentions,” This is because technology makes\nour work much easier and less time consuming.”\nS72. Ans.(e)\nSol. To validate the answer, refer to the first paragraph which mentions,” According to the latest insights as\nto how exactly modern………………………. What this means is, that our minds now tend to work faster when\nassisted with the use of modern technology, be it any part of life, here we talk about education..”\nS73. Ans.(e)\nSol. Refer to the second paragraph which mentions,” The use of the internet allows students to find amazing\nconvenience, they can find various kinds of help, tutorials and other kinds of assisting material which could\nbe used to academically improve and enhance their learning. Visual images always have a strong appeal\ncompared to words.”\nS74. Ans.(b)\nSol. Refer to the last paragraph which mentions,” Top institutions around the world, now rely on the use of\namazing PowerPoint presentations and projections in order to keep the learning interactive and\ninteresting.”\nS75. Ans.(d)\nSol. Refer to the last paragraph which mentions,” Students like to see appealing visuals and something that\nentices them to think rather than just reading words. This way learning part also becomes pretty efficient\nwhen it comes to technology.”\nS76. Ans.(b)\nSol. Both statements (i) and (iii) are true while statement (ii) is incorrect.\nFor statement (i), refer to the first paragraph which mentions,” What this means is, that our minds now\ntend to work faster when assisted with the use of modern technology, be it any part of life, here we talk\nabout education”\nFor statement (ii), refer to the first paragraph which mentions,” The era of 21st century is often regarded\nas an era of technology.”\nFor statement (iii), refer to the second paragraph which mentions,” Students today can make use of\ntechnology in the following ways: Internet connection and round the clock connectivity.”\nS77. Ans.(b)\nSol. The correct word for the given blank is ‘scenario’\nvindication means the action of clearing someone of blame or suspicion.\nscenario means a written outline of a film, novel, or stage work giving details of the plot and individual\nscenes.\ncopious means abundant in supply or quantity.\nrepulsive means arousing intense distaste or disgust.\nS78. Ans.(b)\nSol. ‘Tradition’ is an antonym of ‘innovation’\ninnovation means a new method, idea, product, etc.\nforge means make or shape (a metal object) by heating it in a fire or furnace and hammering it.\ntradition means a long-established custom or belief that has been passed on from one generation to\nanother.\nrebuke means express sharp disapproval or criticism of (someone) because of their behaviour or action\nsullen means bad-tempered and sulky.\nS79. Ans.(b)\nSol. The correct word which can be used as a one-word substitution of the phrase is ‘omnipresent’ which\nmeans widely or constantly encountered; widespread.\npansophist means one claiming or pretending to universal knowledge.\nomnipotent means (of a deity) having unlimited power.\nomniscient means knowing everything.\nS80. Ans.(a)\nSol. The error lies in part (A). The sentence should follow the syntax of passive voice. Hence the correct\npassive voice structure of a sentence in present perfect tense is ‘has/have+ been + v3’. Therefore ‘commit’\nshould be ‘committed’.\nS81. Ans.(b)\nSol. The error lies in past (B). Here ‘mostly’ (adverb) should be replaced with ‘most’ (determiner) to modify\nnoun ‘health services’\nS82. Ans.(a)\nSol. The error lies in past (A). Here verb ‘provide’ should be replaced with ‘provides’ as we need singular\nverb here for the noun ‘merger’.\nS83. Ans.(e)\nSol. The given sentence is error-free.\nS84. Ans.(b)\nSol. The error is in part (B). Here ‘kind’ should be ‘kinds’ because the word ‘different’ indicates plural noun.\nS85. Ans.(c)\nSol. The given sentence is talking about comfortable facilities available in the city’s life. Therefore, the\nheighted word is incorrect and its correct replacement is ‘amenities’.\nintensities mean the measurable amount of a property, such as force, brightness, or a magnetic field.\namenities means a desirable or useful feature or facility of a building or place.\nrevival means an improvement in the condition, strength, or fortunes of someone or something.\nseizure means the action of capturing someone or something using force.\nruinous means disastrous or destructive.\nS86. Ans.(a)\nSol. The given sentence is talking about the city which is a charming place and attracts many people from\nrural areas. Therefore, the highlighted word is incorrect and its correct replacement is ‘attracts’\nbeat means strike (an object) repeatedly so as to make a noise.\nappalls means greatly dismay or horrify.\ninvasions mean an instance of invading a country or region with an armed force.\ndissipates means disappear or cause to disappear\nS87. Ans.(b)\nSol. The given sentence is talking about lifestyle of towns which attracts people to move from rural to urban\nareas. Therefore the highlighted word is incorrect and its correct replacement is ‘migrate’\nmitigate means make (something bad) less severe, serious, or painful.\nmigrate means move to a new area or country in order to find work or better living conditions.\nassent means the expression of approval or agreement.\nimperils means put at risk of being harmed, injured, or destroyed.\nconveys means make (an idea, impression, or feeling) known or understandable.\nS88. Ans.(c)\nSol. The given sentence is talking about reachability to social amenities in cities. Therefore the highlighted\nword is incorrect and its correct replacement is ‘access’\naccess means the right or opportunity to use or benefit from something.\nexcess means an amount of something that is more than necessary, permitted, or desirable.\nresolute means admirably purposeful, determined, and unwavering.\nperturb means make (someone) anxious or unsettled.\noutrage means an extremely strong reaction of anger, shock, or indignation.\nS89. Ans.(b)\nSol. The given sentence is talking about the fact that opposite to what people believe, living in the city has\nits pros and cons. Therefore the highlighted word is incorrect and its correct replacement is ‘contrary’\nexpelling means officially make (someone) leave a school or other organization.\nkudos means praise and honour received for an achievement.\ncontrary means perversely inclined to disagree or to do the opposite of what is expected or desired.\nforbearance means patient self-control; restraint and tolerance.\napathy means lack of interest, enthusiasm, or concern.\nS90. Ans.(a)\nSol. The given sentence is talking about the disturbances which upset the city life. Therefore the highlighted\nword is incorrect and its correct replacement is ‘stung’\nstung means (typically of something said) hurt or upset (someone).\naids means help or support (someone or something) in the achievement of something.\nesteem means respect and admiration.\nconvalescence means time spent recovering from an illness or medical treatment; recuperation.\njolt means push or shake (someone or something) abruptly and roughly.\nS91. Ans.(a)\nSol. The given highlighted phrase is incorrect because will is a modal verb. It is used with the base form of\nthe main verb (enable) therefore option (d) is also incorrect. Both options (b) and (c) are incorrect as ‘to’\nis always followed by ‘v1’.\nS92. Ans.(c)\nSol. The given highlighted phrase is incorrect because we need adjective ‘global’ here to modify the noun\n‘efforts’. In option (a), ‘have’ is incorrect for singular noun ‘concern’. In option (b), ‘lead’ is incorrect as ‘has’\nis followed by ‘v3’. In option (d), ‘having’ is contextually incorrect as it means ‘possess, own, or hold’.\nS93. Ans.(c)\nSol. The given highlighted phrase is incorrect because modal verbs (can, could, may, might, shall, should,\nwill, would, and must) always accompany the base (infinitive) form of another verb therefore option (a) is\nalso incorrect. In option (b), ‘they’ are incorrect because noun ‘coronavirus’ is singular here. In option (d),\n‘many’ is incorrect because ‘fresh wave’ is singular ahead in sentence while ‘many’ is followed by plural\nnoun.\nS94. Ans.(e)\nSol. The given highlighted phrase is correct hence no improvement required.\nS95. Ans.(b)\nSol. The given highlighted phrase is incorrect because ‘despite’ is never followed by preposition ‘of’. In\noption (a), ‘in spite’ should be ‘in spite of’ therefore option (d) is also incorrect. In option (c), ‘since’ in\ncontextually and grammatically incorrect.\nS96. Ans.(b)\nSol. The correct rearrangement of the highlighted words would be BADC.\nS97. Ans.(d)\nSol. The correct rearrangement of the highlighted words would be DCBA.\nS98. Ans.(a)\nSol. The correct rearrangement of the highlighted words would be\nCBAD.\nS99. Ans.(e)\nSol. All of the highlighted words are placed in their correct positions.\nThus, no rearrangement is required.\nS100. Ans.(d)\nSol. The given answer “DBAC” is the only option that makes the\nsentence grammatically and contextually correct."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (96-100): In each of the questions given below four words are given in bold. These words\nmay or may not be in their correct position. Following each sentence four sequences are provided.\nSelect the sequence of the words which will make the given sentence contextually meaningful. If the\nwords are correct at their current position, then choose option (No rearrangement required) as\nyour answer.",
+   "explanation": "The given answer “DBAC” is the only option that makes the\nsentence grammatically and contextually correct."
+  }
+ ]
+}

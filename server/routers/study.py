@@ -166,24 +166,18 @@ class GenerateMockReq(BaseModel):
     # a full 60-minute sitting is not something you can fit into a lunch break.
     # None (the default) keeps the full three-section pattern.
     section: str | None = None
-    # Which exam's shape to build. "rrb" is IBPS RRB PO Officer Scale I:
-    # two sections of 40 with NO English, flat 1 mark, 25 + 20 minutes.
+    # Which exam to build — an id from utils/mock_profiles ("ibps", "sbi-po",
+    # "rrb", "sbi-clerk", "lic-aao", ...). Each has its own sections, counts,
+    # marking, difficulty band and topic mix.
     exam: str = "ibps"
+    # "prelims" (default) or "mains". Mains adds awareness, computer, DAI and
+    # descriptive sections — see MAINS_PROFILES.
+    stage: str = "prelims"
 
 
-# Official IBPS PO Prelims 2026 pattern: 100 questions / 100 marks / 60 minutes,
-# with 20 minutes of sectional timing each.
-#   name -> (questions, section marks, marks per question, negative per question)
-RRB_SECTION_PLAN = [
-    ("Reasoning Ability",     40, 40, 1.0, -0.25),
-    ("Quantitative Aptitude", 40, 40, 1.0, -0.25),
-]
-
-IBPS_SECTION_PLAN = [
-    ("English Language",      30, 30, 1.0,  -0.25),
-    ("Quantitative Aptitude", 35, 30, 0.86, -0.215),
-    ("Reasoning Ability",     35, 40, 1.14, -0.285),
-]
+# Section plans, difficulty bands and per-exam topic pools live in
+# utils/mock_profiles.py. IBPS_TOPIC_POOL below is the default pool for any
+# section a profile does not override.
 
 # Topic rotation per section. Each AI call is given ONE focus area, which is what
 # actually stops the model collapsing into a single templated stem repeated N times.
@@ -218,29 +212,6 @@ IBPS_TOPIC_POOL = {
         "Coded inequalities, coded blood relations, and direction sense with a distance calculation",
     ],
 }
-
-# RRB Officer Scale I Prelims: two sections only, and a gentler Reasoning brief.
-# Reusing the IBPS pool asked for three-variable, 8-person puzzles that RRB does
-# not set — the mock was harder than the exam it was preparing people for.
-RRB_TOPIC_POOL = {
-    "Reasoning Ability": [
-        "Linear seating: 8 persons in a single row, all facing the same direction",
-        "Circular seating: 8 persons facing the centre, with one additional attribute",
-        "Floor puzzle: 7-8 persons across floors, one variable only",
-        "Month or day scheduling puzzle: 7-8 persons, one event each",
-        "Syllogism, including 'Only a few' and the either-or case",
-        "Inequalities, blood relations, direction sense, order and ranking, alphanumeric series",
-    ],
-    "Quantitative Aptitude": [
-        "Simplification and Approximation",
-        "Number Series, both missing term and wrong term",
-        "Quadratic Equation comparison of x and y",
-        "Table, bar or pie chart Data Interpretation with a shared data set",
-        "Arithmetic: percentage, average, ratio, profit and loss, simple and compound interest",
-        "Arithmetic: time and work, time-speed-distance, boats, pipes, mixtures",
-    ],
-}
-
 
 def _normalise_stem(text: str) -> str:
     """Collapse a question to a comparable form.
@@ -452,7 +423,7 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
     import asyncio as _asyncio
     import json as _json
 
-    total = max(1, min(req.count, 100))
+    total = max(1, min(req.count, 250))
 
     # A single-section request keeps that section's OWN full question count
     # rather than scaling it down — an English drill is 30 questions in 20
@@ -461,7 +432,16 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
     # RRB PO is a different paper, not a resized IBPS one: two sections of 40
     # and no English at all. Scaling the IBPS plan down would still emit an
     # English block RRB never sets.
-    full_plan = RRB_SECTION_PLAN if req.exam == "rrb" else IBPS_SECTION_PLAN
+    from utils.mock_profiles import (
+        get_stage_profile, band_text, SECTION_KIND, STATIC_RULE,
+        ESSAY_TOPICS, LETTER_PROMPTS, DESC_LIMITS, FACT_CHECK_SYSTEM,
+    )
+    is_mains = req.stage == "mains"
+    profile = get_stage_profile(req.exam, req.stage)
+    if not profile:
+        raise HTTPException(400, f"No {req.stage} mock for exam '{req.exam}'")
+    kind_of = lambda sec: SECTION_KIND.get(sec, "llm")
+    full_plan = profile["plan"]
     full_total = sum(x[1] for x in full_plan)
 
     plan = full_plan
@@ -471,20 +451,20 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
             raise HTTPException(400, f"Unknown section '{req.section}' for exam '{req.exam}'")
 
     section_targets = []
+    qualifying = {name for name, *_rest, qual in full_plan if qual}
     if req.section:
-        name, qcount, _sm, per, neg = plan[0]
+        name, qcount, _sm, per, neg, _q = plan[0]
         section_targets.append((name, min(total, qcount) if req.count != full_total else qcount, per, neg))
     else:
         scale = total / float(full_total)
-        for name, qcount, _sm, per, neg in plan:
+        for name, qcount, _sm, per, neg, _q in plan:
             n = max(1, round(qcount * scale))
             section_targets.append((name, n, per, neg))
 
     # RRB Officer Scale I is a different, easier paper than IBPS/SBI PO. Telling
     # the model "IBPS PO, SBI PO standard" while the candidate sits an RRB mock
     # produced puzzles harder than anything RRB has ever set.
-    is_rrb = req.exam == "rrb"
-    exam_name = "IBPS RRB PO (Officer Scale I)" if is_rrb else "IBPS PO"
+    exam_name = profile["name"]
 
     system = (
         f"You are an expert {exam_name} paper setter. "
@@ -520,54 +500,62 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
         "each number the explanation uses actually appears in it.\n"
         "8. All five options must be distinct, plausible and in the same unit and magnitude as the "
         "answer. Never mix, say, 35% with a set of options clustered at 5-20%.\n"
-        + (
-            "9. DIFFICULTY BAND — this is IBPS RRB Officer Scale I, which sits a clear step BELOW "
-            "SBI/IBPS PO. Every question must still take TWO or THREE steps and 40-70 seconds — never "
-            "a one-line lookup — but do not reach for PO-grade traps.\n"
-            "   • Reasoning: puzzles carry 7-8 entities with ONE main variable plus at most one "
-            "attribute (person + floor, or person + month). Three-variable PO puzzles are above this "
-            "paper. Standalone items — inequality, syllogism, blood relation, direction — should be "
-            "solvable in under a minute.\n"
-            "   • Arithmetic: two or three chained steps, not four or five.\n"
-            "   Mark 'difficulty' honestly as Easy or Moderate, with Hard only occasionally.\n"
-            if is_rrb else
-            "9. DIFFICULTY FLOOR — this is an SBI/IBPS PO paper, not a school test. Every question must "
-            "take a prepared candidate 45-90 seconds and at least THREE chained steps. Concretely:\n"
-            "   • Arithmetic: never a single formula. 'Find 20% of 400' or 'find the SI on 5000 at 8% for "
-            "5 years' are far below the bar. Instead: a marked price WITH a discount AND a markup; a ratio "
-            "some years ago PLUS a relation to a third person; successive percentage deductions where each "
-            "applies to what remains.\n"
-            "   • Reasoning: a puzzle must carry TWO or THREE variables at once (person + floor + colour), "
-            "with 7-8 entities, and the clues must require elimination rather than direct reading. A "
-            "5-person single-variable arrangement is too easy.\n"
-            "   • English: an RC question must need inference across sentences, not a phrase lookup.\n"
-            "   Mark 'difficulty' honestly as Moderate or Hard — if a question is genuinely Easy by PO "
-            "standards, do not produce it at all.\n"
-        ) +
+        + band_text(profile) +
         "10. Return valid JSON and nothing else."
     )
 
+    stage_word = "Mains" if is_mains else "Prelims"
+    # Mains has no question bank to fall back on for its awareness / computer
+    # sections, so its AI calls are paced and retried through rate limits
+    # instead of being dropped. Prelims keeps its fast path (the bank tops up).
+    gate = _asyncio.Semaphore(2 if is_mains else 64)
+
     async def _chunk(section: str, topic_focus: str, n: int) -> list:
         user = (
-            f"Generate exactly {n} {exam_name} Prelims questions for the section '{section}'.\n"
+            f"Generate exactly {n} {exam_name} {stage_word} questions for the section '{section}'.\n"
             f"Focus area for this batch: {topic_focus}.\n"
-            f"Match genuine {exam_name} Prelims difficulty and phrasing. "
+            f"Match genuine {exam_name} {stage_word} difficulty and phrasing. "
             "Verify each answer before returning it."
         )
-        try:
-            raw = await _groq_plain(system, user, 3000)
-            s, e = raw.find("["), raw.rfind("]") + 1
-            if s == -1 or e <= s:
-                return []
-            items = _json.loads(raw[s:e])
-            return [i for i in items if isinstance(i, dict)]
-        except Exception:
-            return []   # one bad batch must not lose the whole paper
+        if kind_of(section) == "static":
+            user += "\n" + STATIC_RULE
+        attempts = 3 if is_mains else 1
+        async with gate:
+            for attempt in range(attempts):
+                try:
+                    raw = await _groq_plain(system, user, 3000)
+                    s, e = raw.find("["), raw.rfind("]") + 1
+                    if s == -1 or e <= s:
+                        return []
+                    items = _json.loads(raw[s:e])
+                    return [i for i in items if isinstance(i, dict)]
+                except httpx.HTTPStatusError as err:
+                    if err.response.status_code != 429 or attempt == attempts - 1:
+                        return []
+                    from utils.govt_exam_chat import reset_seconds
+                    wait = reset_seconds(err.response) or 10
+                    await _asyncio.sleep(min(wait, 30) + 0.5)
+                except Exception:
+                    return []   # one bad batch must not lose the whole paper
+        return []
 
     # Build the batch list: split each section across its topic pool.
+    # Descriptive sections take no AI call (curated prompts); DAI asks the AI
+    # only for the share the generator cannot write — caselets, data
+    # sufficiency, quantity comparison, probability.
     jobs = []
+    dai_ai_share = {}
     for section, n, _per, _neg in section_targets:
-        pool = (RRB_TOPIC_POOL if is_rrb else IBPS_TOPIC_POOL).get(section) or IBPS_TOPIC_POOL[section]
+        kind = kind_of(section)
+        if kind == "descriptive":
+            continue
+        if kind == "dai":
+            n = dai_ai_share[section] = max(1, round(n * 0.35))
+        elif kind == "static" and is_mains:
+            # Over-ask: the fact-check pass drops anything it cannot confirm,
+            # and the section is trimmed to its exact count afterwards.
+            n = -(-n * 16 // 10)
+        pool = profile["pool"].get(section) or IBPS_TOPIC_POOL.get(section) or IBPS_TOPIC_POOL["Reasoning Ability"]
         # ~6 questions per call keeps output quality high and stays inside the token budget
         batches = max(1, min(len(pool), (n + 5) // 6))
         base, extra = divmod(n, batches)
@@ -580,6 +568,7 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
 
     # Collect per section, rejecting duplicates by normalised stem AND option set.
     seen_stems, seen_opts = set(), set()
+    seen_words: dict[str, list] = {}
     by_section = {name: [] for name, _n, _p, _g in section_targets}
 
     for (section, _topic, _size), items in zip(jobs, results):
@@ -599,7 +588,20 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
             # An unfinished stem — "find the profit%" with the principal never
             # stated — is unanswerable. A stem carrying no digits at all in a
             # numeric section is the cheap, reliable signal for that.
-            if section != "English Language" and not q.get("passage") and not q.get("table"):
+            # Prelims keeps its original rule (Quant and Reasoning). In Mains the
+            # awareness, computer and verbal-reasoning sections legitimately
+            # carry no digits, so only the numeric sections are checked.
+            # A Mains item must actually ASK something. The AI's data-sufficiency
+            # attempts came back as bare statements ("The number of students
+            # ... is 120.") with statement options — unanswerable.
+            if is_mains and not q.get("passage") and not q.get("table"):
+                stem_l = (q.get("question") or "").lower()
+                if "?" not in stem_l and not re.search(
+                    r"\b(find|what|which|how many|how much|calculate|choose|select|identify|"
+                    r"determine|compute|fill|rearrange|correct|replace|arrange)\b", stem_l):
+                    continue
+            numeric = kind_of(section) in ("quant", "dai") if is_mains else section != "English Language"
+            if numeric and not q.get("passage") and not q.get("table"):
                 if not re.search(r"\d", q.get("question", "")):
                     continue
             # Where the stem states an expression we can evaluate, check the key
@@ -620,10 +622,58 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
             sig = _option_signature(q)
             if stem in seen_stems or (sig and sig in seen_opts):
                 continue
+            # Paraphrases slip past the exact-stem check ("Which entity regulates
+            # the insurance sector?" / "Which body regulates and supervises the
+            # insurance sector?"). In Mains, compare content words and treat
+            # high overlap within a section as a duplicate. (Passage/table sets
+            # are exempt — their questions legitimately share wording.)
+            if is_mains and not q.get("passage") and not q.get("table"):
+                words_ = {w for w in stem.split() if len(w) > 3}
+                if words_ and any(
+                    len(words_ & prev) / max(1, len(words_ | prev)) >= 0.6 for prev in seen_words.get(section, [])
+                ):
+                    continue
+                seen_words.setdefault(section, []).append(words_)
             seen_stems.add(stem)
             if sig:
                 seen_opts.add(sig)
             by_section[section].append(q)
+
+    # Fact-check the AI's awareness / computer questions before they reach a
+    # candidate: in testing it keyed "PMJJBY gives a loan of up to ₹2 lakh"
+    # (it is ₹2 lakh of LIFE COVER). A second pass in a strict checker role
+    # keeps only items it confirms; wrong or unsure ones are dropped.
+    if is_mains:
+        for section in list(by_section):
+            if kind_of(section) != "static" or not by_section[section]:
+                continue
+            items = by_section[section]
+            keep = []
+            for start in range(0, len(items), 20):
+                batch = items[start:start + 20]
+                listing = [{"i": i, "question": q.get("question"), "options": q.get("options"),
+                            "keyed": q.get("correctAnswer")} for i, q in enumerate(batch)]
+                verdicts = None
+                for attempt in range(3):
+                    try:
+                        async with gate:
+                            raw = await _groq_plain(FACT_CHECK_SYSTEM, _json.dumps(listing, ensure_ascii=False), 900)
+                        a_, b_ = raw.find("["), raw.rfind("]") + 1
+                        verdicts = {v.get("i"): v.get("verdict") for v in _json.loads(raw[a_:b_]) if isinstance(v, dict)}
+                        break
+                    except httpx.HTTPStatusError as err:
+                        if err.response.status_code != 429 or attempt == 2:
+                            break
+                        from utils.govt_exam_chat import reset_seconds
+                        await _asyncio.sleep(min(reset_seconds(err.response) or 10, 30) + 0.5)
+                    except Exception:
+                        break
+                if verdicts is None:
+                    # Checker unavailable: an unverified fact must not be served
+                    # as a keyed answer, so the batch is dropped rather than kept.
+                    continue
+                keep.extend(q for i, q in enumerate(batch) if verdicts.get(i) == "correct")
+            by_section[section] = keep
 
     # Top up any short section from the curated bank — section-matched and shuffled,
     # never the first N of a section-ordered file.
@@ -639,6 +689,32 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
     for section, n, per, neg in section_targets:
         got = by_section.get(section, [])[:n]
 
+        # Descriptive: one essay + one letter from the curated lists. Typed
+        # answers are marked by /ibps-po/evaluate-descriptive after submission.
+        if kind_of(section) == "descriptive":
+            per_item = per
+            got = [
+                {"type": "descriptive", "kind": "essay", "topic": "Essay Writing", "wordLimit": DESC_LIMITS["essay"],
+                 "question": f"Write an essay of about {DESC_LIMITS['essay']} words on: {random.choice(ESSAY_TOPICS)}"},
+                {"type": "descriptive", "kind": "letter", "topic": "Letter Writing", "wordLimit": DESC_LIMITS["letter"],
+                 "question": f"{random.choice(LETTER_PROMPTS)} (about {DESC_LIMITS['letter']} words)"},
+            ][:n]
+            for idx, q in enumerate(got, start=1):
+                q.update({"section": section, "marks": per_item, "negativeMarks": 0, "options": {}, "correctAnswer": None,
+                          "explanation": "", "passage": None, "table": None, "expectedTime": 900,
+                          "id": f"mock-desc-{idx}", "qualifying": section in qualifying})
+                questions.append(q)
+            continue
+
+        # DAI: the AI's caselets / DS / comparison / probability items, the rest
+        # from the generator — DI sets and multi-step arithmetic with computed
+        # answers. Approximation and number series are Prelims-only, so excluded.
+        if kind_of(section) == "dai":
+            from utils.quant_generator import generate as _gen_quant, ARITHMETIC_TOPICS as _ARITH
+            ai_part = got[: dai_ai_share.get(section, 0)]
+            generated = _gen_quant(n - len(ai_part), topics=["Quadratic Equations", *_ARITH], level=profile["quant_level"])
+            got = (ai_part + generated)[:n]
+
         # Quantitative Aptitude is generated by the SERVER, not the model.
         # Asking an LLM for arithmetic produced questions whose key contradicted
         # their own working often enough to make the mock untrustworthy — real
@@ -652,7 +728,7 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
             # RRB Prelims is a genuinely easier paper than IBPS/SBI PO, so the
             # generator is told which one it is building rather than producing
             # PO-grade questions under an RRB banner.
-            generated = _gen_quant(n, level=req.exam)
+            generated = _gen_quant(n, level=profile["quant_level"])
             keep = [q for q in got
                     if _normalise_stem(q.get("question", "")) not in
                     {_normalise_stem(g["question"]) for g in generated}]
@@ -687,16 +763,102 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
             q.setdefault("passage", None)
             q.setdefault("table", None)
             q["id"] = f"mock-{section.split()[0].lower()}-{idx}"
+            # Qualifying-only sections (LIC AAO English) are sat and checked but
+            # not added to the score.
+            q["qualifying"] = section in qualifying
             questions.append(q)
 
     if not questions:
         raise HTTPException(503, "Could not build a mock paper — AI unavailable and the question bank could not be read.")
 
     return {"questions": questions, "exam": {
-        "duration": 60, "totalQuestions": len(questions), "totalMarks": 100,
-        "sections": [{"name": n, "totalQuestions": c, "marks": m, "time": 20}
-                     for n, c, m, _p, _g in IBPS_SECTION_PLAN],
+        "id": req.exam, "name": exam_name, "totalQuestions": len(questions),
+        "totalMarks": sum(m for n, _c, m, _p, _g, q in full_plan if not q),
+        "sections": [{"name": n, "totalQuestions": c, "marks": m, "qualifying": q}
+                     for n, c, m, _p, _g, q in full_plan],
     }}
+
+
+class DescriptiveItem(BaseModel):
+    id: str
+    kind: str                 # "essay" | "letter"
+    prompt: str
+    answer: str = ""
+    maxMarks: float
+    wordLimit: int = 250
+
+
+class EvaluateDescriptiveReq(BaseModel):
+    exam: str = "IBPS PO Mains"
+    items: list[DescriptiveItem]
+
+
+_DESC_SYSTEM = (
+    "You are an experienced examiner for the descriptive English paper of Indian bank / insurance officer "
+    "Mains exams (IBPS PO, SBI PO, LIC AAO). Mark each typed answer the way that paper is marked: "
+    "relevance and depth of content, structure (an essay needs introduction, body, conclusion; a letter needs "
+    "the correct formal format — sender, date, receiver, subject, salutation, body, closing), grammar and "
+    "vocabulary, and staying close to the word limit. Be strict but fair: an average answer earns about half "
+    "marks; full marks only for an excellent answer. Off-topic or copied-prompt answers earn very little.\n"
+    "Reply with ONLY a JSON array, one object per item, in the same order:\n"
+    '[{"id": "...", "score": number, "feedback": "2-3 sentences", "strengths": ["..."], "improvements": ["..."]}]\n'
+    "score must be between 0 and that item's maxMarks, in steps of 0.5."
+)
+
+
+@router.post("/ibps-po/evaluate-descriptive", dependencies=[Depends(require_ibps_po_enabled)])
+async def evaluate_descriptive(req: EvaluateDescriptiveReq, _=Depends(require_ai_enabled)):
+    """Mark typed essay / letter answers. Scores are AI estimates, labelled so in the UI."""
+    import json as _json
+    items = req.items[:4]
+    results, to_mark = {}, []
+    for it in items:
+        words = len((it.answer or "").split())
+        if words < 20:
+            # Nothing meaningful to mark — no AI call, and no free marks.
+            results[it.id] = {"id": it.id, "score": 0, "maxMarks": it.maxMarks, "words": words,
+                              "feedback": "Not attempted, or too short to evaluate." if words else "Not attempted.",
+                              "strengths": [], "improvements": ["Write a complete answer close to the word limit."]}
+        else:
+            to_mark.append(it)
+    if to_mark:
+        payload = [{"id": it.id, "type": it.kind, "prompt": it.prompt, "maxMarks": it.maxMarks,
+                    "wordLimit": it.wordLimit, "words": len(it.answer.split()), "answer": it.answer[:6000]}
+                   for it in to_mark]
+        user = f"Exam: {req.exam}\nMark these answers:\n{_json.dumps(payload, ensure_ascii=False)}"
+        raw = None
+        for attempt in range(3):
+            try:
+                raw = await _groq_plain(_DESC_SYSTEM, user, 1500)
+                break
+            except httpx.HTTPStatusError as err:
+                if err.response.status_code != 429 or attempt == 2:
+                    raise HTTPException(503, "The AI evaluator is unavailable right now — try again shortly.")
+                from utils.govt_exam_chat import reset_seconds
+                import asyncio as _asyncio
+                await _asyncio.sleep(min(reset_seconds(err.response) or 10, 30) + 0.5)
+        try:
+            s_, e_ = raw.find("["), raw.rfind("]") + 1
+            marked = {m.get("id"): m for m in _json.loads(raw[s_:e_]) if isinstance(m, dict)}
+        except Exception:
+            raise HTTPException(502, "The AI evaluator returned an unreadable result — try again.")
+        for it in to_mark:
+            m = marked.get(it.id) or {}
+            try:
+                score = float(m.get("score", 0))
+            except (TypeError, ValueError):
+                score = 0.0
+            # Never trust the model's arithmetic bounds: clamp and round to 0.5.
+            score = max(0.0, min(float(it.maxMarks), round(score * 2) / 2))
+            results[it.id] = {
+                "id": it.id, "score": score, "maxMarks": it.maxMarks, "words": len(it.answer.split()),
+                "feedback": str(m.get("feedback") or "")[:600],
+                "strengths": [str(x)[:200] for x in (m.get("strengths") or [])][:4],
+                "improvements": [str(x)[:200] for x in (m.get("improvements") or [])][:4],
+            }
+    ordered = [results[it.id] for it in items if it.id in results]
+    return {"items": ordered, "total": sum(r["score"] for r in ordered),
+            "maxTotal": sum(r["maxMarks"] for r in ordered), "estimated": True}
 
 
 # ── Mock Test Save / Load / Submit (user-scoped) ───────────────────────────────
@@ -704,6 +866,7 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
 class SaveMockTestReq(BaseModel):
     title: str
     questions: list
+    exam: str | None = None   # mock profile id; None for tests saved before profiles existed
 
 class SubmitMockTestReq(BaseModel):
     answers: dict
@@ -727,6 +890,7 @@ async def save_mock_test(req: SaveMockTestReq, user: dict = Depends(current_user
         "userId": user["id"],
         "title": req.title.strip() or f"Mock Test — {datetime.now(timezone.utc).strftime('%b %d, %I:%M %p')}",
         "questions": req.questions,
+        "exam": req.exam,
         "status": "saved",
         "answers": None,
         "results": None,
@@ -754,6 +918,7 @@ async def list_mock_tests(user: dict = Depends(current_user)):
             "createdAt": doc.get("createdAt"),
             "attemptedAt": doc.get("attemptedAt"),
             "pausedAt": doc.get("pausedAt"),
+            "exam": doc.get("exam"),
             # enough to show "resume at Q37, Reasoning" without shipping the answers
             "progressSummary": (
                 {
@@ -788,6 +953,7 @@ async def get_mock_test(test_id: str, user: dict = Depends(current_user)):
         "attemptedAt": doc.get("attemptedAt"),
         "pausedAt": doc.get("pausedAt"),
         "progress": doc.get("progress"),
+        "exam": doc.get("exam"),
     }
 
 
@@ -848,6 +1014,7 @@ async def auto_save_mock_test(req: SaveMockTestReq, user: dict = Depends(current
         "userId": user["id"],
         "title": req.title.strip() or f"Mock Test — {datetime.now(timezone.utc).strftime('%b %d, %I:%M %p')}",
         "questions": req.questions,
+        "exam": req.exam,
         "status": "saved",
         "answers": None,
         "results": None,

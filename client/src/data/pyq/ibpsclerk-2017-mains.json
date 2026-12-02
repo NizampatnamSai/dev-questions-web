@@ -1,0 +1,1963 @@
+{
+ "id": "ibpsclerk-2017-mains",
+ "questions": [
+  {
+   "id": "2017-q1",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "In which of the following state, the Achanakmar Wildlife Sanctuary situated?",
+   "options": {
+    "A": "Rajasthan",
+    "B": "Kerala",
+    "C": "West Bengal",
+    "D": "Chhattisgarh",
+    "E": "Odisha"
+   },
+   "correctAnswer": "D",
+   "explanation": "The Achanakmar Wildlife Sanctuary is an Indian sanctuary in Mungeli district, Chhattisgarh\nState."
+  },
+  {
+   "id": "2017-q2",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "A ___________ is a bank certificate issued in more than one country for shares in a foreign\ncompany.",
+   "options": {
+    "A": "Gross national product (GNP)",
+    "B": "Global Depositary Receipt (GDR)",
+    "C": "Gross domestic product (GDP)",
+    "D": "Society for Worldwide Interbank Financial Telecommunication (SWIFT)",
+    "E": "Eurobond"
+   },
+   "correctAnswer": "B",
+   "explanation": "A global depository receipt (GDR) is a certificate issued by a depository bank, which purchases\nshares of foreign companies and deposits it on the account. They are the global equivalent of the\noriginal American depository receipts (ADR) on which they are based."
+  },
+  {
+   "id": "2017-q3",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "__________ is a secure messaging standard developed to serve as a platform for intra-bank and\ninter-bank applications.",
+   "options": {
+    "A": "Structured Financial Messaging System (SFMS)",
+    "B": "Centralized Funds Management Systems (CFMS)",
+    "C": "Society for Worldwide Interbank Financial Telecommunication (SWIFT)",
+    "D": "Institute for Development & Research in Banking Technology (IDRBT)",
+    "E": "Electronic Funds Transfer (EFT)"
+   },
+   "correctAnswer": "A",
+   "explanation": "Structured Financial Messaging System (SFMS) is a secure messaging standard developed to\nserve as a platform for intra-bank and inter-bank applications. It is an Indian standard similar to\nSWIFT which is the international messaging system used for financial messaging globally."
+  },
+  {
+   "id": "2017-q4",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Please refer to the Guidelines for Licensing of Payments Banks (‘Licensing Guidelines’) dated\n27th November 2014, under which in-principle approvals/licences were issued to the applicants for\nsetting up of the payments banks. Which of the following is not true about payment Bank?",
+   "options": {
+    "A": "The minimum paid-up equity capital for payments banks shall be Rs. 100 crore.",
+    "B": "Acceptance of demand deposits. Payments bank will initially be restricted to holding a maximum\nbalance of Rs. 100,000 per individual customer.",
+    "C": "Issuance of ATM/debit cards. Payments bank can issue the credit cards.",
+    "D": "The promoter's minimum initial contribution to the paid-up equity capital of such payments bank\nshall at least be 40 per cent for the first five years from the commencement of its business.",
+    "E": "The payments bank should have a leverage ratio of not less than 3 percent, that is its outside\nliabilities should not exceed 33.33 times its net worth (paid-up\ncapital and reserves)."
+   },
+   "correctAnswer": "C",
+   "explanation": "Issuance of ATM/debit cards. Payments bank can not issue the credit cards."
+  },
+  {
+   "id": "2017-q5",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "A ____________ is the risk of default on a debt that may arise\nfrom a borrower failing to make required payments.",
+   "options": {
+    "A": "current risk",
+    "B": "export risk",
+    "C": "operational risk",
+    "D": "market risk",
+    "E": "credit risk"
+   },
+   "correctAnswer": "E",
+   "explanation": "A credit risk is the risk of default on a debt that may arise from a borrower failing to make\nrequired payments. In the first resort, the risk is that of the lender and includes lost principal and\ninterest, disruption to cash flows, and increased collection costs."
+  },
+  {
+   "id": "2017-q6",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "The ______________ risk is the risk that an investme\nthe absolute level of interest rates, in the spread between",
+   "options": {
+    "A": "current risk",
+    "B": "interest risk",
+    "C": "operational risk",
+    "D": "market risk",
+    "E": "credit risk"
+   },
+   "correctAnswer": "B",
+   "explanation": "The interest rate risk is the risk that an investment's value will change due to a change in the\nabsolute level of interest rates, in the spread between two rates, in the shape of the yield curve, or in\nany other interest rate relationship. Such changes usually affect securities inversely and can be\nreduced by diversifying (investing in fixed-income securities with different durations) or hedging\n(such as through an interest rate swap)."
+  },
+  {
+   "id": "2017-q7",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "BD Mishra is present governor of which state?",
+   "options": {
+    "A": "Assam",
+    "B": "Tamil Nadu",
+    "C": "Meghalaya",
+    "D": "Arunachal Pradesh",
+    "E": "Bihar"
+   },
+   "correctAnswer": "D",
+   "explanation": "Brigadier B D Mishra (Retired) has been appointed as the\nGovernor of Arunachal Pradesh."
+  },
+  {
+   "id": "2017-q8",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Balphakram National Park is home to wide species o\nmidst of the Garo Hills in-",
+   "options": {
+    "A": "Meghalaya",
+    "B": "Mizoram",
+    "C": "Arunachal Pradesh",
+    "D": "Manipur",
+    "E": "Tripura"
+   },
+   "correctAnswer": "A",
+   "explanation": "Balphakram National Park, Meghalaya is one of the well\nknown national parks in India. Balphakram National Park is\nhome to wide species of plants and animals and is located in the\nmidst of the Garo Hills in Meghalaya."
+  },
+  {
+   "id": "2017-q9",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Vienna is the capital and largest city of-",
+   "options": {
+    "A": "Canada",
+    "B": "Australia",
+    "C": "Yemen",
+    "D": "Russia",
+    "E": "Austria"
+   },
+   "correctAnswer": "E",
+   "explanation": "Vienna is the capital and largest city of Austria and one of the nine states of Austria."
+  },
+  {
+   "id": "2017-q10",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "UCO Bank has launched UCO Skill Loan Scheme\nwho intend to take up skill development courses. Where",
+   "options": {
+    "A": "Bengaluru",
+    "B": "Mumbai",
+    "C": "Kolkata",
+    "D": "New Delhi",
+    "E": "Chennai"
+   },
+   "correctAnswer": "C",
+   "explanation": "UCO Bank, formerly United Commercial Bank, established in 1943 in Kolkata, is a major\ngovernment-owned commercial bank of India. The Headquarters of UCO Bank is in Kolkata, West\nBengal."
+  },
+  {
+   "id": "2017-q11",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "LAF is a monetary policy tool which allows bank\nagreements or repos. What is the meaning of \"L\" in LAF?",
+   "options": {
+    "A": "Lose",
+    "B": "Lesson",
+    "C": "Lease",
+    "D": "Labour",
+    "E": "Liquidity\n3 A\nWebsite:s\nent's value will change due to a change in\ntwo rates, in the shape of the yield curve.\nof plants and animals and is located in the\nfor providing loan facility to individuals\nis the Headquarters of UCO Bank?\nks to borrow money through repurchase"
+   },
+   "correctAnswer": "E",
+   "explanation": "Liquidity Adjustment Facility (LAF) is a monetary policy tool which allows banks to borrow\nmoney through repurchase agreements or repos."
+  },
+  {
+   "id": "2017-q12",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "FATF is an inter-governmental body established in 19\nthe Ministers of its Member jurisdictions. What is the me\nof \"A\" in FATF?",
+   "options": {
+    "A": "Agriculture",
+    "B": "Assets",
+    "C": "Association",
+    "D": "Action",
+    "E": "Assembly"
+   },
+   "correctAnswer": "D",
+   "explanation": "The Financial Action Task Force (FATF) is an inter-governmental body established in 1989 by the\nMinisters of its Member jurisdictions."
+  },
+  {
+   "id": "2017-q13",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "The Ukai Dam is the largest reservoir in which state?",
+   "options": {
+    "A": "Rajasthan",
+    "B": "Maharashtra",
+    "C": "Gujarat",
+    "D": "Punjab",
+    "E": "Kerala"
+   },
+   "correctAnswer": "C",
+   "explanation": "The Ukai Dam, constructed across the Tapti River, is the largest reservoir in Gujarat."
+  },
+  {
+   "id": "2017-q14",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Who is a leading Indian economist and Vice Chairman",
+   "options": {
+    "A": "Narendra Modi",
+    "B": "Rajiv Kumar",
+    "C": "Bibek Debroy",
+    "D": "Ramesh Chand",
+    "E": "VK Saraswat"
+   },
+   "correctAnswer": "B",
+   "explanation": "Dr. Rajiv Kumar is a leading Indian economist and has recently been appointed, the Vice\nChairman of NITI Aayog by the government of India. He is the author of several books on India’s\neconomy and national security. His latest books are Modi & His Challenges (2016), Resurgent India:\nIdeas and Priorities (2015) and Exploding Aspirations: Unlocking India's Future (2014). He is a\nwidely recognized economic columnist and a leading speaker on issues in Indian political economy."
+  },
+  {
+   "id": "2017-q15",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Name the person, who demolished Nick Kyrgios to\nChina Open?",
+   "options": {
+    "A": "Rafael Nadal",
+    "B": "Stan Wawrinka",
+    "C": "Roger Federer",
+    "D": "Andy Murray",
+    "E": "Novak Djokovic"
+   },
+   "correctAnswer": "A",
+   "explanation": "Rafael Nadal demolished Nick Kyrgios to win his sixth title of the season at the China Open."
+  },
+  {
+   "id": "2017-q16",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Dhirubhai Ambani Solar Park is a 40-megawatt (MW",
+   "options": {
+    "A": "Rajasthan",
+    "B": "Gujarat",
+    "C": "Maharashtra",
+    "D": "Kerala",
+    "E": "West Bengal"
+   },
+   "correctAnswer": "A",
+   "explanation": "The Dhirubhai Ambani Solar Park at Dhursar village near Pokhran in the Jaisalmer district of\nRajasthan is a 40-megawatt (MW AC) photovoltaic power station commissioned in 2012."
+  },
+  {
+   "id": "2017-q17",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "\"Hand-in-Hand\" is the annual exercise between-",
+   "options": {
+    "A": "Japan and Russia",
+    "B": "India and China",
+    "C": "USA and Sri Lanka",
+    "D": "France and India",
+    "E": "India and Japan\n4 Add\nWebsite:sto\n989 by\neaning\nn of NITI Aayog?\nwin his sixth title of the season at the\nAC) photovoltaic power station in-\nda247 | No. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "B",
+   "explanation": "The joint exercise between Indian and China, named 'Hand-in-Hand."
+  },
+  {
+   "id": "2017-q18",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "The Sveriges Riksbank Prize in Econom\nawarded to-",
+   "options": {
+    "A": "Michael Rosbash",
+    "B": "Aaron Klug",
+    "C": "Richard H Thaler",
+    "D": "Kazuo Ishiguro",
+    "E": "Richard Henderson"
+   },
+   "correctAnswer": "C",
+   "explanation": "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 2017 was\nawarded to Richard H. Thaler \"for his contributions to behavioural economics\"."
+  },
+  {
+   "id": "2017-q19",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Sanjeev Stalin is related to which game?",
+   "options": {
+    "A": "Cricket",
+    "B": "Football",
+    "C": "Tennis",
+    "D": "Archery",
+    "E": "Wrestling"
+   },
+   "correctAnswer": "B",
+   "explanation": "Sanjeev Stalin is an Indian professional footballer who plays as a defender for Indian Arrows in\nthe I-League."
+  },
+  {
+   "id": "2017-q20",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "NACH is a centralised system, launched\nrunning across the country and provides a f\npractices and removes local barriers/inhibitors.",
+   "options": {
+    "A": "House",
+    "B": "Home",
+    "C": "Handle",
+    "D": "Host",
+    "E": "Honest"
+   },
+   "correctAnswer": "A",
+   "explanation": "National Automated Clearing House (NACH) is a centralised system, launched with an aim to\nconsolidate multiple ECS systems running across the country and provides a framework for the\nharmonization of standard & practices and removes local barriers/inhibitors. NACH system will\nprovide a national footprint and is expected to cover the entire core banking enabled bank branches\nspread across the geography of the country irrespective of the location of the bank branch."
+  },
+  {
+   "id": "2017-q21",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Which among the following Indian Sta\nattention adjournment motions and proposals?",
+   "options": {
+    "A": "Kerala",
+    "B": "Maharashtra",
+    "C": "Gujarat",
+    "D": "Rajasthan",
+    "E": "Haryana"
+   },
+   "correctAnswer": "D",
+   "explanation": "Moving a step further towards digitization, Rajasthan becomes first Indian state to call online\nattention adjournment motions and proposals to state government."
+  },
+  {
+   "id": "2017-q22",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Bharatiya Reserve bank Note Mudran\nSalboni, West Bengal and another one in-",
+   "options": {
+    "A": "Hoshangabad",
+    "B": "Mysore",
+    "C": "Nashik",
+    "D": "Mumbai",
+    "E": "Noida\nmic Sciences in Memory of Alfred Nobel 2017 was\nwith an aim to consolidate multiple ECS systems\nframework for the harmonization of standard &\nWhat is the meaning of \"H\" in NACH?\nates has became first Indian state to call online\npress located in"
+   },
+   "correctAnswer": "B",
+   "explanation": "Bharatiya Reserve Bank Note Mudran Private Limited (BRBNMPL) was established by Reserve\nBank of India (RBI) as its wholly owned subsidiary on 3rd February 1995 with a view to augmenting\nthe production of bank notes in India to enable the RBI to bridge the gap between the supply and\ndemand for bank notes in the country. The BRBNMPL has been registered as a Private Limited\nCompany under the Companies Act 1956 with its Registered and Corporate Office situated at\nBengaluru. The company manages 2 Presses one at Mysore in Karnataka and the other at Salboni in\nWest Bengal. The present capacity for both the presses is 16 billion note pieces per year on a 2-shift\nbasis."
+  },
+  {
+   "id": "2017-q23",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "___________ of a bank is the ratio of depo",
+   "options": {
+    "A": "RASA ratio",
+    "B": "FARA ratio",
+    "C": "SADA ratio",
+    "D": "NASA ratio",
+    "E": "CASA ratio"
+   },
+   "correctAnswer": "E",
+   "explanation": "CASA ratio of a bank is the ratio of deposits in current and saving accounts to total deposits. A\nhigher CASA ratio indicates a lower cost of funds, because banks do not usually give any interests on\ncurrent account deposits and the interest on saving accounts is usually very low 3-4%."
+  },
+  {
+   "id": "2017-q24",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "The Shanghai Cooperation Organisation",
+   "options": {
+    "A": "Beijing, China",
+    "B": "Tashkent, Uzbekistan",
+    "C": "Astana, Kazakhstan",
+    "D": "Tokyo, Japan",
+    "E": "New Delhi, India"
+   },
+   "correctAnswer": "C",
+   "explanation": "The Shanghai Cooperation Organisation summit, 2017 was held from 8-9 June in Astana, the\ncapital of Kazakhstan."
+  },
+  {
+   "id": "2017-q25",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Who was Lekh Tandon?",
+   "options": {
+    "A": "Indian filmmaker and actor",
+    "B": "Indian Writer and Dancer",
+    "C": "Indian Composer and Doctor",
+    "D": "Indian Producer and Musician",
+    "E": "None of the given options is true\nosits in current and saving accounts to total deposits.\nsummit, 2017 was held in-"
+   },
+   "correctAnswer": "A",
+   "explanation": "Lekh Tandon was an Indian filmmaker and actor. He had directed numerous Bollywood movies\nand Indian TV Serials."
+  },
+  {
+   "id": "2017-q26",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "A parliamentary committee has decided to examine\nrelations, including the border situation. This committee",
+   "options": {
+    "A": "Murli Manohar Joshi",
+    "B": "Veerappa Moily",
+    "C": "Shashi Tharoor",
+    "D": "LK Advani",
+    "E": "Mallikarjun Kharge"
+   },
+   "correctAnswer": "C",
+   "explanation": "A parliamentary committee has decided to examine the whole gamut of Sino-Indian relations,\nincluding the border situation. The Standing Committee on External Affairs, which will examine the\nrelations between the two Asian powers, is headed by Shashi Tharoor, Congress member of the Lok\nSabha."
+  },
+  {
+   "id": "2017-q27",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Where does JRD Tata Sports Complex Stadium?",
+   "options": {
+    "A": "Lucknow",
+    "B": "Ranchi",
+    "C": "Kolkata",
+    "D": "Patna",
+    "E": "Jamshedpur"
+   },
+   "correctAnswer": "E",
+   "explanation": "The JRD Tata Sports Complex Stadium is a stadium in Jamshedpur, India."
+  },
+  {
+   "id": "2017-q28",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Which city was hosted the 48th Conference of Gover",
+   "options": {
+    "A": "New Delhi",
+    "B": "Kolkata",
+    "C": "Patna",
+    "D": "Chennai",
+    "E": "Jaipur"
+   },
+   "correctAnswer": "A",
+   "explanation": "New Delhi was hosted the 48th Conference of Governors in October 2017."
+  },
+  {
+   "id": "2017-q29",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "The third International Conference on Yoga was in\n2017 by Indian Vice President, M Venkaiah Naidu.",
+   "options": {
+    "A": "Pune",
+    "B": "Jaipur",
+    "C": "Ahmedabad",
+    "D": "New Delhi",
+    "E": "Dehradun"
+   },
+   "correctAnswer": "D",
+   "explanation": "Vice President M Venkaiah Naidu has inaugurated the third International Conference on Yoga in\nNew Delhi. The theme of this year’s conference will be ‘Yoga for Wellness.’"
+  },
+  {
+   "id": "2017-q30",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "An ________________ is used by startups to bypass\nprocess required by venture capitalists or banks.",
+   "options": {
+    "A": "Ending Coin Offering",
+    "B": "Initial Coin Offering",
+    "C": "Banking Coin Offering",
+    "D": "External Coin Offering",
+    "E": "Economy Coin Offering"
+   },
+   "correctAnswer": "B",
+   "explanation": "An unregulated means by which funds are raised for a new cryptocurrency venture. An Initial\nCoin Offering (ICO) is used by startups to bypass the rigorous and regulated capital-raising process\nrequired by venture capitalists or banks."
+  },
+  {
+   "id": "2017-q31",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "The ___________ is where overnight (one day) loans\navailed by banks to meet liquidity.",
+   "options": {
+    "A": "Call Money",
+    "B": "Notice Money",
+    "C": "Short Money",
+    "D": "Half Money",
+    "E": "Soft Money\n7 A\nWebsite:\ne the whole gamut of Sino (China)-Indian\nis headed by-\nrnors?\nnaugurated in __________ on 10th October\nthe rigorous and regulated capital-raising\ns can be"
+   },
+   "correctAnswer": "A",
+   "explanation": "The call money market (CMM) the market where overnight\n(one day) loans can be availed by banks to meet liquidity. Banks\nwho seeks to avail liquidity approaches the call market as\nborrowers and the ones who have excess liquidity participate\nthere as lenders."
+  },
+  {
+   "id": "2017-q32",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Name the organisation, which regulates m",
+   "options": {
+    "A": "RBI",
+    "B": "SEBI",
+    "C": "NABARD",
+    "D": "SIDBI",
+    "E": "IRDAI"
+   },
+   "correctAnswer": "A",
+   "explanation": "NBFC & MFI in India, The working and operations of NBFCs\nare regulated by the Reserve Bank of India (RBI) within the\nframework of the Reserve Bank of India Act, 1934."
+  },
+  {
+   "id": "2017-q33",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Commercial operations at Benghazi port\nthe city. Benghazi port situated in which countr",
+   "options": {
+    "A": "Yemen",
+    "B": "Libya",
+    "C": "Canada",
+    "D": "Pakistan",
+    "E": "Syria"
+   },
+   "correctAnswer": "B",
+   "explanation": "Commercial operations at Benghazi port ended in 2014 when armed groups took control of the\ncity. The Port of Benghazi is a major seaport in the city of Benghazi, Libya, on the Mediterranean Sea\ncoast within the Gulf of Sidra."
+  },
+  {
+   "id": "2017-q34",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "CAGR is the mean annual growth rate\nlonger than one year. CAGR stands for-",
+   "options": {
+    "A": "Compound Annual General Rate",
+    "B": "Compound Annual Growth Rate",
+    "C": "Compound Annual Growth Ratio",
+    "D": "Cancel Annual Growth Rate",
+    "E": "Compound Assembly Growth Rate"
+   },
+   "correctAnswer": "B",
+   "explanation": "The compound annual growth rate (CAGR) is a useful measure of growth over multiple time\nperiods. It can be thought of as the growth rate that gets you from the initial investment value to the\nending investment value if you assume that the investment has been compounding over the time\nperiod."
+  },
+  {
+   "id": "2017-q35",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Dr Virendra Kumar is the member of Lok",
+   "options": {
+    "A": "Darbhanga, Bihar",
+    "B": "Allahabad, Uttar Pradesh",
+    "C": "Tikamgarh, Madhya Pradesh",
+    "D": "Haridwar, Uttarakhand",
+    "E": "Jaipur, Rajasthan"
+   },
+   "correctAnswer": "C",
+   "explanation": "Dr Virendra Kumar is the member of Lok Sabha. His Constituency is in Tikamgarh, Madhya\nPradesh."
+  },
+  {
+   "id": "2017-q36",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Rashtriya Chemicals and Fertilizers Limi\nundertakings in India. Where is the headoffice",
+   "options": {
+    "A": "Pune",
+    "B": "New Delhi",
+    "C": "Mumbai",
+    "D": "Chennai",
+    "E": "Kolkata\nmicrofinance given by NBFC?\nended in 2014 when armed groups took control of\nry-?\nof an investment over a specified period of time\nSabha. His Constituency is-\nited (RCF) is one of the most revered public sector\nof Rashtriya Chemicals and Fertilizers Limited?"
+   },
+   "correctAnswer": "C",
+   "explanation": "Rashtriya Chemicals and Fertilizers Limited (RCF) is one of the most revered public sector\nundertakings in India. A Mini Ratna company, it has two manufacturing units, one at Trombay, in\nMumbai. Its headquartar located in Mumbai."
+  },
+  {
+   "id": "2017-q37",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "An ELSS is a diversified equity mutual fund which has\nmajority of the corpus invested in equities. What is the meanin\nof \"L\" in ELSS?",
+   "options": {
+    "A": "Least",
+    "B": "Limited",
+    "C": "Lose",
+    "D": "Level",
+    "E": "Linked"
+   },
+   "correctAnswer": "E",
+   "explanation": "An Equity Linked Savings Scheme (ELSS) is a diversified equity mutual fund which has a\nmajority of the corpus invested in equities. Since it is an equity fund, returns from an ELSS fund\nreflect returns from the equity markets."
+  },
+  {
+   "id": "2017-q38",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Credit card facility has not given by which institution?",
+   "options": {
+    "A": "Payment Banks",
+    "B": "Nationalised Banks",
+    "C": "Public Sector Banks",
+    "D": "Regional Rural Banks",
+    "E": "Foreign Banks"
+   },
+   "correctAnswer": "A",
+   "explanation": "Credit card facility has not given by Payment Banks."
+  },
+  {
+   "id": "2017-q39",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "The government has notified raising the threshold limit\ntax (TDS) from existing Rs 30,000 to-",
+   "options": {
+    "A": "Rs 90,000",
+    "B": "Rs 70,000",
+    "C": "Rs 40,000",
+    "D": "Rs 50,000",
+    "E": "Rs 60,000"
+   },
+   "correctAnswer": "D",
+   "explanation": "No tax would be deducted at source for PF withdrawals of up to Rs. 50,000. The government has\nnotified raising the threshold limit of PF withdrawal for deduction of tax (TDS) from existing Rs.\n30,000 to Rs. 50,000."
+  },
+  {
+   "id": "2017-q40",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "National Institute of Securities Markets (NISM) is a publi",
+   "options": {
+    "A": "NABARD",
+    "B": "SEBI",
+    "C": "RBI",
+    "D": "SIDBI",
+    "E": "IRDAI"
+   },
+   "correctAnswer": "B",
+   "explanation": "National Institute of Securities Markets (NISM) is a public trust, established by the Securities and\nExchange Board of India (SEBI), the regulator for securities markets in India. It is located in Navi\nMumbai, India."
+  },
+  {
+   "id": "2017-q41",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "______________ is an accounting term that refers to the\nintangible asset or reduction in amount of loan over a period of",
+   "options": {
+    "A": "Liability",
+    "B": "Inflation",
+    "C": "Depreciation",
+    "D": "NPA",
+    "E": "Amortization\n\nWebsite:store.ad\na\nng\nof PF withdrawal for deduction of\nic trust, established by-\nprocess of allocating the cost of an\nf time.\n7 | No. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "E",
+   "explanation": "Amortization is an accounting term that refers to the process of allocating the cost of an\nintangible asset over a period of time. It also refers to the repayment of loan principal over time."
+  },
+  {
+   "id": "2017-q42",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "The government stated that post the abolition of the FIPB, ministries will have to decide on\nFDI proposals within _______ of the application and any rejection will need concurrence of the\nDIPP.",
+   "options": {
+    "A": "30 days",
+    "B": "70 days",
+    "C": "40 days",
+    "D": "60 days",
+    "E": "50 days"
+   },
+   "correctAnswer": "D",
+   "explanation": "The government stated the abolition of the FIPB, ministries will have to\ndecide on FDI proposals within 60 days of the application and any rejection\nwill need concurrence of the DIPP. India had last month scrapped the 25-\nyear old foreign investment advisory body FIPB as it looks to attract more\nFDI by providing quick approvals under a single-window clearance system."
+  },
+  {
+   "id": "2017-q43",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "CRISIL pioneered the first corporate sector rating in 1988. It is what type of a company?",
+   "options": {
+    "A": "Lendar",
+    "B": "Geographical",
+    "C": "Analytical",
+    "D": "Insurance",
+    "E": "None of the given options is true"
+   },
+   "correctAnswer": "C",
+   "explanation": "CRISIL pioneered the first corporate sector rating in 1988. one out of\nevery two companies in India is rated by CRISIL. We have an unmatched\ncoverage of about 70 sectors belonging to 22 industry groups. CRISIL is a\nanalytical company providing ratings, research, and risk and policy\nadvisory services."
+  },
+  {
+   "id": "2017-q44",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Multilateral Investment Guarantee Agency (MIGA) is an international financial institution\nwhich offers political risk insurance and credit enhancement guarantees. Where is the head office\nof MIGA?",
+   "options": {
+    "A": "Vienna",
+    "B": "Washington DC",
+    "C": "Paris",
+    "D": "London",
+    "E": "New York"
+   },
+   "correctAnswer": "B",
+   "explanation": "The Multilateral Investment Guarantee Agency is an international financial institution which\noffers political risk insurance and credit enhancement guarantees. The Head Office of MIGA is in\nWashington DC, USA."
+  },
+  {
+   "id": "2017-q45",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Private sector lender HDFC Bank Ltd has been declared a domestic-systemically important\nbank (D-SIB), the Reserve Bank of India (RBI). On what basis D-SIB tag is given to banks?",
+   "options": {
+    "A": "Banks with assets that exceed 2% of GDP will be considered part of this class of lenders",
+    "B": "Banks with assets that exceed 5% of GDP will be considered part of this class of lenders",
+    "C": "Banks with assets that exceed 15% of GDP will be considered part of this class of lenders",
+    "D": "Banks with assets that exceed 7% of GDP will be considered part of this class of lenders",
+    "E": "Banks with assets that exceed 10% of GDP will be considered part of this class of lenders"
+   },
+   "correctAnswer": "A",
+   "explanation": "Private sector lender HDFC Bank Ltd has been declared a domestic-systemically important bank\n(D-SIB), the Reserve Bank of India (RBI). With this, the bank has joined State Bank of India (SBI) and\nICICI Bank Ltd, which have been tagged as D-SIBs, or “too-big-to-fail” for the third consecutive year.\nRBI declares a list of D-SIBs every year. The first list was released in 2015, in which SBI and ICICI\nBank were named systemically important. Both these lenders have been designated on the basis of a\nsystemic importance score, arrived at after an analysis of the banks’ size as a percentage of annual\ngross domestic product (GDP). Banks with assets that exceed 2% of GDP will be considered part of\nthis class of lenders."
+  },
+  {
+   "id": "2017-q46",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "The MPC of India is a committee of the Reserve Bank of India that is responsible for fixing\nthe benchmark interest rate in India. What is the meaning of \"P\" in MPC?",
+   "options": {
+    "A": "Policy",
+    "B": "Production",
+    "C": "Purchase",
+    "D": "Product",
+    "E": "Primary"
+   },
+   "correctAnswer": "A",
+   "explanation": "The Monetary Policy Committee of India is a committee of the Reserve Bank of India that is\nresponsible for fixing the benchmark interest rate in India."
+  },
+  {
+   "id": "2017-q47",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Paris Agreement (PACC) which entered into-force on 04th",
+   "options": {
+    "A": "Global Warming",
+    "B": "Climate Change",
+    "C": "Pollution",
+    "D": "Fuel Consumption",
+    "E": "Carbon Copy"
+   },
+   "correctAnswer": "B",
+   "explanation": "The aim of this article is to promote the awareness about the United Nations (UN) historic ‘Paris\nAgreement on Climate Change (PACC)’ which entered into-force on 04th November 2016."
+  },
+  {
+   "id": "2017-q48",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "Loan disbursed under MUDRA yojna is insured by-",
+   "options": {
+    "A": "SEBI",
+    "B": "Banking Lokpal",
+    "C": "CGTMSE",
+    "D": "RBI",
+    "E": "DICGC"
+   },
+   "correctAnswer": "C",
+   "explanation": "Credit Guarantee Fund Trust for Micro and Small Enterprises (CGTMSE), has established itself\nas an important institution in facilitating flow of collateral free credit to units in micro and small\nenterprise (MSE) sector in the last 17 years of its existence. Loan disbursed under MUDRA yojna is\ninsured by CGTMSE."
+  },
+  {
+   "id": "2017-q49",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "The Varishtha Pension Bima Yojana 2017, a pension schem\nby the Union Cabinet. It provide an assured pension based on\ncent for-?",
+   "options": {
+    "A": "25",
+    "B": "20",
+    "C": "15",
+    "D": "10",
+    "E": "5"
+   },
+   "correctAnswer": "D",
+   "explanation": "The Varishtha Pension Bima Yojana 2017, a pension\nthe Union Cabinet. Varishtha Pension Bima Yojana 2017\nguaranteed rate of return of 8 per cent for 10 years."
+  },
+  {
+   "id": "2017-q50",
+   "section": "General / Financial Awareness",
+   "topic": "General Awareness",
+   "question": "_____________ is a specific division of banking related\ncompanies, governments and other entities.",
+   "options": {
+    "A": "Narrow Banking",
+    "B": "Current Banking",
+    "C": "Universal Banking",
+    "D": "Retail Banking",
+    "E": "Investment banking\n\nWebsite:store.ad\nh November 2016. It is related to-\nme for senior citizens, was approved\na guaranteed rate of return of 8 per\nto the creation of capital for other\n7 | No. 1 APP for Banking & SSC Preparation\nW"
+   },
+   "correctAnswer": "E",
+   "explanation": "Investment banking is a specific division of bankin\ncompanies, governments and other entities.\n8\nWebsit\nscheme for senior citizens, was approved by\nwill provide an assured pension based on a\nng related to the creation of capital for other\nW"
+  },
+  {
+   "id": "2017-q51",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "What is the ratio of the total number of products sold by A and B together in 2012 to the total number of products\nsold in these two companies together in 2015 ?",
+   "options": {
+    "A": "12 : 25",
+    "B": "3 : 5",
+    "C": "4 : 3",
+    "D": "5 : 3",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "explanation": "Required Ratio"
+  },
+  {
+   "id": "2017-q52",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Out of the total number of products sold by A and B together in 2011, only 20% are defected. What is the total\nnumber of defected products sold by A and B together in 2011 ?",
+   "options": {
+    "A": "228",
+    "B": "128",
+    "C": "160",
+    "D": "148",
+    "E": "138"
+   },
+   "correctAnswer": "B",
+   "explanation": "Number of defective products ( )\n( )\n= 128"
+  },
+  {
+   "id": "2017-q53",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The number of products sold by A in 2014 is what per cent of the number of products sold by B in 2013?",
+   "options": {
+    "A": "60%",
+    "B": "50%",
+    "C": "48%",
+    "D": "56%",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "explanation": "Required percent"
+  },
+  {
+   "id": "2017-q55",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "What is the difference between the total number of products sold by B in 2011, 2012 and 2016 together and the total\nnumber of products sold by A in 2011, 2012 and 2013 together ?",
+   "options": {
+    "A": "480",
+    "B": "360",
+    "C": "580",
+    "D": "380",
+    "E": "280"
+   },
+   "correctAnswer": "D",
+   "explanation": "Difference ( ) ( )\n= 1200 – 820\n= 380"
+  },
+  {
+   "id": "2017-q56",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If the population in village A and C are in ratio of 2 : 1 then, what is the ratio of inoperative Bank Account in Bank A\nand C.",
+   "options": {
+    "A": "1 : 3",
+    "B": "3 : 2",
+    "C": "1 : 2",
+    "D": "4 : 5",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (6-10): Study the table carefully and answer the following questions.\n% of people having Out of people having Bank Account\nBank account\nVillage out of total % male among the\n% of Inoperative\npopulation in total people\nBank Account\nthe village Bank Account\nA 45% 60% 40%\nB 60% 30% 10%\nC 60% 70% 30%\nD 55% 50% 20%\nE 35% 40% 60%",
+   "explanation": "Required ratio ="
+  },
+  {
+   "id": "2017-q57",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If out of the total inoperative Bank account in village B half account holder is female which is equal to 300, then find\nthe total population of village B?",
+   "options": {
+    "A": "10000",
+    "B": "12000",
+    "C": "14000",
+    "D": "8000",
+    "E": "9000"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (6-10): Study the table carefully and answer the following questions.\n% of people having Out of people having Bank Account\nBank account\nVillage out of total % male among the\n% of Inoperative\npopulation in total people\nBank Account\nthe village Bank Account\nA 45% 60% 40%\nB 60% 30% 10%\nC 60% 70% 30%\nD 55% 50% 20%\nE 35% 40% 60%",
+   "explanation": "Let the total number of population"
+  },
+  {
+   "id": "2017-q58",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If the population of village C and D are in ratio of 1 : 2, then number of people in village C having Bank account is by\nwhat approximately percent less or more than that of village D",
+   "options": {
+    "A": "49.45%",
+    "B": "42.45%",
+    "C": "47.45%",
+    "D": "43.45%",
+    "E": "45.45%"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (6-10): Study the table carefully and answer the following questions.\n% of people having Out of people having Bank Account\nBank account\nVillage out of total % male among the\n% of Inoperative\npopulation in total people\nBank Account\nthe village Bank Account\nA 45% 60% 40%\nB 60% 30% 10%\nC 60% 70% 30%\nD 55% 50% 20%\nE 35% 40% 60%",
+   "explanation": "Number of people having Bank Account in village C = 0.6x\nNumber of people having Bank account in village D\nRequired percentage"
+  },
+  {
+   "id": "2017-q59",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "If the ratio of population in village A, B and C are in 1 : 2 : 3 then what percent of people in village A, B and C taking\ntogether have a bank account.",
+   "options": {
+    "A": "51.5%",
+    "B": "52.5%",
+    "C": "59.5%",
+    "D": "57.5%",
+    "E": "55.5%"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-10): Study the table carefully and answer the following questions.\n% of people having Out of people having Bank Account\nBank account\nVillage out of total % male among the\n% of Inoperative\npopulation in total people\nBank Account\nthe village Bank Account\nA 45% 60% 40%\nB 60% 30% 10%\nC 60% 70% 30%\nD 55% 50% 20%\nE 35% 40% 60%",
+   "explanation": "Required Percentage"
+  },
+  {
+   "id": "2017-q60",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Percentage of inoperative Bank account in Village E is by what percent more than the percentage of operative Bank\naccounts in the same village:",
+   "options": {
+    "A": "45%",
+    "B": "50%",
+    "C": "60%",
+    "D": "55%",
+    "E": "75%"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (6-10): Study the table carefully and answer the following questions.\n% of people having Out of people having Bank Account\nBank account\nVillage out of total % male among the\n% of Inoperative\npopulation in total people\nBank Account\nthe village Bank Account\nA 45% 60% 40%\nB 60% 30% 10%\nC 60% 70% 30%\nD 55% 50% 20%\nE 35% 40% 60%",
+   "explanation": "Required percentage"
+  },
+  {
+   "id": "2017-q61",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "What is the inradius of a right-angled triangle?\nA. The area of the triangle is known.\nB. Any two sides of the triangle are known.\nC. The perimeter of the triangle is known.",
+   "options": {
+    "A": "B alone is sufficient",
+    "B": "A and C together are sufficient",
+    "C": "Any one statement is sufficient",
+    "D": "Either B alone or A and C together are sufficient",
+    "E": "All together are necessary"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (11-15): The following questions are accopanied by three statements (A) or (I), (B) or (II), and (C) or (III).\nYou have to determine which statement(s) is/are sufficient/necessary to answer the questions.",
+   "explanation": "If the side of a right angle triangle is a, b and c and printer\nIn-radius (a b c)\n∆\nOr =\nEither using sentence B or using sentences A and C"
+  },
+  {
+   "id": "2017-q62",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "What is rate of interest per annum?\nA. The amount becomes Rs 9331.20 in 2 years at compound interest.\nB. The difference between CI and SI at the same rate of interest in 2 yrs is Rs 51.20.\nC. The amount invested in Rs 8000.",
+   "options": {
+    "A": "Only A and B together",
+    "B": "Only B and C together",
+    "C": "B and either A or C only",
+    "D": "C and either A or B only",
+    "E": "Any two of them"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (11-15): The following questions are accopanied by three statements (A) or (I), (B) or (II), and (C) or (III).\nYou have to determine which statement(s) is/are sufficient/necessary to answer the questions.",
+   "explanation": "A → Amount = 9331.2, time = 2 year\nB → difference between CI and SI = 51.2 for two years\nC → P→ 8000\nFrom B & C\nFrom A and C\nr"
+  },
+  {
+   "id": "2017-q63",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Find the number of days in which Q can do a job if P can do the same job in 8 days.\nA. Q is 60% more efficient than P.\nB. P and Q together can do the job in 3 days.\nC. P is 37 %less efficient than Q.",
+   "options": {
+    "A": "Only A is sufficient",
+    "B": "Only B is sufficient",
+    "C": "Either A or B is sufficient",
+    "D": "Any of them",
+    "E": "A and C together are sufficient"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (11-15): The following questions are accopanied by three statements (A) or (I), (B) or (II), and (C) or (III).\nYou have to determine which statement(s) is/are sufficient/necessary to answer the questions.",
+   "explanation": "(A)\nQ P\nefficiency 1.6 1\ntime 1 1.6\nt\nt da s\ntime taken by Q is 5 days\n(B)\np q p q\nq\nq\nq days\n(C)\nP Q\n125\nefficiency 100\n2\ntime 8 5\nTime taken by Q is 5 days"
+  },
+  {
+   "id": "2017-q64",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "What is the non-voting population of a certain country?\nA. Only males above 21 years of age can vote.\nB. Males above 21 years form 30% of the total population.\nC. The total population of the country is 30 million.",
+   "options": {
+    "A": "A only",
+    "B": "B only",
+    "C": "C only",
+    "D": "A and C only",
+    "E": "None of the above"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (11-15): The following questions are accopanied by three statements (A) or (I), (B) or (II), and (C) or (III).\nYou have to determine which statement(s) is/are sufficient/necessary to answer the questions.",
+   "explanation": "from A, B & C\nNon-voting population of a certain country\nmilion\nmilion"
+  },
+  {
+   "id": "2017-q65",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A shopkeeper sold an article and got Rs 300 as profit. Find the profit percentage.\nA. Selling price of the article is Rs 1200.\nB. He gave 25% discount, which is Rs 400, on the labelled price\nC. Cost price of the article is Rs 900.",
+   "options": {
+    "A": "Any two of them",
+    "B": "Any of them",
+    "C": "B and either A or C",
+    "D": "Either A or C only",
+    "E": "A and C together"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (11-15): The following questions are accopanied by three statements (A) or (I), (B) or (II), and (C) or (III).\nYou have to determine which statement(s) is/are sufficient/necessary to answer the questions.",
+   "explanation": "Profit = 300\nA→ CP = 1200 – 300 = 900\nis P and area is ∆ then\neerpower.in | www.careeradda.co.in Page 2\n% profit\nB → →\n→\n→\nCP = 1200 – 300 = 900\n% profit\nC → profit"
+  },
+  {
+   "id": "2017-q71",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "One fill pipe A takes 3 minutes more to fill the cistern than two fill pipes A a\nfill pipe B takes minutes more to fill cistern than two fill pipes A and B\nWhen will the cistern be full if both pipes are opened simultaneously.",
+   "options": {
+    "A": "7 minutes",
+    "B": "16 minutes",
+    "C": "8 minutes",
+    "D": "10 minutes",
+    "E": "12 minutes"
+   },
+   "correctAnswer": "C",
+   "explanation": "Let pipes A and B takes t minutes together.\nA will take (t ) minutes to fill the tank\nB will tank (t ) minutes to fill the tank\n( )( )\nt t t t t\nt\n(t )\nt minutes"
+  },
+  {
+   "id": "2017-q72",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "In an examination P scored 25 marks less than Q. Q scored 45 more marks\nmore than R. U's score is 80 less than maximum marks of the test. What app\nscore in the examination if he gets 55 marks more than R?",
+   "options": {
+    "A": "90",
+    "B": "70",
+    "C": "80",
+    "D": "60",
+    "E": "85"
+   },
+   "correctAnswer": "D",
+   "explanation": "Marks of T = 75\nMarks of R = 65\nMarks of Q = 110\nMarks of P = 85\nMarks of U = 120\nMaximum marks = 200\nRequired percentage ="
+  },
+  {
+   "id": "2017-q73",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The largest and the smallest angles of a triangle are in the ratio of 3:1 respe\ntriangle is equal to 56°. What is the value of largest angle of the triangle?",
+   "options": {
+    "A": "49",
+    "B": "129",
+    "C": "123",
+    "D": "93",
+    "E": "None of these\nand B opened together to fill it. Second\nopened together to fill it.\nthan R. T scored 75 marks which is 10\nproximate percentage of marks did U\nectively. The second largest angle of the\nwww.careeradda.co.in Page 4"
+   },
+   "correctAnswer": "D",
+   "explanation": "Let the largest and smallest angles be x and 3x. Now\nx + 3x + 56 = 180\nx = 31\nlargest angle = 93°."
+  },
+  {
+   "id": "2017-q74",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "The difference between the sum of four consecutive odd numbers and three consecutive even numbers together\nis 20. Also, the largest even number is 5 more than the largest odd number. What is the sum of the smallest odd\nnumber and the smallest even number ?",
+   "options": {
+    "A": "77",
+    "B": "71",
+    "C": "879",
+    "D": "83",
+    "E": "Cannot be determined"
+   },
+   "correctAnswer": "A",
+   "explanation": "Let the odd numbers be x, x + 2, x + 4, x + 6 and the even numbers\nNow (4x + 12) – (3y + 6) = 20\nAnd (y + 4) – (x + 6) = 5\nSolving them, we get x = 35 and y = 42\nRequired sum = 35 + 42 = 77"
+  },
+  {
+   "id": "2017-q75",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Anoop sells a book to Mayank at a profit of 20% and Mayank sells this book to Siddharth at a profit of 25%. Now\nSiddharth sells this book at a loss of 10% to Shishir. At what percentage loss should Shishir sells this book now so\nthat his SP becomes equal to Anoop’s CP?",
+   "options": {
+    "A": "36.68%",
+    "B": "25.92%",
+    "C": "48.66%",
+    "D": "16.46%",
+    "E": "Cannot be determined"
+   },
+   "correctAnswer": "B",
+   "explanation": "Let initial CP of book is x.\nCP to Shishir=\nRequired percentage decrease="
+  },
+  {
+   "id": "2017-q76",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A shopkeeper marks up the price of his product by 40%. If he increases the discount from 5% to 10% ,the profit\nwould decrease by Rs 14. How much profit would he earn if he gives a discount of 20% on the marked price?",
+   "options": {
+    "A": "Rs. 56",
+    "B": "Rs. 28",
+    "C": "Rs. 32",
+    "D": "Rs. 24",
+    "E": "Rs. 38"
+   },
+   "correctAnswer": "D",
+   "explanation": ". P→\nP→\nCP\nCP=200\nNew CP=\nProfit=224-200=24"
+  },
+  {
+   "id": "2017-q77",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Monica deposited a total of Rs. 10500 with a bank in two different deposit schemes at 10% p.a., interest being\ncompounded annually. As per the schemes, she gets the same amount after 2 years on the first deposit as she gets\nafter 3 years on the second deposit. How much money did she deposit for 3 years?",
+   "options": {
+    "A": "Rs. 4500",
+    "B": "Rs. 5000",
+    "C": "Rs. 6500",
+    "D": "Rs. 7200",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "explanation": "P ( ) P ( )\nP"
+  },
+  {
+   "id": "2017-q78",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Sapna borrowed a certain sum of money from Kavita under the following repayment scheme based on simple\ninterest. 8% p.a. for the initial 2 years, 9.5% p.a. for the next 4 years, 11% p.a. for the next 2 years, 12% p.a. after\nthe first 8 years. Find the amount which a sum of Rs. 9000 taken for 12 years becomes at the end of 12 years?",
+   "options": {
+    "A": "Rs. 20160",
+    "B": "Rs. 22350",
+    "C": "Rs. 23470",
+    "D": "Rs. 24567",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "explanation": "Total amount = ( )"
+  },
+  {
+   "id": "2017-q79",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A, B and C enter into a partnership. A invests Rs. 8000 for the whole year, B puts in Rs. 12000 at the first and\nincreasing to Rs. 16000 at the end of 4 months, whilst C puts in at first Rs. 16000 but withdraw Rs. 4000 at the end\nof 9 months. Find the profit of A at the end of year, if the total profit is Rs. 22600.",
+   "options": {
+    "A": "Rs. 4800",
+    "B": "Rs. 4600",
+    "C": "Rs. 4750",
+    "D": "Rs. 4300",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "explanation": "Ratio of investment\nA : B : C\n(8000×12) (12000×4)+(16000×8) (16000×9)+(12000×3)\n24 : 44 : 45\nShare of A = Rs. 4800"
+  },
+  {
+   "id": "2017-q80",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Two places P and Q are 92 km apart. A train leaves P for Q and at the same time another train leaves Q for P. Both\nthe trains meet 4 hrs after they start moving. If the train travelling from P to Q travels 7 km/hr faster than the other\ntrain, find the speed of the two trains.",
+   "options": {
+    "A": "15 km/hr, 8 km/hr",
+    "B": "12 km/hr, 8 km/hr",
+    "C": "12 km/hr, 9 km/hr",
+    "D": "15 km/hr, 9 km/hr",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "explanation": "Let speed of the trains = , km/h\n, ,\nph\nkmph"
+  },
+  {
+   "id": "2017-q81",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A and B working together, can do a piece of work in hours. B and C working together can do it in 3 hours. C and\nA working together can do it in hours. All of them begin the work at the same time. Find how much time they\nwill take to finish the piece of work?",
+   "options": {
+    "A": "3 hours",
+    "B": "2 hours",
+    "C": "2.5 hours",
+    "D": "1 hours",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "explanation": "be y, y + 2, y + 4.\nwer.in | www.careeradda.co.in Page 4\nTotal efficiency =\nTime = 2 hours"
+  },
+  {
+   "id": "2017-q82",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Raman took a loan of Rs. 15000 from Laxman. He was agreed that for the first three years rate of interest charged\nwould be at 8% Simple Interest per annum and at 10% Compound Interest (compounded, annually) from the\nfourth year onwards. Ram did not pay anything until the end of the fifth year. How much would he repay if he clears\nthe entire amount, only at the end of fifth year ? (inRs.)",
+   "options": {
+    "A": "Rs. 22506",
+    "B": "Rs. 22105",
+    "C": "Rs. 22900",
+    "D": "Rs. 22500",
+    "E": "Rs. 22450"
+   },
+   "correctAnswer": "A",
+   "explanation": "At the three years amount will be\n= 18600 Rs.\nNow, after three years C.I. annually\nSo amount = ( )\n= 22506 Rs."
+  },
+  {
+   "id": "2017-q83",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "Ram and Shyam are travelling from point A to B, which are 60 km apart. Travelling at a certain speed ram takes one\nhour more than Shyam to reach point B. If Ram doubles his speed he will take 30 minutes less than Shyam to reach\npoint B. At what speed was Ram driving from point A to B ?",
+   "options": {
+    "A": "15 kmph",
+    "B": "35 kmph",
+    "C": "30 kmph",
+    "D": "25 kmph",
+    "E": "20 kmph"
+   },
+   "correctAnswer": "E",
+   "explanation": "AB = 60 km\nRam’s speed kmph\nSyham’s speed kmph …………..(i)\n……………(ii)\nFrom (i) and (ii)\nkmph"
+  },
+  {
+   "id": "2017-q84",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "6 litres are drawn from a cask full of wine and it is then filled with water. 6 litres of the mixture are drawn and the\ncask is again filled with water. The quantity of wine now left in the cask is to that of the water in it as 121 : 23. How\nmuch does the cask hold?",
+   "options": {
+    "A": "54 litres",
+    "B": "62 litres",
+    "C": "70 litres",
+    "D": "72 litres",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "explanation": "Let initially Cask holds V litres of wine\n( )\n( )\n( )\nlitres"
+  },
+  {
+   "id": "2017-q85",
+   "section": "Quantitative Aptitude",
+   "topic": "Arithmetic",
+   "question": "A passenger train leaves Calcutta at 4 PM and travels at the rate of 30 kilometres an hour. The mail train leaves\nCalcutta at 9 PM and travels, on a parallel line of rails, at the rate of 45 km an hour, when will the second train\novertake the first?",
+   "options": {
+    "A": "10 hrs after the first train start",
+    "B": "12 hrs after the second train starts",
+    "C": "10 hrs after the second train starts",
+    "D": "12 hrs after the first train starts",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "explanation": "Distance travelled by passenger train in ( ) hours\nkm\ntime required to cross the passenger train by mail train\n(\nso second train will overtake the first, 10 hours after the second"
+  },
+  {
+   "id": "2017-q91",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following is on extreme end?",
+   "options": {
+    "A": "A, S",
+    "B": "Y, S",
+    "C": "A, P",
+    "D": "A, R",
+    "E": "E, S"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2017-q92",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following is immediate right of P?",
+   "options": {
+    "A": "R",
+    "B": "L",
+    "C": "E",
+    "D": "A",
+    "E": "Y"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2017-q93",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which letter is adjacent to E?",
+   "options": {
+    "A": "Y, P",
+    "B": "Y, L",
+    "C": "A, S",
+    "D": "S, L",
+    "E": "R, Y"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2017-q94",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Word Swap",
+   "question": "How many letters are arranged at the end of the series in the\nstep-1?",
+   "options": {
+    "A": "one",
+    "B": "Three",
+    "C": "Four",
+    "D": "Five",
+    "E": "More than five"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (4-6): Study the following alphanumeric series carefully and answer the questions\ngiven below:\n7 A 6 P & R $ 4 Y Q % T @ 3 9 S I O 9 9 J L E U * K # 3\nSTEP I- The letters which are immediately preceded and immediately followed by a symbol are\narranged in the end of the series in the alphabetical order. (They are arranged just after 3)\nSTEP II- The numbers which are immediately preceded by the letter and immediately followed by\nthe Symbol are arranged between 9 and S in the increasing order.\nSTEP III- The numbers which are immediately followed by letter are interchanged its position with\nrespect to the element just after it.\n(STEP II is applied after STEP I and STEP III is applied after STEP II)"
+  },
+  {
+   "id": "2017-q95",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Word Swap",
+   "question": "Which among the following are the elements of the series\nwhich are second position from the left end and fifth position\nfrom the right end in step-III?",
+   "options": {
+    "A": "63",
+    "B": "7#",
+    "C": "P#",
+    "D": "AK",
+    "E": "6#"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (4-6): Study the following alphanumeric series carefully and answer the questions\ngiven below:\n7 A 6 P & R $ 4 Y Q % T @ 3 9 S I O 9 9 J L E U * K # 3\nSTEP I- The letters which are immediately preceded and immediately followed by a symbol are\narranged in the end of the series in the alphabetical order. (They are arranged just after 3)\nSTEP II- The numbers which are immediately preceded by the letter and immediately followed by\nthe Symbol are arranged between 9 and S in the increasing order.\nSTEP III- The numbers which are immediately followed by letter are interchanged its position with\nrespect to the element just after it.\n(STEP II is applied after STEP I and STEP III is applied after STEP II)"
+  },
+  {
+   "id": "2017-q96",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Word Swap",
+   "question": "How many symbols are immediately followed by numbers in step-III?",
+   "options": {
+    "A": "one",
+    "B": "Three",
+    "C": "Four",
+    "D": "Five",
+    "E": "Two"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (4-6): Study the following alphanumeric series carefully and answer the questions\ngiven below:\n7 A 6 P & R $ 4 Y Q % T @ 3 9 S I O 9 9 J L E U * K # 3\nSTEP I- The letters which are immediately preceded and immediately followed by a symbol are\narranged in the end of the series in the alphabetical order. (They are arranged just after 3)\nSTEP II- The numbers which are immediately preceded by the letter and immediately followed by\nthe Symbol are arranged between 9 and S in the increasing order.\nSTEP III- The numbers which are immediately followed by letter are interchanged its position with\nrespect to the element just after it.\n(STEP II is applied after STEP I and STEP III is applied after STEP II)",
+   "explanation": "utions (7-9):\nBoxes Colours\nP -----\n----- -----\nS Purple\n----- -----\nR -----\nV Blue\n----- Orange\n----- ----\n----- ----\nU ----\n----- Green"
+  },
+  {
+   "id": "2017-q97",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "How many boxes are there in the arrangement?",
+   "options": {
+    "A": "Ten",
+    "B": "Eleven",
+    "C": "Fourteen",
+    "D": "Twelve",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (7-9): Study the following information carefully to answer the given question.\nThere are Some boxes which are arranged one above another such that one box is placed at the\nbottom and another box is placed just above that box and all are arranged in the same order.\nOnly two boxes are there in between Orange box and box U and Orange box is above box U. There is\nonly one box in between box P and box S. Box S is of Purple color and is placed above box R. There\nare three boxes in between Orange box and Green box. Green box is placed below U, which is not of\nblue colour. Only one box is placed in between box R and Orange box. More than four boxes are\nplaced in between box P and Orange box. There are as same boxes placed between box S and the box\nwhich is of Orange colour as same as between The box which is of orange colour and the box which is\nof green colour. The box which is of green colour is placed at the bottom. Not more than two boxes\nare placed in between box V and box S. Box R is placed just above the box of blue colour. Box V is not\nan immediate neighbor of Box S."
+  },
+  {
+   "id": "2017-q98",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "How many boxes are there between box R and box U?",
+   "options": {
+    "A": "Five",
+    "B": "One",
+    "C": "Four",
+    "D": "Two",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (7-9): Study the following information carefully to answer the given question.\nThere are Some boxes which are arranged one above another such that one box is placed at the\nbottom and another box is placed just above that box and all are arranged in the same order.\nOnly two boxes are there in between Orange box and box U and Orange box is above box U. There is\nonly one box in between box P and box S. Box S is of Purple color and is placed above box R. There\nare three boxes in between Orange box and Green box. Green box is placed below U, which is not of\nblue colour. Only one box is placed in between box R and Orange box. More than four boxes are\nplaced in between box P and Orange box. There are as same boxes placed between box S and the box\nwhich is of Orange colour as same as between The box which is of orange colour and the box which is\nof green colour. The box which is of green colour is placed at the bottom. Not more than two boxes\nare placed in between box V and box S. Box R is placed just above the box of blue colour. Box V is not\nan immediate neighbor of Box S."
+  },
+  {
+   "id": "2017-q99",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Puzzle",
+   "question": "Which box is immediately above Orange box?",
+   "options": {
+    "A": "S",
+    "B": "R",
+    "C": "Purple box",
+    "D": "V",
+    "E": "Green box"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (7-9): Study the following information carefully to answer the given question.\nThere are Some boxes which are arranged one above another such that one box is placed at the\nbottom and another box is placed just above that box and all are arranged in the same order.\nOnly two boxes are there in between Orange box and box U and Orange box is above box U. There is\nonly one box in between box P and box S. Box S is of Purple color and is placed above box R. There\nare three boxes in between Orange box and Green box. Green box is placed below U, which is not of\nblue colour. Only one box is placed in between box R and Orange box. More than four boxes are\nplaced in between box P and Orange box. There are as same boxes placed between box S and the box\nwhich is of Orange colour as same as between The box which is of orange colour and the box which is\nof green colour. The box which is of green colour is placed at the bottom. Not more than two boxes\nare placed in between box V and box S. Box R is placed just above the box of blue colour. Box V is not\nan immediate neighbor of Box S."
+  },
+  {
+   "id": "2017-q100",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many meaningful words can be formed from the letters of the words which are attached\nwith the numbers in which At least one digit is even digit in the given alphanumeric series?",
+   "options": {
+    "A": "one",
+    "B": "two",
+    "C": "three",
+    "D": "four",
+    "E": "More than four"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (10-12): Study the following alphanumeric series carefully and answer the questions\ngiven below:\n12AIFR 42 WBOL 63EOCN 15TVMR 75GYTR",
+   "explanation": "There are Five meaningful words- Fair, Bowl,\nOnce"
+  },
+  {
+   "id": "2017-q101",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "The words are arranged according to the descending order of the numbers which are attached\nto them from left to right, then how many alphabets are between the letters of second letter from\nthe left end and seventh letter from the right end?",
+   "options": {
+    "A": "one",
+    "B": "two",
+    "C": "three",
+    "D": "four",
+    "E": "More than five"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (10-12): Study the following alphanumeric series carefully and answer the questions\ngiven below:\n12AIFR 42 WBOL 63EOCN 15TVMR 75GYTR"
+  },
+  {
+   "id": "2017-q102",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "The letters which are attached with the numbers in which at least one is odd digit are\narranged according to the ascending orders of their numbers from left to right and then all letters\nof the words together are arranged in the alphabetical order, then which of the following is the 9th\nletter from the right end?",
+   "options": {
+    "A": "M",
+    "B": "O",
+    "C": "N",
+    "D": "R",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (10-12): Study the following alphanumeric series carefully and answer the questions\ngiven below:\n12AIFR 42 WBOL 63EOCN 15TVMR 75GYTR",
+   "explanation": "utions (13-15):"
+  },
+  {
+   "id": "2017-q103",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Point B is in which direction with respect to Arun’s current position?",
+   "options": {
+    "A": "south",
+    "B": "south-east",
+    "C": "south-west",
+    "D": "west",
+    "E": "north-west"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (13-15): Study the following information and answer the questions given below:\nThere are AB axis in such a way that A is in north and B is in south direction. There is XY axis in such\na way that X is in west direction and Y is in east direction. AB axis and XY axis intersect at a point Q\nin such a way that AQ is 15m, QB is 17m, QX is 12m, QY is 24 m.\nMehul starts from point X and walks 20m in south direction and then he turns his left and walks 32m.\nArun starts from point A and walks 20m in east direction. Raju starts from point Y and walks 5m in\nnorth direction and then he turns his left and walk 4m and again he turns his left and walks 22m."
+  },
+  {
+   "id": "2017-q104",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Point Y is in which direction with respect to Mehul’s current position?",
+   "options": {
+    "A": "north",
+    "B": "east",
+    "C": "north-east",
+    "D": "north-west",
+    "E": "south"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (13-15): Study the following information and answer the questions given below:\nThere are AB axis in such a way that A is in north and B is in south direction. There is XY axis in such\na way that X is in west direction and Y is in east direction. AB axis and XY axis intersect at a point Q\nin such a way that AQ is 15m, QB is 17m, QX is 12m, QY is 24 m.\nMehul starts from point X and walks 20m in south direction and then he turns his left and walks 32m.\nArun starts from point A and walks 20m in east direction. Raju starts from point Y and walks 5m in\nnorth direction and then he turns his left and walk 4m and again he turns his left and walks 22m."
+  },
+  {
+   "id": "2017-q105",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is distance between Raju’s current position and\nMehul’s current position?",
+   "options": {
+    "A": "3m",
+    "B": "5m",
+    "C": "13m",
+    "D": "22m",
+    "E": "27m"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (13-15): Study the following information and answer the questions given below:\nThere are AB axis in such a way that A is in north and B is in south direction. There is XY axis in such\na way that X is in west direction and Y is in east direction. AB axis and XY axis intersect at a point Q\nin such a way that AQ is 15m, QB is 17m, QX is 12m, QY is 24 m.\nMehul starts from point X and walks 20m in south direction and then he turns his left and walks 32m.\nArun starts from point A and walks 20m in east direction. Raju starts from point Y and walks 5m in\nnorth direction and then he turns his left and walk 4m and again he turns his left and walks 22m."
+  },
+  {
+   "id": "2017-q106",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Four friends are sitting around a circular table named M, N, O and P. Are they facing to the\ncentre of table? If-\nI. N is sitting second to the right of P. P is facing centre. O is sitting immediate right of N and P.\nII. M is sitting immediate left of N. O is not sitting immediate left of M. O is sitting immediate right of\nP.\nIII. P is sitting immediate of M and O. N is sitting immediate left of M. O is sitting immediate left of\nP.",
+   "options": {
+    "A": "If the data in statement I and II are sufficient to answer the question, while the data in statement\nIII are not sufficient to answer the question.",
+    "B": "If the data in statement II and III are sufficient to answer the question, while the data in statement\nI is not sufficient to answer the question.",
+    "C": "If the data in statement I alone or in the statement II alone or in the statement III alone is sufficient\nto answer the question.",
+    "D": "If the data in all the statement I, II and III are necessary to answer the question.",
+    "E": "If the data in statement I and III are sufficient to answer the question, while the data in statement\nII is not sufficient to answer the question."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (16-18): Study the following information and answer the questions given below:",
+   "explanation": "I.\nII.\n3\nW\n\nIII.\nI, II or III statement alone are sufficient to conclude\ntable."
+  },
+  {
+   "id": "2017-q107",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Six people A, B, C, D, E and F are living in six floor building each live in one of apartment of\nbuilding. In building there are from I to VI floor. Ground floor is given number I, then II and so\non. Who is living on Ground floor?\nI. In which floor C and B are living there is only one floor between them. A is living in even number\nfloor.\nII. E is not living in even number floor. B is living in even number floor. B is not living in top floor.\nIII. D is living in odd number floor. In which floor D and A are living, there are two between them. E\nis living immediate next to C from down.",
+   "options": {
+    "A": "If the data in statement I and II are sufficient to answer the question, while the data in statement\nIII are not sufficient to answer the question.",
+    "B": "If the data in statement I and III are sufficient to answer the question, while the data in statement\nII is not sufficient to answer the question.",
+    "C": "If the data in statement II and III are sufficient to answer the question, while the data in statement\nI is not sufficient to answer the question.",
+    "D": "If the data in all the statement I, II and III are necessary to answer the question",
+    "E": "If the data in statement I alone or in the statement II alone or in the statement III alone is sufficient\nto answer the question."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (16-18): Study the following information and answer the questions given below:",
+   "explanation": "From II and III-\n6. A\n5. E\n4. C\n3. D\n2. B\n1. F\nIt is clear that F is living on the Ground floor"
+  },
+  {
+   "id": "2017-q108",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "Who is youngest among six family members G, H, I, J, K and L? (Each member is of different\nages.)\nI. G is the daughter-in-law of J, K is grandson of L, who is the father of H.\nII. G is not youngest while L is the eldest.\nIII. H is the father of I, who is grandson of L. J is the wife of K’s son and I’s father",
+   "options": {
+    "A": "If the data in statement I and II are sufficient to answer the question, while the data in statement\nIII are not sufficient to answer the question.",
+    "B": "If the data in statement I alone or in the statement II alone or in the statement III alone is sufficient\nto answer the question.",
+    "C": "If the data in statement I and III are sufficient to answer the question, while the data in statement\nII is not sufficient to answer the question.",
+    "D": "If the data in statement II and III are sufficient to answer the question, while the data in statement\nI is not sufficient to answer the question.",
+    "E": "If the data in all the statement I, II and III are necessary to answer the question"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (16-18): Study the following information and answer the questions given below:",
+   "explanation": "From statements II and III, I is the youngest because\nSolutions (19-21):"
+  },
+  {
+   "id": "2017-q109",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many meaningful words are formed by letter combinin",
+   "options": {
+    "A": "None",
+    "B": "Two",
+    "C": "Three",
+    "D": "One",
+    "E": "Four"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (19-21): Study the following information and answer the questions given below:\nThere is four triangles given in question on which we apply some operation individually on each\ntriangle and then convert it into solution. We have to answer the questions from the triangle which\ncomes after the operation applied on the given triangle.\nFor example-\n(1) For triangle 1- if the total letter between given two letters in the triangle 1 is less than three then\nchange each letter to previous letter according to English alphabetical series\n(2) For triangle 2- if the difference between given two digit is less than 5 then change the each digit to\nprevious digit.\n(3) For triangle 3- if the total letters between given two letters is more than 5 then change the each\nletter to previous letter according to English alphabetical series.\n(4) For triangle 4- if the difference between given two digits is more than 2 then change each digits to\nprevious digit.\nNote:- If the above condition are not applied then we write the\ndigit and letter as it is in solution part.\nBased on the above example solve the given question."
+  },
+  {
+   "id": "2017-q110",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the sum of each digits which is obtained in triangle",
+   "options": {
+    "A": "17",
+    "B": "18",
+    "C": "19",
+    "D": "20",
+    "E": "16"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (19-21): Study the following information and answer the questions given below:\nThere is four triangles given in question on which we apply some operation individually on each\ntriangle and then convert it into solution. We have to answer the questions from the triangle which\ncomes after the operation applied on the given triangle.\nFor example-\n(1) For triangle 1- if the total letter between given two letters in the triangle 1 is less than three then\nchange each letter to previous letter according to English alphabetical series\n(2) For triangle 2- if the difference between given two digit is less than 5 then change the each digit to\nprevious digit.\n(3) For triangle 3- if the total letters between given two letters is more than 5 then change the each\nletter to previous letter according to English alphabetical series.\n(4) For triangle 4- if the difference between given two digits is more than 2 then change each digits to\nprevious digit.\nNote:- If the above condition are not applied then we write the\ndigit and letter as it is in solution part.\nBased on the above example solve the given question."
+  },
+  {
+   "id": "2017-q111",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following letter is obtained in triangle 3?",
+   "options": {
+    "A": "d, f",
+    "B": "t, c",
+    "C": "d, t",
+    "D": "d, v",
+    "E": "t, b\n\nWebsite:store.adda\nng from triangle 1 and triangle 3?\n2 and triangle 4?\nNo. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (19-21): Study the following information and answer the questions given below:\nThere is four triangles given in question on which we apply some operation individually on each\ntriangle and then convert it into solution. We have to answer the questions from the triangle which\ncomes after the operation applied on the given triangle.\nFor example-\n(1) For triangle 1- if the total letter between given two letters in the triangle 1 is less than three then\nchange each letter to previous letter according to English alphabetical series\n(2) For triangle 2- if the difference between given two digit is less than 5 then change the each digit to\nprevious digit.\n(3) For triangle 3- if the total letters between given two letters is more than 5 then change the each\nletter to previous letter according to English alphabetical series.\n(4) For triangle 4- if the difference between given two digits is more than 2 then change each digits to\nprevious digit.\nNote:- If the above condition are not applied then we write the\ndigit and letter as it is in solution part.\nBased on the above example solve the given question.",
+   "explanation": "utions (22-24):\nIn this new pattern coding decoding question only one word and one number is arranged in each\nstep.\nLet us understand the logic behind it- In each step the words and numbers are arranged from the left\nend.\nFor words- The word which comes first according to alphabetical series is arranged first and different\narrangement is used in different step.\nStep 1 and 2- first and second letter are interchanged and third and fourth letter are interchanged\nStep 3 and 4- second and fourth letter are interchanged and rests are same.\nStep 5- First letter is unchanged, second letter is shifted to fourth place, third letter is shifted to\nsecond place, fourth letter is shifted to third place.\nFor numbers- Numbers start arranging as the highest number is arranged in 1st step then second\nhighest number in second step and so on from left end after each word. And in the final step all the\nnumbers are arranged in increasing order from left end.\nInput- 54 roll 39 back 87 25 cash seat 46 beat\nStep I- abkc 87 54 roll 39 25 cash seat 46 beat\nStep II- eata 54 abkc 87 roll 39 25 cash seat 46\nStep III- chsa 46 eata 54 abkc 87 roll 39 25 seat\nStep IV- rllo 39 chsa 46 eata 54 abkc 87 25 seat\nStep V"
+  },
+  {
+   "id": "2017-q112",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Para Jumbles",
+   "question": "In which of the following step 25 and seat are placed immediately?",
+   "options": {
+    "A": "Step-III",
+    "B": "Step-IV",
+    "C": "Step-III and Step-IV",
+    "D": "Step II",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (22-24): A word and number arrangement machine when given an input line of words\nand numbers rearranges them following a particular rule in each step. The following is an\nillustration of input and rearrangement.\nInput- acon 82 43 exam 16 acer loge 77 rope 22\nStep I – care 82 acon 43 exam 16 loge 77 rope 22\nStep II- cano 77 care 82 43 exam 16 loge rope 22\nStep III- emax 43 cano 77 care 82 16 loge rope 22\nStep IV- lego 22 emax 43 cano 77 care 82 16 rope\nStep V- rpeo 16 lego 22 emax 43 cano 77 care 82\nInput- 54 roll 39 back 87 25 cash seat 46 beat"
+  },
+  {
+   "id": "2017-q113",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Para Jumbles",
+   "question": "How many elements are there between 54 and 39 in step-II?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "Four",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (22-24): A word and number arrangement machine when given an input line of words\nand numbers rearranges them following a particular rule in each step. The following is an\nillustration of input and rearrangement.\nInput- acon 82 43 exam 16 acer loge 77 rope 22\nStep I – care 82 acon 43 exam 16 loge 77 rope 22\nStep II- cano 77 care 82 43 exam 16 loge rope 22\nStep III- emax 43 cano 77 care 82 16 loge rope 22\nStep IV- lego 22 emax 43 cano 77 care 82 16 rope\nStep V- rpeo 16 lego 22 emax 43 cano 77 care 82\nInput- 54 roll 39 back 87 25 cash seat 46 beat"
+  },
+  {
+   "id": "2017-q114",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Para Jumbles",
+   "question": "Which elements are there between chsa and 54 in step-IV?",
+   "options": {
+    "A": "46, abck",
+    "B": "eata, 46",
+    "C": "87, 25",
+    "D": "rllo, seat",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (22-24): A word and number arrangement machine when given an input line of words\nand numbers rearranges them following a particular rule in each step. The following is an\nillustration of input and rearrangement.\nInput- acon 82 43 exam 16 acer loge 77 rope 22\nStep I – care 82 acon 43 exam 16 loge 77 rope 22\nStep II- cano 77 care 82 43 exam 16 loge rope 22\nStep III- emax 43 cano 77 care 82 16 loge rope 22\nStep IV- lego 22 emax 43 cano 77 care 82 16 rope\nStep V- rpeo 16 lego 22 emax 43 cano 77 care 82\nInput- 54 roll 39 back 87 25 cash seat 46 beat"
+  },
+  {
+   "id": "2017-q115",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Find the sum of two rows\n6 5 2\n11 4 3",
+   "options": {
+    "A": "38",
+    "B": "32",
+    "C": "42",
+    "D": "57",
+    "E": "None of the above"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (25-27): There are two rows given and to find out the resultant of a particular row we\nneed to follow the following steps: -\nStep 1: If an even number is followed by an odd (prime) number then the resultant will be the\naddition of both the numbers.\nStep 2: If an odd number is followed by a perfect square then the resultant will be the difference of\nthe square number and the odd number.\nStep 3: If an odd number is followed by another odd number (but not a perfect square) then the\nresultant will be the addition of both the numbers.\nStep 4: If an even number is followed by an odd (non-prime) number then the resultant will be the\ndifference of the odd number and the even number.\nStep 5: If an odd number is followed by an even number then the resultant comes by multiplying the\nnumbers.",
+   "explanation": "Even number is followed by an odd prime number so = 6 + 5 = 11\nThen 1 row - 11 2\nOdd number is followed by an even number so = 11 * 2 = 22 (resultant of first row)\nIn row 2 Odd number is followed by a perfect square so = 11 - 4 = 7\nThen 2 row- 7 3\nOdd number is followed by an odd number so = 7 + 3 = 10 (resultant of second row)\nSo, the sum of both row = 22 + 10 = 32"
+  },
+  {
+   "id": "2017-q116",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "If the sum of the resultants of two rows is 44. Then find the\nvalue of X.\n14 7 5\n12 X 6",
+   "options": {
+    "A": "3",
+    "B": "9",
+    "C": "2",
+    "D": "5",
+    "E": "None of the above"
+   },
+   "correctAnswer": "B",
+   "passage": "Direction (25-27): There are two rows given and to find out the resultant of a particular row we\nneed to follow the following steps: -\nStep 1: If an even number is followed by an odd (prime) number then the resultant will be the\naddition of both the numbers.\nStep 2: If an odd number is followed by a perfect square then the resultant will be the difference of\nthe square number and the odd number.\nStep 3: If an odd number is followed by another odd number (but not a perfect square) then the\nresultant will be the addition of both the numbers.\nStep 4: If an even number is followed by an odd (non-prime) number then the resultant will be the\ndifference of the odd number and the even number.\nStep 5: If an odd number is followed by an even number then the resultant comes by multiplying the\nnumbers.",
+   "explanation": "Even number is followed by an prime odd number so = 14 + 7 = 21\nThe row is 21 5\nOdd number is followed by an another odd number so = 21 + 5 = 26 (resultant of 1 row)\nThe resultant of the rows is 44 so the sum of second row= 44 – 26 = 18\nEven number is followed by X and X is followed by 6\nWhen X = 9, then this condition can be satisfied."
+  },
+  {
+   "id": "2017-q117",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Find the difference between the resultant of first and second row.\n7 4 8\n11 9 13",
+   "options": {
+    "A": "2",
+    "B": "3",
+    "C": "8",
+    "D": "9",
+    "E": "None of the above"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (25-27): There are two rows given and to find out the resultant of a particular row we\nneed to follow the following steps: -\nStep 1: If an even number is followed by an odd (prime) number then the resultant will be the\naddition of both the numbers.\nStep 2: If an odd number is followed by a perfect square then the resultant will be the difference of\nthe square number and the odd number.\nStep 3: If an odd number is followed by another odd number (but not a perfect square) then the\nresultant will be the addition of both the numbers.\nStep 4: If an even number is followed by an odd (non-prime) number then the resultant will be the\ndifference of the odd number and the even number.\nStep 5: If an odd number is followed by an even number then the resultant comes by multiplying the\nnumbers.",
+   "explanation": "Odd number is followed by a perfect square so =7- 4= 3\nOdd number is followed by an even number so = 3 *8 = 24(res\nOdd number is followed by a perfect square so =11- 9 = 2\nEven number is followed by an odd prime number so = 2 +13\nSo, the difference is = 24 – 15 = 9\nSolutions (28-30):\nDoctors Meeting hour\nOphthalmologist 7:00 – 8:30 am\nPsychiatrist 8:30 – 10:00 am\nGeneral physician 10:00- 12:30 am\nOrthopedic surgeon 12:30- 3:00 pm\nDentist 3:00- 6:00 pm"
+  },
+  {
+   "id": "2017-q118",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following attends patients from 3:00-6:00 pm?",
+   "options": {
+    "A": "Ophthalmologist",
+    "B": "Psychiatrist",
+    "C": "General physician",
+    "D": "Dentist",
+    "E": "Orthopedic surgeon"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (28-30): Study the following information carefully and answer the questions given\nbelow.\nThere are five doctors of different types viz., Ophthalmologist, Orthopedic surgeon, Psychiatrist,\nGeneral physician and Dentist in a hospital but not necessarily in same order. They attend their\npatients at different timing in a single day. The duration of their meeting with the patient is different.\nThe total duration of the meeting with the patients by all doctors is of 11 hour. There is no gap\nbetween the meeting time of all doctors. The duration of meeting either full hour or half an hour but\nnot in one third or one fourth.\nThe one who is orthopedic surgeon attends their patients from 12:30 to 3pm.The dentist attends their\npatients immediate before or immediate after the Orthopedic surgeon. The meeting hour of Dentist\nwith the patients is three hours. The duration of meeting with patients of General physician is more\nthan duration of meeting of Psychiatrist with patients by 1 hour. General physician attends meeting\njust after the meeting of Psychiatrist. The general Physician does not attend patients at the last. The\nOphthalmologist attends their patients before the Orthopedic surgeon but not immediate before. The\nduration of meeting of Ophthalmologist is of 1.5 hours. The timing of Psychiatrist meeting is after\n6:00 am."
+  },
+  {
+   "id": "2017-q119",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following attends patients just after the Ophthalmologist?",
+   "options": {
+    "A": "General physician",
+    "B": "Psychiatrist",
+    "C": "Orthopedic surgeon",
+    "D": "Dentist",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (28-30): Study the following information carefully and answer the questions given\nbelow.\nThere are five doctors of different types viz., Ophthalmologist, Orthopedic surgeon, Psychiatrist,\nGeneral physician and Dentist in a hospital but not necessarily in same order. They attend their\npatients at different timing in a single day. The duration of their meeting with the patient is different.\nThe total duration of the meeting with the patients by all doctors is of 11 hour. There is no gap\nbetween the meeting time of all doctors. The duration of meeting either full hour or half an hour but\nnot in one third or one fourth.\nThe one who is orthopedic surgeon attends their patients from 12:30 to 3pm.The dentist attends their\npatients immediate before or immediate after the Orthopedic surgeon. The meeting hour of Dentist\nwith the patients is three hours. The duration of meeting with patients of General physician is more\nthan duration of meeting of Psychiatrist with patients by 1 hour. General physician attends meeting\njust after the meeting of Psychiatrist. The general Physician does not attend patients at the last. The\nOphthalmologist attends their patients before the Orthopedic surgeon but not immediate before. The\nduration of meeting of Ophthalmologist is of 1.5 hours. The timing of Psychiatrist meeting is after\n6:00 am."
+  },
+  {
+   "id": "2017-q120",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the duration (in hours) of the Psychiatrist’s meeting with the patients?",
+   "options": {
+    "A": "2.5 hour",
+    "B": "3 hour",
+    "C": "3.5 hour",
+    "D": "1.5 hour",
+    "E": "2 hour"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (28-30): Study the following information carefully and answer the questions given\nbelow.\nThere are five doctors of different types viz., Ophthalmologist, Orthopedic surgeon, Psychiatrist,\nGeneral physician and Dentist in a hospital but not necessarily in same order. They attend their\npatients at different timing in a single day. The duration of their meeting with the patient is different.\nThe total duration of the meeting with the patients by all doctors is of 11 hour. There is no gap\nbetween the meeting time of all doctors. The duration of meeting either full hour or half an hour but\nnot in one third or one fourth.\nThe one who is orthopedic surgeon attends their patients from 12:30 to 3pm.The dentist attends their\npatients immediate before or immediate after the Orthopedic surgeon. The meeting hour of Dentist\nwith the patients is three hours. The duration of meeting with patients of General physician is more\nthan duration of meeting of Psychiatrist with patients by 1 hour. General physician attends meeting\njust after the meeting of Psychiatrist. The general Physician does not attend patients at the last. The\nOphthalmologist attends their patients before the Orthopedic surgeon but not immediate before. The\nduration of meeting of Ophthalmologist is of 1.5 hours. The timing of Psychiatrist meeting is after\n6:00 am.",
+   "explanation": "utions (31-33):\nFLOOR FLAT-1 FLAT-2 FLAT-3\nTHIRD L R P\nSECOND O K M\nFIRST Q A N\nor\nFLOOR FLAT-1 FLAT-2 FLAT-3\nTHIRD L R P\nSECOND O A M\nFIRST Q K N"
+  },
+  {
+   "id": "2017-q121",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who lives in flat-3 of first floor?",
+   "options": {
+    "A": "A",
+    "B": "K",
+    "C": "P",
+    "D": "N",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (31-33): Study the following information carefully and answer the questions given\nbelow:\nThere are nine persons namely A, K, L, M, N, O, P, Q and R live on three different floors from one to\nthree. Ground floor is number 1 and top floor is number third but not necessarily in the same order.\nThere are three flats on each floor- flat-1, flat-2 and flat-3 from west to east such that flat-1 of third\nfloor is exactly above flat-1 of second floor which is exactly above flat-1 of first floor and other flats\nare placed in the same way.\nA lives in an even numbered flat. P lives just above M in a flat numbered 3. A does not live on the\nsame floor on which P lives. O lives just above Q.Q does not live on the same floor on which M lives.\nN lives below M.L lives left to R."
+  },
+  {
+   "id": "2017-q122",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following lives immedia",
+   "options": {
+    "A": "R",
+    "B": "L",
+    "C": "O",
+    "D": "Q",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (31-33): Study the following information carefully and answer the questions given\nbelow:\nThere are nine persons namely A, K, L, M, N, O, P, Q and R live on three different floors from one to\nthree. Ground floor is number 1 and top floor is number third but not necessarily in the same order.\nThere are three flats on each floor- flat-1, flat-2 and flat-3 from west to east such that flat-1 of third\nfloor is exactly above flat-1 of second floor which is exactly above flat-1 of first floor and other flats\nare placed in the same way.\nA lives in an even numbered flat. P lives just above M in a flat numbered 3. A does not live on the\nsame floor on which P lives. O lives just above Q.Q does not live on the same floor on which M lives.\nN lives below M.L lives left to R."
+  },
+  {
+   "id": "2017-q123",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many persons live below M?",
+   "options": {
+    "A": "Two",
+    "B": "No one",
+    "C": "One",
+    "D": "either (a) or (c)",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (31-33): Study the following information carefully and answer the questions given\nbelow:\nThere are nine persons namely A, K, L, M, N, O, P, Q and R live on three different floors from one to\nthree. Ground floor is number 1 and top floor is number third but not necessarily in the same order.\nThere are three flats on each floor- flat-1, flat-2 and flat-3 from west to east such that flat-1 of third\nfloor is exactly above flat-1 of second floor which is exactly above flat-1 of first floor and other flats\nare placed in the same way.\nA lives in an even numbered flat. P lives just above M in a flat numbered 3. A does not live on the\nsame floor on which P lives. O lives just above Q.Q does not live on the same floor on which M lives.\nN lives below M.L lives left to R."
+  },
+  {
+   "id": "2017-q124",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Syllogism",
+   "question": "Statements:\nAll pigs are Zebra.\nAll Zebra are Rabbits.\nNo Ant is are Pig.\nConclusions:\nI. Some rabbit is Ant.\nII. Some Zebra are Ant is a possibility.\nIII. Some Ant are Pig.",
+   "options": {
+    "A": "Only I follows",
+    "B": "Only II follows",
+    "C": "Only III follows",
+    "D": "All follow",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (34-37): In each of the questions\nconclusions number I, II and III. You have\nseem to be at variance from commonly know\nwhich of the given conclusions logically\ncommonly known facts.",
+   "explanation": "6 Adda\nWebsite:stor\nsultant of 1st row)\n=15(resultant of 2nd row)\na247 | No. 1 APP for Banking & SSC Preparation"
+  },
+  {
+   "id": "2017-q125",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Syllogism",
+   "question": "Statements:\nSome bat are pen.\nSome pen are Shirt.\nNo shirt is Coat.\nConclusions:\nI. Some Coat is Pen.\nII. Some Coat is shirt is a possibility.\nIII. All pen can be Coat\nate left to P?\nbelow are given three statements followed by three\nto take the given statements to be true even if they\nwn facts. Read the entire conclusion and then decide\nfollows from the given statements disregarding",
+   "options": {
+    "A": "None follows",
+    "B": "only II follows",
+    "C": "only III follows",
+    "D": "only I follows",
+    "E": "only either II or III follow"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (34-37): In each of the questions\nconclusions number I, II and III. You have\nseem to be at variance from commonly know\nwhich of the given conclusions logically\ncommonly known facts."
+  },
+  {
+   "id": "2017-q126",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Syllogism",
+   "question": "Statements:\nAll Men are Rock.\nSome men are pearl.\nNo Rock is Angel.\nConclusions:\nI. Some men are not Angel.\nII. All Pearl can be Angel is a possibility.\nIII. Some Angel can be Pearl is a possibility.",
+   "options": {
+    "A": "only I and II follow",
+    "B": "only I and III follow",
+    "C": "only II and III follow",
+    "D": "All I, II and III follow",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (34-37): In each of the questions\nconclusions number I, II and III. You have\nseem to be at variance from commonly know\nwhich of the given conclusions logically\ncommonly known facts."
+  },
+  {
+   "id": "2017-q127",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Syllogism",
+   "question": "Statements:\nSome Z are X\nSome X are not U\nSome V are U\nConclusions:\nI. All U can be X\nII. All V can never be Z",
+   "options": {
+    "A": "Only I and II follow",
+    "B": "Only II follows",
+    "C": "Only I follows",
+    "D": "None follows",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (34-37): In each of the questions\nconclusions number I, II and III. You have\nseem to be at variance from commonly know\nwhich of the given conclusions logically\ncommonly known facts.",
+   "explanation": "Solutions (38-40):"
+  },
+  {
+   "id": "2017-q128",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Car A at which of the following point after moving from its",
+   "options": {
+    "A": "point R",
+    "B": "Point P",
+    "C": "Between point P and Car F",
+    "D": "Can’t be determined",
+    "E": "Point D"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (38-40): Study the following inform\nfollow:\nThere are five cars – A, B, C, D, F – parked in a row\nsame order. The distances between two adjacent\ndistance between the 1st and the 2nd bike is 3 m, 1st\nis 9 m and so on.)\n(i.e. suppose Car A is left end of the line at point R\nas follows -3m, 6m, 9m…………….from the end)\n13\nW\nmation carefully and answer the questions that\nw facing north direction, but not necessarily in the\nbikes are successive multiples of three (i.e. if the\nand the 3rd bike is 6m and between 1st and 4th bike\nthen the remaining people will stand at a distance\nCar A is standing at the left end of the line. Two cars are standing\nstand second to the left of Car B. Car F is an immediate neighbor\nbetween Car F and Car D. Car G which starts moving from point P\nCar G moves 12 m in north-east direction till point Q. Point Q and\nmoves 4m in the north direction and stops at point R. Car A moves"
+  },
+  {
+   "id": "2017-q129",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the shortest distance between Car D’s new position",
+   "options": {
+    "A": "√41 m",
+    "B": "√52 m",
+    "C": "12 m",
+    "D": "21 m",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (38-40): Study the following inform\nfollow:\nThere are five cars – A, B, C, D, F – parked in a row\nsame order. The distances between two adjacent\ndistance between the 1st and the 2nd bike is 3 m, 1st\nis 9 m and so on.)\n(i.e. suppose Car A is left end of the line at point R\nas follows -3m, 6m, 9m…………….from the end)\n13\nW\nmation carefully and answer the questions that\nw facing north direction, but not necessarily in the\nbikes are successive multiples of three (i.e. if the\nand the 3rd bike is 6m and between 1st and 4th bike\nthen the remaining people will stand at a distance\nCar A is standing at the left end of the line. Two cars are standing\nstand second to the left of Car B. Car F is an immediate neighbor\nbetween Car F and Car D. Car G which starts moving from point P\nCar G moves 12 m in north-east direction till point Q. Point Q and\nmoves 4m in the north direction and stops at point R. Car A moves"
+  },
+  {
+   "id": "2017-q130",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the distance between Car G’s new position and Car",
+   "options": {
+    "A": "√41 m",
+    "B": "√21 m",
+    "C": "6√3 + 5 m",
+    "D": "5√3 m",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (38-40): Study the following inform\nfollow:\nThere are five cars – A, B, C, D, F – parked in a row\nsame order. The distances between two adjacent\ndistance between the 1st and the 2nd bike is 3 m, 1st\nis 9 m and so on.)\n(i.e. suppose Car A is left end of the line at point R\nas follows -3m, 6m, 9m…………….from the end)\n13\nW\nmation carefully and answer the questions that\nw facing north direction, but not necessarily in the\nbikes are successive multiples of three (i.e. if the\nand the 3rd bike is 6m and between 1st and 4th bike\nthen the remaining people will stand at a distance\nCar A is standing at the left end of the line. Two cars are standing\nstand second to the left of Car B. Car F is an immediate neighbor\nbetween Car F and Car D. Car G which starts moving from point P\nCar G moves 12 m in north-east direction till point Q. Point Q and\nmoves 4m in the north direction and stops at point R. Car A moves"
+  },
+  {
+   "id": "2017-q131",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Statement: Government should deploy army to rehabilitate the people displaced due to\nearthquake.\nAssumptions\nI. Army can be used for purposes other than war also.\nII. Only army can rehabilitate the displaced victims of earthquake.",
+   "options": {
+    "A": "If only assumption I is implicit",
+    "B": "If only assumption II is implicit",
+    "C": "If either I or II is implicit",
+    "D": "If neither I nor II is implicit",
+    "E": "If both I and II are implicit\n\nWebsite:store.adda\ng between Car A and Car B. Car C\nof Car C. Only one person stands\nP which is 5m in north from Car F.\nd Car D are inline vertically. Car D\nin the direction to point R.\nstarting position?\nand Car F’s position?\nD’s old position?\nnt followed by two assumptions\nNo. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (41-42): In each question below is given a statemen\nnumbered I and II. An assumption is something supposed or\ntaken for granted. You have to consider the statement and the\nfollowing assumption and decide which of the assumption is\nimplicit in the statement.\nGive answer",
+   "explanation": "In the statement it is given that army should\nto earthquake. It means that army can be used\nimplicit. Assumption II is not implicit because\nsome other measures which can rehabilitate the"
+  },
+  {
+   "id": "2017-q132",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Statement: A Government advertisement in public interest- “For a child’s better mental health,\nadmit him/her to a school only after five years of age.”\nAssumptions\nI. A child cannot learn before he/she turns five.\nII. Some school admit children who are below five years of age.",
+   "options": {
+    "A": "If only assumption I is implicit",
+    "B": "If only assumption II is implicit",
+    "C": "If either I or II is implicit",
+    "D": "If neither I nor II is implicit",
+    "E": "If both I and II are implicit\n\nWebsite:store.adda\ng between Car A and Car B. Car C\nof Car C. Only one person stands\nP which is 5m in north from Car F.\nd Car D are inline vertically. Car D\nin the direction to point R.\nstarting position?\nand Car F’s position?\nD’s old position?\nnt followed by two assumptions\nNo. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (41-42): In each question below is given a statemen\nnumbered I and II. An assumption is something supposed or\ntaken for granted. You have to consider the statement and the\nfollowing assumption and decide which of the assumption is\nimplicit in the statement.\nGive answer",
+   "explanation": "A child can learn before he/she turns five.\nchildren who are below five years of age, so go\nis implicit.\nd be deployed to rehabilitate the people displaced due\nfor purposes other than war also. So, assumption I is\nthe word ‘only’ is making it baseless as there may be\ndisplaced victims of earthquake.\n. So, assumption I is not implicit. Some schools admit\novernment gives that advertisement. So, assumption II"
+  },
+  {
+   "id": "2017-q133",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Statement: A number of school children in the local schools have fallen ill after the consumption\nof their subsidized tiffin provided by the school authority.\nCourse of action\nI. The tiffin facility of all schools should be discontinued with immediate effect.\nII. The government should implement a system to certify the quality of tiffin provided by the school.",
+   "options": {
+    "A": "if only I follows.",
+    "B": "if only II follows.",
+    "C": "if either I or II follows.",
+    "D": "if neither I nor II follows.",
+    "E": "if both I and II follow."
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (43-44): In each question below, are given a statement followed by two courses of action\nnumbered I and II. On the basis of the information given in the statement, you have to assume\neverything in the statement to be true, and then decide which of the suggested courses of action\nlogically follow(s) for pursuing.\nGive answer:",
+   "explanation": "Course of action I does not follows due to the words ‘all’ and ‘immediate’. Course of action II\nfollows because a system should be implemented to certify the quality of tiffin provided by the\nschool."
+  },
+  {
+   "id": "2017-q134",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Statement: A huge rally will be organized by the people in the locality, on a religious occasion\nand the police was informed accordingly.\nCourse of action\nI. Adequate police force should be deployed to oversee the procession of the rally.\nII. Vehicles on the road should be advised a diversion to avoid traffic congestion.",
+   "options": {
+    "A": "if only I follows.",
+    "B": "if only II follows.",
+    "C": "if either I or II follows.",
+    "D": "if neither I nor II follows.",
+    "E": "if both I and II follow."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (43-44): In each question below, are given a statement followed by two courses of action\nnumbered I and II. On the basis of the information given in the statement, you have to assume\neverything in the statement to be true, and then decide which of the suggested courses of action\nlogically follow(s) for pursuing.\nGive answer:",
+   "explanation": "Both the actions follow because adequate police force should be deployed and vehicles on the\nroad should be advised a diversion to avoid traffic congestion.\nSolutions (45-48):\nStep 1.\nFloor Person Blood group Grade\n8 P AB+ A\n7 O A+ B\n6 N AB- E\n5 M O+ F\n4 L B+ C\n3 K A- D\n2 J O- G\n1 Q B- H"
+  },
+  {
+   "id": "2017-q135",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "Who amongst the following has AB- blood group?",
+   "options": {
+    "A": "N",
+    "B": "Q",
+    "C": "J",
+    "D": "M",
+    "E": "L"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (45-47): Study the following information carefully and answer the questions given\nbelow:\nEight persons namely J, K, L, M, N, O, P and Q are living in an eight-floor building with bottommost\nfloor being the first floor while topmost floor being numbered as eighth floor. Only one person stays\non one floor. All of them belong to the same family and there is only two married couple but they\nhave different blood groups i.e. AB+, AB-, O-, B-, A-, A+, O+ and B+. Each of them participated and\nobtained different grade in a competitive exam viz. A, B, C, D, E, F, G and H but not necessarily in the\nsame order. The grading is done in alphabetical order on the basis of their marks with top scorer\nobtaining A grade while the lowest scorer being given H grade.\nL’s maternal aunt does not live on eighth or first floor. The person who is the third lowest scorer lives\non the fifth floor. K is the wife of Q and she has only one child. The person who scored sixth highest\nmarks does not have B- blood group. The person whose blood group is AB- lives on an even-number\nfloor. The person whose blood group is O- is an unmarried brother of Q. O is the sister-in-law of Q.\nL’s grandmother has only one brother. The person whose blood group is AB+ lives on the top floor.\nThe third highest scorer lives between K and L’s grandmother. O obtained B grade and M’s\nhusband’s brother-in-law scored the highest marks. M is the mother of Q. The person who obtained\nG grade has O- blood group and does not stay on the fifth floor. The person whose blood group is A+\nlives on the seventh floor. N is the father of J, who is the uncle of L. K’s father-in-law obtained E\ngrade and lives on the sixth floor. The person who obtained D grade has A- blood group and lives on\nthe third floor. The person who scored the lowest marks lives on first floor. Q’s child and the one\nwhose blood group is B+ live on an even-numbered floor. L’s grandmother obtained F grade and L’s\nuncle is the second lowest scorer. L does not has AB- blood group."
+  },
+  {
+   "id": "2017-q136",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "How is the person whose blood group is A- related to J?",
+   "options": {
+    "A": "Brother-in-law",
+    "B": "Brother",
+    "C": "Son",
+    "D": "Sister-in-law",
+    "E": "Father"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (45-47): Study the following information carefully and answer the questions given\nbelow:\nEight persons namely J, K, L, M, N, O, P and Q are living in an eight-floor building with bottommost\nfloor being the first floor while topmost floor being numbered as eighth floor. Only one person stays\non one floor. All of them belong to the same family and there is only two married couple but they\nhave different blood groups i.e. AB+, AB-, O-, B-, A-, A+, O+ and B+. Each of them participated and\nobtained different grade in a competitive exam viz. A, B, C, D, E, F, G and H but not necessarily in the\nsame order. The grading is done in alphabetical order on the basis of their marks with top scorer\nobtaining A grade while the lowest scorer being given H grade.\nL’s maternal aunt does not live on eighth or first floor. The person who is the third lowest scorer lives\non the fifth floor. K is the wife of Q and she has only one child. The person who scored sixth highest\nmarks does not have B- blood group. The person whose blood group is AB- lives on an even-number\nfloor. The person whose blood group is O- is an unmarried brother of Q. O is the sister-in-law of Q.\nL’s grandmother has only one brother. The person whose blood group is AB+ lives on the top floor.\nThe third highest scorer lives between K and L’s grandmother. O obtained B grade and M’s\nhusband’s brother-in-law scored the highest marks. M is the mother of Q. The person who obtained\nG grade has O- blood group and does not stay on the fifth floor. The person whose blood group is A+\nlives on the seventh floor. N is the father of J, who is the uncle of L. K’s father-in-law obtained E\ngrade and lives on the sixth floor. The person who obtained D grade has A- blood group and lives on\nthe third floor. The person who scored the lowest marks lives on first floor. Q’s child and the one\nwhose blood group is B+ live on an even-numbered floor. L’s grandmother obtained F grade and L’s\nuncle is the second lowest scorer. L does not has AB- blood group."
+  },
+  {
+   "id": "2017-q137",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "Who lives immediately above the one whose blood group is A-?",
+   "options": {
+    "A": "Q",
+    "B": "O",
+    "C": "The one who scored the third highest marks",
+    "D": "The one who obtained F grade",
+    "E": "The one whose blood group is AB+."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (45-47): Study the following information carefully and answer the questions given\nbelow:\nEight persons namely J, K, L, M, N, O, P and Q are living in an eight-floor building with bottommost\nfloor being the first floor while topmost floor being numbered as eighth floor. Only one person stays\non one floor. All of them belong to the same family and there is only two married couple but they\nhave different blood groups i.e. AB+, AB-, O-, B-, A-, A+, O+ and B+. Each of them participated and\nobtained different grade in a competitive exam viz. A, B, C, D, E, F, G and H but not necessarily in the\nsame order. The grading is done in alphabetical order on the basis of their marks with top scorer\nobtaining A grade while the lowest scorer being given H grade.\nL’s maternal aunt does not live on eighth or first floor. The person who is the third lowest scorer lives\non the fifth floor. K is the wife of Q and she has only one child. The person who scored sixth highest\nmarks does not have B- blood group. The person whose blood group is AB- lives on an even-number\nfloor. The person whose blood group is O- is an unmarried brother of Q. O is the sister-in-law of Q.\nL’s grandmother has only one brother. The person whose blood group is AB+ lives on the top floor.\nThe third highest scorer lives between K and L’s grandmother. O obtained B grade and M’s\nhusband’s brother-in-law scored the highest marks. M is the mother of Q. The person who obtained\nG grade has O- blood group and does not stay on the fifth floor. The person whose blood group is A+\nlives on the seventh floor. N is the father of J, who is the uncle of L. K’s father-in-law obtained E\ngrade and lives on the sixth floor. The person who obtained D grade has A- blood group and lives on\nthe third floor. The person who scored the lowest marks lives on first floor. Q’s child and the one\nwhose blood group is B+ live on an even-numbered floor. L’s grandmother obtained F grade and L’s\nuncle is the second lowest scorer. L does not has AB- blood group."
+  },
+  {
+   "id": "2017-q138",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who amongst the following lives on an even numbered floor below the person whose blood\ngroup is O+?",
+   "options": {
+    "A": "Q",
+    "B": "The one whose blood group is A-",
+    "C": "The one who obtained F grade",
+    "D": "The one who obtained C grade",
+    "E": "The one whose blood group is A+"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2017-q139",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Statement: A slump in home sales has pushed builders’ inventory to\n“unsustainable levels” in the National Capital Region of Delhi, creating\nconditions for a real price correction that developers have so far avoided.\nWhich of the following statements is inferred on the basis of the given\nstatement?",
+   "options": {
+    "A": "Demand for houses is quite low in most of the big cities.",
+    "B": "The high inventory level will hamper the ability of launching new\nprojects by the builders.",
+    "C": "Builders in the market who have shown a good track record of\ndelivering on time and on their promises, have been able to garner sales\neven in this slow market.",
+    "D": "Unless this unsold stock gets absorbed, it will be difficult for consumer\nconfidence to come back in this market.",
+    "E": "High prices have pushed most of the on-sale apartments beyond the\nreach of average home buyers."
+   },
+   "correctAnswer": "E",
+   "explanation": "(a) does not follow because the NCR phenomenon can’t be\nextrapolated to “most of the big cities”. (b) and (d) are probable\nconsequences. (c) shows us the other side. (e) follows from the mention of\n“slump in home sales” and scope for “price correction”."
+  },
+  {
+   "id": "2017-q140",
+   "section": "Reasoning Ability & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Statement: Next time, when you lose your baggage or meet with an accident while travelling by\ntrain, you need not run from pillar to post and wait for years before the cheque lands at your door.\nWhich of the following can be inferred from the given information? (An inference is something that is\nnot directly stated but can be inferred from the given information.)",
+   "options": {
+    "A": "There will be quick settlement of claims into the customer’s account.",
+    "B": "All travellers’ details will be linked with Aadhaar card.",
+    "C": "The loss will be covered by any insurance company through railways.",
+    "D": "There will be direct settlement of claim by the IRCTC.",
+    "E": "None of these\nW"
+   },
+   "correctAnswer": "A",
+   "explanation": "Note that the statement conveys to us that the delay in compensation\nis now a thing of the past. We can’t infer about the specifics- ‘insurance\ncompany’ in statement (c) and ‘IRCTC’ in statement (d).\nW"
+  }
+ ]
+}

@@ -1,0 +1,1462 @@
+{
+ "id": "ibpspo-2018-mains",
+ "questions": [
+  {
+   "id": "2018-q1",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the sum of the numbers at both the ends in step III of the given arrangement?",
+   "options": {
+    "A": "36",
+    "B": "63",
+    "C": "60",
+    "D": "123",
+    "E": "None of the above"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2018-q2",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which element is 2nd to the right of the one which is 4th to the left element in step I?",
+   "options": {
+    "A": "112",
+    "B": "44",
+    "C": "148",
+    "D": "75",
+    "E": "None of these"
+   },
+   "correctAnswer": "C"
+  },
+  {
+   "id": "2018-q3",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the products of the numbers which is 3rd from the right end and 3rd from the left end in\nfinal step of the given arrangement?",
+   "options": {
+    "A": "189",
+    "B": "72",
+    "C": "13.5",
+    "D": "180",
+    "E": "No such step"
+   },
+   "correctAnswer": "A",
+   "explanation": "utions (4-8):\nPerson Birth year Age Fruit\nViraj 1938 80 Banana\nAnko 1959 59 Grapes\nCharu 1962 56 Cherry\nTarun 1983 35 Orange\nMonika 1995 23 Mango\nVishakha 2000 18 Apple"
+  },
+  {
+   "id": "2018-q4",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following likes Banana?",
+   "options": {
+    "A": "Anko",
+    "B": "Tarun",
+    "C": "Charu",
+    "D": "Visakha",
+    "E": "none of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (4-8): Study the information carefully and answer the\nquestions given below.\nSix people Tarun, charu, Visakha, Monika, Anko and Viraj are born in\ndifferent years with the current base is taken as 2018. None of them is\nolder than 90 years old. They like different fruits apple, Orange,\nGrapes, Cherry, Mango, Banana.\nNote- The last two digits or reverse of the last two digits of the year in which a person is born can be the\nage of some other person. (Like A is born in 1943 and age of B is denoted by the last two digits of the birth\nyear of A. Then B’s age will be either 34 or 43).\nTarun was born in the year 1983. The difference of age between Tarun and Charu is 21 years. Visakha age\nis sum of the digits of the year in which Charu was born. The one who likes mango is 5 years elder to\nVisakha. Anko age is either the last two digits or reverse of the last two digits of the year in which the\nperson who likes mango was born. Only one person is elder to Anko and Visakha likes apple. The one likes\ncherry is just younger to Anko. The difference between Viraj’s and the one who likes cherry is 24 years.\nThe one who likes banana was born in an even year. The one who likes orange is younger to the one who\nlikes grapes both in odd number of years. Monika is younger than Viraj."
+  },
+  {
+   "id": "2018-q5",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following is the eldest?",
+   "options": {
+    "A": "Anko",
+    "B": "Tarun",
+    "C": "Charu",
+    "D": "Vishakha",
+    "E": "none of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (4-8): Study the information carefully and answer the\nquestions given below.\nSix people Tarun, charu, Visakha, Monika, Anko and Viraj are born in\ndifferent years with the current base is taken as 2018. None of them is\nolder than 90 years old. They like different fruits apple, Orange,\nGrapes, Cherry, Mango, Banana.\nNote- The last two digits or reverse of the last two digits of the year in which a person is born can be the\nage of some other person. (Like A is born in 1943 and age of B is denoted by the last two digits of the birth\nyear of A. Then B’s age will be either 34 or 43).\nTarun was born in the year 1983. The difference of age between Tarun and Charu is 21 years. Visakha age\nis sum of the digits of the year in which Charu was born. The one who likes mango is 5 years elder to\nVisakha. Anko age is either the last two digits or reverse of the last two digits of the year in which the\nperson who likes mango was born. Only one person is elder to Anko and Visakha likes apple. The one likes\ncherry is just younger to Anko. The difference between Viraj’s and the one who likes cherry is 24 years.\nThe one who likes banana was born in an even year. The one who likes orange is younger to the one who\nlikes grapes both in odd number of years. Monika is younger than Viraj."
+  },
+  {
+   "id": "2018-q6",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following combination is true?",
+   "options": {
+    "A": "Anko- 1959-mango",
+    "B": "Viraj- 1983- apple",
+    "C": "Charu-1962-cherry",
+    "D": "Monika-1995- grapes",
+    "E": "none of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (4-8): Study the information carefully and answer the\nquestions given below.\nSix people Tarun, charu, Visakha, Monika, Anko and Viraj are born in\ndifferent years with the current base is taken as 2018. None of them is\nolder than 90 years old. They like different fruits apple, Orange,\nGrapes, Cherry, Mango, Banana.\nNote- The last two digits or reverse of the last two digits of the year in which a person is born can be the\nage of some other person. (Like A is born in 1943 and age of B is denoted by the last two digits of the birth\nyear of A. Then B’s age will be either 34 or 43).\nTarun was born in the year 1983. The difference of age between Tarun and Charu is 21 years. Visakha age\nis sum of the digits of the year in which Charu was born. The one who likes mango is 5 years elder to\nVisakha. Anko age is either the last two digits or reverse of the last two digits of the year in which the\nperson who likes mango was born. Only one person is elder to Anko and Visakha likes apple. The one likes\ncherry is just younger to Anko. The difference between Viraj’s and the one who likes cherry is 24 years.\nThe one who likes banana was born in an even year. The one who likes orange is younger to the one who\nlikes grapes both in odd number of years. Monika is younger than Viraj."
+  },
+  {
+   "id": "2018-q7",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following statement is correct?",
+   "options": {
+    "A": "Anko is three years older than the one who likes cherry",
+    "B": "Viraj is the eldest",
+    "C": "Anko born in 1959",
+    "D": "Monika is born before Visakha",
+    "E": "All are correct"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (4-8): Study the information carefully and answer the\nquestions given below.\nSix people Tarun, charu, Visakha, Monika, Anko and Viraj are born in\ndifferent years with the current base is taken as 2018. None of them is\nolder than 90 years old. They like different fruits apple, Orange,\nGrapes, Cherry, Mango, Banana.\nNote- The last two digits or reverse of the last two digits of the year in which a person is born can be the\nage of some other person. (Like A is born in 1943 and age of B is denoted by the last two digits of the birth\nyear of A. Then B’s age will be either 34 or 43).\nTarun was born in the year 1983. The difference of age between Tarun and Charu is 21 years. Visakha age\nis sum of the digits of the year in which Charu was born. The one who likes mango is 5 years elder to\nVisakha. Anko age is either the last two digits or reverse of the last two digits of the year in which the\nperson who likes mango was born. Only one person is elder to Anko and Visakha likes apple. The one likes\ncherry is just younger to Anko. The difference between Viraj’s and the one who likes cherry is 24 years.\nThe one who likes banana was born in an even year. The one who likes orange is younger to the one who\nlikes grapes both in odd number of years. Monika is younger than Viraj."
+  },
+  {
+   "id": "2018-q8",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "In which of the following year Monika was born?",
+   "options": {
+    "A": "1995",
+    "B": "2000",
+    "C": "2012",
+    "D": "2007",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (4-8): Study the information carefully and answer the\nquestions given below.\nSix people Tarun, charu, Visakha, Monika, Anko and Viraj are born in\ndifferent years with the current base is taken as 2018. None of them is\nolder than 90 years old. They like different fruits apple, Orange,\nGrapes, Cherry, Mango, Banana.\nNote- The last two digits or reverse of the last two digits of the year in which a person is born can be the\nage of some other person. (Like A is born in 1943 and age of B is denoted by the last two digits of the birth\nyear of A. Then B’s age will be either 34 or 43).\nTarun was born in the year 1983. The difference of age between Tarun and Charu is 21 years. Visakha age\nis sum of the digits of the year in which Charu was born. The one who likes mango is 5 years elder to\nVisakha. Anko age is either the last two digits or reverse of the last two digits of the year in which the\nperson who likes mango was born. Only one person is elder to Anko and Visakha likes apple. The one likes\ncherry is just younger to Anko. The difference between Viraj’s and the one who likes cherry is 24 years.\nThe one who likes banana was born in an even year. The one who likes orange is younger to the one who\nlikes grapes both in odd number of years. Monika is younger than Viraj.",
+   "explanation": "utions (9-10):\n2 Adda\nrs is arranged in each step. Let us understand\nand all the even numbers are multiplied with\ntracted and then added respectively.\nprevious step.\na247 | No. 1 APP for Banking & SSC Preparation"
+  },
+  {
+   "id": "2018-q9",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following likes ducks?",
+   "options": {
+    "A": "E",
+    "B": "F",
+    "C": "C",
+    "D": "B",
+    "E": "none of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (9-10): Study the information carefully and answer the questions given below\nSix persons sits around a triangular table such that three of them sit at the corners and the rest on the\nmiddle of the side. The one who sits at the corner face away from the center and the one who sit at the\nmiddle of the side face towards the center. They also like different animals i.e. fish, dog, rabbit, pigeon, duck\nand cat. The one who likes fish sits at the corner. The one who likes cat sits immediate right to the one who\nlikes duck. C sits 2nd right to B, who likes rabbit. D faces the center and sits 3rd right to the one who likes\npigeon. E sits immediate right to D. F sits at one of the corner but does not like pigeon and cat. A is one of\nthe person. E does not like Duck and Fish."
+  },
+  {
+   "id": "2018-q10",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following sits 2nd to the right of the one who is 3rd left of A?",
+   "options": {
+    "A": "E",
+    "B": "F",
+    "C": "C",
+    "D": "B",
+    "E": "none of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (9-10): Study the information carefully and answer the questions given below\nSix persons sits around a triangular table such that three of them sit at the corners and the rest on the\nmiddle of the side. The one who sits at the corner face away from the center and the one who sit at the\nmiddle of the side face towards the center. They also like different animals i.e. fish, dog, rabbit, pigeon, duck\nand cat. The one who likes fish sits at the corner. The one who likes cat sits immediate right to the one who\nlikes duck. C sits 2nd right to B, who likes rabbit. D faces the center and sits 3rd right to the one who likes\npigeon. E sits immediate right to D. F sits at one of the corner but does not like pigeon and cat. A is one of\nthe person. E does not like Duck and Fish."
+  },
+  {
+   "id": "2018-q11",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many persons sit in the row?",
+   "options": {
+    "A": "Fifteen",
+    "B": "Seventeen",
+    "C": "Thirteen",
+    "D": "Eighteen",
+    "E": "Eleven"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (11): Study the following information carefully and answer the question given below:\nA certain number of persons sit in a row adjacent to each other. Some of them like different fruits and\nothers like different flowers. Six persons sit between the one who like mango and the one who like apple.\nThe one who likes rose sit third to the left of the one who likes apple. Two persons sit between the one who\nlikes rose and the one who likes marigold, who is not a neighbor of the one who likes mango. Only one\nperson sit to the right of the one who likes marigold. No one sit to\nthe right of the one who likes mango.\nNote: The one who likes fruits faces South and the one who likes\nflowers face North."
+  },
+  {
+   "id": "2018-q12",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following purchase table?",
+   "options": {
+    "A": "L",
+    "B": "K",
+    "C": "G",
+    "D": "S",
+    "E": "A"
+   },
+   "correctAnswer": "D",
+   "passage": "Direction (12): Study the following information carefully and answer the question given below:\nFive persons A, G, K, L and S purchase some items one after other. Two persons bought between A and the\none who bought Chair. G purchase immediately before K but none of them bought Chair. Three persons\nbought between the one who purchase chair and the one who purchase table. Only two persons bought\nbetween the one who purchase wallet and the one who purchase table. Bag is purchased immediately\nbefore perfume. Only two persons bought between L and the one who purchase perfume. K does not buy\nwallet.",
+   "explanation": "Person Item\nL Chair\nG Wallet\nK Bag\nA Perfume\nS Table\nSolutions (13-15):\nInput: $ F 3 6 N @ 9 K T Q 5 C % 8 B # 7 D S * H 4 W L\nStep I: $ F 3 6 N @ K T Q 5 C % B # D S * H 4 W L 7 8 9\nStep II: $ 3 F 6 N @ K T 5 Q C % B # D S * H 4 W 7 L 8 9\nStep III: $ 3 F 6 @ K T 5 Q % # D * H B C N S 4 W 7 L 8 9"
+  },
+  {
+   "id": "2018-q13",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Word Swap",
+   "question": "What is the sum of number which is sixth from right end in step I and eight from left end in\nstep III?",
+   "options": {
+    "A": "8",
+    "B": "7",
+    "C": "9",
+    "D": "11",
+    "E": "13"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (13-15): Study the following information carefully and answer the questions given\nbelow:\n$ F 3 6 N @ 9 K T Q 5 C % 8 B # 7 D S * H 4 W L\nSTEP I- The numbers which are immediately preceded by symbol and immediately followed by an alphabet\nare arranged in the end of the series in increasing order. (Arranged immediate after L)\nSTEP II- The odd numbers which are immediately preceded by an alphabet interchange their position\nwith respect to the alphabet just before it.\nSTEP III-The alphabets which are immediately followed by a symbol are arranged in alphabetical order\nbetween H and 4 of step II.\nNote: (STEP II is applied after STEP I and STEP III is applied after STEP II)"
+  },
+  {
+   "id": "2018-q14",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Word Swap",
+   "question": "How many alphabets are immediately preceded and immediately followed by numbers in step\nII?",
+   "options": {
+    "A": "one",
+    "B": "two",
+    "C": "three",
+    "D": "four",
+    "E": "five"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (13-15): Study the following information carefully and answer the questions given\nbelow:\n$ F 3 6 N @ 9 K T Q 5 C % 8 B # 7 D S * H 4 W L\nSTEP I- The numbers which are immediately preceded by symbol and immediately followed by an alphabet\nare arranged in the end of the series in increasing order. (Arranged immediate after L)\nSTEP II- The odd numbers which are immediately preceded by an alphabet interchange their position\nwith respect to the alphabet just before it.\nSTEP III-The alphabets which are immediately followed by a symbol are arranged in alphabetical order\nbetween H and 4 of step II.\nNote: (STEP II is applied after STEP I and STEP III is applied after STEP II)"
+  },
+  {
+   "id": "2018-q15",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Word Swap",
+   "question": "How many symbols are immediately preceded by alphabets\nin Step III ?",
+   "options": {
+    "A": "one",
+    "B": "two",
+    "C": "three",
+    "D": "four",
+    "E": "five"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (13-15): Study the following information carefully and answer the questions given\nbelow:\n$ F 3 6 N @ 9 K T Q 5 C % 8 B # 7 D S * H 4 W L\nSTEP I- The numbers which are immediately preceded by symbol and immediately followed by an alphabet\nare arranged in the end of the series in increasing order. (Arranged immediate after L)\nSTEP II- The odd numbers which are immediately preceded by an alphabet interchange their position\nwith respect to the alphabet just before it.\nSTEP III-The alphabets which are immediately followed by a symbol are arranged in alphabetical order\nbetween H and 4 of step II.\nNote: (STEP II is applied after STEP I and STEP III is applied after STEP II)",
+   "explanation": "utions (16-20):\nFloor Flat A Flat B\n3 3 Rooms 4 Rooms\n2 6 Rooms 9 Rooms\n1 8 Rooms 2 Rooms"
+  },
+  {
+   "id": "2018-q16",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the area of a room in Flat A on floor 2?",
+   "options": {
+    "A": "94",
+    "B": "92",
+    "C": "96",
+    "D": "either (a) or (c)",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (16-20): Study the information carefully and answer the questions given below.\nThere are three floors in a given building such that floor 2 is above floor 1 and floor 3 is above floor 2. In\nthe building there are two flats in each floor such Flat A is in the west of Flat B. In the building each Flat has\nan area of 576 ft and each flat has some certain number of room and no two flat has same number of rooms.\nThe area of each rooms of one of the flat on the even number floor is 64ft. Total rooms on floor number\nthird is seven. The flat which has rooms of area of 72 ft is on odd number floor. Number of rooms in the flat\nwhich is exactly below 9 rooms flat is 288 ft. There is only one floor between the flat who’s each room area\nis 192 ft and the flat whose rooms area is 72 ft. There is no flat on the west of the flat having 6 rooms."
+  },
+  {
+   "id": "2018-q17",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the total number of rooms on floor 2nd?",
+   "options": {
+    "A": "12",
+    "B": "14",
+    "C": "13",
+    "D": "15",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (16-20): Study the information carefully and answer the questions given below.\nThere are three floors in a given building such that floor 2 is above floor 1 and floor 3 is above floor 2. In\nthe building there are two flats in each floor such Flat A is in the west of Flat B. In the building each Flat has\nan area of 576 ft and each flat has some certain number of room and no two flat has same number of rooms.\nThe area of each rooms of one of the flat on the even number floor is 64ft. Total rooms on floor number\nthird is seven. The flat which has rooms of area of 72 ft is on odd number floor. Number of rooms in the flat\nwhich is exactly below 9 rooms flat is 288 ft. There is only one floor between the flat who’s each room area\nis 192 ft and the flat whose rooms area is 72 ft. There is no flat on the west of the flat having 6 rooms."
+  },
+  {
+   "id": "2018-q18",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following statement is true?",
+   "options": {
+    "A": "Total number of rooms on floor 2 is 14",
+    "B": "Area of each room is 94 ft of flat A on floor 1",
+    "C": "Total rooms in Flat A of all three floors is 17.",
+    "D": "All are correct",
+    "E": "None is correct"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (16-20): Study the information carefully and answer the questions given below.\nThere are three floors in a given building such that floor 2 is above floor 1 and floor 3 is above floor 2. In\nthe building there are two flats in each floor such Flat A is in the west of Flat B. In the building each Flat has\nan area of 576 ft and each flat has some certain number of room and no two flat has same number of rooms.\nThe area of each rooms of one of the flat on the even number floor is 64ft. Total rooms on floor number\nthird is seven. The flat which has rooms of area of 72 ft is on odd number floor. Number of rooms in the flat\nwhich is exactly below 9 rooms flat is 288 ft. There is only one floor between the flat who’s each room area\nis 192 ft and the flat whose rooms area is 72 ft. There is no flat on the west of the flat having 6 rooms."
+  },
+  {
+   "id": "2018-q19",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the area of room of flat B on floor 3rd?",
+   "options": {
+    "A": "144 ft",
+    "B": "140.5",
+    "C": "138.5",
+    "D": "142",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (16-20): Study the information carefully and answer the questions given below.\nThere are three floors in a given building such that floor 2 is above floor 1 and floor 3 is above floor 2. In\nthe building there are two flats in each floor such Flat A is in the west of Flat B. In the building each Flat has\nan area of 576 ft and each flat has some certain number of room and no two flat has same number of rooms.\nThe area of each rooms of one of the flat on the even number floor is 64ft. Total rooms on floor number\nthird is seven. The flat which has rooms of area of 72 ft is on odd number floor. Number of rooms in the flat\nwhich is exactly below 9 rooms flat is 288 ft. There is only one floor between the flat who’s each room area\nis 192 ft and the flat whose rooms area is 72 ft. There is no flat on the west of the flat having 6 rooms."
+  },
+  {
+   "id": "2018-q20",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many rooms are there of the west of the flat whose each\nroom area is 288 ft?",
+   "options": {
+    "A": "6",
+    "B": "4",
+    "C": "3",
+    "D": "8",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (16-20): Study the information carefully and answer the questions given below.\nThere are three floors in a given building such that floor 2 is above floor 1 and floor 3 is above floor 2. In\nthe building there are two flats in each floor such Flat A is in the west of Flat B. In the building each Flat has\nan area of 576 ft and each flat has some certain number of room and no two flat has same number of rooms.\nThe area of each rooms of one of the flat on the even number floor is 64ft. Total rooms on floor number\nthird is seven. The flat which has rooms of area of 72 ft is on odd number floor. Number of rooms in the flat\nwhich is exactly below 9 rooms flat is 288 ft. There is only one floor between the flat who’s each room area\nis 192 ft and the flat whose rooms area is 72 ft. There is no flat on the west of the flat having 6 rooms."
+  },
+  {
+   "id": "2018-q21",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Which Bank has launched its Multi Option Payment Ac\npayments?",
+   "options": {
+    "A": "Axis Bank",
+    "B": "State Bank of India",
+    "C": "Punjab National Bank",
+    "D": "ICICI Bank",
+    "E": "Bank of Baroda"
+   },
+   "correctAnswer": "B",
+   "explanation": "State Bank of India, the largest lender with a fifth of the market share, launched a payments machine\nthat would help merchants eliminate the multiple choices that they keep to facilitate transactions from\ncards to QR code based payments. The new device titled MOPAD, or Multi Option Payment Acceptance\nDevice, is a Point of Sale (PoS) terminal that would along with cards accept payments through UPI, Bharat\nQR, and SBI Buddy wallet which till now required different tools to receive payments."
+  },
+  {
+   "id": "2018-q22",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "The Reserve Bank of India has constituted a 10-member ‘\nRegistry (PCR) for India’, which will, among other things,\ntransparent, comprehensive and near-real-time PCR for In\nRegistry?",
+   "options": {
+    "A": "Sekar Karnam",
+    "B": "Rashesh Shah",
+    "C": "Vishaka Mulye",
+    "D": "Sriram Kalyanaraman",
+    "E": "YM Deosthalee"
+   },
+   "correctAnswer": "E",
+   "explanation": "The Reserve Bank of India has constituted a 10-member ‘High Level Task Force on Public Credit\nRegistry (PCR) for India’, which will, among other things, suggest a roadmap for developing a transparent,\ncomprehensive and near-real-time PCR for India. Headed by YM Deosthalee, ex-CMD, L&T Finance\nHoldings, the task force includes Sekar Karnam, DMD & Chief Credit Officer, SBI; Vishaka Mulye, ED, ICICI\nBank; Rashesh Shah, Chairman and CEO, Edelweiss Group; and Sriram Kalyanaraman, MD and CEO,\nNational Housing Bank."
+  },
+  {
+   "id": "2018-q23",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Kharchi puja is a Hindu festival of which state?",
+   "options": {
+    "A": "Tripura",
+    "B": "Manipur",
+    "C": "Assam",
+    "D": "Sikkim",
+    "E": "Meghalaya"
+   },
+   "correctAnswer": "A",
+   "explanation": "Kharchi puja is a Hindu festival from Tripura, India. Performed in Agartala in July or August, the festival\ninvolves the worship of the fourteen gods forming the dynasty deity of the Tripuri people. Kharchi Puja is\none of the most popular festivals in Tripura."
+  },
+  {
+   "id": "2018-q24",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "India’s first government run e-waste recycling plant has",
+   "options": {
+    "A": "Mumbai",
+    "B": "Hyderabad",
+    "C": "New Delhi",
+    "D": "Bengaluru",
+    "E": "Kolkata"
+   },
+   "correctAnswer": "D",
+   "explanation": "Bengaluru, the IT capital of India, is also the third in terms of e-waste generation in the country. While\nIndia produces 18.5 lakh metric tonnes of electronic waste annually,?a whopping 92,000 metric tonnes\ncomes from Bengaluru, according to 2016 figures. And as per the study, computers form 70% of the total\ne-waste and telecommunication equipment constitutes 12%. The Centre, noting that Bengaluru is one of\nthe topmost e-waste producers nationally, has decided to sanction India’s first government run e-waste\nrecycling unit."
+  },
+  {
+   "id": "2018-q25",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Where is the headquarter of Karur Vysya Bank?",
+   "options": {
+    "A": "Bengaluru, Karnataka",
+    "B": "Thrissur, Kerala",
+    "C": "Karur, Tamil Nadu",
+    "D": "Jaipur, Rajasthan",
+    "E": "Kochi, Kerala"
+   },
+   "correctAnswer": "C",
+   "explanation": "Karur Vysya Bank (Tamil) is an Indian old private-sector bank,\nheadquartered in Karur in Tamil Nadu."
+  },
+  {
+   "id": "2018-q26",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "\"Sulabh Jal Scheme\" has been launched in which state?",
+   "options": {
+    "A": "Indore, Madhya Pradesh",
+    "B": "Jodhpur, Rajasthan",
+    "C": "Rajkot, Gujarat",
+    "D": "Guwahati, Assam",
+    "E": "Darbhanga, Bihar\ncceptance Device (MOPAD) for digital\n‘High Level Task Force on Public Credit\nsuggest a roadmap for developing a\nndia. Who is the head of Public Credit\nopened in which city?\n7 | No. 1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "E",
+   "explanation": "An innovative cost-effective drinking water project in Bihar\npromises to lower the price of one-litre bottle to 50 paise (cheapest in\nthe world). The project- \"Sulabh Jal\" was launched in Darbhanga by\nSulabh International."
+  },
+  {
+   "id": "2018-q27",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Which of the following state has bagged th\nMatritav Abhiyan (PMSMA)?",
+   "options": {
+    "A": "Andhra Pradesh",
+    "B": "Madhya Pradesh",
+    "C": "Uttar Pradesh",
+    "D": "Himachal Pradesh",
+    "E": "Arunachal Pradesh"
+   },
+   "correctAnswer": "D",
+   "explanation": "Himachal Pradesh has been adjudged first among states for its performance under the Pradhan Mantri\nSurakshit Matritav Abhiyan (PMSMA) in the country.\nUnion Health Minister Jagat Prakash Nadda conferred the award upon the state which was received by\nAdditional Chief Secretary, Health, BK Agarwal at a ceremony in New Delhi."
+  },
+  {
+   "id": "2018-q28",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Nelson Mandela Foundation is dedicating th",
+   "options": {
+    "A": "Pollution",
+    "B": "Corruption",
+    "C": "Poverty",
+    "D": "Global Warming",
+    "E": "Polio"
+   },
+   "correctAnswer": "C",
+   "explanation": "One hundred years after his birth, Mandela's example of courage and compassion continue to inspire\nthe world. The Nelson Mandela Foundation is dedicating this year's (2018) Mandela Day to Action Against\nPoverty, honouring Mandela's leadership and devotion to fighting poverty and promoting social justice for\nall."
+  },
+  {
+   "id": "2018-q29",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "What is the allocation on Digital India Proje",
+   "options": {
+    "A": "Rs. 1014 crore",
+    "B": "Rs. 3073 crore",
+    "C": "Rs. 5054 crore",
+    "D": "Rs. 2315 crore",
+    "E": "Rs. 9432 crore"
+   },
+   "correctAnswer": "B",
+   "explanation": "In his address to the Parliament, while presenting the Budget for 2018, Finance Minister Arun Jaitley\nstated that NITI Aayog will initiate a national program to direct efforts in artificial intelligence. The Budget\ndoubled the allocation on Digital India programme to Rs. 3073 crore in 2018-19."
+  },
+  {
+   "id": "2018-q30",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "The 10th edition of the Defence Expo was",
+   "options": {
+    "A": "Chennai",
+    "B": "Kolkata",
+    "C": "New Delhi",
+    "D": "Mumbai",
+    "E": "Bhopal"
+   },
+   "correctAnswer": "A",
+   "explanation": "Prime Minister Narendra Modi was inaugurated 10th edition of Defence Expo (DefExpo 2018) in\nChennai at Tiruvidanthal."
+  },
+  {
+   "id": "2018-q31",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Which of the following state has launched",
+   "options": {
+    "A": "West Bengal",
+    "B": "Kerala",
+    "C": "Madhya Pradesh",
+    "D": "Rajasthan",
+    "E": "Gujarat"
+   },
+   "correctAnswer": "A",
+   "explanation": "West Bengal chief minister Mamata Banerjee set a “one person one car” policy for ministers and\nbureaucrats and mandated economy class for all domestic air travel in a bid to cut costs incurred by the\nstate government."
+  },
+  {
+   "id": "2018-q32",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Who has been named as ‘British Indian of",
+   "options": {
+    "A": "Anoushka Shankar",
+    "B": "Ishwar Sharma",
+    "C": "Shahraan Dutt",
+    "D": "Arhaan Khan",
+    "E": "MC Rama Rao\nhe top position under the Pradhan Mantri Surakshit\nhis year's (2018) Mandela Day to Action Against-?\nect under Union budget 2018-19?\nheld in-\n‘One Person One Car’ policy?\nthe Year’?"
+   },
+   "correctAnswer": "B",
+   "explanation": "An eight-year-old Indian-origin schoolboy who is the under-11 UK national yoga champion has been\nnamed the British Indian of the Year for his achievements in the field. Ishwar Sharma has won a string of\ntitles in both individual and artistic yoga, most recently a gold medal representing Great Britain at the\nWorld Student Games 2018 in Winnipeg, Canada, in June 2018."
+  },
+  {
+   "id": "2018-q33",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "The Government of India has notified the Electoral Bond Sch\nElectoral Bond shall be valid for _____________ days from the date of",
+   "options": {
+    "A": "90",
+    "B": "30",
+    "C": "15",
+    "D": "10",
+    "E": "20"
+   },
+   "correctAnswer": "C",
+   "explanation": "The Government of India has notified the Electoral Bond Scheme 2018. As per provisions of the\nScheme, Electoral Bonds may be purchased by a person, who is a citizen of India or incorporated or\nestablished in India. It may be noted that Electoral Bond shall be valid for fifteen days from the date of issue\nand no payment shall be made to any payee Political Party if the Bond is deposited after expiry of the\nvalidity period. The bond deposited by any eligible political party to its account shall be credited on the\nsame day."
+  },
+  {
+   "id": "2018-q34",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Which bank has been ranked as the best PSU bank in the ove\nin India?",
+   "options": {
+    "A": "Bank of India",
+    "B": "State Bank of India",
+    "C": "Union Bank of India",
+    "D": "Punjab National Bank",
+    "E": "Bank of Baroda"
+   },
+   "correctAnswer": "D",
+   "explanation": "Punjab National Bank (PNB), which was recently hit by a multi\nbillion dollar fraud by manipulation of its financial messaging -- Swift\n-- system, has been ranked as the best PSU bank in the overall digital\ntransactions category in India. The bank said in a statement on\nSaturday: \"Based on the recent findings of DFS (Department of\nFinancial Services), PNB is ranked the number 1 PSU bank in digital\ntransactions in India.\" A Rs. 13,500-crore fraud came to light in\nJanuary, when it was found that the financial messaging system\nSWIFT was manipulated. It was used to issue Letters of Undertakings\n(LoUs) to conduct the fraud."
+  },
+  {
+   "id": "2018-q35",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "India's first engineless rail, Train 18, manufactured by the\nrolled out in-",
+   "options": {
+    "A": "Bhopal",
+    "B": "New Delhi",
+    "C": "Kapurthala",
+    "D": "Madhepura",
+    "E": "Chennai"
+   },
+   "correctAnswer": "E",
+   "explanation": "India's first engineless rail, Train 18, manufactured by the Integral Coach Factory (ICF) was rolled out\non October 29 in Chennai."
+  },
+  {
+   "id": "2018-q36",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "The Union Cabinet has gave its approval to rename the Agart",
+   "options": {
+    "A": "Om Prakash Gattan, Airport",
+    "B": "Anuradha Devi Thokchom Airport",
+    "C": "Denis P Rayen Airport",
+    "D": "Maharaja Bir Bikram Manikya Kishore Airport",
+    "E": "Pabitra Rabha Dinesh Airport"
+   },
+   "correctAnswer": "D",
+   "explanation": "The Union Cabinet chaired by the Prime Minister, Shri Narendra Modi has gave its approval to rename\nthe Agartala Airport in Tripura as ‘Maharaja Bir Bikram Manikya Kishore Airport, Agartala. The decision\ncomes in the wake of the long pending demand of people of Tripura as well as the Tripura Government for\npaying tribute to Maharaja Bir Bikram Manikya Kishore."
+  },
+  {
+   "id": "2018-q37",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Which state has launched 'I am not afraid of English' initiat\nright from Class 1 in the state''s primary schools?",
+   "options": {
+    "A": "Haryana",
+    "B": "Bihar",
+    "C": "Uttar Pradesh",
+    "D": "Rajasthan",
+    "E": "West Bengal"
+   },
+   "correctAnswer": "A",
+   "explanation": "The Haryana Education Department has launched ''I am not afraid of English'' initiative to promote\nEnglish language right from Class 1 in the state''s primary schools. The initiative is aimed at capacity\nbuilding of teachers to enable them to help the students to learn, read, write and speak English."
+  },
+  {
+   "id": "2018-q38",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Microdot technology in India to be launched by the\nGovernment of India to check-?",
+   "options": {
+    "A": "Children thefts",
+    "B": "Petrol thefts",
+    "C": "Vehicle thefts",
+    "D": "Books thefts",
+    "E": "Girls thefts\nheme 2018. It may be noted that\nissue.\nerall digital transaction’s category\nIntegral Coach Factory (ICF) was\ntala Airport in Tripura as?\ntive to promote English language\n1 APP for Banking & SSC Preparation"
+   },
+   "correctAnswer": "C",
+   "explanation": "Microdot technology in India to be launched by the Government of India to check vehicle thefts."
+  },
+  {
+   "id": "2018-q39",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Under which ministry the Swachh Bharat Mission (Gramin) and the Swachh Bharat Mission\n(Urban) has launched?",
+   "options": {
+    "A": "Ministry of Housing and Urban Affairs",
+    "B": "Ministry of Home Affairs",
+    "C": "Ministry of Human Resource Development",
+    "D": "Ministry of Environment, Forest and Climate Change",
+    "E": "Ministry of Drinking Water and Sanitation"
+   },
+   "correctAnswer": "E",
+   "explanation": "Ministry of Drinking Water and Sanitation has launched the Swachh Bharat Mission (Gramin) and the\nSwachh Bharat Mission (Urban)."
+  },
+  {
+   "id": "2018-q40",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "The environment ministry re-introduces a scheme ‘Medini Puraskar Yojna’ which aims at\npromoting original writing of books in which language?",
+   "options": {
+    "A": "Tamil",
+    "B": "Hindi",
+    "C": "Urdu",
+    "D": "Bengali",
+    "E": "English"
+   },
+   "correctAnswer": "B",
+   "explanation": "The environment ministry has decided to re-introduce a scheme \"The Medini Puraskar Yojnaa\", which\naims at promoting original writing of books in Hindi, will have four awards for authors of various\nenvironmental topics."
+  },
+  {
+   "id": "2018-q41",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Petroleum Minister Dharmendra Pradhan has launched which initiative to promote\nCompressed Bio-Gas as an alternative, green transport fuel?",
+   "options": {
+    "A": "SATAT",
+    "B": "MOPAD",
+    "C": "WINGS",
+    "D": "BHARAT",
+    "E": "NIPAN"
+   },
+   "correctAnswer": "A",
+   "explanation": "Shri Dharmendra Pradhan, Union Minister of Petroleum and Natural Gas & Skill Development and\nEntrepreneurship has kicked off an innovative initiative in New Delhi on 1st October, 2018, with PSU Oil\nMarketing Companies (OMCs ,i.e. IOC, BPCL and HPCL) inviting Expression of Interest (EoI) from potential\nentrepreneurs to set up Compressed Bio-Gas (CBG) production plants and make available CBG in the\nmarket for use in automotive fuels. This significant move has the potential to boost availability of more\naffordable transport fuels, better use of agricultural residue, cattle dung and municipal solid waste, as well\nas to provide an additional revenue source to farmers. Titled SATAT, the initiative is aimed at providing a\nSustainable Alternative Towards Affordable Transportation (SATAT) as a developmental effort that would\nbenefit both vehicle-users as well as farmers and entrepreneurs."
+  },
+  {
+   "id": "2018-q42",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Indian naval ship _______________ has became the first-ever warship to enter port of Sabang in\nIndonesia.",
+   "options": {
+    "A": "INS Arihant",
+    "B": "INS Sumitra",
+    "C": "INS Vikrant",
+    "D": "INS Trishul",
+    "E": "INS Garur"
+   },
+   "correctAnswer": "B",
+   "explanation": "Indian naval ship INS Sumitra became the first-ever warship to enter port of Sabang in Indonesia. The\nIndian Navy said, INS Sumitra was received by traditional dancers and Indonesian traditional band. The\nship was welcomed by Indian Ambassador to Indonesia PK Rawat, Indonesian foreign affairs officials,\nmembers from Indian embassy, Indian businessmen and Indonesian naval and air force officers onboard.\nThe warship was deployed in Malacca Straits."
+  },
+  {
+   "id": "2018-q43",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "NABARD has joined hands with which bank to provide collateral-free credit through Joint\nLiability Groups in Telangana?",
+   "options": {
+    "A": "BOB",
+    "B": "ICICI Bank",
+    "C": "SBI",
+    "D": "Axis Bank",
+    "E": "PNB"
+   },
+   "correctAnswer": "C",
+   "explanation": "SBI and Nabard tie-up for credit in Telangana. State Bank of India and National Bank for Agriculture\nand Rural Development have joined hands to provide collateral-free credit through Joint Liability Groups\nin Telangana."
+  },
+  {
+   "id": "2018-q44",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "The Government of India has signed a loan deal worth USD 200 million with the World Bank\nfor-",
+   "options": {
+    "A": "APY",
+    "B": "PMKSY",
+    "C": "NIRVAAN",
+    "D": "POSHAN",
+    "E": "ATAL"
+   },
+   "correctAnswer": "D",
+   "explanation": "The Government of India signed a loan deal worth USD 200 million with the World Bank for the\nNational Nutrition Mission (POSHAN Abhiyaan). The POSHAN Abhiyaan, an overarching scheme for\nholistic nourishment, was launched by Prime Minister Narendra Modi in March this year at Jhunjhunu,\nRajasthan."
+  },
+  {
+   "id": "2018-q45",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Under project ‘SASHAKT’ an asset management company/ alternative investment fund (AIF)-\nled resolution approach to deal with NPA cases of more than-?",
+   "options": {
+    "A": "Rs 100 crore",
+    "B": "Rs 200 crore",
+    "C": "Rs 300 crore",
+    "D": "Rs 400 crore",
+    "E": "Rs 500 crore"
+   },
+   "correctAnswer": "E",
+   "explanation": "Project \"Sashakt\" aims to strengthen the credit capacity, credit culture and credit portfolio of public\nsector banks. The committee has set a five-prong strategy towards resolution of stressed assets. ‘SASHAKT’\nstands for strengthening and the whole objective was to strengthen\nthe credit capacity, credit culture and portfolio of public sector\nbanks. The AMC will be set up by state-run banks for resolution of\nloans above Rs 500 crore."
+  },
+  {
+   "id": "2018-q46",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "National Mission for Clean Ganga Organises “Ganga Vriksharopan Abhiyan” in Five Ganga\nBasin States Intervention in Ganga a Major Components of Namami Gange Programme. These 5\nstates are Uttarakhand, Uttar Pradesh, Bihar, West Bengal and-?",
+   "options": {
+    "A": "Assam",
+    "B": "Jharkhand",
+    "C": "Himachal Pradesh",
+    "D": "Haryana",
+    "E": "Odisha"
+   },
+   "correctAnswer": "B",
+   "explanation": "NMCG Organises “Ganga Vriksharopan Abhiyan” in Five Ganga\nBasin States Intervention in Ganga a Major Components of Namami\nGange Programme. National Mission for Clean Ganga (NMCG) is\nrunning “Ganga Vriksharopan Abhiyan” in five main stem Ganga\nbasin states – Uttarakhand, Uttar Pradesh, Bihar, Jharkhand and\nWest Bengal."
+  },
+  {
+   "id": "2018-q47",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Prime Minister Narendra Modi has launched \"Rashtriya Gram Swaraj Abhiyan\" at Ramnagar,\ntribal-dominated district of Madhya Pradesh. The scheme aims to strengthen the country's-",
+   "options": {
+    "A": "NPA Loss System",
+    "B": "Corruption Based System",
+    "C": "Politics System",
+    "D": "Labour System",
+    "E": "Panchayti Raj System"
+   },
+   "correctAnswer": "E",
+   "explanation": "Prime Minister Narendra Modi has launched a scheme that seeks to strengthen the country's\nPanchayati Raj system and address critical gaps that hinder its success. He launched the Rashtriya Gram\nSwaraj Abhiyan at Ramnagar in this tribal-dominated district of Madhya Pradesh on the occasion of\nNational Panchayati Raj Day."
+  },
+  {
+   "id": "2018-q48",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "The government was announced a scheme for informants of benami transactions under which\nan individual can get a reward of up to _____________ for providing information to the tax authorities.",
+   "options": {
+    "A": "Rs. 1 crore",
+    "B": "Rs. 7 crore",
+    "C": "Rs. 4 crore",
+    "D": "Rs. 10 crore",
+    "E": "Rs. 5 crore"
+   },
+   "correctAnswer": "A",
+   "explanation": "The government announced a scheme for informants of benami transactions under which an\nindividual can get a reward of up to ?1 crore for providing information to the tax authorities. “Under the\nBenami Transactions Informants Reward Scheme 2018, a person can get reward [of] up to ?1 crore for\ngiving specific information in prescribed manner to the Joint or Additional Commissioners of Benami\nProhibition Unit (BPU) in Investigation Directorates of Income Tax Department about benami transactions\nand properties as well as proceeds from such properties which are actionable under Benami Property\nTransactions Act, 1988, as amended by Benami Transactions (Prohibition) Amendment Act, 2016."
+  },
+  {
+   "id": "2018-q49",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "NITI Aayog presented India’s Voluntary National Review\nReport on the implementation of the-",
+   "options": {
+    "A": "UN Member Countries",
+    "B": "International Review of Progress",
+    "C": "Sustainable development Goals",
+    "D": "All of the above",
+    "E": "None of the given options is true"
+   },
+   "correctAnswer": "C",
+   "explanation": "As a signatory to the 2030 Agenda for Sustainable Development, India is committed to participate in\nthe international review of progress of Sustainable development Goals (SDGs) on a regular basis. NITI\nAayog presented India’s Voluntary National Review Report on the implementation of the Sustainable\ndevelopment Goals (SDGs)."
+  },
+  {
+   "id": "2018-q50",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Which Bank has entered into an agreement with CDSL Commodity Repository Limited (CCRL)\nand it is first Public Sector Bank to become the Repository Participant for Pledge Finance under the\nRepository Ecosystem for registered/accredited warehouses by WDRA?",
+   "options": {
+    "A": "Bank of India",
+    "B": "State Bank of India",
+    "C": "Union Bank of India",
+    "D": "Bank of Baroda",
+    "E": "Punjab National Bank"
+   },
+   "correctAnswer": "D",
+   "explanation": "Bank of Baroda has entered into an agreement in May 2018 with CDSL Commodity Repository Limited\n(CCRL). Bank of Baroda is the first Public Sector Bank to become the Repository Participant for Pledge\nFinance under the Repository Ecosystem for registered / accredited warehouses by WDRA."
+  },
+  {
+   "id": "2018-q51",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "An emerging market economy is highly classified with relatively- one in which the country is\nbecoming a developed nation and is determined through many socio-",
+   "options": {
+    "A": "Growth factors",
+    "B": "GDP factors",
+    "C": "commercial factors",
+    "D": "external factors",
+    "E": "economic factors"
+   },
+   "correctAnswer": "E",
+   "explanation": "An emerging market economy is highly classified with relatively - one in which the country is becoming\na developed nation and is determined through many socio- economic factors."
+  },
+  {
+   "id": "2018-q52",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Which High Court has declared the “entire animal kingdom including avian and aquatic” as\nlegal entities with a distinct persona and corresponding rights, duties and liabilities of a living\nperson?",
+   "options": {
+    "A": "Kolkata High Court",
+    "B": "Patiala House Courts Complex",
+    "C": "Patna High Court",
+    "D": "Uttarakhand High Court",
+    "E": "Allahabad High Court"
+   },
+   "correctAnswer": "D",
+   "explanation": "The Uttarakhand High Court on Wednesday declared the “entire animal kingdom including avian and\naquatic” as legal entities with a distinct persona and corresponding rights, duties and liabilities of a living\nperson. The Bench comprising Justice Rajiv Sharma and Justice Lok Pal Singh observed, “The Corporations,\nHindu idols, holy scriptures, rivers have been declared legal entities and thus, in order to protect and\npromote greater welfare of animals including avian and aquatic, animals are required to be conferred with\nthe status of legal entity/ legal person. The animals should be healthy, comfortable, well- nourished, safe,\nable to express innate behaviour without pain, fear and distress. They are entitled to justice."
+  },
+  {
+   "id": "2018-q53",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "The Reserve Bank of India has asked banks authorised to deal in foreign exchange (Authorised\nDealer-I Banks) to share data with-?",
+   "options": {
+    "A": "Ministry of Finance",
+    "B": "Securities and Exchange Board of India",
+    "C": "Directorate of Revenue Intelligence",
+    "D": "Intelligence Bureau",
+    "E": "Comptroller and Auditor General of India"
+   },
+   "correctAnswer": "C",
+   "explanation": "The Reserve Bank of India has asked banks authorised to deal in foreign exchange (Authorised Dealer-\nI Banks) to share data with the Directorate of Revenue Intelligence (DRI)."
+  },
+  {
+   "id": "2018-q54",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Bharat Sanchar Nigam Ltd (BSNL) has launched BSNL _____________ a VOIP based service.",
+   "options": {
+    "A": "TERMS",
+    "B": "WINGS",
+    "C": "NIGAM",
+    "D": "WAVES",
+    "E": "NATER"
+   },
+   "correctAnswer": "B",
+   "explanation": "Aug 16, 2018- Bharat Sanchar Nigam Ltd (BSNL) has launched\nBSNL WINGS a VOIP based service. In WINGS, there is no SIM or cable\nwiring as is a VOIP service through an app."
+  },
+  {
+   "id": "2018-q55",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Which Airport is the Busiest Airport 2017 by terms of traffic in the world?",
+   "options": {
+    "A": "Hartsfield–Jackson Atlanta International Airport, USA",
+    "B": "Beijing Capital International Airport, China",
+    "C": "Indira Gandhi International Airport, New Delhi",
+    "D": "Dubai International Airport, UAE",
+    "E": "London Heathrow Airport, UK"
+   },
+   "correctAnswer": "A",
+   "explanation": "Hartsfield–Jackson Atlanta International Airport, USA is the\nBusiest Airport 2017 by terms of traffic in the world."
+  },
+  {
+   "id": "2018-q56",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "Survey points out for the first time in India'\nKarnataka, Tamil Nadu and Telangana account for",
+   "options": {
+    "A": "50%",
+    "B": "80%",
+    "C": "70%",
+    "D": "40%",
+    "E": "60%"
+   },
+   "correctAnswer": "C",
+   "explanation": "Survey points out for the first time in India's history that five\nStates Maharashtra, Gujarat, Karnataka, Tamil Nadu and Telangana\naccount for a whopping 70 % of India's exports."
+  },
+  {
+   "id": "2018-q57",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "The government will take steps to boost expo\npotential of reaching _____________ billion.",
+   "options": {
+    "A": "$100 billion",
+    "B": "$500 billion",
+    "C": "$200 billion",
+    "D": "$700 billion",
+    "E": "$1500 billion"
+   },
+   "correctAnswer": "A",
+   "explanation": "The government will take steps to boost exports of agriculture commodities which have the potential\nof reaching $100 billion. The country’s agricultural exports are around $30 billion at present."
+  },
+  {
+   "id": "2018-q58",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "A dedicated portal of the ECI'S Systematic Vo\nvoter behind,' with special focus on-",
+   "options": {
+    "A": "Female",
+    "B": "New Voters",
+    "C": "Senior Citizens",
+    "D": "Persons with Disabilities",
+    "E": "None of the given options is true"
+   },
+   "correctAnswer": "D",
+   "explanation": "The Election Commission of India (ECI) has organized a two-day “National Consultation on Accessible\nElections,” from the 3rd July, 2018 in New Delhi. It inaugurated by the Chief Election Commissioner Shri\nO.P.Rawat, in presence of the Election Commissioners Shri Sunil Arora and Shri Ashok Lavasa. The event is\na part of the ECI’s pursuit of its mission ‘leave no voter behind,’ with special focus on “Persons with\nDisabilities” (PwD). During the inaugural session, a dedicated portal for the ECI’s ‘Systematic Voters\nEducation and Electoral Participation’ (SVEEP) initiative will also be launched."
+  },
+  {
+   "id": "2018-q59",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "RBI’s New Rules To Push Another Rs ------------",
+   "options": {
+    "A": "Rs 5.5 lakh crore",
+    "B": "Rs 4.5 lakh crore",
+    "C": "Rs 3.5 lakh crore",
+    "D": "Rs 2.5 lakh crore",
+    "E": "Rs 1.5 lakh crore"
+   },
+   "correctAnswer": "E",
+   "explanation": "Another Rs 1.5 trillion (or Rs 1.5 lakh crore) of non-performing assets are now likely to be with the\nNational Company Law Tribunal in the next six months,” according to a Credit Suisse report on RBI’s new\nrules."
+  },
+  {
+   "id": "2018-q60",
+   "section": "General / Economy / Banking Awareness",
+   "topic": "General Awareness",
+   "question": "_____________ is the value of all finished goods\nproduced in a country in one year by its nationals.",
+   "options": {
+    "A": "NPA",
+    "B": "GNP",
+    "C": "CDS",
+    "D": "GDP",
+    "E": "BOP\n's history that five States Maharashtra, Gujarat,\na whopping ___________________ of India's exports.\norts of agriculture commodities which have the\noters Education, pursuit of its mission 'leave no\n------- Loans Into Insolvency stated Credit Suisse.\nand services"
+   },
+   "correctAnswer": "B",
+   "explanation": "Gross national product (GNP) is a broad measure of a nation's total economic activity. GNP is the value\nof all finished goods and services produced in a country in one year by its nationals."
+  },
+  {
+   "id": "2018-q61",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following can be inferred as the theme of the passage?",
+   "options": {
+    "A": "Certificate of deposits is the best way to establish savings habit.",
+    "B": "Establishing a consistent saving habit and also smart saving with CDs.",
+    "C": "Employer's 401(k) plan provides a convenient way for consistent and smart savings.",
+    "D": "Your savings decide how well you flourish and grow.",
+    "E": "None of the Above"
+   },
+   "correctAnswer": "B",
+   "explanation": "The first paragraph of the passage is about the ways to establish a consistent saving habit through\nvarious ways and the second paragraph further gives a smarter way to save through the use of certificates\nof deposit (CDs). Hence, option (b) is the correct theme of the passage."
+  },
+  {
+   "id": "2018-q62",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following can replace the word given in bold in the passage?",
+   "options": {
+    "A": "though",
+    "B": "even",
+    "C": "quitely",
+    "D": "accrue",
+    "E": "more"
+   },
+   "correctAnswer": "B",
+   "explanation": "'Even' will be the correct word to replace 'yet'."
+  },
+  {
+   "id": "2018-q63",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is the tone of writing in the passage?",
+   "options": {
+    "A": "Satirical",
+    "B": "Critical",
+    "C": "Didactic",
+    "D": "Sarcastic",
+    "E": "Nostalgic"
+   },
+   "correctAnswer": "C",
+   "explanation": "The tone of writing in the passage is Didactic because the author tries to teach or instruct through his\nwriting."
+  },
+  {
+   "id": "2018-q64",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Which of the following words can fill in the blank to make it\nmeaningful?",
+   "options": {
+    "A": "gifts",
+    "B": "lucrative",
+    "C": "casualities",
+    "D": "penalties",
+    "E": "None of the Above"
+   },
+   "correctAnswer": "D",
+   "explanation": "Before the blank it is given that CDs usually offer higher interest rates, which is a positive phrase.\nFurther, 'but' is used which means that next part of sentence will be something contradictory. Hence,\n'penalties' will the correct word."
+  },
+  {
+   "id": "2018-q65",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the followings is the correct chronology of steps as can be inferred from the passage?",
+   "options": {
+    "A": "Saving-Budgeting-Investment",
+    "B": "Investment-Budgeting-Saving",
+    "C": "Budgeting-Saving-Investment",
+    "D": "Budgeting-Investment-Saving",
+    "E": "None of the Above"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (5-7): Read the following paragraph and answer the questions as directed.\nBudgeting is an important tool for saving. First, you need to segregate all your income and expenses. Now,\ncategorise your expenses as least important, important and very important to prioritise them while settling\nthem through your income, which is limited. Try to figure out ways in which you can increase expenses.\nEnsure that your income exceeds the expenses with as wider a margin as possible. The surplus fund after\nmeeting all the expenses would be your saving. It is only after you have assured savings that you can\nthinking about investment.",
+   "explanation": "The correct chronology of steps is Budgeting-Saving-Investment."
+  },
+  {
+   "id": "2018-q66",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words, opposite of the word given in bold, should replace the word given\nin bold in the passage?",
+   "options": {
+    "A": "Enhance",
+    "B": "Curtail",
+    "C": "Damage",
+    "D": "Lengthen",
+    "E": "Leverage"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (5-7): Read the following paragraph and answer the questions as directed.\nBudgeting is an important tool for saving. First, you need to segregate all your income and expenses. Now,\ncategorise your expenses as least important, important and very important to prioritise them while settling\nthem through your income, which is limited. Try to figure out ways in which you can increase expenses.\nEnsure that your income exceeds the expenses with as wider a margin as possible. The surplus fund after\nmeeting all the expenses would be your saving. It is only after you have assured savings that you can\nthinking about investment.",
+   "explanation": "The paragraph deals with improving savings and limiting expenses. 'Curtail' means reduce in extent\nor quantity; impose a restriction on. So, 'curtail' should replace 'increase'."
+  },
+  {
+   "id": "2018-q67",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Which of the following is the best way of writing the line given in italics in the paragraph,\nwithout changing its intended meaning?",
+   "options": {
+    "A": "Surely, the income will exceed the expenses by a wider margin.",
+    "B": "The income will be greater than the expenses is not a possibility.",
+    "C": "Make sure that the income is greater than the expenses by a margin as wide as possible.",
+    "D": "If the income does not exceed the expenses by a wider margin, it will be useless.",
+    "E": "None of the Above"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (5-7): Read the following paragraph and answer the questions as directed.\nBudgeting is an important tool for saving. First, you need to segregate all your income and expenses. Now,\ncategorise your expenses as least important, important and very important to prioritise them while settling\nthem through your income, which is limited. Try to figure out ways in which you can increase expenses.\nEnsure that your income exceeds the expenses with as wider a margin as possible. The surplus fund after\nmeeting all the expenses would be your saving. It is only after you have assured savings that you can\nthinking about investment.",
+   "explanation": "The correct way of writing the line without changing its intended meaning is 'Make sure that the\nincome is greater than the expenses by a margin as wide as possible.'"
+  },
+  {
+   "id": "2018-q68",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Which of the following can be best inferred from the paragraph?",
+   "options": {
+    "A": "The better way to save is to give due consideration to current and future needs and plan accordingly.",
+    "B": "It's better to buy the things that you require at present than to save money and buy them later.",
+    "C": "Buying a watch is more important than saving for the future.",
+    "D": "A stringent savings plan will produce a good result for the future.",
+    "E": "None of the Above"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (8-10): Read the following paragraph and answer the questions as directed.\nThe way most of us save is to put away whatever is left after all expenses are taken care of, or put away any\nsurplus income. But that is not the best way of saving and there are chances of us falling short. A very\nstringent savings plan that favours future demands over current aspirations is also likely to fail. Instead, a\nbetter approach is where due consideration is given to current and future needs. This will help divide the\navailable income between current consumption and future saving. If an expense or a need is too large to\nbe met out of the regular income, earmark it for the future. So the ................. way to buy a coveted watch is\nnot to swipe the credit card and commit yourself to debt, but to set aside money from your current income\nand buy the watch when you have the required funds.",
+   "explanation": "The paragraph tells about the better ways to save and what all should be considered while spending\nor maintaining your expenses. So, the statement in option (a) can be the best inference from the passage."
+  },
+  {
+   "id": "2018-q69",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Which of the following word should fill in the blank in the paragraph?",
+   "options": {
+    "A": "stringent",
+    "B": "bad",
+    "C": "unethical",
+    "D": "moneywise",
+    "E": "Both (a) and (d)"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (8-10): Read the following paragraph and answer the questions as directed.\nThe way most of us save is to put away whatever is left after all expenses are taken care of, or put away any\nsurplus income. But that is not the best way of saving and there are chances of us falling short. A very\nstringent savings plan that favours future demands over current aspirations is also likely to fail. Instead, a\nbetter approach is where due consideration is given to current and future needs. This will help divide the\navailable income between current consumption and future saving. If an expense or a need is too large to\nbe met out of the regular income, earmark it for the future. So the ................. way to buy a coveted watch is\nnot to swipe the credit card and commit yourself to debt, but to set aside money from your current income\nand buy the watch when you have the required funds.",
+   "explanation": "'Moneywise' here means in regard of money and so it is the perfect\nfit for the blank."
+  },
+  {
+   "id": "2018-q70",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Which of the following can be next line after the last line of the given paragraph?",
+   "options": {
+    "A": "Most of us never have enough money for immediate expenses as well as saving.",
+    "B": "There will be a lot of unwanted expenses that can creep in every now and then.",
+    "C": "If we had enough money to meet our current expenses and future goals, there would be no problem.",
+    "D": "Expenses or needs that have to be met at a point of time in the future are called goals.",
+    "E": "Just as we segregate the essential and less important things in our shopping list, do the same with your\ngoals."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (8-10): Read the following paragraph and answer the questions as directed.\nThe way most of us save is to put away whatever is left after all expenses are taken care of, or put away any\nsurplus income. But that is not the best way of saving and there are chances of us falling short. A very\nstringent savings plan that favours future demands over current aspirations is also likely to fail. Instead, a\nbetter approach is where due consideration is given to current and future needs. This will help divide the\navailable income between current consumption and future saving. If an expense or a need is too large to\nbe met out of the regular income, earmark it for the future. So the ................. way to buy a coveted watch is\nnot to swipe the credit card and commit yourself to debt, but to set aside money from your current income\nand buy the watch when you have the required funds.",
+   "explanation": "\"Expenses or needs that have to be met at a point of time in the\nfuture are called goals.\" This will be the last line in continuation to the\nlast line of the passage as the last line is an example to set aside money\nto buy a watch in the future."
+  },
+  {
+   "id": "2018-q71",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following assumptions could be drawn out most appropriately from a clause in\nthe first paragraph ‘Pakistan’s Army and political leadership are on “one page” to take dialogue\nwith India forward’?\n(I) In Pakistan, to have a dialogue with India, there should be a consensus between Pakistan’s Army and\nthe Pakistan’s political leadership.\n(II) There is a paper of high strength present in Pakistan where Pakistan’s Army and the Pakistan’s political\nleadership could stand together.\n(III) Pakistan’s political leadership could independently take forward dialogue with India.",
+   "options": {
+    "A": "Only (II) & (III)",
+    "B": "Only (I)",
+    "C": "Only (I) & (II)",
+    "D": "All of (I), (II) and (III)",
+    "E": "None of (I), (II) and (III)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (11-13): Read the following passage carefully and answer the questions given below it.\nCertain words are given in bold to help you locate them while answering some of the questions.\nPakistan’s Army and political leadership are on “one page” to take dialogue with India forward, Pakistan’s\nPrime Minister Imran Khan said on Wednesday at the ground-breaking ceremony for the corridor.\nPakistan’s Chief of Army Staff General Qamar Bajwa was also present.\nThe four-kilometre corridor from the border with India will allow\npilgrims easy access and will be ready in time for Sikh founder Guru\nNanak’s 550th birth anniversary on November 23, 2019.\nIn a speech largely reaching out to the Indian government to “break\nthe shackles of the past” and restart engagement, Mr. Khan also struck\na discordant note on Kashmir, referring to the dispute as the “single\nissue” between India and Pakistan. India has maintained that\nterrorism sponsored by Pakistan is holding back the dialogue\nprocess. Asked about the reference, Ms. Badal told The Hindu that the\nremark didn’t change the Indian stand.",
+   "explanation": "Let’s read the clause ‘Pakistan’s Army and political leadership are on “one page” to take dialogue with\nIndia forward”. What is the need for mentioning the clause? Could political leadership of Pakistan\nindependently take dialogue with India forward, why had the clause been mentioned?\nIt means that the statement (III) is a wrong assumption.\nIn Pakistan, to take dialogue with India forward, there must be consensus between the Pakistan’s Army\nand the political leadership of Pakistan.\nOnly the statement (I) is the correct assumption to be drawn.\nHence, the option (b) is the correct answer."
+  },
+  {
+   "id": "2018-q72",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What does Mr. Khan mean by referring to the Kashmir dispute as the “single issue” between\nIndia and Pakistan?",
+   "options": {
+    "A": "According to Mr. Khan, there is only one issue between India and Pakistan which needs to be solved.",
+    "B": "According to Mr. Khan, dispute on Kashmir is an issue among other important unresolved issues\nbetween India and Pakistan which has the highest importance.",
+    "C": "According to Mr. Khan, Kashmir is a part of both India and Pakistan.",
+    "D": "According to Mr. Khan, India and Pakistan have failed to resolve the issue between India and Pakistan.",
+    "E": "None of the above"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (11-13): Read the following passage carefully and answer the questions given below it.\nCertain words are given in bold to help you locate them while answering some of the questions.\nPakistan’s Army and political leadership are on “one page” to take dialogue with India forward, Pakistan’s\nPrime Minister Imran Khan said on Wednesday at the ground-breaking ceremony for the corridor.\nPakistan’s Chief of Army Staff General Qamar Bajwa was also present.\nThe four-kilometre corridor from the border with India will allow\npilgrims easy access and will be ready in time for Sikh founder Guru\nNanak’s 550th birth anniversary on November 23, 2019.\nIn a speech largely reaching out to the Indian government to “break\nthe shackles of the past” and restart engagement, Mr. Khan also struck\na discordant note on Kashmir, referring to the dispute as the “single\nissue” between India and Pakistan. India has maintained that\nterrorism sponsored by Pakistan is holding back the dialogue\nprocess. Asked about the reference, Ms. Badal told The Hindu that the\nremark didn’t change the Indian stand.",
+   "explanation": "Option (a) is the correct answer.\nLet’s re-read the sentence where the given reference was made.\n‘Mr. Khan also struck a discordant note Kashmir, referring to the dispute as the “single issue” between India\nand Pakistan.’\nHad there been more than one unresolved issue between India and Pakistan, then Mr. Khan wouldn’t have\nreferred to the Kashmir dispute as the “single issue” between India and Pakistan.\nIt means that according to Mr. Khan, there is one and only one unresolved issue between India and\nPakistan.\nHence, the option (a) is the correct answer."
+  },
+  {
+   "id": "2018-q73",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words has the meaning which is SIMILAR to the meaning ‘discordant’?",
+   "options": {
+    "A": "Ugly",
+    "B": "Concur",
+    "C": "Accord",
+    "D": "Clashing",
+    "E": "Endorsement"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (11-13): Read the following passage carefully and answer the questions given below it.\nCertain words are given in bold to help you locate them while answering some of the questions.\nPakistan’s Army and political leadership are on “one page” to take dialogue with India forward, Pakistan’s\nPrime Minister Imran Khan said on Wednesday at the ground-breaking ceremony for the corridor.\nPakistan’s Chief of Army Staff General Qamar Bajwa was also present.\nThe four-kilometre corridor from the border with India will allow\npilgrims easy access and will be ready in time for Sikh founder Guru\nNanak’s 550th birth anniversary on November 23, 2019.\nIn a speech largely reaching out to the Indian government to “break\nthe shackles of the past” and restart engagement, Mr. Khan also struck\na discordant note on Kashmir, referring to the dispute as the “single\nissue” between India and Pakistan. India has maintained that\nterrorism sponsored by Pakistan is holding back the dialogue\nprocess. Asked about the reference, Ms. Badal told The Hindu that the\nremark didn’t change the Indian stand.",
+   "explanation": "‘Discordant’ [adjective] means ‘disagreeing or incongruous’;\nClashing [adjective] means ‘in conflict with each other; incompatible’;\nConcurred means ‘be of the same opinion; agree’;\nAccord means ‘give or granting someone power’;\nEndorsement means ‘the action of endorsing someone or something’;\nAmong the given options, the option (d) is the correct answer."
+  },
+  {
+   "id": "2018-q74",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the followings, as mentioned in the passage, could create hurdles for the government\nin its desire to intervene and convince Indigo and SpiceJet to withdraw web check-in fee?",
+   "options": {
+    "A": "Ministry of Civil Aviation or government has no authority to give directions to airlines.",
+    "B": "Airlines can unbundle air-fare and charges for services.",
+    "C": "Making airlines to withdraw web check-in fees would invite protest from them and they would stop\noperating their aircrafts.",
+    "D": "Options (a), (b) & (c)",
+    "E": "None of the above"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (14-16): Read the following passage carefully and answer the questions given below it.\nCertain words are given in bold to help you locate them while answering some of the questions.\nThe government is of the view that IndiGo and SpiceJet should withdraw their web check-in fee, according\nto a top source in the Ministry of Civil Aviation.\nIndiGo and SpiceJet recently revised their web check-in policies to include a levy for air travellers opting\nfor web check-in for any seat in an aircraft. Earlier, passengers would have to pay extra only for certain\npreferred seats. “We have told the two airlines to remove the new fee,” the source told The Hindu. The\nMinistry had already met the airlines’ officials and would be holding another meeting with them.\nAsked how the government could intervene since airlines were allowed to unbundle fares and charge\nseparately for preferential seating, meal-on-board, check-in baggage and use of airline lounges, a senior\nofficial said airlines should incentivise web check-in.",
+   "explanation": "The answer to the question can be derived from the last paragraph where it is given that ‘airlines were\nallowed to unbundle fares and charge separately for preferential seating, meal-on-board, check-in baggage\nand use of airline lounges’. Only option (b) mentions this.\nThere is no mention of any information given in the options (a) and (c) in the passage.\nSo, the option (b) is the correct answer."
+  },
+  {
+   "id": "2018-q75",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following statements, if true, would encourage the government to convince Indigo and\nSpiceJet to withdraw their web check-in fee?\n(I) Keeping web check-in free would encourage passengers to opt for it, would allow the passengers to\ncome to airport not too early and in effect would help in controlling the number of passengers in an airport\nand would help the security personnel in the security management of an airport.\n(II) Levying fee to web check-in would either make air-travel costly or increase discomfort to the airline\npassengers. This might discourage people to opt for air travel and would be against the aspiration of the\ngovernment to increase the overall number of air travel passengers.\n(III) Levying fee to web check-in would discourage the passengers to opt for it and might decrease the\nusage of internet to avail important services, in contradiction to the objective of the Digital India Initiative.",
+   "options": {
+    "A": "Only (II)",
+    "B": "Only (I) & (II)",
+    "C": "Only (II) & (III)",
+    "D": "None of (I), (II) & (III)",
+    "E": "All of (I), (II) & (III)"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (14-16): Read the following passage carefully and answer the questions given below it.\nCertain words are given in bold to help you locate them while answering some of the questions.\nThe government is of the view that IndiGo and SpiceJet should withdraw their web check-in fee, according\nto a top source in the Ministry of Civil Aviation.\nIndiGo and SpiceJet recently revised their web check-in policies to include a levy for air travellers opting\nfor web check-in for any seat in an aircraft. Earlier, passengers would have to pay extra only for certain\npreferred seats. “We have told the two airlines to remove the new fee,” the source told The Hindu. The\nMinistry had already met the airlines’ officials and would be holding another meeting with them.\nAsked how the government could intervene since airlines were allowed to unbundle fares and charge\nseparately for preferential seating, meal-on-board, check-in baggage and use of airline lounges, a senior\nofficial said airlines should incentivise web check-in.",
+   "explanation": "The statement (I) says that keeping web check-in free would help in keeping the number of passenger\nin an airport and would help security personnel in the security management. This is a very good motivation\nfor the government to convince the airlines to take back the said fees.\nThe statement (II) says that levying fee to web check-in would make air-travel costly, might discourage\npeople to opt for air travel and would be in contradiction to the aspiration of the government to increase\nthe overall number of air-travel passengers.\nBecause the government wants to increase the overall number of air-travel passengers and levying web\ncheck-in fees might decrease that number. So, the government would be encouraged to stop this.\nIn the statement (III), the government wants that people use internet or digital means to avail important\nservices in an increasing number. But levying web-check-in fees would discourage passengers to opt for it\nand would be against the objective of the Digital India Initiative. So, the government would be encouraged\nto stop this.\nSo, the information present in (I), (II) & (III), if true, would encourage the government to stop air lines to\nlevy web check-in fees.\nH"
+  },
+  {
+   "id": "2018-q76",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words has a meaning which is OPPOSITE in meaning to the word ‘withdraw’?",
+   "options": {
+    "A": "abolish",
+    "B": "separate",
+    "C": "remove",
+    "D": "rescind",
+    "E": "approve"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (14-16): Read the following passage carefully and answer the questions given below it.\nCertain words are given in bold to help you locate them while answering some of the questions.\nThe government is of the view that IndiGo and SpiceJet should withdraw their web check-in fee, according\nto a top source in the Ministry of Civil Aviation.\nIndiGo and SpiceJet recently revised their web check-in policies to include a levy for air travellers opting\nfor web check-in for any seat in an aircraft. Earlier, passengers would have to pay extra only for certain\npreferred seats. “We have told the two airlines to remove the new fee,” the source told The Hindu. The\nMinistry had already met the airlines’ officials and would be holding another meeting with them.\nAsked how the government could intervene since airlines were allowed to unbundle fares and charge\nseparately for preferential seating, meal-on-board, check-in baggage and use of airline lounges, a senior\nofficial said airlines should incentivise web check-in.",
+   "explanation": "‘Withdraw’ [verb] means ‘discontinue or no longer provide (something previously supplied or offered)’;\nAbolish [verb] means ‘do away with or put an end to’;\nRescind [verb] means ‘declare null and void’;\nFrom above, it could be understood that the word ‘approve’, option (e), has a meaning which is SIMILAR\nto the meaning of the word ‘approve’.\nHence, the option (e) is the correct answer."
+  },
+  {
+   "id": "2018-q77",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why did the Delhi High Court use the phrase ‘Dark Chapter\nin the history of Independent India’?",
+   "options": {
+    "A": "The 1984 anti-Sikh riots were not religiously motivated riots.",
+    "B": "The 1984 anti-Sikh riots led to the defense of innocent people\nbelonging to several communities",
+    "C": "The 1984 anti-Sikh riots were shameful events in the history of\nindependent India.",
+    "D": "Options (a) & (b)",
+    "E": "All of (a), (b) & (c)"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (17-19): Read the following passage carefully and answer the questions given below it.\nCertain words are given in bold to help you locate them while answering some of the questions.\nNoting that the 1984 anti-Sikh riots were a “dark chapter in the history of independent India,” the Delhi\nHigh Court on Wednesday upheld the conviction of 70 persons on the charges of rioting, burning houses\nand violating curfew in the Trilokpuri area in the national capital.\nThe riots took place after the assassination of Indira Gandhi. Justice R.K. Gauba dismissed the appeals of\nthe convicts against the August 27, 1996, judgment of a sessions court here, sending 89 persons to jail for\nfive years.\nThe judge said: “Thirty-four years have passed, yet the victims await justice and closure.” Of the 89, 16 died\nduring the pendency of the trial before the High Court, which dragged on for 22 years. The court dismissed\nthe appeal of three more convicts who absconded during the trial.\n“The manner of prosecution of the case at hand would undoubtedly go down in the judicial history of this\ncountry as an example of criminal law process that must never be emulated,” the High Court said.",
+   "explanation": "The phrase ‘dark chapter’ usually mean something that shouldn’t have happened, meaning the events\ncaused regret, sadness of an extremely high extent.\nAmong the given options, only option (c) clearly indicate the correct meaning of the phrase.\nHence, the option (c) is the correct answer."
+  },
+  {
+   "id": "2018-q78",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What is the opinion of the Delhi High Court about the\nmanner of prosecution of the 1984 anti-Sikh riots?",
+   "options": {
+    "A": "The manner of prosecution of the 1984 anti-Sikh riots has been effective in delivering justice.",
+    "B": "The manner of prosecution of the 1984 anti-Sikh riots has been very pathetic and must not be repeated\nin the Indian Judiciary.",
+    "C": "The way prosecution of the 1984 anti-Sikh riots was conducted provided timely justice to the victims.",
+    "D": "Options (a) & (c)",
+    "E": "None of the above"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (17-19): Read the following passage carefully and answer the questions given below it.\nCertain words are given in bold to help you locate them while answering some of the questions.\nNoting that the 1984 anti-Sikh riots were a “dark chapter in the history of independent India,” the Delhi\nHigh Court on Wednesday upheld the conviction of 70 persons on the charges of rioting, burning houses\nand violating curfew in the Trilokpuri area in the national capital.\nThe riots took place after the assassination of Indira Gandhi. Justice R.K. Gauba dismissed the appeals of\nthe convicts against the August 27, 1996, judgment of a sessions court here, sending 89 persons to jail for\nfive years.\nThe judge said: “Thirty-four years have passed, yet the victims await justice and closure.” Of the 89, 16 died\nduring the pendency of the trial before the High Court, which dragged on for 22 years. The court dismissed\nthe appeal of three more convicts who absconded during the trial.\n“The manner of prosecution of the case at hand would undoubtedly go down in the judicial history of this\ncountry as an example of criminal law process that must never be emulated,” the High Court said.",
+   "explanation": "The Delhi High Court expressed her opinion about the manner of prosecution of the anti-Sikh riots in\nthe last paragraph.\nThe meaning of the word ‘emulate’ is ‘Match or surpass (a person or achievement), typically by imitation’;\nimitation.\n‘Not emulate’ would mean ‘not to imitate’.\nAccording to the Delhi High Court, the manner in which prosecution of the 1984 anti-Sikh riots has been\ngoing on must never be emulated’.\nThe option (b) is saying the same thing and hence, option (b) is the\ncorrect answer."
+  },
+  {
+   "id": "2018-q79",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words has a meaning which is SIMILAR in meaning to the word\n‘absconded’?",
+   "options": {
+    "A": "Emulated",
+    "B": "Surrendered",
+    "C": "Appointed",
+    "D": "Escaped",
+    "E": "Arrested"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (17-19): Read the following passage carefully and answer the questions given below it.\nCertain words are given in bold to help you locate them while answering some of the questions.\nNoting that the 1984 anti-Sikh riots were a “dark chapter in the history of independent India,” the Delhi\nHigh Court on Wednesday upheld the conviction of 70 persons on the charges of rioting, burning houses\nand violating curfew in the Trilokpuri area in the national capital.\nThe riots took place after the assassination of Indira Gandhi. Justice R.K. Gauba dismissed the appeals of\nthe convicts against the August 27, 1996, judgment of a sessions court here, sending 89 persons to jail for\nfive years.\nThe judge said: “Thirty-four years have passed, yet the victims await justice and closure.” Of the 89, 16 died\nduring the pendency of the trial before the High Court, which dragged on for 22 years. The court dismissed\nthe appeal of three more convicts who absconded during the trial.\n“The manner of prosecution of the case at hand would undoubtedly go down in the judicial history of this\ncountry as an example of criminal law process that must never be emulated,” the High Court said.",
+   "explanation": "Absconded [abscond, verb] means ‘leave hurriedly and secretly,\ntypically to escape from custody or avoid arrest’;\nEmulated [emulate, verb] means ‘match or surpass (a person or\nachievement), typically by imitation’; imitate;\nFrom above, it could be understood that the word ‘escaped’ conveys\na meaning which is SIMILAR to the word ‘absconded’.\nHence, the option (d) is the correct answer."
+  },
+  {
+   "id": "2018-q80",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the followings judges believe that courts have failed to uphold the principle of\njustice?",
+   "options": {
+    "A": "The given passage doesn’t talk if courts have failed to uphold the principle of justice.",
+    "B": "Justice Deepak Gupta",
+    "C": "Justice Hemant Gupta",
+    "D": "Options (b) & (c)",
+    "E": "Justice Kurian Joseph"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (20-21): Read the following passage carefully and answer the questions given below it.\nCertain words are given in bold to help you locate them while answering some of the questions.\nJustice Kurian Joseph, one of the senior-most judges of the Supreme Court, on Wednesday said the courts\nhad been imposing the death penalty “arbitrarily and freakishly”.\nJustice Kurian, in his judgment while heading a three-judge Bench hearing the appeal of a man sentenced\nto death, said the test of “rarest of rare” had been “inconsistently applied” by courts. The other two judges,\nJustices Deepak Gupta and Hemant Gupta, disagreed that death penalty was “freakishly” imposed.",
+   "explanation": "Justice Kurian Joseph said that the courts had been imposing the death penalty “arbitrarily and\nfreakishly”. If courts are imposing penalty “arbitrarily and freakishly”, then it would mean that the courts\nhave failed to uphold the principle of justice.\nAmong the three judges, Justice Kurian Joseph, Justice Deepak Gupta and Justice Hemant Gupta, Justice\nKurian Joseph said that courts had been imposing the death penalty “arbitrarily and freakishly” but the\nother two judges, Justice Deepak Gupta and Justice Hemant Gupta, disagree that death penalty was\n“freakishly” imposed.\nSo, among the three judges mentioned in the passage, only Justice Kurian Joseph believes that courts have\nfailed to uphold the principle of justice.\nHence, the option (e) is the correct answer."
+  },
+  {
+   "id": "2018-q81",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words has a meaning which is OPPOSITE in meaning to the word ‘disagreed’?",
+   "options": {
+    "A": "bickered",
+    "B": "haggled",
+    "C": "contended",
+    "D": "concurred",
+    "E": "feuded"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (20-21): Read the following passage carefully and answer the questions given below it.\nCertain words are given in bold to help you locate them while answering some of the questions.\nJustice Kurian Joseph, one of the senior-most judges of the Supreme Court, on Wednesday said the courts\nhad been imposing the death penalty “arbitrarily and freakishly”.\nJustice Kurian, in his judgment while heading a three-judge Bench hearing the appeal of a man sentenced\nto death, said the test of “rarest of rare” had been “inconsistently applied” by courts. The other two judges,\nJustices Deepak Gupta and Hemant Gupta, disagreed that death penalty was “freakishly” imposed.",
+   "explanation": "Disagreed [disagree, verb] means ‘have or express a different opinion’;\nHaggled [haggle, verb] means ‘dispute or bargain persistently, especially over the cost of something’;\nBickered [bicker, verb] means ‘argue about petty and trivial matters’;\nContended [contend, verb] means ‘compete with others in a struggle to achieve (something)’; ‘assert\nsomething as a position in an argument’;\nConcurred [concur, verb] means ‘be of the same opinion; agree’;\nFeuded [feud, verb] means ‘a prolonged and bitter quarrel or dispute’;\nFrom above, it could be understood that the word ‘concurred’ has a meaning which is SIMILAR to the\nmeaning of the word ‘disagreed’.\nHence, the option (d) is the correct answer."
+  },
+  {
+   "id": "2018-q82",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following word given in the options should\ncome at the place marked as (A) in the above paragraph to make\nit grammatically correct and meaningful. Also, the word should\nfill in the two sentences given below to make them contextually\ncorrect and meaningful.\n(i) She stood out of his way, barely able to care for a child and at a loss\nas to what to do with a boy on the …………………. of becoming a\nteenager.\n(ii) He found the country on the …………………. of revolution; but the\nwisdom of the new monarch saved the situation and won back the\nMagyars.",
+   "options": {
+    "A": "middle",
+    "B": "edging",
+    "C": "verge",
+    "D": "resemble",
+    "E": "terminate"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (22-31): Read the given passage carefully and answer the questions.\nThe system of “local welfare” schemes set up less than five years ago to provide emergency help to\nEngland’s poorest families, often to help them cope with delays and sanctions to their benefits, is on the\n(A) of collapse, say poverty campaigners. (B) A survey of more than 150 council-run schemes by Church\nAction on Poverty found that nearly a quarter had been shutted down since 2013, while a further quarter have\nreduced spending by 85% or more. More are expected to close in the next few months. (C) The destitution\n(1) of local welfare would put tens of thousands of vulnerable (2) people at increased risk (3) of hunger,\ndebt and demise (4), the charity said. The system was designed to help people on low incomes deal with\nunexpected hardship, (D):------------------, or domestic crises such as broken boilers, house fires and\nflooding. Huge cuts to council budgets have left the system, which replaced the old social fund, struggling\nto survive. Provision is so uneven that thousands of people cannot access emergency help from the state,\nChurch Action on Poverty said. “Local authority welfare schemes are increasingly (E), leaving families in\nmany areas with nowhere to turn for help,” said the bishop of Manchester, David Walker. “It cannot be right\nfor central and local government to (F) abdicate responsibility for people in crisis when they need our\nhelp most.” In many areas, the most common reason for an application for crisis support is delays or\nsanctions to benefits, with some councils noting that the five-week minimum wait for a first universal\ncredit payment is an emerging factor in rising demand. Universal credit claimants facing hardship who\ncontact Department for Work and Pensions (DWP) helplines for help are routinely directed to local welfare\nschemes in their areas if they do not qualify for official advance loans or hardship funds. Church leaders\nand anti-poverty charities called on ministers to make local welfare provision a legal duty for top-tier\ncouncils, and to provide ringfenced funding to protect crisis services. The 153 councils that responded to\nthe survey collectively reduced spending on local welfare by an average of 72% between 2013-2014 and 2017-\n2018. (G) Local welfare provision replaced the discretionary social fund, which in its final year spent £240m\nin crisis loans and community care grants. (H) It was going (1) to councils with DWP funding (2) in 2013\nbut that cash was stopped (3) in 2015, with councils left to decide whether to keep the schemes devolved\n(4). Huge budget pressures faced by councils mean even authorities that have protected local welfare in\nthe past are proposing drastic cuts. West Sussex county council recently unveiled plans for an 80%\nreduction in its £800,000 crisis fund from next April. (I) Local welfare has been controversially as most\ncouncils refuse to give cash payments to clients in crisis, choosing instead to offer supermarket food vouchers\nor refer them to food banks. In one case, Isle of Wight council offered a 62-year-old homeless woman a\nvoucher to buy a tent. Only two English councils – Islington in north London and North Tyneside in the\nnorth-east – had higher local welfare budget cash totals year compared with 2013, by 12% and 4%\nrespectively. Niall Cooper, the director of Church Action on Poverty, said: “The (J) …………… of the social\nfund was that people could stay afloat and hopefully ride out a crisis, rather than sinking deeper into\npoverty. A lifeline in times of emergency is a vital part of a compassionate society, but it has been\nwithdrawn in many places and neglected almost everywhere.”",
+   "explanation": "'Verge' means an extreme limit beyond which something specified will happen. So, 'verge' is an\nappropriate choice here."
+  },
+  {
+   "id": "2018-q83",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "In the passage given, a sentence (B) is given in italics. There may or may not be an error in one\npart of the sentence. Choose the part which has an error in it as your answer. If there in no error\nthen choose option",
+   "options": {
+    "A": "A survey of more than 150 council-run schemes by",
+    "B": "Church Action on Poverty found that nearly a quarter",
+    "C": "had been shutted down since 2013, while a further",
+    "D": "quarter have reduced spending by 85% or more.",
+    "E": "No Error"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (22-31): Read the given passage carefully and answer the questions.\nThe system of “local welfare” schemes set up less than five years ago to provide emergency help to\nEngland’s poorest families, often to help them cope with delays and sanctions to their benefits, is on the\n(A) of collapse, say poverty campaigners. (B) A survey of more than 150 council-run schemes by Church\nAction on Poverty found that nearly a quarter had been shutted down since 2013, while a further quarter have\nreduced spending by 85% or more. More are expected to close in the next few months. (C) The destitution\n(1) of local welfare would put tens of thousands of vulnerable (2) people at increased risk (3) of hunger,\ndebt and demise (4), the charity said. The system was designed to help people on low incomes deal with\nunexpected hardship, (D):------------------, or domestic crises such as broken boilers, house fires and\nflooding. Huge cuts to council budgets have left the system, which replaced the old social fund, struggling\nto survive. Provision is so uneven that thousands of people cannot access emergency help from the state,\nChurch Action on Poverty said. “Local authority welfare schemes are increasingly (E), leaving families in\nmany areas with nowhere to turn for help,” said the bishop of Manchester, David Walker. “It cannot be right\nfor central and local government to (F) abdicate responsibility for people in crisis when they need our\nhelp most.” In many areas, the most common reason for an application for crisis support is delays or\nsanctions to benefits, with some councils noting that the five-week minimum wait for a first universal\ncredit payment is an emerging factor in rising demand. Universal credit claimants facing hardship who\ncontact Department for Work and Pensions (DWP) helplines for help are routinely directed to local welfare\nschemes in their areas if they do not qualify for official advance loans or hardship funds. Church leaders\nand anti-poverty charities called on ministers to make local welfare provision a legal duty for top-tier\ncouncils, and to provide ringfenced funding to protect crisis services. The 153 councils that responded to\nthe survey collectively reduced spending on local welfare by an average of 72% between 2013-2014 and 2017-\n2018. (G) Local welfare provision replaced the discretionary social fund, which in its final year spent £240m\nin crisis loans and community care grants. (H) It was going (1) to councils with DWP funding (2) in 2013\nbut that cash was stopped (3) in 2015, with councils left to decide whether to keep the schemes devolved\n(4). Huge budget pressures faced by councils mean even authorities that have protected local welfare in\nthe past are proposing drastic cuts. West Sussex county council recently unveiled plans for an 80%\nreduction in its £800,000 crisis fund from next April. (I) Local welfare has been controversially as most\ncouncils refuse to give cash payments to clients in crisis, choosing instead to offer supermarket food vouchers\nor refer them to food banks. In one case, Isle of Wight council offered a 62-year-old homeless woman a\nvoucher to buy a tent. Only two English councils – Islington in north London and North Tyneside in the\nnorth-east – had higher local welfare budget cash totals year compared with 2013, by 12% and 4%\nrespectively. Niall Cooper, the director of Church Action on Poverty, said: “The (J) …………… of the social\nfund was that people could stay afloat and hopefully ride out a crisis, rather than sinking deeper into\npoverty. A lifeline in times of emergency is a vital part of a compassionate society, but it has been\nwithdrawn in many places and neglected almost everywhere.”",
+   "explanation": "Error is in the part given in option (c). 'shut' is to be used in place of 'shutted'. There is no such word\nas 'shutted' in English dictionary. Further, 'has been' takes third form of verb and third form of 'shut' is\n'shut' itself."
+  },
+  {
+   "id": "2018-q84",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "The sentence given in (C) has four words given in bold. Amongst the given bold words which\nof the following must replace each other to make the sentence contextually correct and meaningful.",
+   "options": {
+    "A": "1-4",
+    "B": "1-3",
+    "C": "2-3",
+    "D": "2-4",
+    "E": "1-2"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (22-31): Read the given passage carefully and answer the questions.\nThe system of “local welfare” schemes set up less than five years ago to provide emergency help to\nEngland’s poorest families, often to help them cope with delays and sanctions to their benefits, is on the\n(A) of collapse, say poverty campaigners. (B) A survey of more than 150 council-run schemes by Church\nAction on Poverty found that nearly a quarter had been shutted down since 2013, while a further quarter have\nreduced spending by 85% or more. More are expected to close in the next few months. (C) The destitution\n(1) of local welfare would put tens of thousands of vulnerable (2) people at increased risk (3) of hunger,\ndebt and demise (4), the charity said. The system was designed to help people on low incomes deal with\nunexpected hardship, (D):------------------, or domestic crises such as broken boilers, house fires and\nflooding. Huge cuts to council budgets have left the system, which replaced the old social fund, struggling\nto survive. Provision is so uneven that thousands of people cannot access emergency help from the state,\nChurch Action on Poverty said. “Local authority welfare schemes are increasingly (E), leaving families in\nmany areas with nowhere to turn for help,” said the bishop of Manchester, David Walker. “It cannot be right\nfor central and local government to (F) abdicate responsibility for people in crisis when they need our\nhelp most.” In many areas, the most common reason for an application for crisis support is delays or\nsanctions to benefits, with some councils noting that the five-week minimum wait for a first universal\ncredit payment is an emerging factor in rising demand. Universal credit claimants facing hardship who\ncontact Department for Work and Pensions (DWP) helplines for help are routinely directed to local welfare\nschemes in their areas if they do not qualify for official advance loans or hardship funds. Church leaders\nand anti-poverty charities called on ministers to make local welfare provision a legal duty for top-tier\ncouncils, and to provide ringfenced funding to protect crisis services. The 153 councils that responded to\nthe survey collectively reduced spending on local welfare by an average of 72% between 2013-2014 and 2017-\n2018. (G) Local welfare provision replaced the discretionary social fund, which in its final year spent £240m\nin crisis loans and community care grants. (H) It was going (1) to councils with DWP funding (2) in 2013\nbut that cash was stopped (3) in 2015, with councils left to decide whether to keep the schemes devolved\n(4). Huge budget pressures faced by councils mean even authorities that have protected local welfare in\nthe past are proposing drastic cuts. West Sussex county council recently unveiled plans for an 80%\nreduction in its £800,000 crisis fund from next April. (I) Local welfare has been controversially as most\ncouncils refuse to give cash payments to clients in crisis, choosing instead to offer supermarket food vouchers\nor refer them to food banks. In one case, Isle of Wight council offered a 62-year-old homeless woman a\nvoucher to buy a tent. Only two English councils – Islington in north London and North Tyneside in the\nnorth-east – had higher local welfare budget cash totals year compared with 2013, by 12% and 4%\nrespectively. Niall Cooper, the director of Church Action on Poverty, said: “The (J) …………… of the social\nfund was that people could stay afloat and hopefully ride out a crisis, rather than sinking deeper into\npoverty. A lifeline in times of emergency is a vital part of a compassionate society, but it has been\nwithdrawn in many places and neglected almost everywhere.”",
+   "explanation": "'destitution' and 'demise' should replace each other. 'Demise'\nmeans the end or failure of an enterprise or institution.\n'Destitution' means poverty so extreme that one lacks the means to\nprovide for oneself."
+  },
+  {
+   "id": "2018-q85",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following phrases should fill the blank in (D) to make it contextually correct and\nmeaningful?",
+   "options": {
+    "A": "facing the severe impacts caused by the crisis",
+    "B": "including job programmes and childcare, but also transfers to other state programmes,",
+    "C": "which are a cause of severe balance of payments",
+    "D": "so some avoid them by limiting how many people are eligible for welfare in the first place.",
+    "E": "such as a lack of money caused by benefit payment problems"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (22-31): Read the given passage carefully and answer the questions.\nThe system of “local welfare” schemes set up less than five years ago to provide emergency help to\nEngland’s poorest families, often to help them cope with delays and sanctions to their benefits, is on the\n(A) of collapse, say poverty campaigners. (B) A survey of more than 150 council-run schemes by Church\nAction on Poverty found that nearly a quarter had been shutted down since 2013, while a further quarter have\nreduced spending by 85% or more. More are expected to close in the next few months. (C) The destitution\n(1) of local welfare would put tens of thousands of vulnerable (2) people at increased risk (3) of hunger,\ndebt and demise (4), the charity said. The system was designed to help people on low incomes deal with\nunexpected hardship, (D):------------------, or domestic crises such as broken boilers, house fires and\nflooding. Huge cuts to council budgets have left the system, which replaced the old social fund, struggling\nto survive. Provision is so uneven that thousands of people cannot access emergency help from the state,\nChurch Action on Poverty said. “Local authority welfare schemes are increasingly (E), leaving families in\nmany areas with nowhere to turn for help,” said the bishop of Manchester, David Walker. “It cannot be right\nfor central and local government to (F) abdicate responsibility for people in crisis when they need our\nhelp most.” In many areas, the most common reason for an application for crisis support is delays or\nsanctions to benefits, with some councils noting that the five-week minimum wait for a first universal\ncredit payment is an emerging factor in rising demand. Universal credit claimants facing hardship who\ncontact Department for Work and Pensions (DWP) helplines for help are routinely directed to local welfare\nschemes in their areas if they do not qualify for official advance loans or hardship funds. Church leaders\nand anti-poverty charities called on ministers to make local welfare provision a legal duty for top-tier\ncouncils, and to provide ringfenced funding to protect crisis services. The 153 councils that responded to\nthe survey collectively reduced spending on local welfare by an average of 72% between 2013-2014 and 2017-\n2018. (G) Local welfare provision replaced the discretionary social fund, which in its final year spent £240m\nin crisis loans and community care grants. (H) It was going (1) to councils with DWP funding (2) in 2013\nbut that cash was stopped (3) in 2015, with councils left to decide whether to keep the schemes devolved\n(4). Huge budget pressures faced by councils mean even authorities that have protected local welfare in\nthe past are proposing drastic cuts. West Sussex county council recently unveiled plans for an 80%\nreduction in its £800,000 crisis fund from next April. (I) Local welfare has been controversially as most\ncouncils refuse to give cash payments to clients in crisis, choosing instead to offer supermarket food vouchers\nor refer them to food banks. In one case, Isle of Wight council offered a 62-year-old homeless woman a\nvoucher to buy a tent. Only two English councils – Islington in north London and North Tyneside in the\nnorth-east – had higher local welfare budget cash totals year compared with 2013, by 12% and 4%\nrespectively. Niall Cooper, the director of Church Action on Poverty, said: “The (J) …………… of the social\nfund was that people could stay afloat and hopefully ride out a crisis, rather than sinking deeper into\npoverty. A lifeline in times of emergency is a vital part of a compassionate society, but it has been\nwithdrawn in many places and neglected almost everywhere.”",
+   "explanation": "'such as a lack of money caused by benefit payment problems' is\nthe correct phrase her. the preceding statement talks about hardships\nand this phrase explains the type of hardship, thus maintaining the\ncontinuity of the sentence."
+  },
+  {
+   "id": "2018-q86",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following word given in the options should come at the place marked as E in the\nabove paragraph to make it grammatically correct and meaningful. Also, the word should fill in the\ntwo sentences given below to make them contextually correct and meaningful.\n(i) After living in the woods for a week without supplies, my ……………….. clothing was not protecting me\nfrom the elements.\n(ii) The Defence Department generally defended its existing programs, though the rationale for them was\ngrowing ………………………..",
+   "options": {
+    "A": "flawless",
+    "B": "threadbare",
+    "C": "pristine",
+    "D": "unsullied",
+    "E": "Both (b) and (c)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (22-31): Read the given passage carefully and answer the questions.\nThe system of “local welfare” schemes set up less than five years ago to provide emergency help to\nEngland’s poorest families, often to help them cope with delays and sanctions to their benefits, is on the\n(A) of collapse, say poverty campaigners. (B) A survey of more than 150 council-run schemes by Church\nAction on Poverty found that nearly a quarter had been shutted down since 2013, while a further quarter have\nreduced spending by 85% or more. More are expected to close in the next few months. (C) The destitution\n(1) of local welfare would put tens of thousands of vulnerable (2) people at increased risk (3) of hunger,\ndebt and demise (4), the charity said. The system was designed to help people on low incomes deal with\nunexpected hardship, (D):------------------, or domestic crises such as broken boilers, house fires and\nflooding. Huge cuts to council budgets have left the system, which replaced the old social fund, struggling\nto survive. Provision is so uneven that thousands of people cannot access emergency help from the state,\nChurch Action on Poverty said. “Local authority welfare schemes are increasingly (E), leaving families in\nmany areas with nowhere to turn for help,” said the bishop of Manchester, David Walker. “It cannot be right\nfor central and local government to (F) abdicate responsibility for people in crisis when they need our\nhelp most.” In many areas, the most common reason for an application for crisis support is delays or\nsanctions to benefits, with some councils noting that the five-week minimum wait for a first universal\ncredit payment is an emerging factor in rising demand. Universal credit claimants facing hardship who\ncontact Department for Work and Pensions (DWP) helplines for help are routinely directed to local welfare\nschemes in their areas if they do not qualify for official advance loans or hardship funds. Church leaders\nand anti-poverty charities called on ministers to make local welfare provision a legal duty for top-tier\ncouncils, and to provide ringfenced funding to protect crisis services. The 153 councils that responded to\nthe survey collectively reduced spending on local welfare by an average of 72% between 2013-2014 and 2017-\n2018. (G) Local welfare provision replaced the discretionary social fund, which in its final year spent £240m\nin crisis loans and community care grants. (H) It was going (1) to councils with DWP funding (2) in 2013\nbut that cash was stopped (3) in 2015, with councils left to decide whether to keep the schemes devolved\n(4). Huge budget pressures faced by councils mean even authorities that have protected local welfare in\nthe past are proposing drastic cuts. West Sussex county council recently unveiled plans for an 80%\nreduction in its £800,000 crisis fund from next April. (I) Local welfare has been controversially as most\ncouncils refuse to give cash payments to clients in crisis, choosing instead to offer supermarket food vouchers\nor refer them to food banks. In one case, Isle of Wight council offered a 62-year-old homeless woman a\nvoucher to buy a tent. Only two English councils – Islington in north London and North Tyneside in the\nnorth-east – had higher local welfare budget cash totals year compared with 2013, by 12% and 4%\nrespectively. Niall Cooper, the director of Church Action on Poverty, said: “The (J) …………… of the social\nfund was that people could stay afloat and hopefully ride out a crisis, rather than sinking deeper into\npoverty. A lifeline in times of emergency is a vital part of a compassionate society, but it has been\nwithdrawn in many places and neglected almost everywhere.”",
+   "explanation": "'Threadbare' means (of an argument, excuse, idea, etc.) used so often that it is no longer effective. Also,\nit means poor or shabby in appearance. So, threadbare fits in all the sentences correctly."
+  },
+  {
+   "id": "2018-q87",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "A word is given in bold in (F). Choose the word which should replace the word given in bold to\nmake the sentence correct and meaningful. If no change is required, choose option",
+   "options": {
+    "A": "renounce",
+    "B": "abjure",
+    "C": "surrendering",
+    "D": "vacating",
+    "E": "No Change"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (22-31): Read the given passage carefully and answer the questions.\nThe system of “local welfare” schemes set up less than five years ago to provide emergency help to\nEngland’s poorest families, often to help them cope with delays and sanctions to their benefits, is on the\n(A) of collapse, say poverty campaigners. (B) A survey of more than 150 council-run schemes by Church\nAction on Poverty found that nearly a quarter had been shutted down since 2013, while a further quarter have\nreduced spending by 85% or more. More are expected to close in the next few months. (C) The destitution\n(1) of local welfare would put tens of thousands of vulnerable (2) people at increased risk (3) of hunger,\ndebt and demise (4), the charity said. The system was designed to help people on low incomes deal with\nunexpected hardship, (D):------------------, or domestic crises such as broken boilers, house fires and\nflooding. Huge cuts to council budgets have left the system, which replaced the old social fund, struggling\nto survive. Provision is so uneven that thousands of people cannot access emergency help from the state,\nChurch Action on Poverty said. “Local authority welfare schemes are increasingly (E), leaving families in\nmany areas with nowhere to turn for help,” said the bishop of Manchester, David Walker. “It cannot be right\nfor central and local government to (F) abdicate responsibility for people in crisis when they need our\nhelp most.” In many areas, the most common reason for an application for crisis support is delays or\nsanctions to benefits, with some councils noting that the five-week minimum wait for a first universal\ncredit payment is an emerging factor in rising demand. Universal credit claimants facing hardship who\ncontact Department for Work and Pensions (DWP) helplines for help are routinely directed to local welfare\nschemes in their areas if they do not qualify for official advance loans or hardship funds. Church leaders\nand anti-poverty charities called on ministers to make local welfare provision a legal duty for top-tier\ncouncils, and to provide ringfenced funding to protect crisis services. The 153 councils that responded to\nthe survey collectively reduced spending on local welfare by an average of 72% between 2013-2014 and 2017-\n2018. (G) Local welfare provision replaced the discretionary social fund, which in its final year spent £240m\nin crisis loans and community care grants. (H) It was going (1) to councils with DWP funding (2) in 2013\nbut that cash was stopped (3) in 2015, with councils left to decide whether to keep the schemes devolved\n(4). Huge budget pressures faced by councils mean even authorities that have protected local welfare in\nthe past are proposing drastic cuts. West Sussex county council recently unveiled plans for an 80%\nreduction in its £800,000 crisis fund from next April. (I) Local welfare has been controversially as most\ncouncils refuse to give cash payments to clients in crisis, choosing instead to offer supermarket food vouchers\nor refer them to food banks. In one case, Isle of Wight council offered a 62-year-old homeless woman a\nvoucher to buy a tent. Only two English councils – Islington in north London and North Tyneside in the\nnorth-east – had higher local welfare budget cash totals year compared with 2013, by 12% and 4%\nrespectively. Niall Cooper, the director of Church Action on Poverty, said: “The (J) …………… of the social\nfund was that people could stay afloat and hopefully ride out a crisis, rather than sinking deeper into\npoverty. A lifeline in times of emergency is a vital part of a compassionate society, but it has been\nwithdrawn in many places and neglected almost everywhere.”",
+   "explanation": "No Change. 'Abdicate' means fail to fulfill or undertake (a responsibility or duty). Hence, it is correct in\ncontext of the sentence."
+  },
+  {
+   "id": "2018-q88",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Two sentences are given in italics on both sides of (G). Which of the following statements can\ncome in between the two sentences in place of (G) and maintain the continuity of the paragraph?",
+   "options": {
+    "A": "The dynamic nature of our preferred model allows to estimate the long‐term effect of a 1 per cent\nincrease in social spending, which is found to be in the order of a 0.057 points increase in the IHDI.",
+    "B": "Continuing investments in the social sectors have been recognized by the international community.",
+    "C": "Local authorities are responsible for using their funds to best meet the needs of their residents, and\nover the next two years we are providing them with £90.7bn to do so.",
+    "D": "Together they spent £46m on local welfare last year, compared with a national budget of £172m in\n2013-14.",
+    "E": "One million people have been lifted out of absolute poverty since 2010 and household incomes have\nnever been higher."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (22-31): Read the given passage carefully and answer the questions.\nThe system of “local welfare” schemes set up less than five years ago to provide emergency help to\nEngland’s poorest families, often to help them cope with delays and sanctions to their benefits, is on the\n(A) of collapse, say poverty campaigners. (B) A survey of more than 150 council-run schemes by Church\nAction on Poverty found that nearly a quarter had been shutted down since 2013, while a further quarter have\nreduced spending by 85% or more. More are expected to close in the next few months. (C) The destitution\n(1) of local welfare would put tens of thousands of vulnerable (2) people at increased risk (3) of hunger,\ndebt and demise (4), the charity said. The system was designed to help people on low incomes deal with\nunexpected hardship, (D):------------------, or domestic crises such as broken boilers, house fires and\nflooding. Huge cuts to council budgets have left the system, which replaced the old social fund, struggling\nto survive. Provision is so uneven that thousands of people cannot access emergency help from the state,\nChurch Action on Poverty said. “Local authority welfare schemes are increasingly (E), leaving families in\nmany areas with nowhere to turn for help,” said the bishop of Manchester, David Walker. “It cannot be right\nfor central and local government to (F) abdicate responsibility for people in crisis when they need our\nhelp most.” In many areas, the most common reason for an application for crisis support is delays or\nsanctions to benefits, with some councils noting that the five-week minimum wait for a first universal\ncredit payment is an emerging factor in rising demand. Universal credit claimants facing hardship who\ncontact Department for Work and Pensions (DWP) helplines for help are routinely directed to local welfare\nschemes in their areas if they do not qualify for official advance loans or hardship funds. Church leaders\nand anti-poverty charities called on ministers to make local welfare provision a legal duty for top-tier\ncouncils, and to provide ringfenced funding to protect crisis services. The 153 councils that responded to\nthe survey collectively reduced spending on local welfare by an average of 72% between 2013-2014 and 2017-\n2018. (G) Local welfare provision replaced the discretionary social fund, which in its final year spent £240m\nin crisis loans and community care grants. (H) It was going (1) to councils with DWP funding (2) in 2013\nbut that cash was stopped (3) in 2015, with councils left to decide whether to keep the schemes devolved\n(4). Huge budget pressures faced by councils mean even authorities that have protected local welfare in\nthe past are proposing drastic cuts. West Sussex county council recently unveiled plans for an 80%\nreduction in its £800,000 crisis fund from next April. (I) Local welfare has been controversially as most\ncouncils refuse to give cash payments to clients in crisis, choosing instead to offer supermarket food vouchers\nor refer them to food banks. In one case, Isle of Wight council offered a 62-year-old homeless woman a\nvoucher to buy a tent. Only two English councils – Islington in north London and North Tyneside in the\nnorth-east – had higher local welfare budget cash totals year compared with 2013, by 12% and 4%\nrespectively. Niall Cooper, the director of Church Action on Poverty, said: “The (J) …………… of the social\nfund was that people could stay afloat and hopefully ride out a crisis, rather than sinking deeper into\npoverty. A lifeline in times of emergency is a vital part of a compassionate society, but it has been\nwithdrawn in many places and neglected almost everywhere.”",
+   "explanation": "The correct option is (d) 'Together they spent £46m on local welfare last year, compared with a\nnational budget of £172m in 2013-14.' As the previous statement is about the councils spending on local\nwelfare and the statement in (d) also discusses their collective spending. Hence, it is the correct choice."
+  },
+  {
+   "id": "2018-q89",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "The sentence given in (H) has four words given in bold. Amongst the given bold words which\nof the following must replace each other to make the sentence contextually correct and meaningful.",
+   "options": {
+    "A": "1-4",
+    "B": "1-3",
+    "C": "2-3",
+    "D": "2-4",
+    "E": "1-2"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (22-31): Read the given passage carefully and answer the questions.\nThe system of “local welfare” schemes set up less than five years ago to provide emergency help to\nEngland’s poorest families, often to help them cope with delays and sanctions to their benefits, is on the\n(A) of collapse, say poverty campaigners. (B) A survey of more than 150 council-run schemes by Church\nAction on Poverty found that nearly a quarter had been shutted down since 2013, while a further quarter have\nreduced spending by 85% or more. More are expected to close in the next few months. (C) The destitution\n(1) of local welfare would put tens of thousands of vulnerable (2) people at increased risk (3) of hunger,\ndebt and demise (4), the charity said. The system was designed to help people on low incomes deal with\nunexpected hardship, (D):------------------, or domestic crises such as broken boilers, house fires and\nflooding. Huge cuts to council budgets have left the system, which replaced the old social fund, struggling\nto survive. Provision is so uneven that thousands of people cannot access emergency help from the state,\nChurch Action on Poverty said. “Local authority welfare schemes are increasingly (E), leaving families in\nmany areas with nowhere to turn for help,” said the bishop of Manchester, David Walker. “It cannot be right\nfor central and local government to (F) abdicate responsibility for people in crisis when they need our\nhelp most.” In many areas, the most common reason for an application for crisis support is delays or\nsanctions to benefits, with some councils noting that the five-week minimum wait for a first universal\ncredit payment is an emerging factor in rising demand. Universal credit claimants facing hardship who\ncontact Department for Work and Pensions (DWP) helplines for help are routinely directed to local welfare\nschemes in their areas if they do not qualify for official advance loans or hardship funds. Church leaders\nand anti-poverty charities called on ministers to make local welfare provision a legal duty for top-tier\ncouncils, and to provide ringfenced funding to protect crisis services. The 153 councils that responded to\nthe survey collectively reduced spending on local welfare by an average of 72% between 2013-2014 and 2017-\n2018. (G) Local welfare provision replaced the discretionary social fund, which in its final year spent £240m\nin crisis loans and community care grants. (H) It was going (1) to councils with DWP funding (2) in 2013\nbut that cash was stopped (3) in 2015, with councils left to decide whether to keep the schemes devolved\n(4). Huge budget pressures faced by councils mean even authorities that have protected local welfare in\nthe past are proposing drastic cuts. West Sussex county council recently unveiled plans for an 80%\nreduction in its £800,000 crisis fund from next April. (I) Local welfare has been controversially as most\ncouncils refuse to give cash payments to clients in crisis, choosing instead to offer supermarket food vouchers\nor refer them to food banks. In one case, Isle of Wight council offered a 62-year-old homeless woman a\nvoucher to buy a tent. Only two English councils – Islington in north London and North Tyneside in the\nnorth-east – had higher local welfare budget cash totals year compared with 2013, by 12% and 4%\nrespectively. Niall Cooper, the director of Church Action on Poverty, said: “The (J) …………… of the social\nfund was that people could stay afloat and hopefully ride out a crisis, rather than sinking deeper into\npoverty. A lifeline in times of emergency is a vital part of a compassionate society, but it has been\nwithdrawn in many places and neglected almost everywhere.”",
+   "explanation": "1 and 4 should replace each other. 'Going' and 'devolved' should replace each other to make the\nsentence correct. 'Devolve' means transfer or delegate (power) to a lower level, especially from central\ngovernment to local or regional administration."
+  },
+  {
+   "id": "2018-q90",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "In the passage given, a sentence (I) is given in italics. There may or may not be an error in one\npart of the sentence. Choose the part which has an error in it as your answer. If there in no error\nthen choose option",
+   "options": {
+    "A": "Local welfare has been controversially",
+    "B": "as most councils refuse to give cash payments to clients",
+    "C": "in crisis, choosing instead to offer supermarket",
+    "D": "food vouchers or refer them to food banks.",
+    "E": "No Error"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (22-31): Read the given passage carefully and answer the questions.\nThe system of “local welfare” schemes set up less than five years ago to provide emergency help to\nEngland’s poorest families, often to help them cope with delays and sanctions to their benefits, is on the\n(A) of collapse, say poverty campaigners. (B) A survey of more than 150 council-run schemes by Church\nAction on Poverty found that nearly a quarter had been shutted down since 2013, while a further quarter have\nreduced spending by 85% or more. More are expected to close in the next few months. (C) The destitution\n(1) of local welfare would put tens of thousands of vulnerable (2) people at increased risk (3) of hunger,\ndebt and demise (4), the charity said. The system was designed to help people on low incomes deal with\nunexpected hardship, (D):------------------, or domestic crises such as broken boilers, house fires and\nflooding. Huge cuts to council budgets have left the system, which replaced the old social fund, struggling\nto survive. Provision is so uneven that thousands of people cannot access emergency help from the state,\nChurch Action on Poverty said. “Local authority welfare schemes are increasingly (E), leaving families in\nmany areas with nowhere to turn for help,” said the bishop of Manchester, David Walker. “It cannot be right\nfor central and local government to (F) abdicate responsibility for people in crisis when they need our\nhelp most.” In many areas, the most common reason for an application for crisis support is delays or\nsanctions to benefits, with some councils noting that the five-week minimum wait for a first universal\ncredit payment is an emerging factor in rising demand. Universal credit claimants facing hardship who\ncontact Department for Work and Pensions (DWP) helplines for help are routinely directed to local welfare\nschemes in their areas if they do not qualify for official advance loans or hardship funds. Church leaders\nand anti-poverty charities called on ministers to make local welfare provision a legal duty for top-tier\ncouncils, and to provide ringfenced funding to protect crisis services. The 153 councils that responded to\nthe survey collectively reduced spending on local welfare by an average of 72% between 2013-2014 and 2017-\n2018. (G) Local welfare provision replaced the discretionary social fund, which in its final year spent £240m\nin crisis loans and community care grants. (H) It was going (1) to councils with DWP funding (2) in 2013\nbut that cash was stopped (3) in 2015, with councils left to decide whether to keep the schemes devolved\n(4). Huge budget pressures faced by councils mean even authorities that have protected local welfare in\nthe past are proposing drastic cuts. West Sussex county council recently unveiled plans for an 80%\nreduction in its £800,000 crisis fund from next April. (I) Local welfare has been controversially as most\ncouncils refuse to give cash payments to clients in crisis, choosing instead to offer supermarket food vouchers\nor refer them to food banks. In one case, Isle of Wight council offered a 62-year-old homeless woman a\nvoucher to buy a tent. Only two English councils – Islington in north London and North Tyneside in the\nnorth-east – had higher local welfare budget cash totals year compared with 2013, by 12% and 4%\nrespectively. Niall Cooper, the director of Church Action on Poverty, said: “The (J) …………… of the social\nfund was that people could stay afloat and hopefully ride out a crisis, rather than sinking deeper into\npoverty. A lifeline in times of emergency is a vital part of a compassionate society, but it has been\nwithdrawn in many places and neglected almost everywhere.”",
+   "explanation": "Error is in the part given in option (a). An adjective is to be used here so 'controversial' should be used\nin place of 'controversially'"
+  },
+  {
+   "id": "2018-q91",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following words should fill the blank given in (J) to make it contextually correct\nand meaningful?",
+   "options": {
+    "A": "caused",
+    "B": "occasion",
+    "C": "desires",
+    "D": "purpose",
+    "E": "reasons"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (22-31): Read the given passage carefully and answer the questions.\nThe system of “local welfare” schemes set up less than five years ago to provide emergency help to\nEngland’s poorest families, often to help them cope with delays and sanctions to their benefits, is on the\n(A) of collapse, say poverty campaigners. (B) A survey of more than 150 council-run schemes by Church\nAction on Poverty found that nearly a quarter had been shutted down since 2013, while a further quarter have\nreduced spending by 85% or more. More are expected to close in the next few months. (C) The destitution\n(1) of local welfare would put tens of thousands of vulnerable (2) people at increased risk (3) of hunger,\ndebt and demise (4), the charity said. The system was designed to help people on low incomes deal with\nunexpected hardship, (D):------------------, or domestic crises such as broken boilers, house fires and\nflooding. Huge cuts to council budgets have left the system, which replaced the old social fund, struggling\nto survive. Provision is so uneven that thousands of people cannot access emergency help from the state,\nChurch Action on Poverty said. “Local authority welfare schemes are increasingly (E), leaving families in\nmany areas with nowhere to turn for help,” said the bishop of Manchester, David Walker. “It cannot be right\nfor central and local government to (F) abdicate responsibility for people in crisis when they need our\nhelp most.” In many areas, the most common reason for an application for crisis support is delays or\nsanctions to benefits, with some councils noting that the five-week minimum wait for a first universal\ncredit payment is an emerging factor in rising demand. Universal credit claimants facing hardship who\ncontact Department for Work and Pensions (DWP) helplines for help are routinely directed to local welfare\nschemes in their areas if they do not qualify for official advance loans or hardship funds. Church leaders\nand anti-poverty charities called on ministers to make local welfare provision a legal duty for top-tier\ncouncils, and to provide ringfenced funding to protect crisis services. The 153 councils that responded to\nthe survey collectively reduced spending on local welfare by an average of 72% between 2013-2014 and 2017-\n2018. (G) Local welfare provision replaced the discretionary social fund, which in its final year spent £240m\nin crisis loans and community care grants. (H) It was going (1) to councils with DWP funding (2) in 2013\nbut that cash was stopped (3) in 2015, with councils left to decide whether to keep the schemes devolved\n(4). Huge budget pressures faced by councils mean even authorities that have protected local welfare in\nthe past are proposing drastic cuts. West Sussex county council recently unveiled plans for an 80%\nreduction in its £800,000 crisis fund from next April. (I) Local welfare has been controversially as most\ncouncils refuse to give cash payments to clients in crisis, choosing instead to offer supermarket food vouchers\nor refer them to food banks. In one case, Isle of Wight council offered a 62-year-old homeless woman a\nvoucher to buy a tent. Only two English councils – Islington in north London and North Tyneside in the\nnorth-east – had higher local welfare budget cash totals year compared with 2013, by 12% and 4%\nrespectively. Niall Cooper, the director of Church Action on Poverty, said: “The (J) …………… of the social\nfund was that people could stay afloat and hopefully ride out a crisis, rather than sinking deeper into\npoverty. A lifeline in times of emergency is a vital part of a compassionate society, but it has been\nwithdrawn in many places and neglected almost everywhere.”",
+   "explanation": "'Purpose' is the most appropriate word here."
+  },
+  {
+   "id": "2018-q92",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Considering statement (D) “While food processing still has the main objective of providing a\nsafe nutritious diet in order to maintain health other aspects, particularly the generation of wealth\nfor the producer and seller, have become increasingly important.” as the second sentence of the\nrearranged paragraph, then which of the following aptly expresses the theme of the paragraph after\nrearrangement?",
+   "options": {
+    "A": "Benefits of non-traditional food processing",
+    "B": "Reforms in food processing",
+    "C": "Harmful effects of processed foods",
+    "D": "Objective of processing foods",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (32-35): Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper\nsequence to form a meaningful paragraph and then answer the questions given below.\n(A) With the change from traditional to industrial food processing there has also been a change in the types\nof product processed.\n(B) In the early days of traditional food processing the main aim was preservation to maintain a supply of\nwholesome, nutritious food during the year and in particular to preserve it for hungry periods, for example\nwhen hunting was poor.\n(C) Nowadays non-traditional crops are grown all over the world. This together with consumer demand\ninfluenced by radio, advertising and television has led to a demand for non-traditional foods that are not\nappropriate to the local environment.\n(D) While food processing still has the main objective of providing a safe nutritious diet in order to maintain\nhealth other aspects, particularly the generation of wealth for the producer and seller, have become\nincreasingly important.\n(E) Traditional processors worked with foods that grew locally and the methods they developed were in\nharmony with the climate in which they lived.\n(F) Only simple packaging using leaves, animal skins and pottery was possible and necessary to protect the\nfood for its planned storage life.",
+   "explanation": "The logical sequence of the sentences after the rearrangement is BDAEFC. Drawing a hint from the\nsecond statement, it can be illustrated that the paragraph is providing information on processed foods. If\nwe carefully understand and arrange the other sentences we will articulate that the paragraph is describing\nabout the changes the world has seen from traditional to industrial food processing. However, the\nparagraph does not mention anything about its benefits, harmful effects or objectives. Hence, option (b)\n“Reforms in food processing” becomes the most suitable answer choice."
+  },
+  {
+   "id": "2018-q93",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Considering statement (D) “While food processing still has\nthe main objective of providing a safe nutritious diet in order to\nmaintain health other aspects, particularly the generation of\nwealth for the producer and seller, have become increasingly\nimportant.” as the second sentence of the rearranged paragraph,\nthen which among the following should be the FOURTH sentence\nof the rearranged paragraph?",
+   "options": {
+    "A": "A",
+    "B": "B",
+    "C": "E",
+    "D": "F",
+    "E": "C"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (32-35): Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper\nsequence to form a meaningful paragraph and then answer the questions given below.\n(A) With the change from traditional to industrial food processing there has also been a change in the types\nof product processed.\n(B) In the early days of traditional food processing the main aim was preservation to maintain a supply of\nwholesome, nutritious food during the year and in particular to preserve it for hungry periods, for example\nwhen hunting was poor.\n(C) Nowadays non-traditional crops are grown all over the world. This together with consumer demand\ninfluenced by radio, advertising and television has led to a demand for non-traditional foods that are not\nappropriate to the local environment.\n(D) While food processing still has the main objective of providing a safe nutritious diet in order to maintain\nhealth other aspects, particularly the generation of wealth for the producer and seller, have become\nincreasingly important.\n(E) Traditional processors worked with foods that grew locally and the methods they developed were in\nharmony with the climate in which they lived.\n(F) Only simple packaging using leaves, animal skins and pottery was possible and necessary to protect the\nfood for its planned storage life.",
+   "explanation": "Drawing a hint form the second sentence, it can be illustrated that the paragraph is providing\ninformation on processed foods. If we carefully understand and arrange the other sentences we will\narticulate that the paragraph is describing about the changes the world has seen from traditional to\nindustrial food processing. Thus, sentence (B) perfectly stands as the starter of the rearranged paragraph\nas it is describing about the objective or aim of food processing in the earlier days. Therefore, it coherently\nlinks with the second sentence (D) which states the broaden objectives of food processing. Sentence (A)\nshould take the third position as it is contextually related with the previous statement which indicates a\nchange in the food processing industry. Similarly, sentence (E) and (F) forms a coherent pair as they have\nmentioned about food processed and practices followed by traditional processors. Next comes, the\nconcluding sentence (C) as it sums up the comparison by providing information on the non-traditional\ncrops grown all over the world and how the demand for these products has increased. Hence, the logical\nand comprehensive sequence of these sentences after the rearrangeme"
+  },
+  {
+   "id": "2018-q94",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Considering statement (D) “While food processing still has the main objective of providing a\nsafe nutritious diet in order to maintain health other aspects, particularly the generation of wealth\nfor the producer and seller, have become increasingly important.” as the second sentence of the\nrearranged paragraph, then which among the following should follow the last sentence after the\nrearrangement?",
+   "options": {
+    "A": "They need special processing and packaging to protect them for their required storage life.",
+    "B": "The increasing number of women who now work away from home adds additional pressure for such\nchanges.",
+    "C": "Food has been processed and packaged since the earliest days of man's history on earth.",
+    "D": "The small-scale food processing sector is a major source of employment.",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (32-35): Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper\nsequence to form a meaningful paragraph and then answer the questions given below.\n(A) With the change from traditional to industrial food processing there has also been a change in the types\nof product processed.\n(B) In the early days of traditional food processing the main aim was preservation to maintain a supply of\nwholesome, nutritious food during the year and in particular to preserve it for hungry periods, for example\nwhen hunting was poor.\n(C) Nowadays non-traditional crops are grown all over the world. This together with consumer demand\ninfluenced by radio, advertising and television has led to a demand for non-traditional foods that are not\nappropriate to the local environment.\n(D) While food processing still has the main objective of providing a safe nutritious diet in order to maintain\nhealth other aspects, particularly the generation of wealth for the producer and seller, have become\nincreasingly important.\n(E) Traditional processors worked with foods that grew locally and the methods they developed were in\nharmony with the climate in which they lived.\n(F) Only simple packaging using leaves, animal skins and pottery was possible and necessary to protect the\nfood for its planned storage life.",
+   "explanation": "The logical sequence of the sentences after the rearrangement is\nBDAEFC. The last sentence i.e. sentence (C) of the paragraph describes\nabout the changes in the food processing industry. It has also\nmentioned about the production of the non-traditional crops around\nthe worlds and their rising demand due to mass communication. Thus,\nit becomes difficult for such products to survive in the local\nenvironment. Complying with the given context, option (a) perfectly\ncomplements sentence (C) as option (a) has described about the\nprotection of these products to enhance their storage life. All the other\noptions are either irrelevant to the context or fail to adhere to the\ntheme of the paragraph. Hence, option (a) is the most suitable answer\nchoice."
+  },
+  {
+   "id": "2018-q95",
+   "section": "English Language",
+   "topic": "Para Jumbles",
+   "question": "Considering statement (D) “While food processing still has the main objective of providing a\nsafe nutritious diet in order to maintain health other aspects, particularly the generation of wealth\nfor the producer and seller, have become increasingly important.” as the second sentence of the\nrearranged paragraph, then which among the following should coherently link the first and the\nsecond sentence of the paragraph, without altering the context of the paragraph?",
+   "options": {
+    "A": "The small-scale food processing sector adds value to crops by processing.",
+    "B": "Food and crop processing is generally considered to be the largest industry in most countries.",
+    "C": "The powerful large-scale food sector is also often able to influence government and international\npolicies.",
+    "D": "Food was seldom sold but traded and bartered.",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (32-35): Rearrange the following six sentences (A), (B), (C), (D), (E) and (F) in the proper\nsequence to form a meaningful paragraph and then answer the questions given below.\n(A) With the change from traditional to industrial food processing there has also been a change in the types\nof product processed.\n(B) In the early days of traditional food processing the main aim was preservation to maintain a supply of\nwholesome, nutritious food during the year and in particular to preserve it for hungry periods, for example\nwhen hunting was poor.\n(C) Nowadays non-traditional crops are grown all over the world. This together with consumer demand\ninfluenced by radio, advertising and television has led to a demand for non-traditional foods that are not\nappropriate to the local environment.\n(D) While food processing still has the main objective of providing a safe nutritious diet in order to maintain\nhealth other aspects, particularly the generation of wealth for the producer and seller, have become\nincreasingly important.\n(E) Traditional processors worked with foods that grew locally and the methods they developed were in\nharmony with the climate in which they lived.\n(F) Only simple packaging using leaves, animal skins and pottery was possible and necessary to protect the\nfood for its planned storage life.",
+   "explanation": "The logical sequence of the sentences after the rearrangement is BDAEFC. In order to add a sentence\nafter the first sentence without altering the context of the paragraph, both the sentences should be\nanalyzed. Sentence (B) perfectly stands as the starter of the rearranged paragraph as it is describing about\nthe objective or aim of food processing in the earlier days. Therefore, it coherently links with the second\nsentence (D) which states the broaden objectives of food processing which is about generation of wealth\nfor the producers as well as sellers. This implies that earlier this wasn’t one of the objectives of food\nprocessing. Thus, option (d) perfectly links sentences (B) and (A) as it mentions about the trading of\nprocessed foods through barter system in the earlier days. Thus, the new sequence would be B (d) DAEFC.\nAll the other options are either irrelevant to the context or fail to adhere to the theme of the paragraph.\nHence, option (d) is the most suitable answer choice."
+  }
+ ]
+}

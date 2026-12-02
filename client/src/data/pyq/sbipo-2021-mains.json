@@ -1,0 +1,1627 @@
+{
+ "id": "sbipo-2021-mains",
+ "questions": [
+  {
+   "id": "2021-q1",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which word represents “#” in the given input?",
+   "options": {
+    "A": "Capture",
+    "B": "Product",
+    "C": "Bracket",
+    "D": "Ranging",
+    "E": "Correct"
+   },
+   "correctAnswer": "C",
+   "explanation": "Logic applied in each step given below:\nStep I: In each word consonants are changed to second\nsucceeding letter according to English alphabetical series and\nthe vowels remain same.\nStep II: In each word vowels are changed to the immediate\nsucceeding letter according to English alphabetical series and\nthe consonants remain same.\nStep III: In each word all repeated letters are eliminated.\nStep IV: In each word the letter with the greatest place value\nis changed to the immediately preceding letteraccording to\nEnglish alphabetical series.\nStep V: In each wordthe letter with the lowest place value is\nchanged to the third succeeding letteraccording to English\nalphabetical series and the position of first and last letter\ninterchanged.\nBracketrepresents “#”."
+  },
+  {
+   "id": "2021-q2",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which word represents “$” in the step III?",
+   "options": {
+    "A": "dtbfm",
+    "B": "ctbfv",
+    "C": "dttbm",
+    "D": "dtbmv",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "explanation": "Logic applied in each step given below:\nStep I: In each word consonants are changed to second\nsucceeding letter according to English alphabetical series and\nthe vowels remain same.\nStep II: In each word vowels are changed to the immediate\nsucceeding letter according to English alphabetical series and\nthe consonants remain same.\nStep III: In each word all repeated letters are eliminated.\nStep IV: In each word the letter with the greatest place value\nis changed to the immediately preceding letteraccording to\nEnglish alphabetical series.\nStep V: In each wordthe letter with the lowest place value is\nchanged to the third succeeding letteraccording to English\nalphabetical series and the position of first and last letter\ninterchanged.\ndtbmv represents “$”."
+  },
+  {
+   "id": "2021-q3",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which among the following is the wrong word in step\nIV?",
+   "options": {
+    "A": "htbu",
+    "B": "mqp",
+    "C": "dtbmu",
+    "D": "rtbuj",
+    "E": "am"
+   },
+   "correctAnswer": "E",
+   "explanation": "Logic applied in each step given below:\nStep I: In each word consonants are changed to second\nsucceeding letter according to English alphabetical series and\nthe vowels remain same.\nStep II: In each word vowels are changed to the immediate\nsucceeding letter according to English alphabetical series and\nthe consonants remain same.\nStep III: In each word all repeated letters are eliminated.\nStep IV: In each word the letter with the greatest place value\nis changed to the immediately preceding letteraccording to\nEnglish alphabetical series.\nStep V: In each wordthe letter with the lowest place value is\nchanged to the third succeeding letteraccording to English\nalphabetical series and the position of first and last letter\ninterchanged.\nam is the wrong word and the correct word is bl.\ntions"
+  },
+  {
+   "id": "2021-q4",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which word represents “@” in the step IV?",
+   "options": {
+    "A": "tupdm",
+    "B": "tupdn",
+    "C": "supdn",
+    "D": "tvpdn",
+    "E": "tupcn"
+   },
+   "correctAnswer": "B",
+   "explanation": "Logic applied in each step given below:\nStep I: In each word consonants are changed to second\nsucceeding letter according to English alphabetical series and\nthe vowels remain same.\nStep II: In each word vowels are changed to the immediate\nsucceeding letter according to English alphabetical series and\nthe consonants remain same.\nStep III: In each word all repeated letters are eliminated.\nStep IV: In each word the letter with the greatest place value\nis changed to the immediately preceding letteraccording to\nEnglish alphabetical series.\nStep V: In each wordthe letter with the lowest place value is\nchanged to the third succeeding letteraccording to English\nalphabetical series and the position of first and last letter\ninterchanged.\ntupdn represents “@”."
+  },
+  {
+   "id": "2021-q5",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which word represents “%” in the step V?",
+   "options": {
+    "A": "pqp",
+    "B": "opq",
+    "C": "mwp",
+    "D": "prp",
+    "E": "mqs\nous Year Paper 2021"
+   },
+   "correctAnswer": "A",
+   "explanation": "Logic applied in each step given below:\nStep I: In each word consonants are changed to second\nsucceeding letter according to English alphabetical series and\nthe vowels remain same.\nStep II: In each word vowels are changed to the immediate\nsucceeding letter according to English alphabetical series and\nthe consonants remain same.\nStep III: In each word all repeated letters are eliminated.\nStep IV: In each word the letter with the greatest place value\nis changed to the immediately preceding letteraccording to\nEnglish alphabetical series.\nStep V: In each wordthe letter with the lowest place value is\nchanged to the third succeeding letteraccording to English\nalphabetical series and the position of first and last letter\ninterchanged.\npqp represents “%”."
+  },
+  {
+   "id": "2021-q6",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which among the following pair of persons born in\nMarch?",
+   "options": {
+    "A": "O, L",
+    "B": "C, B",
+    "C": "L, B",
+    "D": "O, C",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (6-9): Read the given information and answer\nthe following questions:\nThere are eight children A, B, C, D, L, M, N and O in a batch (but\nnot necessarily in the same order) and they are of different\nage. They are born in four months from January to April (not\nin same year) i.e., two children in each month. Age of all\nchildren is between 7 to 19 years. No one has the same age.\nTotal age of C and A is a multiple of 5 and they are not born in\nthe same month. Difference between the age of C and N is 5\nless than the age of M. L is older than D and his age is not 16.\nM is not born after march. A is not born in the month having\n31 days. D is neither born with A nor born in January. L is born\nin march but not with M and D.C is neither born with L nor\nborn in January. Age of both the persons born in January is\nprime number. Neither C nor N is youngest and oldest\nchildren in batch. B’s age is 5 more than A’s age and they are\nnot born in the same month. M’s age is a multiple of 7 and 1\nmore than the age of the one who is born with N. Age\ndifference between A and M is same as the age difference\nbetween L and D. C’s age is a perfect cube number. A’s age is\nnot an even number."
+  },
+  {
+   "id": "2021-q7",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the age of D?",
+   "options": {
+    "A": "13",
+    "B": "9",
+    "C": "11",
+    "D": "10",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (6-9): Read the given information and answer\nthe following questions:\nThere are eight children A, B, C, D, L, M, N and O in a batch (but\nnot necessarily in the same order) and they are of different\nage. They are born in four months from January to April (not\nin same year) i.e., two children in each month. Age of all\nchildren is between 7 to 19 years. No one has the same age.\nTotal age of C and A is a multiple of 5 and they are not born in\nthe same month. Difference between the age of C and N is 5\nless than the age of M. L is older than D and his age is not 16.\nM is not born after march. A is not born in the month having\n31 days. D is neither born with A nor born in January. L is born\nin march but not with M and D.C is neither born with L nor\nborn in January. Age of both the persons born in January is\nprime number. Neither C nor N is youngest and oldest\nchildren in batch. B’s age is 5 more than A’s age and they are\nnot born in the same month. M’s age is a multiple of 7 and 1\nmore than the age of the one who is born with N. Age\ndifference between A and M is same as the age difference\nbetween L and D. C’s age is a perfect cube number. A’s age is\nnot an even number."
+  },
+  {
+   "id": "2021-q8",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which among the following combination is not\ncorrect?",
+   "options": {
+    "A": "O- 13",
+    "B": "April - A",
+    "C": "March - B",
+    "D": "L - 18",
+    "E": "February - M"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (6-9): Read the given information and answer\nthe following questions:\nThere are eight children A, B, C, D, L, M, N and O in a batch (but\nnot necessarily in the same order) and they are of different\nage. They are born in four months from January to April (not\nin same year) i.e., two children in each month. Age of all\nchildren is between 7 to 19 years. No one has the same age.\nTotal age of C and A is a multiple of 5 and they are not born in\nthe same month. Difference between the age of C and N is 5\nless than the age of M. L is older than D and his age is not 16.\nM is not born after march. A is not born in the month having\n31 days. D is neither born with A nor born in January. L is born\nin march but not with M and D.C is neither born with L nor\nborn in January. Age of both the persons born in January is\nprime number. Neither C nor N is youngest and oldest\nchildren in batch. B’s age is 5 more than A’s age and they are\nnot born in the same month. M’s age is a multiple of 7 and 1\nmore than the age of the one who is born with N. Age\ndifference between A and M is same as the age difference\nbetween L and D. C’s age is a perfect cube number. A’s age is\nnot an even number."
+  },
+  {
+   "id": "2021-q9",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the total age of the persons born in April?",
+   "options": {
+    "A": "20",
+    "B": "30",
+    "C": "21",
+    "D": "19",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (6-9): Read the given information and answer\nthe following questions:\nThere are eight children A, B, C, D, L, M, N and O in a batch (but\nnot necessarily in the same order) and they are of different\nage. They are born in four months from January to April (not\nin same year) i.e., two children in each month. Age of all\nchildren is between 7 to 19 years. No one has the same age.\nTotal age of C and A is a multiple of 5 and they are not born in\nthe same month. Difference between the age of C and N is 5\nless than the age of M. L is older than D and his age is not 16.\nM is not born after march. A is not born in the month having\n31 days. D is neither born with A nor born in January. L is born\nin march but not with M and D.C is neither born with L nor\nborn in January. Age of both the persons born in January is\nprime number. Neither C nor N is youngest and oldest\nchildren in batch. B’s age is 5 more than A’s age and they are\nnot born in the same month. M’s age is a multiple of 7 and 1\nmore than the age of the one who is born with N. Age\ndifference between A and M is same as the age difference\nbetween L and D. C’s age is a perfect cube number. A’s age is\nnot an even number."
+  },
+  {
+   "id": "2021-q10",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What course of action State Government should take\nto deal with forest fire issue which may prevent it in\nfuture?",
+   "options": {
+    "A": "All the trees should be cut down and it should be made\nplain areas to intercept fire issues in future.",
+    "B": "State Government should seek the help of van panchayats\nand local people in checking forest fires and set up fire control\nrooms and fire stations at tehsil and block levels.",
+    "C": "The only effective way to deal with forest fires is getting\nlocals involved to ensure that such fires aren’t man-made and\nwhen fires start, enough people are mobilised to fight them.",
+    "D": "Both (b) and (c)",
+    "E": "Both (a) and (c)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (10-11): At least 85 forest fires are raging in\nUttarakhand and have destroyed 165 acres of land in the\npast 24 hours to 48 hours, forcing the state to seek the\nCentre’s intervention. Several sorties of the Indian Air\nForce were pressed into service to spray water over the\nfires even as it became clear that the state, with a forest\ncover of 71% of its area, still does not have an effective\nstrategy to deal with forest fires.",
+   "explanation": "State Government should tackle the issues of forest fires,\nit should be controlled. 71% of state is covered with forest\ncover. All the trees cannot be cut down.\nOption (b) is the correct course of action, Fire control room\nand stations should be setup at tehsils and block levels.\nOption(c) is one of the courses of action but it is not the only\ncourse of action. So, it will not be right answer."
+  },
+  {
+   "id": "2021-q11",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following can be assumed from the\nabove statement?\n(I) CM of Uttarakhand will resign as a failure to prevent the\nforest fire issues.\n(II) Forest fires in the state is a long-term issue which are from\nyears.\n(III) Air force personnel got training to handle this type of\nsituation.\n(IV) Other states which covers major forest areas will be alert\nand take preventive measures.\n(V) All the animals in Uttarakhand Forest will be shifted to\nanother state forest area.",
+   "options": {
+    "A": "Only II and IV",
+    "B": "Only I, III and V",
+    "C": "Only I and V",
+    "D": "Only II, IV and V",
+    "E": "Only II, III and IV"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (10-11): At least 85 forest fires are raging in\nUttarakhand and have destroyed 165 acres of land in the\npast 24 hours to 48 hours, forcing the state to seek the\nCentre’s intervention. Several sorties of the Indian Air\nForce were pressed into service to spray water over the\nfires even as it became clear that the state, with a forest\ncover of 71% of its area, still does not have an effective\nstrategy to deal with forest fires.",
+   "explanation": "Option (I)-False-Reason: CM of Uttarakhand will take\nsome immediate course of action, but resignation of CM can’t\nbe assumed.\nOption (II)-True-Reason: It can be assumed as there is line in\nabove statement “the state, with a forest cover of 71% of its\narea, still does not have an effective strategy to deal with\nforest fires” It shows this issue is from long time.\nOption (III)-True-Reason: As air person have given\nresponsibility to tackle the forest fire it means they got the\ntraining to handle this type of situation.\nOption (IV)-True-Reason: As this is major issue for any state\nwhose major geographical area is forest. So, other state having\nmajor part as a forest will take lesson from what happened in\nUttarakhand and will take some preventive measures.\nOption (V)-False-Shifting all the animals from Uttarakhand\nForest to another state forest area is not a practical case. So, it\ncannot be assumed."
+  },
+  {
+   "id": "2021-q12",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Coding-Decoding",
+   "question": "What will be the code for ‘union states unit’ as per\nthe given code language?",
+   "options": {
+    "A": "bnp scr qaz",
+    "B": "rdc qaz thy",
+    "C": "thy plm hbu",
+    "D": "plm qaz thy",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (12-13): Read the information given below\nand answer the related questions:\nIn a certain code language\n‘Union vote count structure’ is written as ‘plm hbu bnp rdc’\n‘Federal unit structure’ is written as ‘hbu scr tby’\n‘Federal states count’ is written as ‘scr bnp qaz’"
+  },
+  {
+   "id": "2021-q13",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Coding-Decoding",
+   "question": "The codes ‘hbu bnp scr’ stand for which among the\nfollowing words?",
+   "options": {
+    "A": "Federal unit vote",
+    "B": "Union states count",
+    "C": "Count structure vote",
+    "D": "Structure count federal",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (12-13): Read the information given below\nand answer the related questions:\nIn a certain code language\n‘Union vote count structure’ is written as ‘plm hbu bnp rdc’\n‘Federal unit structure’ is written as ‘hbu scr tby’\n‘Federal states count’ is written as ‘scr bnp qaz’"
+  },
+  {
+   "id": "2021-q14",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which among the following combination is correct?",
+   "options": {
+    "A": "Monday - III",
+    "B": "Saturday - Hindi",
+    "C": "K - Math",
+    "D": "Physics - II",
+    "E": "T - V"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (14-17): Read the given information carefully\nand answer the questions given below:\nSeven students give exams of different subjects on different\ndays of a week starting from Monday. They got different ranks\nfrom I to VII in their exams. B gives the exams of physics but\nnot on Tuesday and Friday. Three days are there between\nMath and Physics exam. English exam is given after math\nexam but not on Saturday and Sunday. The one who gives\nHindi exam got rank I. One person gives exam between\nEnglish and Hindi. More than three persons give exam before\nHindi exam. Computer exam is given just after V who does not\nget an even rank. H neither gives exam of English and Math\nnor gets rank I and IV. T gives the exam of Bio but four days\nafter the one who gets rank VII. G neither gives exam on\nThursday nor gets rank I and II. K gets rank III but does not\ngive the exam of history. C gives the exam just before the one\nwho gets an odd rank and just after the one who gets rank II.\nT gets neither IV rank nor VI rank."
+  },
+  {
+   "id": "2021-q15",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "C gives the exam on which among the following\ndays?",
+   "options": {
+    "A": "Monday",
+    "B": "Thursday",
+    "C": "Tuesday",
+    "D": "Saturday",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (14-17): Read the given information carefully\nand answer the questions given below:\nSeven students give exams of different subjects on different\ndays of a week starting from Monday. They got different ranks\nfrom I to VII in their exams. B gives the exams of physics but\nnot on Tuesday and Friday. Three days are there between\nMath and Physics exam. English exam is given after math\nexam but not on Saturday and Sunday. The one who gives\nHindi exam got rank I. One person gives exam between\nEnglish and Hindi. More than three persons give exam before\nHindi exam. Computer exam is given just after V who does not\nget an even rank. H neither gives exam of English and Math\nnor gets rank I and IV. T gives the exam of Bio but four days\nafter the one who gets rank VII. G neither gives exam on\nThursday nor gets rank I and II. K gets rank III but does not\ngive the exam of history. C gives the exam just before the one\nwho gets an odd rank and just after the one who gets rank II.\nT gets neither IV rank nor VI rank."
+  },
+  {
+   "id": "2021-q16",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many persons give exams between T and H?",
+   "options": {
+    "A": "Four",
+    "B": "Three",
+    "C": "Two",
+    "D": "One",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (14-17): Read the given information carefully\nand answer the questions given below:\nSeven students give exams of different subjects on different\ndays of a week starting from Monday. They got different ranks\nfrom I to VII in their exams. B gives the exams of physics but\nnot on Tuesday and Friday. Three days are there between\nMath and Physics exam. English exam is given after math\nexam but not on Saturday and Sunday. The one who gives\nHindi exam got rank I. One person gives exam between\nEnglish and Hindi. More than three persons give exam before\nHindi exam. Computer exam is given just after V who does not\nget an even rank. H neither gives exam of English and Math\nnor gets rank I and IV. T gives the exam of Bio but four days\nafter the one who gets rank VII. G neither gives exam on\nThursday nor gets rank I and II. K gets rank III but does not\ngive the exam of history. C gives the exam just before the one\nwho gets an odd rank and just after the one who gets rank II.\nT gets neither IV rank nor VI rank."
+  },
+  {
+   "id": "2021-q17",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the subject and rank of V?",
+   "options": {
+    "A": "Math - VII",
+    "B": "History- VII",
+    "C": "Math - III",
+    "D": "English - VII",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (14-17): Read the given information carefully\nand answer the questions given below:\nSeven students give exams of different subjects on different\ndays of a week starting from Monday. They got different ranks\nfrom I to VII in their exams. B gives the exams of physics but\nnot on Tuesday and Friday. Three days are there between\nMath and Physics exam. English exam is given after math\nexam but not on Saturday and Sunday. The one who gives\nHindi exam got rank I. One person gives exam between\nEnglish and Hindi. More than three persons give exam before\nHindi exam. Computer exam is given just after V who does not\nget an even rank. H neither gives exam of English and Math\nnor gets rank I and IV. T gives the exam of Bio but four days\nafter the one who gets rank VII. G neither gives exam on\nThursday nor gets rank I and II. K gets rank III but does not\ngive the exam of history. C gives the exam just before the one\nwho gets an odd rank and just after the one who gets rank II.\nT gets neither IV rank nor VI rank."
+  },
+  {
+   "id": "2021-q18",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following arguments is strong in\nrespect of the given statement?\nStatement: An apple a day, keeps a doctor away-Instruction\ngiven by Health ministry of India.\nArguments:\nI. Every individual should consume an apple daily to keep\nhimself fit physically and mentally.\nII. Real juice of apple flavor should be banned as it is\ncontaminated with harmful chemicals.\nIII. To consume an apple daily by every individual is not\npossible as it is costly in summer season.\nIV. An individual can be healthy by taking green vegetables\nand alternative cheap fruits.",
+   "options": {
+    "A": "I and III",
+    "B": "I, II and III",
+    "C": "I, III and IV",
+    "D": "All I, II, III and IV",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "explanation": "For I: Yes, It is strong argument as it supports the\nstatement that by consuming an apple a day any one can keep\nhimself fit and fine.\nFor II: No. It is not supporting the statement because\nargument II is about real juice of apple flavor but in statement\nconsuming of apple fruit is instructed and it is also said in\nargument to ban it which is not in support of statement.\nFor III: No, It is not strong because according to statement it’s\nan initiative from health ministry to take an apple daily but in\nargument III, other side of statement is shown which is not in\nsupport.\nFor IV: No, it is not strong with respect to statements as it’s an\nalternative to be healthy but it is not in support of an initiative\nwhich is stated by health ministry."
+  },
+  {
+   "id": "2021-q19",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Conclusions:\nI. All letter can be down is not a possibility.\nII. No mark being button is a possibility.\nStatements:",
+   "options": {
+    "A": "All down is mark. All mark is button. Only a few letter is\narrow. No arrow is down.",
+    "B": "Some letter is button. Only a few button is down. All arrow\nis down. No mark is arrow.",
+    "C": "Only a few arrow are button. No down is arrow. Only mark\nis letter. Some arrow is mark.",
+    "D": "All arrow is down. No letter is arrow. All button is letter.\nSome mark is not letter.",
+    "E": "No letter is arrow. All down is button. All button is arrow.\nNo mark is button."
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (19-20): In each of the questions given below,\ntwo conclusions are given followed by five set of\nstatements. You have to take the given conclusions to be\ntrue even if they seem to be at variance with commonly\nknown facts and then decide that the conclusions\nlogically follow for which of the given statements\ndisregarding commonly known facts."
+  },
+  {
+   "id": "2021-q20",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Conclusions:\nI. Some ball being not box is not a possibility.\nII. No box being bottle is a possibility.\nStatements:",
+   "options": {
+    "A": "Only a few ball is colour. Only a few colour is water. No\nwater is box. All ball are bottle.",
+    "B": "Some water is ball. All ball is bottle. No colour is ball. Some\nbox is bottle.",
+    "C": "No colour is box. Only a few water is box. Some ball is\nbottle. No bottle is box.",
+    "D": "Some water is not bottle. Only ball is colour. All bottle is\nball. All box is water.",
+    "E": "Only water is bottle. Only a few ball is water. Some box is\nwater. Some water is not colour."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (19-20): In each of the questions given below,\ntwo conclusions are given followed by five set of\nstatements. You have to take the given conclusions to be\ntrue even if they seem to be at variance with commonly\nknown facts and then decide that the conclusions\nlogically follow for which of the given statements\ndisregarding commonly known facts."
+  },
+  {
+   "id": "2021-q21",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "How many persons face north?",
+   "options": {
+    "A": "Four",
+    "B": "Three",
+    "C": "Five",
+    "D": "Six",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (21-25): Read the given information carefully\nand answer the related questions.\nTen persons A to J (according to alphabet series) of three\ngenerations live in a family and they sit in a linear row for a\ngame but not necessarily in the same order. Some of them face\nnorth while some face south.\nThree persons sit between A’s husband and G’s husband and\nboth face the same direction. H is the only son of B and sits\nadjacent to G’s husband. Immediate neighbours of H do not\nface north. Mother of E sits immediate right of H who sits sixth\nto the right of C. One person sits between C and G who is the\nsibling of H and J. D’s wife is the only neighbour of G. E sits\nsecond to the left of J’ brother and faces south. Two persons\nsit between B and A. F and A sits immediate left to each other.\nC is son of F. Father of E sits immediate right of B. G and D face\nthe same direction but opposite to J’s mother-in-law. E and G\nhave same gender."
+  },
+  {
+   "id": "2021-q22",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "Who among the following sits third to the right of C’s\nfather-in-law?",
+   "options": {
+    "A": "B",
+    "B": "C",
+    "C": "I",
+    "D": "F",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (21-25): Read the given information carefully\nand answer the related questions.\nTen persons A to J (according to alphabet series) of three\ngenerations live in a family and they sit in a linear row for a\ngame but not necessarily in the same order. Some of them face\nnorth while some face south.\nThree persons sit between A’s husband and G’s husband and\nboth face the same direction. H is the only son of B and sits\nadjacent to G’s husband. Immediate neighbours of H do not\nface north. Mother of E sits immediate right of H who sits sixth\nto the right of C. One person sits between C and G who is the\nsibling of H and J. D’s wife is the only neighbour of G. E sits\nsecond to the left of J’ brother and faces south. Two persons\nsit between B and A. F and A sits immediate left to each other.\nC is son of F. Father of E sits immediate right of B. G and D face\nthe same direction but opposite to J’s mother-in-law. E and G\nhave same gender."
+  },
+  {
+   "id": "2021-q23",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "How many persons sit between I and his wife?",
+   "options": {
+    "A": "Two",
+    "B": "Four",
+    "C": "Five",
+    "D": "Seven",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (21-25): Read the given information carefully\nand answer the related questions.\nTen persons A to J (according to alphabet series) of three\ngenerations live in a family and they sit in a linear row for a\ngame but not necessarily in the same order. Some of them face\nnorth while some face south.\nThree persons sit between A’s husband and G’s husband and\nboth face the same direction. H is the only son of B and sits\nadjacent to G’s husband. Immediate neighbours of H do not\nface north. Mother of E sits immediate right of H who sits sixth\nto the right of C. One person sits between C and G who is the\nsibling of H and J. D’s wife is the only neighbour of G. E sits\nsecond to the left of J’ brother and faces south. Two persons\nsit between B and A. F and A sits immediate left to each other.\nC is son of F. Father of E sits immediate right of B. G and D face\nthe same direction but opposite to J’s mother-in-law. E and G\nhave same gender."
+  },
+  {
+   "id": "2021-q24",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "Who among the following is brother-in-law of C?",
+   "options": {
+    "A": "F",
+    "B": "D",
+    "C": "H",
+    "D": "Both H and I",
+    "E": "I"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (21-25): Read the given information carefully\nand answer the related questions.\nTen persons A to J (according to alphabet series) of three\ngenerations live in a family and they sit in a linear row for a\ngame but not necessarily in the same order. Some of them face\nnorth while some face south.\nThree persons sit between A’s husband and G’s husband and\nboth face the same direction. H is the only son of B and sits\nadjacent to G’s husband. Immediate neighbours of H do not\nface north. Mother of E sits immediate right of H who sits sixth\nto the right of C. One person sits between C and G who is the\nsibling of H and J. D’s wife is the only neighbour of G. E sits\nsecond to the left of J’ brother and faces south. Two persons\nsit between B and A. F and A sits immediate left to each other.\nC is son of F. Father of E sits immediate right of B. G and D face\nthe same direction but opposite to J’s mother-in-law. E and G\nhave same gender."
+  },
+  {
+   "id": "2021-q25",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Blood Relation",
+   "question": "What is the relation of E with respect to the one who\nsits just left of A?",
+   "options": {
+    "A": "Wife",
+    "B": "Sister",
+    "C": "Granddaughter",
+    "D": "Daughter-in-law",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (21-25): Read the given information carefully\nand answer the related questions.\nTen persons A to J (according to alphabet series) of three\ngenerations live in a family and they sit in a linear row for a\ngame but not necessarily in the same order. Some of them face\nnorth while some face south.\nThree persons sit between A’s husband and G’s husband and\nboth face the same direction. H is the only son of B and sits\nadjacent to G’s husband. Immediate neighbours of H do not\nface north. Mother of E sits immediate right of H who sits sixth\nto the right of C. One person sits between C and G who is the\nsibling of H and J. D’s wife is the only neighbour of G. E sits\nsecond to the left of J’ brother and faces south. Two persons\nsit between B and A. F and A sits immediate left to each other.\nC is son of F. Father of E sits immediate right of B. G and D face\nthe same direction but opposite to J’s mother-in-law. E and G\nhave same gender."
+  },
+  {
+   "id": "2021-q26",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the following abrogates the fact found in\nstudy?\n(I) At least 11% of premature deaths in people less than 70\nyears of age is due to air pollution.\n(II) The life expectancy in India will be increased by 1.7 years\nif pollution levels will get lower than the minimum levels\nassociated with health loss.\n(III) There are total of 7 cities of India in the list of top 20\nworld safest cities to breathe.",
+   "options": {
+    "A": "Only II",
+    "B": "Only I and III",
+    "C": "Only III",
+    "D": "All I, II & III",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (26-27): According to the study, Air pollution\naccounts for one out of every eight deaths in India. India\nhas one of the highest annual average ambient\nparticulate matter PM2.5 exposure levels in the world.\nThe effects of PM2.5 are more dangerous than any other\nparticulate matter, as these particles with a size equal to,\nor smaller than 2.5mm, can easily get into the respiratory\ntract and settle in the lungs, and some may even get into\nour bloodstream.",
+   "explanation": "In the above statement, concern and problem related to\nair pollution has been stated. Option I is about premature\ndeath whose reason is air pollution. So, it supports the fact\nfound in study. Option II is stating about life span which can\nbe increased by 1.7 years if pollution level will get controlled.\nSo, II also supports the fact found in study. Option III nullifies\nthe fact as there has been mention of seven cities of India in\nthe list of top 20 world safest cities to breathe."
+  },
+  {
+   "id": "2021-q27",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which of the followings are not in line as per the\nabove statement?\n(I) The rising population will further increase the vehicle\ngrowth and so emissions will increase to a larger extent.\n(II) The switch to public transport is needed to resolve the\nsituation of air pollution.\n(III) There is an emergent need for people to adopt a\nsustainable lifestyle that relies on lesser energy consumption\ntechnologies and equipment.",
+   "options": {
+    "A": "Only III",
+    "B": "Only II and III",
+    "C": "Only I and III",
+    "D": "Only I and II",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (26-27): According to the study, Air pollution\naccounts for one out of every eight deaths in India. India\nhas one of the highest annual average ambient\nparticulate matter PM2.5 exposure levels in the world.\nThe effects of PM2.5 are more dangerous than any other\nparticulate matter, as these particles with a size equal to,\nor smaller than 2.5mm, can easily get into the respiratory\ntract and settle in the lungs, and some may even get into\nour bloodstream.",
+   "explanation": "Option (I) states about future increase of air pollution. So,\nit is in the line about the fact mentioned in the statement.\nOption II and III are also something about air pollution. So\ncorrect answer will be (e) None of them i.e. there are not any\noption which is not related to fact mentioned in statement."
+  },
+  {
+   "id": "2021-q28",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many four-letter meaningful words can be\nformed with the letters placed corresponding to the given\nnumbers i.e., 9, 15, 25 and 29(each letter used once only)?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "None",
+    "E": "More than three"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (28-29): Study the following information\ncarefully and answer the questions given below.\nThe first 15 consecutive odd numbers are written from top to\nbottom such that the letters of the word “MEAT” are arranged\nin alphabetical order corresponding to the numbers which are\nconsecutive multiple of 3 (multiple starts from 3).\nThree letters are placed between J and T. The odd number\nplaced above J is same as the odd number placed below K. K\nis placed corresponding to the prime number. I is placed\ncorresponding to the number which is multiple of 5. No two\nvowels are placed at adjacent positions. L is placed below I. L\nis placed corresponding to the prime number.",
+   "explanation": "Two meaningful words formed by E, M, I, L= LIME and MILE."
+  },
+  {
+   "id": "2021-q29",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many letters according to the English\nalphabetical series are placed between the letters placed\ncorresponding to numbers 13 and 21?",
+   "options": {
+    "A": "One",
+    "B": "Five",
+    "C": "Three",
+    "D": "Four",
+    "E": "More than five"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (28-29): Study the following information\ncarefully and answer the questions given below.\nThe first 15 consecutive odd numbers are written from top to\nbottom such that the letters of the word “MEAT” are arranged\nin alphabetical order corresponding to the numbers which are\nconsecutive multiple of 3 (multiple starts from 3).\nThree letters are placed between J and T. The odd number\nplaced above J is same as the odd number placed below K. K\nis placed corresponding to the prime number. I is placed\ncorresponding to the number which is multiple of 5. No two\nvowels are placed at adjacent positions. L is placed below I. L\nis placed corresponding to the prime number.",
+   "explanation": "letters according to the English alphabetical series placed\nbetween J and T= K, L, M, N, O, P, Q, R and S. So, 9 letters are\nplaced between J and T."
+  },
+  {
+   "id": "2021-q30",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Syllogism",
+   "question": "Statements:\nP&Q#U$W; Q%S&T; W#Y@Z\nConclusions:\nI.Q#Z\nII.S&W\nIII.P%Y",
+   "options": {
+    "A": "Only I is true",
+    "B": "Only II is true",
+    "C": "Both I and II are true",
+    "D": "Both III and I are true",
+    "E": "All are true"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (30-33): In the following questions, the\nsymbols %, @, &, $ and # are used with the following\nmeaning as illustrated below-\n‘A$B’ means ‘A is not greater than B’\n‘A%B’ means ‘A is not smaller than B’\n‘A@B’ means ‘A is neither smaller nor greater than B’\n‘A&B’ means ‘A is neither equal to nor smaller than B’\n‘A#B’ means ‘A is neither equal to nor greater than B’\nNow in each of the following questions assuming the given\nstatements to be true, find which of the three conclusions I, II\nand III given below them is/are definitely true and give your\nanswer accordingly.",
+   "explanation": "I.Q#Z (True)\nII.S&W(False)\nIII.P%Y(False)"
+  },
+  {
+   "id": "2021-q31",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Syllogism",
+   "question": "Statements:\nC#D$F&E; F%I&J$K; J#M@N\nConclusions:\nI.I$D\nII. K&N\nIII.K$M",
+   "options": {
+    "A": "Only I is true",
+    "B": "Only II is true",
+    "C": "Both I and II are true",
+    "D": "Either II or III is true",
+    "E": "Either I or II is true"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (30-33): In the following questions, the\nsymbols %, @, &, $ and # are used with the following\nmeaning as illustrated below-\n‘A$B’ means ‘A is not greater than B’\n‘A%B’ means ‘A is not smaller than B’\n‘A@B’ means ‘A is neither smaller nor greater than B’\n‘A&B’ means ‘A is neither equal to nor smaller than B’\n‘A#B’ means ‘A is neither equal to nor greater than B’\nNow in each of the following questions assuming the given\nstatements to be true, find which of the three conclusions I, II\nand III given below them is/are definitely true and give your\nanswer accordingly.",
+   "explanation": "I. I$D (False)\nII. K&N (False)\nIII.K$M(False)"
+  },
+  {
+   "id": "2021-q32",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Syllogism",
+   "question": "Statements:\nV&Y%K; U@V$W#X; R%J@W\nConclusions:\nI. V$R\nII. K#U\nIII.R&U",
+   "options": {
+    "A": "Only I is true",
+    "B": "Only II is true",
+    "C": "Both I and II are true",
+    "D": "Only I and either II or III are true",
+    "E": "Both I and III are true"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (30-33): In the following questions, the\nsymbols %, @, &, $ and # are used with the following\nmeaning as illustrated below-\n‘A$B’ means ‘A is not greater than B’\n‘A%B’ means ‘A is not smaller than B’\n‘A@B’ means ‘A is neither smaller nor greater than B’\n‘A&B’ means ‘A is neither equal to nor smaller than B’\n‘A#B’ means ‘A is neither equal to nor greater than B’\nNow in each of the following questions assuming the given\nstatements to be true, find which of the three conclusions I, II\nand III given below them is/are definitely true and give your\nanswer accordingly.",
+   "explanation": "I. IV$R (True)\nII. K#U(True)\nIII.R&U(False)"
+  },
+  {
+   "id": "2021-q33",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Syllogism",
+   "question": "Statements:\nH&I%G; P@N#L$I; N%Q&R@T\nConclusions:\nI. P$G\nII. R#L\nIII.I&P",
+   "options": {
+    "A": "Only I is true",
+    "B": "Only II is true",
+    "C": "Both I and II are true",
+    "D": "Only III is true",
+    "E": "Both II and III are true"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (30-33): In the following questions, the\nsymbols %, @, &, $ and # are used with the following\nmeaning as illustrated below-\n‘A$B’ means ‘A is not greater than B’\n‘A%B’ means ‘A is not smaller than B’\n‘A@B’ means ‘A is neither smaller nor greater than B’\n‘A&B’ means ‘A is neither equal to nor smaller than B’\n‘A#B’ means ‘A is neither equal to nor greater than B’\nNow in each of the following questions assuming the given\nstatements to be true, find which of the three conclusions I, II\nand III given below them is/are definitely true and give your\nanswer accordingly.",
+   "explanation": "I. P$G(False)\nII. R#L(True)\nIII.I&P(True)"
+  },
+  {
+   "id": "2021-q34",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Name the letters which are placed to the south of K?",
+   "options": {
+    "A": "P, X",
+    "B": "Z, P, X",
+    "C": "U, P, X",
+    "D": "S, W, Q",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (34-35): Study the following information\ncarefully and answer the questions given below.\n16 letters from K to Z (according to alphabet series) are placed\nin the form of a 4*4 matrix.\nNote- Consecutive letters according to the English\nalphabetical series are neither placed in the same row nor in\nthe same column. Ex- B is not placed in the column of A and\nrow of A.\nR is placed to the north of M but not just north. Only X is placed\nto the west of M. One letter is placed between R and T either\nin the same row or in the same column. S is placed neither in\nthe row of X nor in the column of X. L is placed just south-west\nof S and north of V. Q is placed in the south-east of Y and Z. Y\nand Z are placed in adjacent columns. O is placed just north-\nwest of W. P is not placed in the same row of R and S. Z is not\nplaced in the row of U which is placed to the west of N."
+  },
+  {
+   "id": "2021-q35",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which among the following letter is placed to the\nnorth-east of O?",
+   "options": {
+    "A": "T",
+    "B": "R",
+    "C": "Y",
+    "D": "N",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (34-35): Study the following information\ncarefully and answer the questions given below.\n16 letters from K to Z (according to alphabet series) are placed\nin the form of a 4*4 matrix.\nNote- Consecutive letters according to the English\nalphabetical series are neither placed in the same row nor in\nthe same column. Ex- B is not placed in the column of A and\nrow of A.\nR is placed to the north of M but not just north. Only X is placed\nto the west of M. One letter is placed between R and T either\nin the same row or in the same column. S is placed neither in\nthe row of X nor in the column of X. L is placed just south-west\nof S and north of V. Q is placed in the south-east of Y and Z. Y\nand Z are placed in adjacent columns. O is placed just north-\nwest of W. P is not placed in the same row of R and S. Z is not\nplaced in the row of U which is placed to the west of N."
+  },
+  {
+   "id": "2021-q36",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Study the following information in which a\nstatement is followed by five conclusions, read carefully\nand answer the question below-\nStatement: Other than being an essential source of water for\nIndian agriculture, the monsoon plays a critical role in\nflushing out pollutants over Asia. However, recently increased\npollution — particularly from coal burning — could\npotentially weaken this ability of the monsoon.\nWhich of the following can be deduced from the given\nstatement?",
+   "options": {
+    "A": "The unusually high concentration of particulate matter in\nthe last few days in India clearly shows that air pollution is\nemerging as a big problem.",
+    "B": "As the climate gets warmer and frequency of rains reduces,\nsuch spurts in coarse particles making breathing difficult will\nbecome a new normal and the government is not waking up\nto the alarm.",
+    "C": "Both the periodicity and duration of dry spells in the\ncountry were rising as total rainfall events in a year had fallen\neven though the average rainfall in a year has not changed\nmuch, a direct consequence of climate change.",
+    "D": "The annual average rainfall has remained the same\nbecause the frequency of heavy downpours increased in the\npast two decades.",
+    "E": "The air quality in the region deteriorated because of dust\nstorms in western India, particularly Rajasthan."
+   },
+   "correctAnswer": "A",
+   "explanation": "Only statement (a) can be deduced from the given\nstatement as by burning the coal the\nconcentration of its particles is increased which lead to\nexcessive amount of air pollution. But for\nothers (b) and (e) can be assumed but cannot be deduced.\nWhile for (c) and (d) the amount of\naverage rainfall and its consistency in not directly given in the\nstatement."
+  },
+  {
+   "id": "2021-q37",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "In which direction is point H with respect to point Z?",
+   "options": {
+    "A": "#$",
+    "B": "@%",
+    "C": "@$",
+    "D": "#%",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (37-38): Study the following information\ncarefully and answer the questions given below.\nCondition 1: Z@I(15); O$M(5); R#O(17); M#I(12); H%R(17)\nCondition 2: D%I(25); E$G(13); G#D(12); E@H(17); J#F(5);\nJ$K(19); F%H(5)",
+   "explanation": "Point H is in south west direction with respect to point Z"
+  },
+  {
+   "id": "2021-q38",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "What is the total distance between point R and point\nD (from either of the side)?",
+   "options": {
+    "A": "80m",
+    "B": "79m",
+    "C": "85m",
+    "D": "91m",
+    "E": "82m"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (37-38): Study the following information\ncarefully and answer the questions given below.\nCondition 1: Z@I(15); O$M(5); R#O(17); M#I(12); H%R(17)\nCondition 2: D%I(25); E$G(13); G#D(12); E@H(17); J#F(5);\nJ$K(19); F%H(5)",
+   "explanation": "Total distance between point R and point D=79m"
+  },
+  {
+   "id": "2021-q39",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following sits third to the right of H’s\nhusband?",
+   "options": {
+    "A": "U’s wife",
+    "B": "The one who sits facing D",
+    "C": "N’s husband",
+    "D": "P",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (39-43): Study the following information\ncarefully and answer the questions given below.\nSix married couples sit at concentric circular table such that\nsix persons sit at inner circular table and the remaining six sit\nat outer circular table. Persons sit at inner table face outside\nand the persons sit at outer table face inside. Couples neither\nsit adjacent to each other nor sit facing each other.\nNote: Only the persons sit at the opposite tables face each\nother.\nO’s husband sits second to the right of N’s husband. P sits\nfacing D’s wife. P is an immediate neighbor of O’s husband. D\nsits second to the right of P and faces U’s wife. N is wife of B\nand sits second to the right of S. S faces outside. S is neither\nO’s husband nor D’s wife. O faces neither B nor P. O sits\nadjacent to S. T is married to U. T’ husband sits facing S. R and\nM sit at the same table. Neither R nor M sits adjacent to N. K\nis spouse of R and she sits immediate left of M’s wife. H is one\nof the persons. S is not husband of P.",
+   "explanation": "N’s husband (B) sits third to the right of H’s husband."
+  },
+  {
+   "id": "2021-q40",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "How many persons sit between O and T when\ncounted from the left of T?",
+   "options": {
+    "A": "One",
+    "B": "Two",
+    "C": "Three",
+    "D": "None",
+    "E": "Can’t be determined"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (39-43): Study the following information\ncarefully and answer the questions given below.\nSix married couples sit at concentric circular table such that\nsix persons sit at inner circular table and the remaining six sit\nat outer circular table. Persons sit at inner table face outside\nand the persons sit at outer table face inside. Couples neither\nsit adjacent to each other nor sit facing each other.\nNote: Only the persons sit at the opposite tables face each\nother.\nO’s husband sits second to the right of N’s husband. P sits\nfacing D’s wife. P is an immediate neighbor of O’s husband. D\nsits second to the right of P and faces U’s wife. N is wife of B\nand sits second to the right of S. S faces outside. S is neither\nO’s husband nor D’s wife. O faces neither B nor P. O sits\nadjacent to S. T is married to U. T’ husband sits facing S. R and\nM sit at the same table. Neither R nor M sits adjacent to N. K\nis spouse of R and she sits immediate left of M’s wife. H is one\nof the persons. S is not husband of P.",
+   "explanation": "One person sits between O and T when counted from the left\nof T."
+  },
+  {
+   "id": "2021-q41",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Which among the following statement(s) is/are\ntrue?",
+   "options": {
+    "A": "D sits faces B",
+    "B": "O sits at the outer table",
+    "C": "B sits adjacent to M’s wife",
+    "D": "P and S are married couple",
+    "E": "All are true"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (39-43): Study the following information\ncarefully and answer the questions given below.\nSix married couples sit at concentric circular table such that\nsix persons sit at inner circular table and the remaining six sit\nat outer circular table. Persons sit at inner table face outside\nand the persons sit at outer table face inside. Couples neither\nsit adjacent to each other nor sit facing each other.\nNote: Only the persons sit at the opposite tables face each\nother.\nO’s husband sits second to the right of N’s husband. P sits\nfacing D’s wife. P is an immediate neighbor of O’s husband. D\nsits second to the right of P and faces U’s wife. N is wife of B\nand sits second to the right of S. S faces outside. S is neither\nO’s husband nor D’s wife. O faces neither B nor P. O sits\nadjacent to S. T is married to U. T’ husband sits facing S. R and\nM sit at the same table. Neither R nor M sits adjacent to N. K\nis spouse of R and she sits immediate left of M’s wife. H is one\nof the persons. S is not husband of P.",
+   "explanation": "Only statement (d) is true."
+  },
+  {
+   "id": "2021-q42",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Four of the following five are alike in a certain way and\nthus form a group. Which among the following does not belong\nto the group?",
+   "options": {
+    "A": "P-S",
+    "B": "N-B",
+    "C": "T-U",
+    "D": "K-R",
+    "E": "H-O"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (39-43): Study the following information\ncarefully and answer the questions given below.\nSix married couples sit at concentric circular table such that\nsix persons sit at inner circular table and the remaining six sit\nat outer circular table. Persons sit at inner table face outside\nand the persons sit at outer table face inside. Couples neither\nsit adjacent to each other nor sit facing each other.\nNote: Only the persons sit at the opposite tables face each\nother.\nO’s husband sits second to the right of N’s husband. P sits\nfacing D’s wife. P is an immediate neighbor of O’s husband. D\nsits second to the right of P and faces U’s wife. N is wife of B\nand sits second to the right of S. S faces outside. S is neither\nO’s husband nor D’s wife. O faces neither B nor P. O sits\nadjacent to S. T is married to U. T’ husband sits facing S. R and\nM sit at the same table. Neither R nor M sits adjacent to N. K\nis spouse of R and she sits immediate left of M’s wife. H is one\nof the persons. S is not husband of P.",
+   "explanation": "Except the pair given in option (e) all the pairs are married\ncouples."
+  },
+  {
+   "id": "2021-q43",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Who among the following sits at the outer circular\ntable?",
+   "options": {
+    "A": "The one who sits adjacent to O",
+    "B": "The one who sits second to the right of D",
+    "C": "The one who is P’s spouse",
+    "D": "Both (b) and (c)",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (39-43): Study the following information\ncarefully and answer the questions given below.\nSix married couples sit at concentric circular table such that\nsix persons sit at inner circular table and the remaining six sit\nat outer circular table. Persons sit at inner table face outside\nand the persons sit at outer table face inside. Couples neither\nsit adjacent to each other nor sit facing each other.\nNote: Only the persons sit at the opposite tables face each\nother.\nO’s husband sits second to the right of N’s husband. P sits\nfacing D’s wife. P is an immediate neighbor of O’s husband. D\nsits second to the right of P and faces U’s wife. N is wife of B\nand sits second to the right of S. S faces outside. S is neither\nO’s husband nor D’s wife. O faces neither B nor P. O sits\nadjacent to S. T is married to U. T’ husband sits facing S. R and\nM sit at the same table. Neither R nor M sits adjacent to N. K\nis spouse of R and she sits immediate left of M’s wife. H is one\nof the persons. S is not husband of P.",
+   "explanation": "Theone who sits second to the right of D i.e. R sits at the outer\ncircular table."
+  },
+  {
+   "id": "2021-q44",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "Study the following information in which a\nstatement is followed by five conclusions, read carefully\nand answer the question below-\nOther than being an essential source of water for Indian\nagriculture, the monsoon plays a critical role in flushing out\npollutants over Asia. However, recently increased pollution —\nparticularly from coal burning — could potentially weaken\nthis ability of the monsoon.\nWhich of the following can be deduced from the given\nstatement?",
+   "options": {
+    "A": "The unusually high concentration of particulate matter in\nthe last few days in India clearly shows that air pollution is\nemerging as a big problem.",
+    "B": "As the climate gets warmer and frequency of rains\nreduces, such spurts in coarse particles making breathing\ndifficult will become a new normal and the government is not\nwaking up to the alarm.",
+    "C": "Both the periodicity and duration of dry spells in the\ncountry were rising as total rainfall events in a year had fallen\neven though the average rainfall in a year has not changed\nmuch, a direct consequence of climate change.",
+    "D": "The annual average rainfall has remained the same\nbecause the frequency of heavy downpours increased in the\npast two decades.",
+    "E": "The air quality in the region deteriorated because of dust\nstorms in western India, particularly Rajasthan."
+   },
+   "correctAnswer": "A",
+   "explanation": "Only statement (a) can be deduced from the given\nstatement as by burning the coal the concentration of its\nparticles is increased which lead to excessive amount of air\npollution. But for others (b) and (e) can be assumed but\ncannot be deduced. While for (c) and (d) the amount of\naverage rainfall and its consistency in not directly given in the\nstatement."
+  },
+  {
+   "id": "2021-q45",
+   "section": "Reasoning & Computer Aptitude",
+   "topic": "Reasoning",
+   "question": "In the questions given below, a statement is given,\nfollowed by two conclusions. You have to read the\nstatement and decide which of the given conclusions can\nbe drawn from the given statement.\nStatement:\nMore houses in city X have lifts in them as compared to the\nhouses in city Y.\nI. People of city X are too lazy.\nII. People of city X are richer than the people of city Y.",
+   "options": {
+    "A": "Only I",
+    "B": "Only II",
+    "C": "Both I and II",
+    "D": "Either I or II",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "explanation": "More lifts in city X than city Y could be due to the\ndifferences in the average heights of the buildings or the\ndifference in the total number of houses of the two cities. So,\nneither I nor II can be concluded from given statement."
+  },
+  {
+   "id": "2021-q46",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the distance between station X and Y?",
+   "options": {
+    "A": "215 km",
+    "B": "240 km",
+    "C": "250 km",
+    "D": "210 km",
+    "E": "235 km"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (46-48): Data given below about two trains A\nand B. Read the data carefully and answer the questions.\nTrain A: Train A starts from station X and after travelling 60\nkm train reduced its speed by 25% and train reached station\nY at 10 A.M.\nTrain B: Train B starts from station X at same time when train\nA starts and after travelling 90 km it reduced its speed by 25%\nand train B reached station Y at 9: 45 A.M.\nIf both trains travelled with their original speed, then they will\nreach station Y at 8.30 A.M."
+  },
+  {
+   "id": "2021-q47",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If speed of train C is 200% more than original speed\nof train A, then find time taken by train C to cover distance\nbetween station X to Y?",
+   "options": {
+    "A": "2 hour",
+    "B": "2.5 hour",
+    "C": "5 hour",
+    "D": "1 hour",
+    "E": "1.5 hour"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (46-48): Data given below about two trains A\nand B. Read the data carefully and answer the questions.\nTrain A: Train A starts from station X and after travelling 60\nkm train reduced its speed by 25% and train reached station\nY at 10 A.M.\nTrain B: Train B starts from station X at same time when train\nA starts and after travelling 90 km it reduced its speed by 25%\nand train B reached station Y at 9: 45 A.M.\nIf both trains travelled with their original speed, then they will\nreach station Y at 8.30 A.M."
+  },
+  {
+   "id": "2021-q48",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the sum of time taken by train A and train B to\ncover distance between station X & Y, if both trains cover\ntotal distance at original speed.",
+   "options": {
+    "A": "12.5 hour",
+    "B": "11 hour",
+    "C": "10 hour",
+    "D": "12 hour",
+    "E": "9 hour"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (46-48): Data given below about two trains A\nand B. Read the data carefully and answer the questions.\nTrain A: Train A starts from station X and after travelling 60\nkm train reduced its speed by 25% and train reached station\nY at 10 A.M.\nTrain B: Train B starts from station X at same time when train\nA starts and after travelling 90 km it reduced its speed by 25%\nand train B reached station Y at 9: 45 A.M.\nIf both trains travelled with their original speed, then they will\nreach station Y at 8.30 A.M."
+  },
+  {
+   "id": "2021-q49",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "In how many days, ten men can complete a work?\nI. Four men and six women can complete the same work in 20\ndays.\nII. Number of days taken by two men to complete a work is\nsame as number of days taken by three women for same work.",
+   "options": {
+    "A": "Neither statement (I) nor statement (II) by itself is\nsufficient to answer the question.",
+    "B": "Statement (II) alone is sufficient to answer the question\nbut statement (I) alone is not sufficient to answer the\nquestion.",
+    "C": "Either statement (I) or statement (II) by itself is sufficient\nto answer the question.",
+    "D": "Both the statements taken together are necessary to\nanswer the questions, but neither of the statements alone is\nsufficient to answer the question.",
+    "E": "Statement (I) alone is sufficient to answer the question but\nstatement (II) alone is not sufficient to answer the questions"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (49-51): Each of the question is followed by\ntwo statements I and II. You have to determine whether\nthe data given in statements are sufficient for answering\nthe questions. You should use the data and your\nknowledge of Mathematics to choose between possible\nanswers."
+  },
+  {
+   "id": "2021-q50",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the area of rectangle ABCD?\nI. Perimeter of rectangle ABCD is 4.5 times of its breadth.\nII. Difference between squares of adjacent pair of sides of\nrectangle ABCD is 5.4 times of its breadth.",
+   "options": {
+    "A": "Neither statement (I) nor statement (II) by itself is\nsufficient to answer the question.",
+    "B": "Statement (II) alone is sufficient to answer the question\nbut statement (I) alone is not sufficient to answer the\nquestion.",
+    "C": "Either statement (I) or statement (II) by itself is sufficient\nto answer the question.",
+    "D": "Both the statements taken together are necessary to\nanswer the questions, but neither of the statements alone is\nsufficient to answer the question.",
+    "E": "Statement (I) alone is sufficient to answer the question but\nstatement (II) alone is not sufficient to answer the questions"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (49-51): Each of the question is followed by\ntwo statements I and II. You have to determine whether\nthe data given in statements are sufficient for answering\nthe questions. You should use the data and your\nknowledge of Mathematics to choose between possible\nanswers."
+  },
+  {
+   "id": "2021-q51",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the cost price of watch?\nI. If shopkeeper markup the watch at Rs.360 above the cost\nprice and allows a discount of 10% on mark price, then he gets\na profit of 8%.\nII. If watch is sold on profit of 12%, then the difference\nbetween selling price and cost price of watch is Rs.216.",
+   "options": {
+    "A": "Neither statement (I) nor statement (II) by itself is\nsufficient to answer the question.",
+    "B": "Statement (II) alone is sufficient to answer the question\nbut statement (I) alone is not sufficient to answer the\nquestion.",
+    "C": "Either statement (I) or statement (II) by itself is sufficient\nto answer the question.",
+    "D": "Both the statements taken together are necessary to\nanswer the questions, but neither of the statements alone is\nsufficient to answer the question.",
+    "E": "Statement (I) alone is sufficient to answer the question but\nstatement (II) alone is not sufficient to answer the questions"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (49-51): Each of the question is followed by\ntwo statements I and II. You have to determine whether\nthe data given in statements are sufficient for answering\nthe questions. You should use the data and your\nknowledge of Mathematics to choose between possible\nanswers."
+  },
+  {
+   "id": "2021-q52",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Inequalities",
+   "question": "If p + q + r = 15 and p≠q≠r.\nQuantity I: If p, q & r are positive integers, then find the\nmaximum value of pqr.\nQuantity II: If p, q and r ≥ - 10, then maximum value of pqr.\nand choose the appropriate option",
+   "options": {
+    "A": "Quantity I > Quantity II",
+    "B": "Quantity I < Quantity II",
+    "C": "Quantity I ≥ Quantity II",
+    "D": "Quantity I ≤ Quantity II",
+    "E": "Quantity I = Quantity II or no relation"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (52-54): Each equation below contains a\nstatement followed by Quantity I and Quantity II. You\nhave to study the information along with question and\ncompare the value derived from Quantity I and Quantity\nII, give the answer."
+  },
+  {
+   "id": "2021-q54",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Quantity I: A boat running in downstream covers a\ndistance of 20 km in four hours, while for covering the same\ndistance upstream it takes five hours. Find the speed (in\nkm/hr) of boat in still water.\nQuantity II: A boat can cover a distance of 48 km in three\nhours in still water. If speed of stream is 4 km/hr, then find\nthe difference between time taken by boat to cover the same\ndistance in upstream and that in still water.\nand choose the appropriate option",
+   "options": {
+    "A": "Quantity I > Quantity II",
+    "B": "Quantity I < Quantity II",
+    "C": "Quantity I ≥ Quantity II",
+    "D": "Quantity I ≤ Quantity II",
+    "E": "Quantity I = Quantity II or no relation"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (52-54): Each equation below contains a\nstatement followed by Quantity I and Quantity II. You\nhave to study the information along with question and\ncompare the value derived from Quantity I and Quantity\nII, give the answer."
+  },
+  {
+   "id": "2021-q55",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find total number of existing members in company\nY?",
+   "options": {
+    "A": "36",
+    "B": "24",
+    "C": "70",
+    "D": "64",
+    "E": "30"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (55-59): There are two companies X and Y.\nBoth companies consisting three groups i.e., HR,\nMarketing and Finance. Read the information given\nbelow and answer the questions.\nCompany X: There are 64 members. If two new members are\nadded in each group, then the ratio of total (existing + new)\nmembers in HR & Marketing group to that in Finance group\nbecomes 4 : 3.\nCompany Y: Total number of existing members in HR group\nis six and no new members is added in this particular group.\nTotal number of existing members in Finance group is 10.\nAlso given,\n(i) Total number of (new + existing) members in Finance\ngroup of company Y is half of the number of total (new +\nexisting) members in Marketing group of company X.\n(ii) New members added in Finance group in company Y is\nhalf of the number of new members added in Marketing group\nof same company.\n(iii) Total number of members (new + existing) in Marketing\ngroup in company X is six more than that in company Y.\n(iv) Total number of members (exiting + new) in HR group in\ncompany X and Finance group in company Y is equal to 28."
+  },
+  {
+   "id": "2021-q56",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the ratio of total (new + existing) members of\ncompany X and company Y?",
+   "options": {
+    "A": "35 :19",
+    "B": "31 :18",
+    "C": "35 :18",
+    "D": "36 :19",
+    "E": "35 :17"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (55-59): There are two companies X and Y.\nBoth companies consisting three groups i.e., HR,\nMarketing and Finance. Read the information given\nbelow and answer the questions.\nCompany X: There are 64 members. If two new members are\nadded in each group, then the ratio of total (existing + new)\nmembers in HR & Marketing group to that in Finance group\nbecomes 4 : 3.\nCompany Y: Total number of existing members in HR group\nis six and no new members is added in this particular group.\nTotal number of existing members in Finance group is 10.\nAlso given,\n(i) Total number of (new + existing) members in Finance\ngroup of company Y is half of the number of total (new +\nexisting) members in Marketing group of company X.\n(ii) New members added in Finance group in company Y is\nhalf of the number of new members added in Marketing group\nof same company.\n(iii) Total number of members (new + existing) in Marketing\ngroup in company X is six more than that in company Y.\n(iv) Total number of members (exiting + new) in HR group in\ncompany X and Finance group in company Y is equal to 28."
+  },
+  {
+   "id": "2021-q57",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If five members from total (new + existing) members\nof HR group of company X are transferred to company Y,\nthen find total (new + existing) number of members in\ncompany Y?",
+   "options": {
+    "A": "44",
+    "B": "41",
+    "C": "47",
+    "D": "49",
+    "E": "42"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (55-59): There are two companies X and Y.\nBoth companies consisting three groups i.e., HR,\nMarketing and Finance. Read the information given\nbelow and answer the questions.\nCompany X: There are 64 members. If two new members are\nadded in each group, then the ratio of total (existing + new)\nmembers in HR & Marketing group to that in Finance group\nbecomes 4 : 3.\nCompany Y: Total number of existing members in HR group\nis six and no new members is added in this particular group.\nTotal number of existing members in Finance group is 10.\nAlso given,\n(i) Total number of (new + existing) members in Finance\ngroup of company Y is half of the number of total (new +\nexisting) members in Marketing group of company X.\n(ii) New members added in Finance group in company Y is\nhalf of the number of new members added in Marketing group\nof same company.\n(iii) Total number of members (new + existing) in Marketing\ngroup in company X is six more than that in company Y.\n(iv) Total number of members (exiting + new) in HR group in\ncompany X and Finance group in company Y is equal to 28."
+  },
+  {
+   "id": "2021-q58",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Total number of existing members in HR and\nMarketing in both companies are what percent (approx.)\nmore than total (new + existing) members in company Y?",
+   "options": {
+    "A": "57%",
+    "B": "61%",
+    "C": "71%",
+    "D": "51%",
+    "E": "49%"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (55-59): There are two companies X and Y.\nBoth companies consisting three groups i.e., HR,\nMarketing and Finance. Read the information given\nbelow and answer the questions.\nCompany X: There are 64 members. If two new members are\nadded in each group, then the ratio of total (existing + new)\nmembers in HR & Marketing group to that in Finance group\nbecomes 4 : 3.\nCompany Y: Total number of existing members in HR group\nis six and no new members is added in this particular group.\nTotal number of existing members in Finance group is 10.\nAlso given,\n(i) Total number of (new + existing) members in Finance\ngroup of company Y is half of the number of total (new +\nexisting) members in Marketing group of company X.\n(ii) New members added in Finance group in company Y is\nhalf of the number of new members added in Marketing group\nof same company.\n(iii) Total number of members (new + existing) in Marketing\ngroup in company X is six more than that in company Y.\n(iv) Total number of members (exiting + new) in HR group in\ncompany X and Finance group in company Y is equal to 28."
+  },
+  {
+   "id": "2021-q59",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If total (new + existing) members in company Z in all\nthree (HR, Marketing and Finance) groups are seven\nmore than average of total (new + existing) members in X\nand Y and ratio of total (new + existing) members in HR,\nMarketing and Finance of company Z is 5 : 6 : 4\nrespectively, then find the difference between total (new\n+ existing) members in Marketing and Finance?",
+   "options": {
+    "A": "10",
+    "B": "12",
+    "C": "6",
+    "D": "4",
+    "E": "8"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (55-59): There are two companies X and Y.\nBoth companies consisting three groups i.e., HR,\nMarketing and Finance. Read the information given\nbelow and answer the questions.\nCompany X: There are 64 members. If two new members are\nadded in each group, then the ratio of total (existing + new)\nmembers in HR & Marketing group to that in Finance group\nbecomes 4 : 3.\nCompany Y: Total number of existing members in HR group\nis six and no new members is added in this particular group.\nTotal number of existing members in Finance group is 10.\nAlso given,\n(i) Total number of (new + existing) members in Finance\ngroup of company Y is half of the number of total (new +\nexisting) members in Marketing group of company X.\n(ii) New members added in Finance group in company Y is\nhalf of the number of new members added in Marketing group\nof same company.\n(iii) Total number of members (new + existing) in Marketing\ngroup in company X is six more than that in company Y.\n(iv) Total number of members (exiting + new) in HR group in\ncompany X and Finance group in company Y is equal to 28."
+  },
+  {
+   "id": "2021-q61",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Find the value of ‘b’?",
+   "options": {
+    "A": "3",
+    "B": "2",
+    "C": "4",
+    "D": "5",
+    "E": "cannot be determined"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (60-61): Read the both equations I & II and\nanswer the following questions.",
+   "explanation": "We have ratio of b to a but we have not exact value of b so,\ncannot be determined"
+  },
+  {
+   "id": "2021-q68",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "A worked for one hour then he took rest for next 15\nminutes. In similar pattern, he completed his entire\nduration of work. Find the net efficiency (In unit/hour) of\nA?",
+   "options": {
+    "A": "22/5",
+    "B": "25/4",
+    "C": "29/7",
+    "D": "21/4",
+    "E": "15/4"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (68-70): Table given below about work done\nby three people (A, B & C). Read the table carefully and\nanswer the questions."
+  },
+  {
+   "id": "2021-q69",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If B works with 60% more than his minimum\nefficiency, then find the total time of rest of B in his entire\nduration of work?",
+   "options": {
+    "A": "4.2 hour",
+    "B": "4.4 hour",
+    "C": "4.8 hour",
+    "D": "4.5 hour",
+    "E": "4.7 hour"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (68-70): Table given below about work done\nby three people (A, B & C). Read the table carefully and\nanswer the questions."
+  },
+  {
+   "id": "2021-q70",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If C works for one hour and then rests for next 15\nminutes. In similar manner, he completes his entire\nduration of work. If efficiency of C is 20% more than the\naverage of minimum efficiency of A and B, then find total\nwork done by C (in units)?",
+   "options": {
+    "A": "72 units",
+    "B": "74 units",
+    "C": "75 units",
+    "D": "79 units",
+    "E": "78 units"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (68-70): Table given below about work done\nby three people (A, B & C). Read the table carefully and\nanswer the questions."
+  },
+  {
+   "id": "2021-q72",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "If double the value of",
+   "options": {
+    "A": "82",
+    "B": "84",
+    "C": "86",
+    "D": "88",
+    "E": "80"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (71-72): Calculate the value of (a) and (b) and\nanswer the questions given below:"
+  },
+  {
+   "id": "2021-q74",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Rate at which P invested in scheme C follows the\nequation and the interest earned by\nher in scheme A is 160% of amount invested by Q in\nscheme B. Find the amount received by P from scheme C?",
+   "options": {
+    "A": "Rs. 32000",
+    "B": "Rs. 34000",
+    "C": "Rs. 32500",
+    "D": "Rs. 35000",
+    "E": "Rs. 31200"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (73-74): Read the table carefully and answer\nthe questions carefully.\nNote: (i) If time > rate of interest, then simple interest should\nbe considered in any scheme.\n(ii) If time < rate of interest, then compound interest should\nbe considered in any scheme.\n(iii) Some values are missing; you have to calculate according\nto the questions.\n(iv) P and Q are two friends and they invested their sum in\nscheme A and scheme B respectively. Q invested Rs.15000\nand sum invested and profit earned by A is same.\n(v) P also invested some money in scheme C on simple\ninterest and interest earned by her is same as profit earned by\nscheme A.\n(vi) Take positive value of equations for time and rate of\ninterest.\n(vii) Rate in scheme C is greater that rate of interest in scheme\nA."
+  },
+  {
+   "id": "2021-q75",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "X was born three years after the marriage of Y and Z,\nwhile Y is three years younger than Z. At present X is 20\nyears younger than Y and three years hence, the ratio of\nthe age of Z to that of Y will be 11 : 10. Find how many\nyears ago Y and Z married from present?",
+   "options": {
+    "A": "10 years",
+    "B": "7 years",
+    "C": "13 years",
+    "D": "8 years",
+    "E": "6 years"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2021-q76",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "A vessel contains 1000 liters of acid A and 500 liters\nof acid B. x liters of mixture is taken out from the vessel\nand y liter of acid B is added to the mixture. After\nthat z liters of mixture are again taken out of the mixture.\nFind what should be the possible values of the x, y and\nz respectively so that the quantity of acid A and acid B in\nthe final mixture becomes equal?",
+   "options": {
+    "A": "300,400,200",
+    "B": "100,500,300",
+    "C": "200,500,100",
+    "D": "100,200,700",
+    "E": "500,400,300"
+   },
+   "correctAnswer": "A"
+  },
+  {
+   "id": "2021-q77",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "A man daily works for T hours and earns Rs P per\nhour. For each hour he works in excess of T hours, he is\npaid two times of his original rate. One day he works for\nN hours and the amount he is paid on that day is Rs 1200\nmore than his daily amount. If P is either 100 or 150, then\nwhat will be possible values of N and T.\n(i)12,8\n(ii)10,4\n(iii)9,5\n(iv)13,7\n(v)17,13",
+   "options": {
+    "A": "Only (i) and (iii)",
+    "B": "Only (ii)and (iv)",
+    "C": "Only (ii) and (v)",
+    "D": "Only (i),(iii) and (v)",
+    "E": "All of the above"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2021-q78",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "Rs. x is invested in a scheme ‘A’ at CI of ‘r’% per\nannum compounded annually for ‘t’ years and same\namount is invested in another scheme B at CI of ‘p’% per\nannum compounded half-yearly for ‘t’ years. If the\ninterest earned from both schemes is equal, then which\nof the following can be the value of ‘r’ and ‘p’ (Given both\n‘r’ and ‘p’ are integers?\n(i) 20,24\n(ii) 24,30\n(iii) 44,40\n(iv) 21,20\n(v) 12,16",
+   "options": {
+    "A": "Only (ii) and (iv)",
+    "B": "Only (i),(ii)and (iv)",
+    "C": "Only (ii) and (iii)",
+    "D": "Only (iii) and (iv)",
+    "E": "Only (i),(ii) and (v)"
+   },
+   "correctAnswer": "D"
+  },
+  {
+   "id": "2021-q79",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "There are two offices P and Q. In office P, there are 5\nmales and ‘n’ females and in office Q. there are ‘n’ males\nand 8 females. If one employee is chosen at random from\nany office, then the probability that it is a female is 5/9.\nWhich of the following can be the value of ‘n’?\nI. 10\nII. 4\nIII. 3\nIV. 5\nV. 6",
+   "options": {
+    "A": "Only I",
+    "B": "Only V",
+    "C": "Both I and IV",
+    "D": "Both II and III",
+    "E": "Both I and II"
+   },
+   "correctAnswer": "E"
+  },
+  {
+   "id": "2021-q80",
+   "section": "Data Analysis & Interpretation",
+   "topic": "Data Interpretation",
+   "question": "One liter of a% of milk is mixed with three liters of\nb% of milk to give 60% of milk and a > b. Find how many\ninteger values ‘a’ can take (a is multiple of 9).",
+   "options": {
+    "A": "7",
+    "B": "5",
+    "C": "6",
+    "D": "3",
+    "E": "9"
+   },
+   "correctAnswer": "B"
+  },
+  {
+   "id": "2021-q81",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "According to new research by Gates Foundation,\nwhat has been the daily routine of men and women in\nIndia?",
+   "options": {
+    "A": "In India, women have reported more unpaid work at\nhome.",
+    "B": "In India, men spend more time doing housework to assist\nwomen.",
+    "C": "In India, women reported spending less time on a paid job.",
+    "D": "Only (a) and (c)",
+    "E": "All of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (81-87): Read the following passage and\nanswer the questions given below. Some words are\nhighlighted to help you answer some of the questions.\nNew research by Gates Foundation and International\nDevelopment Research Center, published on International\nWomen’s Day, has revealed the magnitude of the unpaid care\nburden that women across the world bear and which has only\ngotten worse since the start of the Covid-19 pandemic. It has\nbeen found that women across the world are spending 30\nhours per week exclusively on childcare - almost a second full-\ntime job. In India, both women and men reported an increase\nin unpaid work at home and a decrease in time spent on paid\nwork, but that extra time translated to more rest for men and\nmore time spent on chores for women. This research report\ncame after two other childcare reports launched earlier in\nMarch, both by the World Bank, on the importance of\ninvesting in childcare to build human capital, and an update\non how laws and regulations ___________(I)___________ women’s\neconomic inclusion, including childcare.\nThis new research was produced in partnership with the\nInternational Development Research Centre (IDRC), the\nGrowth and Economic Opportunities for Women (GrOW) East\nAfrica initiative, and the Bill & Melinda Gates Foundation. It\nhad a specific focus on supporting women in low- and middle-\nincome countries. At the beginning of the research, we\nchallenged ourselves to think if the childcare issue is a high-\nincome country problem or a global problem. One of the\nhypotheses I had in my mind was that high-income countries\ntend to have nuclear families and may find childcare more\npronounced as an issue. But what the report shows is that this\nis a universal problem. Describing the fallout from the closure\nof childcare centers in low-income settlements, “this has three\neffects: first, the women who were sending those children to\nthe childcare centers have difficulty in working; second, the\nwomen from childcare centers have lost their jobs; and third,\nchildcare burden shifts to adolescent girls. The last effect is\nparticularly worrying as this will have long-term effects for\nthis generation.”\nThe shift of the burden to adolescent girls is worrying as they\nalready shoulder a disproportionate amount of care burden\ncompared to their male counterparts, in many low- and\nmiddle-income countries. I feel that a lot of the global\nconversations on childcare have been focused on high-income\ncountries, but this is equally a priority for low- and middle-\nincome countries. “It is surprising how little attention\nchildcare has received over the years. The pandemic has laid\nbare the fissures and fractures in our society, which has been\norganized on the backs of women and women’s unpaid work.\nWith everybody around the world now thinking about how to\nstimulate the economy, women need to be central to\neconomic recovery plans and progress.",
+   "explanation": "Among the given options, only (a) and (c) are correct with\nreference to the context of the given questions. While option\n(b) is incoherent because, for men, the extra time meant more\nrest, for women, it meant more time spent on housework.\nRefer to the fifth line of the first paragraph, “In India, both\nwomen and men reported an increase in unpaid work at home\nand a decrease in time spent on paid work, but that extra time\ntranslated to more rest for men and more time spent on\nchores for women.”"
+  },
+  {
+   "id": "2021-q82",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why did the author believe that childcare would be\nmore of a problem in high-income countries?",
+   "options": {
+    "A": "Because of the consequences of the closing of low-income\nsettlement childcare services.",
+    "B": "Because he felt that high-income countries may have\nchildcare issues due to nuclear families.",
+    "C": "Because high-income countries do not devote a significant\namount of resources to it.",
+    "D": "Only (b) and (c)",
+    "E": "Only (a) and (c)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (81-87): Read the following passage and\nanswer the questions given below. Some words are\nhighlighted to help you answer some of the questions.\nNew research by Gates Foundation and International\nDevelopment Research Center, published on International\nWomen’s Day, has revealed the magnitude of the unpaid care\nburden that women across the world bear and which has only\ngotten worse since the start of the Covid-19 pandemic. It has\nbeen found that women across the world are spending 30\nhours per week exclusively on childcare - almost a second full-\ntime job. In India, both women and men reported an increase\nin unpaid work at home and a decrease in time spent on paid\nwork, but that extra time translated to more rest for men and\nmore time spent on chores for women. This research report\ncame after two other childcare reports launched earlier in\nMarch, both by the World Bank, on the importance of\ninvesting in childcare to build human capital, and an update\non how laws and regulations ___________(I)___________ women’s\neconomic inclusion, including childcare.\nThis new research was produced in partnership with the\nInternational Development Research Centre (IDRC), the\nGrowth and Economic Opportunities for Women (GrOW) East\nAfrica initiative, and the Bill & Melinda Gates Foundation. It\nhad a specific focus on supporting women in low- and middle-\nincome countries. At the beginning of the research, we\nchallenged ourselves to think if the childcare issue is a high-\nincome country problem or a global problem. One of the\nhypotheses I had in my mind was that high-income countries\ntend to have nuclear families and may find childcare more\npronounced as an issue. But what the report shows is that this\nis a universal problem. Describing the fallout from the closure\nof childcare centers in low-income settlements, “this has three\neffects: first, the women who were sending those children to\nthe childcare centers have difficulty in working; second, the\nwomen from childcare centers have lost their jobs; and third,\nchildcare burden shifts to adolescent girls. The last effect is\nparticularly worrying as this will have long-term effects for\nthis generation.”\nThe shift of the burden to adolescent girls is worrying as they\nalready shoulder a disproportionate amount of care burden\ncompared to their male counterparts, in many low- and\nmiddle-income countries. I feel that a lot of the global\nconversations on childcare have been focused on high-income\ncountries, but this is equally a priority for low- and middle-\nincome countries. “It is surprising how little attention\nchildcare has received over the years. The pandemic has laid\nbare the fissures and fractures in our society, which has been\norganized on the backs of women and women’s unpaid work.\nWith everybody around the world now thinking about how to\nstimulate the economy, women need to be central to\neconomic recovery plans and progress.",
+   "explanation": "Among the given options, only statement (b) is correct\nwith reference to the context of the given question. Refer to\nthe fifth line of the second paragraph, “One of the hypotheses\nI had in my mind was that high-income countries tend to have\nnuclear families and may find childcare more pronounced as\nan issue.”"
+  },
+  {
+   "id": "2021-q83",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Which of the following statements is/are correct\nbased on the information provided in the given passage?\n(i) The burden of childcare shifting to adolescent girls is\nconcerning.\n(ii) Over the years, child care has received relatively little\nattention.\n(iii) Adolescent girls bear a hugely disproportionate burden\nof care.",
+   "options": {
+    "A": "Only (i) and (iii)",
+    "B": "Only (ii)",
+    "C": "Only (i) and (ii)",
+    "D": "Only (iii)",
+    "E": "All of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (81-87): Read the following passage and\nanswer the questions given below. Some words are\nhighlighted to help you answer some of the questions.\nNew research by Gates Foundation and International\nDevelopment Research Center, published on International\nWomen’s Day, has revealed the magnitude of the unpaid care\nburden that women across the world bear and which has only\ngotten worse since the start of the Covid-19 pandemic. It has\nbeen found that women across the world are spending 30\nhours per week exclusively on childcare - almost a second full-\ntime job. In India, both women and men reported an increase\nin unpaid work at home and a decrease in time spent on paid\nwork, but that extra time translated to more rest for men and\nmore time spent on chores for women. This research report\ncame after two other childcare reports launched earlier in\nMarch, both by the World Bank, on the importance of\ninvesting in childcare to build human capital, and an update\non how laws and regulations ___________(I)___________ women’s\neconomic inclusion, including childcare.\nThis new research was produced in partnership with the\nInternational Development Research Centre (IDRC), the\nGrowth and Economic Opportunities for Women (GrOW) East\nAfrica initiative, and the Bill & Melinda Gates Foundation. It\nhad a specific focus on supporting women in low- and middle-\nincome countries. At the beginning of the research, we\nchallenged ourselves to think if the childcare issue is a high-\nincome country problem or a global problem. One of the\nhypotheses I had in my mind was that high-income countries\ntend to have nuclear families and may find childcare more\npronounced as an issue. But what the report shows is that this\nis a universal problem. Describing the fallout from the closure\nof childcare centers in low-income settlements, “this has three\neffects: first, the women who were sending those children to\nthe childcare centers have difficulty in working; second, the\nwomen from childcare centers have lost their jobs; and third,\nchildcare burden shifts to adolescent girls. The last effect is\nparticularly worrying as this will have long-term effects for\nthis generation.”\nThe shift of the burden to adolescent girls is worrying as they\nalready shoulder a disproportionate amount of care burden\ncompared to their male counterparts, in many low- and\nmiddle-income countries. I feel that a lot of the global\nconversations on childcare have been focused on high-income\ncountries, but this is equally a priority for low- and middle-\nincome countries. “It is surprising how little attention\nchildcare has received over the years. The pandemic has laid\nbare the fissures and fractures in our society, which has been\norganized on the backs of women and women’s unpaid work.\nWith everybody around the world now thinking about how to\nstimulate the economy, women need to be central to\neconomic recovery plans and progress.",
+   "explanation": "On referring to the third paragraph thoroughly, we can\ninfer that all of the given statements are correct based on the\ninformation provided."
+  },
+  {
+   "id": "2021-q84",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate synonym of the word\n‘MAGNITUDE’, as highlighted in the given passage.",
+   "options": {
+    "A": "enormity",
+    "B": "dimension",
+    "C": "expanse",
+    "D": "vastness",
+    "E": "All of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (81-87): Read the following passage and\nanswer the questions given below. Some words are\nhighlighted to help you answer some of the questions.\nNew research by Gates Foundation and International\nDevelopment Research Center, published on International\nWomen’s Day, has revealed the magnitude of the unpaid care\nburden that women across the world bear and which has only\ngotten worse since the start of the Covid-19 pandemic. It has\nbeen found that women across the world are spending 30\nhours per week exclusively on childcare - almost a second full-\ntime job. In India, both women and men reported an increase\nin unpaid work at home and a decrease in time spent on paid\nwork, but that extra time translated to more rest for men and\nmore time spent on chores for women. This research report\ncame after two other childcare reports launched earlier in\nMarch, both by the World Bank, on the importance of\ninvesting in childcare to build human capital, and an update\non how laws and regulations ___________(I)___________ women’s\neconomic inclusion, including childcare.\nThis new research was produced in partnership with the\nInternational Development Research Centre (IDRC), the\nGrowth and Economic Opportunities for Women (GrOW) East\nAfrica initiative, and the Bill & Melinda Gates Foundation. It\nhad a specific focus on supporting women in low- and middle-\nincome countries. At the beginning of the research, we\nchallenged ourselves to think if the childcare issue is a high-\nincome country problem or a global problem. One of the\nhypotheses I had in my mind was that high-income countries\ntend to have nuclear families and may find childcare more\npronounced as an issue. But what the report shows is that this\nis a universal problem. Describing the fallout from the closure\nof childcare centers in low-income settlements, “this has three\neffects: first, the women who were sending those children to\nthe childcare centers have difficulty in working; second, the\nwomen from childcare centers have lost their jobs; and third,\nchildcare burden shifts to adolescent girls. The last effect is\nparticularly worrying as this will have long-term effects for\nthis generation.”\nThe shift of the burden to adolescent girls is worrying as they\nalready shoulder a disproportionate amount of care burden\ncompared to their male counterparts, in many low- and\nmiddle-income countries. I feel that a lot of the global\nconversations on childcare have been focused on high-income\ncountries, but this is equally a priority for low- and middle-\nincome countries. “It is surprising how little attention\nchildcare has received over the years. The pandemic has laid\nbare the fissures and fractures in our society, which has been\norganized on the backs of women and women’s unpaid work.\nWith everybody around the world now thinking about how to\nstimulate the economy, women need to be central to\neconomic recovery plans and progress.",
+   "explanation": "Here, “magnitude” means the great size or extent of\nsomething.\n(a) enormity- the great or extreme scale, seriousness, or\nextent of something.\n(b) dimension- a measurable extent of a particular kind, such\nas length.\n(c) expanse- the distance to which something expands or can\nbe expanded.\n(d) vastness- very great extent or size; immensity."
+  },
+  {
+   "id": "2021-q85",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate word from the\nfollowing options to fill in the blank (I), as highlighted in\nthe given passage.",
+   "options": {
+    "A": "conserve",
+    "B": "detriment",
+    "C": "influence",
+    "D": "pragmatic",
+    "E": "dissenting"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (81-87): Read the following passage and\nanswer the questions given below. Some words are\nhighlighted to help you answer some of the questions.\nNew research by Gates Foundation and International\nDevelopment Research Center, published on International\nWomen’s Day, has revealed the magnitude of the unpaid care\nburden that women across the world bear and which has only\ngotten worse since the start of the Covid-19 pandemic. It has\nbeen found that women across the world are spending 30\nhours per week exclusively on childcare - almost a second full-\ntime job. In India, both women and men reported an increase\nin unpaid work at home and a decrease in time spent on paid\nwork, but that extra time translated to more rest for men and\nmore time spent on chores for women. This research report\ncame after two other childcare reports launched earlier in\nMarch, both by the World Bank, on the importance of\ninvesting in childcare to build human capital, and an update\non how laws and regulations ___________(I)___________ women’s\neconomic inclusion, including childcare.\nThis new research was produced in partnership with the\nInternational Development Research Centre (IDRC), the\nGrowth and Economic Opportunities for Women (GrOW) East\nAfrica initiative, and the Bill & Melinda Gates Foundation. It\nhad a specific focus on supporting women in low- and middle-\nincome countries. At the beginning of the research, we\nchallenged ourselves to think if the childcare issue is a high-\nincome country problem or a global problem. One of the\nhypotheses I had in my mind was that high-income countries\ntend to have nuclear families and may find childcare more\npronounced as an issue. But what the report shows is that this\nis a universal problem. Describing the fallout from the closure\nof childcare centers in low-income settlements, “this has three\neffects: first, the women who were sending those children to\nthe childcare centers have difficulty in working; second, the\nwomen from childcare centers have lost their jobs; and third,\nchildcare burden shifts to adolescent girls. The last effect is\nparticularly worrying as this will have long-term effects for\nthis generation.”\nThe shift of the burden to adolescent girls is worrying as they\nalready shoulder a disproportionate amount of care burden\ncompared to their male counterparts, in many low- and\nmiddle-income countries. I feel that a lot of the global\nconversations on childcare have been focused on high-income\ncountries, but this is equally a priority for low- and middle-\nincome countries. “It is surprising how little attention\nchildcare has received over the years. The pandemic has laid\nbare the fissures and fractures in our society, which has been\norganized on the backs of women and women’s unpaid work.\nWith everybody around the world now thinking about how to\nstimulate the economy, women need to be central to\neconomic recovery plans and progress.",
+   "explanation": "The concerned sentence states that the study followed\ntwo additional World Bank papers on the importance of\ninvesting in childcare to build human capital and an update on\nhow laws and regulations influence women's economic\ninclusion, including childcare. Thus, we can infer that\n“influence” is the most appropriate word to fill in the given\nblank.\n(a) conserve- protect from harm or destruction.\n(b) detriment- the state of being harmed or damaged.\n(c) influence- the power of causing an effect in indirect ways.\n(d) pragmatic- dealing with things sensibly and realistically.\n(e) dissenting- holding or expressing opinions that are at\nvariance."
+  },
+  {
+   "id": "2021-q86",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Why does the author conclude that shifting the\nresponsibility of childcare to adolescent girls will have a\nnegative impact?",
+   "options": {
+    "A": "Because adolescent girls have difficulty in sending\nchildren to childcare facilities.",
+    "B": "Because the women in childcare centers have lost their\njobs and are in a difficult spot.",
+    "C": "Because adolescent girls already bear a greater share of\nthe caregiving burden than boys.",
+    "D": "Only (a) and (b)",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (81-87): Read the following passage and\nanswer the questions given below. Some words are\nhighlighted to help you answer some of the questions.\nNew research by Gates Foundation and International\nDevelopment Research Center, published on International\nWomen’s Day, has revealed the magnitude of the unpaid care\nburden that women across the world bear and which has only\ngotten worse since the start of the Covid-19 pandemic. It has\nbeen found that women across the world are spending 30\nhours per week exclusively on childcare - almost a second full-\ntime job. In India, both women and men reported an increase\nin unpaid work at home and a decrease in time spent on paid\nwork, but that extra time translated to more rest for men and\nmore time spent on chores for women. This research report\ncame after two other childcare reports launched earlier in\nMarch, both by the World Bank, on the importance of\ninvesting in childcare to build human capital, and an update\non how laws and regulations ___________(I)___________ women’s\neconomic inclusion, including childcare.\nThis new research was produced in partnership with the\nInternational Development Research Centre (IDRC), the\nGrowth and Economic Opportunities for Women (GrOW) East\nAfrica initiative, and the Bill & Melinda Gates Foundation. It\nhad a specific focus on supporting women in low- and middle-\nincome countries. At the beginning of the research, we\nchallenged ourselves to think if the childcare issue is a high-\nincome country problem or a global problem. One of the\nhypotheses I had in my mind was that high-income countries\ntend to have nuclear families and may find childcare more\npronounced as an issue. But what the report shows is that this\nis a universal problem. Describing the fallout from the closure\nof childcare centers in low-income settlements, “this has three\neffects: first, the women who were sending those children to\nthe childcare centers have difficulty in working; second, the\nwomen from childcare centers have lost their jobs; and third,\nchildcare burden shifts to adolescent girls. The last effect is\nparticularly worrying as this will have long-term effects for\nthis generation.”\nThe shift of the burden to adolescent girls is worrying as they\nalready shoulder a disproportionate amount of care burden\ncompared to their male counterparts, in many low- and\nmiddle-income countries. I feel that a lot of the global\nconversations on childcare have been focused on high-income\ncountries, but this is equally a priority for low- and middle-\nincome countries. “It is surprising how little attention\nchildcare has received over the years. The pandemic has laid\nbare the fissures and fractures in our society, which has been\norganized on the backs of women and women’s unpaid work.\nWith everybody around the world now thinking about how to\nstimulate the economy, women need to be central to\neconomic recovery plans and progress.",
+   "explanation": "On reading the starting lines of the third paragraph, we\ncan infer that only statement (c) is correct with reference to\nthe context of the given question. Refer to the starting lines of\nthe third paragraph, “The shift of the burden to adolescent\ngirls is worrying as they already shoulder a disproportionate\namount of care burden compared to their male counterparts,\nin many low- and middle-income countries.”"
+  },
+  {
+   "id": "2021-q87",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate antonym of the word\n‘STIMULATE’, as highlighted in the given passage.",
+   "options": {
+    "A": "animate",
+    "B": "sedative",
+    "C": "bracing",
+    "D": "trigger",
+    "E": "provoke"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (81-87): Read the following passage and\nanswer the questions given below. Some words are\nhighlighted to help you answer some of the questions.\nNew research by Gates Foundation and International\nDevelopment Research Center, published on International\nWomen’s Day, has revealed the magnitude of the unpaid care\nburden that women across the world bear and which has only\ngotten worse since the start of the Covid-19 pandemic. It has\nbeen found that women across the world are spending 30\nhours per week exclusively on childcare - almost a second full-\ntime job. In India, both women and men reported an increase\nin unpaid work at home and a decrease in time spent on paid\nwork, but that extra time translated to more rest for men and\nmore time spent on chores for women. This research report\ncame after two other childcare reports launched earlier in\nMarch, both by the World Bank, on the importance of\ninvesting in childcare to build human capital, and an update\non how laws and regulations ___________(I)___________ women’s\neconomic inclusion, including childcare.\nThis new research was produced in partnership with the\nInternational Development Research Centre (IDRC), the\nGrowth and Economic Opportunities for Women (GrOW) East\nAfrica initiative, and the Bill & Melinda Gates Foundation. It\nhad a specific focus on supporting women in low- and middle-\nincome countries. At the beginning of the research, we\nchallenged ourselves to think if the childcare issue is a high-\nincome country problem or a global problem. One of the\nhypotheses I had in my mind was that high-income countries\ntend to have nuclear families and may find childcare more\npronounced as an issue. But what the report shows is that this\nis a universal problem. Describing the fallout from the closure\nof childcare centers in low-income settlements, “this has three\neffects: first, the women who were sending those children to\nthe childcare centers have difficulty in working; second, the\nwomen from childcare centers have lost their jobs; and third,\nchildcare burden shifts to adolescent girls. The last effect is\nparticularly worrying as this will have long-term effects for\nthis generation.”\nThe shift of the burden to adolescent girls is worrying as they\nalready shoulder a disproportionate amount of care burden\ncompared to their male counterparts, in many low- and\nmiddle-income countries. I feel that a lot of the global\nconversations on childcare have been focused on high-income\ncountries, but this is equally a priority for low- and middle-\nincome countries. “It is surprising how little attention\nchildcare has received over the years. The pandemic has laid\nbare the fissures and fractures in our society, which has been\norganized on the backs of women and women’s unpaid work.\nWith everybody around the world now thinking about how to\nstimulate the economy, women need to be central to\neconomic recovery plans and progress.",
+   "explanation": "Here, “stimulate” means to encourage or arouse interest\nor enthusiasm.\n(a) animate- alive or having a life.\n(b) sedative- having a soothing or calming effect.\n(c) bracing- fresh and invigorating.\n(d) trigger- cause (a device) to function.\n(e) provoke- stimulate or give rise to a reaction or emotion."
+  },
+  {
+   "id": "2021-q88",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "What methods does the author recommend for\npreserving cropping industries as productive, profitable,\nand long-term?",
+   "options": {
+    "A": "By retaining status as a relatively steady worldwide\nagricultural and farming land.",
+    "B": "By increased fortification of nitrogen, phosphorus, and\npotassium supplements.",
+    "C": "By expansion of land areas to accommodate any increase\nin market requirements.",
+    "D": "Both (a) and (b)",
+    "E": "Only (a) and (c)"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (88-92): Read the following passage and\nanswer the questions given below. Some words are\nhighlighted to help you answer some of the questions.\nThe nitrogen requirements of cotton are well understood and\nhave been extensively studied since 1887, with practical\nguides, decision support systems, models and recent reviews\nproviding information on the importance of providing cotton\ncrops with a sufficient supply of nutrients and improving\nnitrogen use efficiency. Given that the financial return to the\ngrower depends on both the cotton quantity and quality and\nthe growing importance of the latter, this review focuses\nspecifically on information and knowledge about the effect of\nnitrogen application level on fiber quality. Although the\nUnited Nations has indicated that there will be a dramatic\nslowdown in population growth, it is still estimated that the\nworld population will increase. However, despite this\nslowdown in population growth, the demand for food, fiber\nand fuel continues to grow.\nAs the global agricultural and arable land has remained fairly\nstable, any increase in such demands needs to be met by\neither increasing the areas of land that may not be suitable\nfor crop production or else by increasing yield, which can be\nachieved in a number of ways, including multiple cropping\nand reduced fallow periods, improved tillage and soil fertility.\nDue to the fact that most soils do not provide sufficient\nnitrogen for the economical production of fiber and seeds, the\nadditional supplementation of nitrogen, phosphorus,\npotassium fertilizers is the key input in maintaining\nproductive, profitable, and sustainable cropping industries. It\nhas been stated that, together with water, nitrogen is the\nsingle most important growth-limiting factor, excluding\nweather, for crops. A study conducted in 1990 showed that\npulling the plug on nitrogen fertilizer usage would result in\na slump in the yield of cotton by 37%.\nNevertheless, as only a fraction of the nitrogen applied is\ntaken up by the crop, there is a need to improve fertilizer use\nefficiency as excessive levels can result in substantial losses as\nwell as potential environmental, ecological and health risks.\nIn terms of fiber, despite the fact that cotton’s share of the\nglobal fiber market is decreasing, cotton still remains one of\nthe most important textile fibers in the world, with its\nproduction and consumption picking up the threads. Cotton\nis a global commodity that is either grown or used in virtually\nevery country in the world and is traded in the form of fiber,\nyarn, fabric, or finished goods. Cotton is sought after by\nconsumers as it is a natural fiber with excellent comfort\nagainst the skin, moisture absorption, the soft hand feels and\nversatility.",
+   "explanation": "Among the given options, only statement (b) is correct\nwith reference to the context of the given question. While the\nrest of the statements are incoherent. Refer to the fourth line\nof the second paragraph, “Due to the fact that most soils do\nnot provide sufficient nitrogen for the economical production\nof fiber and seeds, the additional supplementation of nitrogen,\nphosphorus, potassium fertilizers is the key input in\nmaintaining productive, profitable, and sustainable cropping\nindustries.”"
+  },
+  {
+   "id": "2021-q89",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate antonym of the word\n‘SUFFICIENT’, as highlighted in the given passage.",
+   "options": {
+    "A": "generous",
+    "B": "exiguous",
+    "C": "bountiful",
+    "D": "copious",
+    "E": "plenteous"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (88-92): Read the following passage and\nanswer the questions given below. Some words are\nhighlighted to help you answer some of the questions.\nThe nitrogen requirements of cotton are well understood and\nhave been extensively studied since 1887, with practical\nguides, decision support systems, models and recent reviews\nproviding information on the importance of providing cotton\ncrops with a sufficient supply of nutrients and improving\nnitrogen use efficiency. Given that the financial return to the\ngrower depends on both the cotton quantity and quality and\nthe growing importance of the latter, this review focuses\nspecifically on information and knowledge about the effect of\nnitrogen application level on fiber quality. Although the\nUnited Nations has indicated that there will be a dramatic\nslowdown in population growth, it is still estimated that the\nworld population will increase. However, despite this\nslowdown in population growth, the demand for food, fiber\nand fuel continues to grow.\nAs the global agricultural and arable land has remained fairly\nstable, any increase in such demands needs to be met by\neither increasing the areas of land that may not be suitable\nfor crop production or else by increasing yield, which can be\nachieved in a number of ways, including multiple cropping\nand reduced fallow periods, improved tillage and soil fertility.\nDue to the fact that most soils do not provide sufficient\nnitrogen for the economical production of fiber and seeds, the\nadditional supplementation of nitrogen, phosphorus,\npotassium fertilizers is the key input in maintaining\nproductive, profitable, and sustainable cropping industries. It\nhas been stated that, together with water, nitrogen is the\nsingle most important growth-limiting factor, excluding\nweather, for crops. A study conducted in 1990 showed that\npulling the plug on nitrogen fertilizer usage would result in\na slump in the yield of cotton by 37%.\nNevertheless, as only a fraction of the nitrogen applied is\ntaken up by the crop, there is a need to improve fertilizer use\nefficiency as excessive levels can result in substantial losses as\nwell as potential environmental, ecological and health risks.\nIn terms of fiber, despite the fact that cotton’s share of the\nglobal fiber market is decreasing, cotton still remains one of\nthe most important textile fibers in the world, with its\nproduction and consumption picking up the threads. Cotton\nis a global commodity that is either grown or used in virtually\nevery country in the world and is traded in the form of fiber,\nyarn, fabric, or finished goods. Cotton is sought after by\nconsumers as it is a natural fiber with excellent comfort\nagainst the skin, moisture absorption, the soft hand feels and\nversatility.",
+   "explanation": "Here, “sufficient” means enough to meet the needs of a\nsituation or a proposed end.\n(a) generous- (of a thing) larger or more plentiful than is usual\nor necessary.\n(b) exiguous- very small in size or amount.\n(c) bountiful- large in quantity; abundant.\n(d) copious- abundant in supply or quantity.\n(e) plenteous- large in amount, or available in large amounts."
+  },
+  {
+   "id": "2021-q90",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate meaning of the phrase\n“pulling the plug”, as highlighted in the given passage.",
+   "options": {
+    "A": "resume",
+    "B": "intermit",
+    "C": "overhaul",
+    "D": "refurbish",
+    "E": "reiterate"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (88-92): Read the following passage and\nanswer the questions given below. Some words are\nhighlighted to help you answer some of the questions.\nThe nitrogen requirements of cotton are well understood and\nhave been extensively studied since 1887, with practical\nguides, decision support systems, models and recent reviews\nproviding information on the importance of providing cotton\ncrops with a sufficient supply of nutrients and improving\nnitrogen use efficiency. Given that the financial return to the\ngrower depends on both the cotton quantity and quality and\nthe growing importance of the latter, this review focuses\nspecifically on information and knowledge about the effect of\nnitrogen application level on fiber quality. Although the\nUnited Nations has indicated that there will be a dramatic\nslowdown in population growth, it is still estimated that the\nworld population will increase. However, despite this\nslowdown in population growth, the demand for food, fiber\nand fuel continues to grow.\nAs the global agricultural and arable land has remained fairly\nstable, any increase in such demands needs to be met by\neither increasing the areas of land that may not be suitable\nfor crop production or else by increasing yield, which can be\nachieved in a number of ways, including multiple cropping\nand reduced fallow periods, improved tillage and soil fertility.\nDue to the fact that most soils do not provide sufficient\nnitrogen for the economical production of fiber and seeds, the\nadditional supplementation of nitrogen, phosphorus,\npotassium fertilizers is the key input in maintaining\nproductive, profitable, and sustainable cropping industries. It\nhas been stated that, together with water, nitrogen is the\nsingle most important growth-limiting factor, excluding\nweather, for crops. A study conducted in 1990 showed that\npulling the plug on nitrogen fertilizer usage would result in\na slump in the yield of cotton by 37%.\nNevertheless, as only a fraction of the nitrogen applied is\ntaken up by the crop, there is a need to improve fertilizer use\nefficiency as excessive levels can result in substantial losses as\nwell as potential environmental, ecological and health risks.\nIn terms of fiber, despite the fact that cotton’s share of the\nglobal fiber market is decreasing, cotton still remains one of\nthe most important textile fibers in the world, with its\nproduction and consumption picking up the threads. Cotton\nis a global commodity that is either grown or used in virtually\nevery country in the world and is traded in the form of fiber,\nyarn, fabric, or finished goods. Cotton is sought after by\nconsumers as it is a natural fiber with excellent comfort\nagainst the skin, moisture absorption, the soft hand feels and\nversatility.",
+   "explanation": "Among the given options, “intermit” is the most\nappropriate meaning of the given phrase. Here, “pulling the\nplug” means to prevent something from happening or\ncontinuing.\n(a) resume- begin again or continue after a pause or\ninterruption.\n(b) intermit- suspend or discontinue (an action or practice)\nfor a time.\n(c) overhaul- overtake (someone), especially in a sporting\nevent.\n(d) refurbish- renovate and redecorate (something, especially\na building).\n(e) reiterate- say something again or a number of times,\ntypically for emphasis or clarity."
+  },
+  {
+   "id": "2021-q91",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate meaning of the phrase\n“picking up the threads”, as highlighted in the given passage.",
+   "options": {
+    "A": "to arrange for something to take place at a later time.",
+    "B": "to change one's plans as a result of criticism or difficulty.",
+    "C": "to begin speaking, especially in radio communication.",
+    "D": "to resume something that has been interrupted.",
+    "E": "to continue moving forward in a purposeful way."
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (88-92): Read the following passage and\nanswer the questions given below. Some words are\nhighlighted to help you answer some of the questions.\nThe nitrogen requirements of cotton are well understood and\nhave been extensively studied since 1887, with practical\nguides, decision support systems, models and recent reviews\nproviding information on the importance of providing cotton\ncrops with a sufficient supply of nutrients and improving\nnitrogen use efficiency. Given that the financial return to the\ngrower depends on both the cotton quantity and quality and\nthe growing importance of the latter, this review focuses\nspecifically on information and knowledge about the effect of\nnitrogen application level on fiber quality. Although the\nUnited Nations has indicated that there will be a dramatic\nslowdown in population growth, it is still estimated that the\nworld population will increase. However, despite this\nslowdown in population growth, the demand for food, fiber\nand fuel continues to grow.\nAs the global agricultural and arable land has remained fairly\nstable, any increase in such demands needs to be met by\neither increasing the areas of land that may not be suitable\nfor crop production or else by increasing yield, which can be\nachieved in a number of ways, including multiple cropping\nand reduced fallow periods, improved tillage and soil fertility.\nDue to the fact that most soils do not provide sufficient\nnitrogen for the economical production of fiber and seeds, the\nadditional supplementation of nitrogen, phosphorus,\npotassium fertilizers is the key input in maintaining\nproductive, profitable, and sustainable cropping industries. It\nhas been stated that, together with water, nitrogen is the\nsingle most important growth-limiting factor, excluding\nweather, for crops. A study conducted in 1990 showed that\npulling the plug on nitrogen fertilizer usage would result in\na slump in the yield of cotton by 37%.\nNevertheless, as only a fraction of the nitrogen applied is\ntaken up by the crop, there is a need to improve fertilizer use\nefficiency as excessive levels can result in substantial losses as\nwell as potential environmental, ecological and health risks.\nIn terms of fiber, despite the fact that cotton’s share of the\nglobal fiber market is decreasing, cotton still remains one of\nthe most important textile fibers in the world, with its\nproduction and consumption picking up the threads. Cotton\nis a global commodity that is either grown or used in virtually\nevery country in the world and is traded in the form of fiber,\nyarn, fabric, or finished goods. Cotton is sought after by\nconsumers as it is a natural fiber with excellent comfort\nagainst the skin, moisture absorption, the soft hand feels and\nversatility.",
+   "explanation": "The given phrase means to resume something that has\nbeen interrupted."
+  },
+  {
+   "id": "2021-q92",
+   "section": "English Language",
+   "topic": "Reading Comprehension",
+   "question": "Choose the most appropriate synonym of the word\n‘SUITABLE’, as highlighted in the given passage.",
+   "options": {
+    "A": "indelicate",
+    "B": "outrageous",
+    "C": "scandalous",
+    "D": "befitting",
+    "E": "depraved"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (88-92): Read the following passage and\nanswer the questions given below. Some words are\nhighlighted to help you answer some of the questions.\nThe nitrogen requirements of cotton are well understood and\nhave been extensively studied since 1887, with practical\nguides, decision support systems, models and recent reviews\nproviding information on the importance of providing cotton\ncrops with a sufficient supply of nutrients and improving\nnitrogen use efficiency. Given that the financial return to the\ngrower depends on both the cotton quantity and quality and\nthe growing importance of the latter, this review focuses\nspecifically on information and knowledge about the effect of\nnitrogen application level on fiber quality. Although the\nUnited Nations has indicated that there will be a dramatic\nslowdown in population growth, it is still estimated that the\nworld population will increase. However, despite this\nslowdown in population growth, the demand for food, fiber\nand fuel continues to grow.\nAs the global agricultural and arable land has remained fairly\nstable, any increase in such demands needs to be met by\neither increasing the areas of land that may not be suitable\nfor crop production or else by increasing yield, which can be\nachieved in a number of ways, including multiple cropping\nand reduced fallow periods, improved tillage and soil fertility.\nDue to the fact that most soils do not provide sufficient\nnitrogen for the economical production of fiber and seeds, the\nadditional supplementation of nitrogen, phosphorus,\npotassium fertilizers is the key input in maintaining\nproductive, profitable, and sustainable cropping industries. It\nhas been stated that, together with water, nitrogen is the\nsingle most important growth-limiting factor, excluding\nweather, for crops. A study conducted in 1990 showed that\npulling the plug on nitrogen fertilizer usage would result in\na slump in the yield of cotton by 37%.\nNevertheless, as only a fraction of the nitrogen applied is\ntaken up by the crop, there is a need to improve fertilizer use\nefficiency as excessive levels can result in substantial losses as\nwell as potential environmental, ecological and health risks.\nIn terms of fiber, despite the fact that cotton’s share of the\nglobal fiber market is decreasing, cotton still remains one of\nthe most important textile fibers in the world, with its\nproduction and consumption picking up the threads. Cotton\nis a global commodity that is either grown or used in virtually\nevery country in the world and is traded in the form of fiber,\nyarn, fabric, or finished goods. Cotton is sought after by\nconsumers as it is a natural fiber with excellent comfort\nagainst the skin, moisture absorption, the soft hand feels and\nversatility.",
+   "explanation": "Here, “suitable” means right or appropriate for a\nparticular person, purpose, or situation.\n(a) indelicate- having or showing a lack of sensitive\nunderstanding or tact.\n(b) outrageous- very bold and unusual and rather shocking.\n(c) scandalous- causing general public outrage by a perceived\noffence against morality.\n(d) befitting- appropriate to the occasion.\n(e) depraved- make (someone) immoral or wicked."
+  },
+  {
+   "id": "2021-q93",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Effective organization management refers to the art\nof getting employees together on a common platform and\nextracting the best out of it.\n(I) As a student of management, (A)/ there are several basic\nskill (B)/ that you must possess in (C)/ order to work\neffectively. (D)\n(II) Management by Objectives define roles (A)/ and\nresponsibilities of the employees (B)/ and helps it chalk out\ntheir (C)/ future course of action to the organization. (D)",
+   "options": {
+    "A": "I - D",
+    "B": "II - C",
+    "C": "II - A",
+    "D": "I - B",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (93-97): In each of the following questions, a\nsentence with an error is given. The sentence is then\nfollowed by two statements (I) & (II), each of which is\ndivided into four parts. One of these parts may or may not\ncontain a similar error to the one mentioned in the\nsentence. You are required to select the part that contains\nthe same type of error as the sentence itself. If none of the\ngiven parts contains an identical error, select option (E)\nas your answer choice.",
+   "explanation": "There is an error in part (C) of statement (II) which\ncontains the same type of error as the sentence itself. In the\ngiven sentence, “getting best out of it” should be replaced with\n“getting best out of them” as the sentence considers the word\n“employees” which makes a plural sense. Similarly, statement\n(II) also considers the roles and responsibilities of the\nemployees, thus, “helps it chalk out their” should be replaced\nwith “helps them chalk out their” as the term “employees” is a\nplural noun."
+  },
+  {
+   "id": "2021-q94",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The superiors must decide on the future course of\naction as per the existence culture and conditions at the\nworkplace.\n(I) A set-up where individuals from diverse (A)/ backgrounds\nand different educational qualifications (B)/ come together to\nwork toward (C)/ a common goal is called an organization.\n(D)\n(II) Employees contribution in their own way to (A)/ the\nachievement of the goals and objectives (B)/ of the\norganization as all employees (C)/ contributes to their role in\nthe workplace. (D)",
+   "options": {
+    "A": "II - B",
+    "B": "I - C",
+    "C": "II - A",
+    "D": "I - D",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (93-97): In each of the following questions, a\nsentence with an error is given. The sentence is then\nfollowed by two statements (I) & (II), each of which is\ndivided into four parts. One of these parts may or may not\ncontain a similar error to the one mentioned in the\nsentence. You are required to select the part that contains\nthe same type of error as the sentence itself. If none of the\ngiven parts contains an identical error, select option (E)\nas your answer choice.",
+   "explanation": "There is an error in part (A) of statement (II) which\ncontains the same type of error as the sentence itself. In the\ngiven sentence, “existence” should be replaced with “existing”\nas the former is a noun form while the latter is an adjective.\nSimilarly, in statement (II), “contribution” should be replaced\nwith “contribute” as the former is a noun form while the latter\nis a verb form."
+  },
+  {
+   "id": "2021-q95",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The superiors must ensure that employee do not\nfight amongst themselves, and in cases of conflicts,\nmanagement must intervene and sort out differences\nimmediately.\n(I) Marketing research is not an exact science, (A)/ though it\nuses the techniques of science, (B)/ thus, the conclusion\ndrawn upon (C)/ by using it are not very accurate. (D)\n(II) Decision-making is a simple process, (A) but soon\nbecomes complicated when (B)/ a number of people are\ninvolved (C)/ in the decision-making process. (D)",
+   "options": {
+    "A": "I - A",
+    "B": "II - B",
+    "C": "II - D",
+    "D": "I - C",
+    "E": "None of these"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (93-97): In each of the following questions, a\nsentence with an error is given. The sentence is then\nfollowed by two statements (I) & (II), each of which is\ndivided into four parts. One of these parts may or may not\ncontain a similar error to the one mentioned in the\nsentence. You are required to select the part that contains\nthe same type of error as the sentence itself. If none of the\ngiven parts contains an identical error, select option (E)\nas your answer choice.",
+   "explanation": "There is an error in part (C) of statement (I) which\ncontains the same type of error as the sentence itself. In the\ngiven sentence, “employee” should be replaced with\n“employees” as the sentence indicates a plural sense.\nSimilarly, the statement (I) also makes a plural sense, thus,\n“conclusion” should be replaced with “conclusions”."
+  },
+  {
+   "id": "2021-q96",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Due to limited experience, many business\nexecutives and researchers have ambiguity about the\nnature of the research problems and its objectives.\n(I) The employees must work in close (A)/ coordination with\neach other (B)/ and try its best level (C)/ to achieve the\norganization’s goals. (D)\n(II) Inappropriate training for researchers (A) can lead to the\nmisapprehension (B)/ of questions to be asked (C)/ for data\ncollection during the survey. (D)",
+   "options": {
+    "A": "II - D",
+    "B": "I - C",
+    "C": "II - A",
+    "D": "I - B",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (93-97): In each of the following questions, a\nsentence with an error is given. The sentence is then\nfollowed by two statements (I) & (II), each of which is\ndivided into four parts. One of these parts may or may not\ncontain a similar error to the one mentioned in the\nsentence. You are required to select the part that contains\nthe same type of error as the sentence itself. If none of the\ngiven parts contains an identical error, select option (E)\nas your answer choice.",
+   "explanation": "There is an error in part (C) of statement (I) which\ncontains the same type of error as the sentence itself. In the\ngiven sentence, “its” should be replaced with “their” as the\nsentence emphasizes the term “research problems” which\nforms a plural sense. Similarly, in statement (I), “its best level”\nshould be replaced with “their best level” as the statement\nemphasizes the term “employees” which also forms a plural\nsense."
+  },
+  {
+   "id": "2021-q97",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Effective leadership help the employees work\ntogether in close coordination at the workplace and\nstrive hard to accomplish tasks within the stipulated time\nframe.\n(I) The management process increases comparisons (A)/\nbetween individuals at the workplace, (B)/ as employees tend\nto depend on nasty politics (C)/ to outshine their fellow\nworkers. (D)\n(II) Organization management refer to the art (A) of getting\npeople together on a common (B)/ platform to make them\nwork (C)/ towards a common predefined goal. (D)",
+   "options": {
+    "A": "I - C",
+    "B": "II - D",
+    "C": "II - A",
+    "D": "I - B",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (93-97): In each of the following questions, a\nsentence with an error is given. The sentence is then\nfollowed by two statements (I) & (II), each of which is\ndivided into four parts. One of these parts may or may not\ncontain a similar error to the one mentioned in the\nsentence. You are required to select the part that contains\nthe same type of error as the sentence itself. If none of the\ngiven parts contains an identical error, select option (E)\nas your answer choice.",
+   "explanation": "There is an error in part (A) of statement (II) which\ncontains the same type of error as the sentence itself. In the\ngiven sentence, “help” should be replaced with “helps” as the\nterm “effective leadership” forms a singular noun. Similarly,\nin statement (II), “refer” should be replaced with “refers” as\nthe subject “organization management” is given in the\nsingular form."
+  },
+  {
+   "id": "2021-q98",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The United Nations Commission on Human Rights\nadopted a resolution sponsor by (98) India and two other\ncountries directing the Commission to considerate (99) the\nfeasibility of observing an international year on eradicate\n(100) of poverty - “Garibi Hatao”. India introduced the idea of\nan International Year on Eradication of Poverty following\n(101) a suggestion made at the start of the Commission’s\ncurrent session. It had recalled (102) the economic goal of\n“Garibi Hatao” set by the Prime Minister, Mrs. Indira Gandhi,\nfor India.",
+   "options": {
+    "A": "sponsors with",
+    "B": "sponsored by",
+    "C": "sponsoring in",
+    "D": "sponsored for",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (98-102): In the following paragraph, a few\nwords have been highlighted, each of which has been\nnumbered. In terms of grammatical accuracy, these\nhighlighted words may or may not be correct. Choose the\nmost appropriate word from the given options to replace\nthe incorrect word. Choose option (E) as your answer\nchoice if the highlighted words are grammatically correct\nand don't need to be replaced.",
+   "explanation": "Among the given options, “sponsored by” is the most\nappropriate option to replace the incorrect one as the\nsentence is given in the past tense. Moreover, “Sponsored”\nwill be followed by “by” as it is used in identifying the agent\nperforming an action. While the rest of the options are\nincorrect."
+  },
+  {
+   "id": "2021-q99",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The United Nations Commission on Human Rights\nadopted a resolution sponsor by (98) India and two other\ncountries directing the Commission to considerate (99) the\nfeasibility of observing an international year on eradicate\n(100) of poverty - “Garibi Hatao”. India introduced the idea of\nan International Year on Eradication of Poverty following\n(101) a suggestion made at the start of the Commission’s\ncurrent session. It had recalled (102) the economic goal of\n“Garibi Hatao” set by the Prime Minister, Mrs. Indira Gandhi,\nfor India.",
+   "options": {
+    "A": "considers",
+    "B": "considered",
+    "C": "considering",
+    "D": "consider",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (98-102): In the following paragraph, a few\nwords have been highlighted, each of which has been\nnumbered. In terms of grammatical accuracy, these\nhighlighted words may or may not be correct. Choose the\nmost appropriate word from the given options to replace\nthe incorrect word. Choose option (E) as your answer\nchoice if the highlighted words are grammatically correct\nand don't need to be replaced.",
+   "explanation": "Among the given options, “consider” is the most\nappropriate option to replace the incorrect one as it is the\ncorrect form of the verb to be accompanied with “to”. While\n“considerate” is an adjective form."
+  },
+  {
+   "id": "2021-q100",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The United Nations Commission on Human Rights\nadopted a resolution sponsor by (98) India and two other\ncountries directing the Commission to considerate (99) the\nfeasibility of observing an international year on eradicate\n(100) of poverty - “Garibi Hatao”. India introduced the idea of\nan International Year on Eradication of Poverty following\n(101) a suggestion made at the start of the Commission’s\ncurrent session. It had recalled (102) the economic goal of\n“Garibi Hatao” set by the Prime Minister, Mrs. Indira Gandhi,\nfor India.",
+   "options": {
+    "A": "eradicating",
+    "B": "eradication",
+    "C": "eradicated",
+    "D": "eradicates",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (98-102): In the following paragraph, a few\nwords have been highlighted, each of which has been\nnumbered. In terms of grammatical accuracy, these\nhighlighted words may or may not be correct. Choose the\nmost appropriate word from the given options to replace\nthe incorrect word. Choose option (E) as your answer\nchoice if the highlighted words are grammatically correct\nand don't need to be replaced.",
+   "explanation": "Among the given options, “eradication” which means “the\ncomplete destruction of something” is the most appropriate\noption to replace the incorrect one as it is the correct noun\nform to comply with the grammatical aspect of the sentence.\nMoreover, “on” which is a preposition is often followed by a\nnoun without a determiner. While “eradicate” is the verb\nform."
+  },
+  {
+   "id": "2021-q101",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The United Nations Commission on Human Rights\nadopted a resolution sponsor by (98) India and two other\ncountries directing the Commission to considerate (99) the\nfeasibility of observing an international year on eradicate\n(100) of poverty - “Garibi Hatao”. India introduced the idea of\nan International Year on Eradication of Poverty following\n(101) a suggestion made at the start of the Commission’s\ncurrent session. It had recalled (102) the economic goal of\n“Garibi Hatao” set by the Prime Minister, Mrs. Indira Gandhi,\nfor India.",
+   "options": {
+    "A": "followed",
+    "B": "follows",
+    "C": "followings",
+    "D": "follow",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (98-102): In the following paragraph, a few\nwords have been highlighted, each of which has been\nnumbered. In terms of grammatical accuracy, these\nhighlighted words may or may not be correct. Choose the\nmost appropriate word from the given options to replace\nthe incorrect word. Choose option (E) as your answer\nchoice if the highlighted words are grammatically correct\nand don't need to be replaced.",
+   "explanation": "The highlighted word given in the sentence is\ngrammatically and contextually appropriate. Thus, no\nreplacement is required."
+  },
+  {
+   "id": "2021-q102",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The United Nations Commission on Human Rights\nadopted a resolution sponsor by (98) India and two other\ncountries directing the Commission to considerate (99) the\nfeasibility of observing an international year on eradicate\n(100) of poverty - “Garibi Hatao”. India introduced the idea of\nan International Year on Eradication of Poverty following\n(101) a suggestion made at the start of the Commission’s\ncurrent session. It had recalled (102) the economic goal of\n“Garibi Hatao” set by the Prime Minister, Mrs. Indira Gandhi,\nfor India.",
+   "options": {
+    "A": "recalling",
+    "B": "recalls",
+    "C": "recall",
+    "D": "calling",
+    "E": "No replacement required"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (98-102): In the following paragraph, a few\nwords have been highlighted, each of which has been\nnumbered. In terms of grammatical accuracy, these\nhighlighted words may or may not be correct. Choose the\nmost appropriate word from the given options to replace\nthe incorrect word. Choose option (E) as your answer\nchoice if the highlighted words are grammatically correct\nand don't need to be replaced.",
+   "explanation": "The highlighted word given in the sentence is\ngrammatically correct. Thus, no replacement is required as all\nof the given options are incorrect."
+  },
+  {
+   "id": "2021-q103",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(A) Sri Lanka is gearing up to host the Fifth Bay of Bengal\nInitiative for Multi-Sectoral Technical and Economic\nCooperation (BIMSTEC) Summit. This special occasion makes\nit imperative for BIMSTEC leaders to reinforce their\ncommitments and efforts in building the momentum of\ncollaborations in the Bay of Bengal region for the security and\ndevelopment of all.\n(B) _____________________________?\n(C) The economic and strategic significance of the Bay of\nBengal is also growing rapidly with a re-emergence of the idea\nof the ‘Indo-Pacific’ region. This notion assumes that the\ngrowing security connections between the Western Pacific\nand the Indian Ocean regions are creating a shared strategic\nspace.",
+   "options": {
+    "A": "Although the Center has no involvement in law and order,\nit may be required to recommend certain States refrain from\nusing the power of arrest to appease majoritarian groups and\nindividuals, however, the arrest, according to the district\npolice, was made to maintain law and order.",
+    "B": "Due to their impressive teamwork and the completion of\nvarious agreements to strengthen regional strategic and\neconomic integration, this summit is also expected to\ngenerate a unique ecosystem for viable partnerships among\nthe member states.",
+    "C": "The secretariat oversees and facilitates the\nimplementation of several activities and programs, thus, the\nleaders must agree to strengthen its institutional capacity, as\napproval of a charter during the summit will increase its\nvisibility and stature in multilateral conferences.",
+    "D": "The Union administration should be equally concerned\nabout the prospective damage that such instances may cause\nto its global image as a regime that takes strong exception to\nvehement criticism about its human rights and religious\ntolerance records.",
+    "E": "None of these"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (103-105): Two paragraphs with a blank space\nare provided in each of the following questions. Fill in the\nblank space with the most appropriate one out of the four\noptions given below, taking into consideration the\nconsistency and compatibility of the two paragraphs. If\nnone of the given options seems appropriate to fill in the\nblank space, choose option (E) as your answer choice.",
+   "explanation": "According to paragraph (A), this significant occasion\nmakes it imperative for BIMSTEC leaders to reaffirm their\ncommitments to strengthening collaborations for the security\nand development of all. Since BIMSTEC is a multi-sectoral\ntechnical and economic cooperation initiative, the next\nparagraph in succession should be option (b), which\nhighlights regional strategic and economic integration and the\ncreation of a unique ecosystem for successful collaborations\namong member states. While the rest of the options are\nincoherent to fill in the blank space."
+  },
+  {
+   "id": "2021-q104",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(A) The average cost of construction for housing projects has\nincreased over the last year due to increases in raw materials,\nwhich account for the majority of the total cost of\nconstruction; as a result, developers will be forced to raise\nprices.\n(B) Since the job market is now seeing a lot of churns, higher\nattrition has been leading to better increments, therefore,\nrecruiters are predicted to offer better increments in the next\nmonths, while some are expected to dole out ordinary\nadvancements.\n(C) _____________________________?",
+   "options": {
+    "A": "Peanut oil from Siberia might enable the world's largest\nedible oil importer to make up for a shortfall in vegetable oils,\nwhich has been exacerbated by Indonesia's decision to\nrestrict palm oil exports and a reduced soybean harvest in\nSouth America.",
+    "B": "Recruiters reported new and replacement staffing in their\norganizations until June of this year as their anticipation of\nreturning to normalcy is generating a strong hiring sentiment,\nsince there has been pent-up demand across sec tors.",
+    "C": "A captain's formative reputation can be difficult to shake,\nin contrast to how players are evaluated only on the basis of\nruns scored or wickets taken, regardless of whether or not\nthese performances resulted in a win.",
+    "D": "India has agreed to purchase several tonnes of Russian\nsunflower oil at a record-high price for shipments in April, as\nedible oil prices in the country increased exponentially after\nsupplies from competing Ukraine were cut off.",
+    "E": "None of these"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (103-105): Two paragraphs with a blank space\nare provided in each of the following questions. Fill in the\nblank space with the most appropriate one out of the four\noptions given below, taking into consideration the\nconsistency and compatibility of the two paragraphs. If\nnone of the given options seems appropriate to fill in the\nblank space, choose option (E) as your answer choice.",
+   "explanation": "Each of the given options addresses a different subject. As\na result, all of the given alternatives appear incoherent for\nfilling in the blank space, as neither of them sounds cohesive\nwhen compared to the consistency and compatibility of the\ntwo paragraphs given in the question."
+  },
+  {
+   "id": "2021-q105",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "(A) _____________________________?\n(B) The social media behemoth headquartered in the United\nStates was also grilled over charges that hate speech is\nrewarded on the platform, as well as the company's lack of\nIndian language experts for quality assurance.\n(C) On Monday, the committee gathered to discuss\n\"safeguarding citizens' rights and preventing misuse of social\nand online news media platforms, with a special focus on\nwomen's security in the digital domain.\"",
+   "options": {
+    "A": "The Parliamentary Standing Committee on Information\nand Technology questioned social media officials regarding\nallegations that its advertising platform's algorithm\ndisproportionately promotes one political party in the\ncountry.",
+    "B": "Representatives present at the conference defended\nthemselves by claiming that the algorithm is designed to\ndetermine which adverts perform better than others and that\nthe company has no involvement in the process.",
+    "C": "The committee members also demanded an explanation\nfrom the officials on the privacy violation and voiced worry\nthat the technology appears to be prejudiced toward\npromoting and awarding inflammatory content.",
+    "D": "On developments in regard to the long-pending question,\nIndia has welcomed the talks between the President and the\nTamil National Alliance (TNA), the largest grouping of\nlegislators elected from the north and east to consult on the\nmatter.",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (103-105): Two paragraphs with a blank space\nare provided in each of the following questions. Fill in the\nblank space with the most appropriate one out of the four\noptions given below, taking into consideration the\nconsistency and compatibility of the two paragraphs. If\nnone of the given options seems appropriate to fill in the\nblank space, choose option (E) as your answer choice.",
+   "explanation": "Paragraph (B) given in the question states that a social\nmedia giant located in the United States was interrogated over\naccusations that hate speech is promoted on its platform.\nThus, we can deduce that an appropriate authority must have\nquestioned the concerned social media organization over the\nstated allegations. As a result, option (a) seems the most\nappropriate one when compared to the consistency and\ncompatibility of the two paragraphs given in the question.\nWhile the rest of the options are incoherent to fill in the blank\nspace."
+  },
+  {
+   "id": "2021-q106",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The Chief Minister has promised to take his hat off\ncorrupt officials at the earliest.",
+   "options": {
+    "A": "fork out with",
+    "B": "take the mickey of",
+    "C": "put up with",
+    "D": "come down on",
+    "E": "bear with"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (106-110): A sentence with a highlighted\nphrasal verb is given in each of the following questions.\nFive phrasal verbs in the options are given for each\nsentence. You are required to select the phrasal verb that\nhas the opposite meaning to the highlighted one and can\nalso be used in a contextual manner if substituted for the\nhighlighted phrasal verb.",
+   "explanation": "Among the given options, “come down on” is opposite in\nmeaning to the highlighted one and can also be used in a\ncontextual manner if substituted for the highlighted phrasal\nverb. While “take his hat off” means to give someone praise or\ncredit.\n(a) fork out with- pay money for something, especially\nreluctantly.\n(b) take the mickey of- make fun of someone, usually in an\nunkind way.\n(c) put up with- tolerate or endure something.\n(d) come down on- criticize or punish someone harshly.\n(e) bear with- be patient or tolerant with someone."
+  },
+  {
+   "id": "2021-q107",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "She started her own venture, but she wasn't able to\npick holes in it due to inadequate funds.",
+   "options": {
+    "A": "tear a strip off",
+    "B": "make a go of",
+    "C": "fall through",
+    "D": "look down upon",
+    "E": "haul over the coals"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (106-110): A sentence with a highlighted\nphrasal verb is given in each of the following questions.\nFive phrasal verbs in the options are given for each\nsentence. You are required to select the phrasal verb that\nhas the opposite meaning to the highlighted one and can\nalso be used in a contextual manner if substituted for the\nhighlighted phrasal verb.",
+   "explanation": "Among the given options, “make a go of” is opposite in\nmeaning to the highlighted one and can also be used in a\ncontextual manner if substituted for the highlighted phrasal\nverb. While “pick holes in” means to mention all mistakes or\nfaults in something.\n(a) tear a strip off- to talk angrily to someone who has done\nsomething wrong.\n(b) make a go of- be successful in (something).\n(c) fall through- come to nothing; fail.\n(d) look down upon- to think of or treat someone or\nsomething as unimportant.\n(e) haul over the coals- criticize sharply."
+  },
+  {
+   "id": "2021-q108",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The authorities informed us that the proposed football\nmatch will push on till next week due to the hurricane.",
+   "options": {
+    "A": "gain ground",
+    "B": "make haste",
+    "C": "stand over",
+    "D": "turn out",
+    "E": "get through"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (106-110): A sentence with a highlighted\nphrasal verb is given in each of the following questions.\nFive phrasal verbs in the options are given for each\nsentence. You are required to select the phrasal verb that\nhas the opposite meaning to the highlighted one and can\nalso be used in a contextual manner if substituted for the\nhighlighted phrasal verb.",
+   "explanation": "Among the given options, “stand over” is opposite in\nmeaning to the highlighted one and can also be used in a\ncontextual manner if substituted for the highlighted phrasal\nverb. While “push on” means to continue on a journey.\n(a) gain ground- become more popular or accepted.\n(b) make haste- hurry; hasten.\n(c) stand over- be postponed to be dealt with at a later date.\n(d) turn out- go somewhere in order to do something.\n(e) get through- pass a difficult or testing experience or\nperiod."
+  },
+  {
+   "id": "2021-q109",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The company wants to bump up the labor costs in\norder to generate a huge profit this fiscal year.",
+   "options": {
+    "A": "give away",
+    "B": "run after",
+    "C": "fall upon",
+    "D": "break out",
+    "E": "bottle up"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (106-110): A sentence with a highlighted\nphrasal verb is given in each of the following questions.\nFive phrasal verbs in the options are given for each\nsentence. You are required to select the phrasal verb that\nhas the opposite meaning to the highlighted one and can\nalso be used in a contextual manner if substituted for the\nhighlighted phrasal verb.",
+   "explanation": "Among the given options, “bottle up” is opposite in\nmeaning to the highlighted one and can also be used in a\ncontextual manner if substituted for the highlighted phrasal\nverb. While “bump up” means to increase something.\n(a) give away- give something freely as a gift or donation.\n(b) run after- persistently seek to acquire or attain something.\n(c) fall upon- attack someone fiercely or unexpectedly.\n(d) break out- (of war, fighting, or similarly undesirable\nthings) start suddenly.\n(e) bottle up- keep someone or something trapped or\nconfined."
+  },
+  {
+   "id": "2021-q110",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "The inscriptions on ancient walls have been held over\nand can no longer be read.",
+   "options": {
+    "A": "set about",
+    "B": "taken up",
+    "C": "kept off",
+    "D": "worn away",
+    "E": "come out"
+   },
+   "correctAnswer": "D",
+   "passage": "Directions (106-110): A sentence with a highlighted\nphrasal verb is given in each of the following questions.\nFive phrasal verbs in the options are given for each\nsentence. You are required to select the phrasal verb that\nhas the opposite meaning to the highlighted one and can\nalso be used in a contextual manner if substituted for the\nhighlighted phrasal verb.",
+   "explanation": "Among the given options, “worn away” is opposite in\nmeaning to the highlighted one and can also be used in a\ncontextual manner if substituted for the highlighted phrasal\nverb. While “held over” means to postpone something.\n(a) set about- start doing something with vigour or\ndetermination.\n(b) taken up- to begin to occupy something.\n(c) kept off- to stop or prevent (someone or something) from\nbeing on (something).\n(d) worn away- to gradually disappear.\n(e) come out- (of a fact) emerge; become known."
+  },
+  {
+   "id": "2021-q111",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Effective communication is the failure (A) of properly\nconveying one's ideas and thoughts (B), and it plays a\ncommunicate (C) role in the success or prowess (D) of an\norganization, as individuals need to crucial (E) successfully\nat work for improved (F) transparency and clarity.",
+   "options": {
+    "A": "BDEAFC",
+    "B": "DBEACF",
+    "C": "EACFDB",
+    "D": "ADCBEF",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "B",
+   "passage": "Directions (111-112): A sentence with six highlighted\nwords is given in each of the following questions. A few of\nthese highlighted words may or may not be placed in\ntheir proper positions. You are required to select the\ncorrect sequence of the highlighted words from the\noptions given below to make a grammatically correct and\ncontextually coherent sentence. Choose option (E) as\nyour response if all of the highlighted words are\nappropriately placed.",
+   "explanation": "Among the given options, “DBEACF” is the correct\nsequence of the highlighted words to make a grammatically\ncorrect and contextually coherent sentence. The sentence\nthus formed would be “Effective communication is the\nprowess of properly conveying one's ideas and thoughts, and\nit plays a crucial role in the success or failure of an\norganization, as individuals need to communicate\nsuccessfully at work for improved transparency and clarity.”"
+  },
+  {
+   "id": "2021-q112",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "Qualitative research is non-statistical and employs (A)\nan inductive method to generate (B) an early understanding\n(C) of an issue because it is implemented in exploratory (D)\nresearch design and descriptive (E) research in a number of\nformats, such as interview transcripts (F) and notes.",
+   "options": {
+    "A": "DBEACF",
+    "B": "BDEAFC",
+    "C": "EACFDB",
+    "D": "ADCBEF",
+    "E": "No rearrangement required"
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (111-112): A sentence with six highlighted\nwords is given in each of the following questions. A few of\nthese highlighted words may or may not be placed in\ntheir proper positions. You are required to select the\ncorrect sequence of the highlighted words from the\noptions given below to make a grammatically correct and\ncontextually coherent sentence. Choose option (E) as\nyour response if all of the highlighted words are\nappropriately placed.",
+   "explanation": "All of the highlighted words are placed in their proper\npositions. Thus, no rearrangement is required."
+  },
+  {
+   "id": "2021-q113",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "COLUMN I\n(A) Agility is the capacity to adjust to change or\n(B) Process management is a key distinction and\n(C) Volatility is most likely to remain constant\nCOLUMN II\n(D) geographical boundaries are gradually dissolving.\n(E) most businesses agree that it helps them increase revenue.\n(F) respond to an external stimulus quickly.",
+   "options": {
+    "A": "Only A-E and B-D",
+    "B": "Only B-F",
+    "C": "Only A-F and B-E",
+    "D": "Only C-E",
+    "E": "None of these"
+   },
+   "correctAnswer": "C",
+   "passage": "Directions (113-115): In the following questions, two\ncolumns are given containing three sentences/phrases\neach. In the first column, sentences/phrases are A, B and\nC and in the second column, the sentences/phrases are D,\nE and F. A sentence/phrase from the first column may or\nmay not connect with another sentence/phrase from the\nsecond column. Each question has five options, four of\nwhich display the sequence(s) in which the\nsentences/phrases can be joined to form a grammatically\nand contextually correct sentence. Choose the\nappropriate option. If none of the given options forms a\ncorrect sentence after combination, mark (E), i.e. “None\nof these” as your answer.",
+   "explanation": "Among the given options, only “A-F and B-E” can be joined\nto form grammatically and contextually correct sentences.\nThe sentences thus formed would be:\n(i) Agility is the capacity to adjust to change or respond to an\nexternal stimulus quickly.\n(ii) Process management is a key distinction and most\nbusinesses agree that it helps them increase revenue."
+  },
+  {
+   "id": "2021-q114",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "COLUMN I\n(A) Since flexibility is one of the most critical principles of\norganizational innovation,\n(B) Employee satisfaction can be achieved by framing an\nincentive plan for employees,\n(C) Dynamism goes hand in hand when working in the midst\nof chaos and consistency\nCOLUMN II\n(D) which can be done by keeping motivation in mind for the\nbenefit of the employees.\n(E) business processes should be simple enough to\naccommodate change at any level.\n(F) India is pursuing a number of such agreements with\nvarious countries of the world.",
+   "options": {
+    "A": "Only A-E and B-D",
+    "B": "Only C-E",
+    "C": "Only A-F and B-E",
+    "D": "Only B-F",
+    "E": "None of these"
+   },
+   "correctAnswer": "A",
+   "passage": "Directions (113-115): In the following questions, two\ncolumns are given containing three sentences/phrases\neach. In the first column, sentences/phrases are A, B and\nC and in the second column, the sentences/phrases are D,\nE and F. A sentence/phrase from the first column may or\nmay not connect with another sentence/phrase from the\nsecond column. Each question has five options, four of\nwhich display the sequence(s) in which the\nsentences/phrases can be joined to form a grammatically\nand contextually correct sentence. Choose the\nappropriate option. If none of the given options forms a\ncorrect sentence after combination, mark (E), i.e. “None\nof these” as your answer.",
+   "explanation": "Among the given options, only “A-E and B-D” can be\njoined to form grammatically and contextually correct\nsentences. The sentences thus formed would be:\n(i) Since flexibility is one of the most critical principles of\norganizational innovation, business processes should be\nsimple enough to accommodate change at any level.\n(ii) Employee satisfaction can be achieved by framing an\nincentive plan for employees, which can be done by keeping\nmotivation in mind for the benefit of the employees."
+  },
+  {
+   "id": "2021-q115",
+   "section": "English Language",
+   "topic": "English Language",
+   "question": "COLUMN I\n(A) You'll notice a skill deficit when a high-level professional\nquits your company\n(B) You are completely reliant on them for as long as they are\nworking with you\n(C) Corporate etiquette refers to behaving appropriately and\nsensibly at work\nCOLUMN II\n(D) no one will take anything you say seriously, if you do not\nbehave properly at work.\n(E) worker stability is critical from the standpoint of a\ncompany's reputation and goodwill.\n(F) they may remain loyal to the company if they feel like they\nhave a role in how it is run.",
+   "options": {
+    "A": "set about- start doing something with vigour or\ndetermination.",
+    "B": "taken up- to begin to occupy something.",
+    "C": "kept off- to stop or prevent (someone or something) from\nbeing on (something).",
+    "D": "worn away- to gradually disappear.",
+    "E": "come out- (of a fact) emerge; become known.\nS111. Ans.(b)\nSol. Among the given options, “DBEACF” is the correct\nsequence of the highlighted words to make a grammatically\ncorrect and contextually coherent sentence. The sentence\nthus formed would be “Effective communication is the\nprowess of properly conveying one's ideas and thoughts, and\nit plays a crucial role in the success or failure of an\norganization, as individuals need to communicate\nsuccessfully at work for improved transparency and clarity.”\nS112. Ans.(e)\nSol. All of the highlighted words are placed in their proper\npositions. Thus, no rearrangement is required.\nS113. Ans.(c)\nSol. Among the given options, only “A-F and B-E” can be joined\nto form grammatically and contextually correct sentences.\nThe sentences thus formed would be:\n(i) Agility is the capacity to adjust to change or respond to an\nexternal stimulus quickly.\n(ii) Process management is a key distinction and most\nbusinesses agree that it helps them increase revenue.\nS114. Ans.(a)\nSol. Among the given options, only “A-E and B-D” can be\njoined to form grammatically and contextually correct\nsentences. The sentences thus formed would be:\n(i) Since flexibility is one of the most critical principles of\norganizational innovation, business processes should be\nsimple enough to accommodate change at any level.\n(ii) Employee satisfaction can be achieved by framing an\nincentive plan for employees, which can be done by keeping\nmotivation in mind for the benefit of the employees.\nS115. Ans.(e)\nSol. None of the given sentences/phrases can be joined to\nform a grammatically and contextually correct sentence."
+   },
+   "correctAnswer": "E",
+   "passage": "Directions (113-115): In the following questions, two\ncolumns are given containing three sentences/phrases\neach. In the first column, sentences/phrases are A, B and\nC and in the second column, the sentences/phrases are D,\nE and F. A sentence/phrase from the first column may or\nmay not connect with another sentence/phrase from the\nsecond column. Each question has five options, four of\nwhich display the sequence(s) in which the\nsentences/phrases can be joined to form a grammatically\nand contextually correct sentence. Choose the\nappropriate option. If none of the given options forms a\ncorrect sentence after combination, mark (E), i.e. “None\nof these” as your answer.",
+   "explanation": "None of the given sentences/phrases can be joined to\nform a grammatically and contextually correct sentence."
+  }
+ ]
+}
