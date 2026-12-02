@@ -175,7 +175,7 @@ export const RRB_VS_IBPS_PO = [
   { point: "Sectional windows", rrb: "Unequal — 25 min then 20 min", ibps: "Equal — 20 min each" },
   { point: "Marks per question", rrb: "Flat 1 mark", ibps: "Weighted — 1.00 / 0.86 / 1.14" },
   { point: "Mains sections", rrb: "5, including Computer Knowledge", ibps: "4 plus a Descriptive paper" },
-  { point: "Descriptive paper", rrb: "None", ibps: "Essay and Letter, 25 marks" },
+  { point: "Descriptive paper", rrb: "None", ibps: "Essay and Comprehension, 25 marks" },
   { point: "Language choice", rrb: "English OR Hindi in Mains", ibps: "English only" },
   { point: "Final merit", rrb: "Mains : Interview = 80 : 20", ibps: "Mains : Interview = 80 : 20" },
   { point: "Difficulty", rrb: "Moderate — below SBI/IBPS PO", ibps: "Higher, especially Reasoning" },

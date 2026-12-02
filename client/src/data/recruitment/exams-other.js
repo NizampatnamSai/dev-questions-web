@@ -489,10 +489,27 @@ export const OTHER_EXAMS = [
       btech: { verdict: "CONDITIONAL", note: "Whether a B.Tech alone qualifies for PFRDA's General stream was not verified." },
       confirmed: false,
     }),
-    patternBasis: { text: "Not verified.", confidence: "Low" },
+    patternBasis: { text: "PFRDA Grade A 2026 as reported by one exam-prep site; PFRDA's own notification was not found.", confidence: "Low" },
     pattern: [
-      PENDING_PATTERN("Phase I", ["Paper 1 — GA, English, Quant, Reasoning", "Paper 2 — Stream-specific"]),
-      PENDING_PATTERN("Phase II", ["English (descriptive)", "Stream-specific"]),
+      {
+        stage: "Phase I",
+        sections: [
+          { subject: "Paper 1 — English, Quant, Reasoning, General Awareness", questions: 80, marks: 100, minutes: 60 },
+          { subject: "Paper 2 — Stream-specific", questions: 50, marks: 100, minutes: 40 },
+        ],
+        totalQuestions: 130, totalMarks: 200, totalMinutes: 100, sectionalTiming: true,
+        negative: "¼ of the marks for the question", qualifyingOnly: true,
+      },
+      {
+        stage: "Phase II",
+        sections: [
+          { subject: "Paper 1 — English (descriptive)", questions: 3, marks: 100, minutes: 60, note: "Weight one-third" },
+          { subject: "Paper 2 — Stream-specific", questions: 50, marks: 100, minutes: 40, note: "Weight two-thirds" },
+        ],
+        totalQuestions: 53, totalMarks: 200, totalMinutes: 100, sectionalTiming: true,
+        negative: "¼ in the objective paper",
+        note: "Final merit: Phase II 85% + Interview 15% (reported).",
+      },
       PENDING_PATTERN("Interview", ["Interview"]),
     ],
     syllabus: [

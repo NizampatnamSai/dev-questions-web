@@ -434,7 +434,7 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
     # English block RRB never sets.
     from utils.mock_profiles import (
         get_stage_profile, band_text, SECTION_KIND, STATIC_RULE,
-        ESSAY_TOPICS, LETTER_PROMPTS, DESC_LIMITS, FACT_CHECK_SYSTEM,
+        descriptive_items, FACT_CHECK_SYSTEM,
     )
     is_mains = req.stage == "mains"
     profile = get_stage_profile(req.exam, req.stage)
@@ -689,19 +689,14 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
     for section, n, per, neg in section_targets:
         got = by_section.get(section, [])[:n]
 
-        # Descriptive: one essay + one letter from the curated lists. Typed
+        # Descriptive: tasks drawn from the curated lists for this exam. Typed
         # answers are marked by /ibps-po/evaluate-descriptive after submission.
         if kind_of(section) == "descriptive":
             per_item = per
-            got = [
-                {"type": "descriptive", "kind": "essay", "topic": "Essay Writing", "wordLimit": DESC_LIMITS["essay"],
-                 "question": f"Write an essay of about {DESC_LIMITS['essay']} words on: {random.choice(ESSAY_TOPICS)}"},
-                {"type": "descriptive", "kind": "letter", "topic": "Letter Writing", "wordLimit": DESC_LIMITS["letter"],
-                 "question": f"{random.choice(LETTER_PROMPTS)} (about {DESC_LIMITS['letter']} words)"},
-            ][:n]
+            got = descriptive_items(section, random)[:n]
             for idx, q in enumerate(got, start=1):
                 q.update({"section": section, "marks": per_item, "negativeMarks": 0, "options": {}, "correctAnswer": None,
-                          "explanation": "", "passage": None, "table": None, "expectedTime": 900,
+                          "explanation": "", "passage": q.get("passage"), "table": None, "expectedTime": 900,
                           "id": f"mock-desc-{idx}", "qualifying": section in qualifying})
                 questions.append(q)
             continue
@@ -781,7 +776,7 @@ async def generate_ibpspo_mock(req: GenerateMockReq, _=Depends(require_ai_enable
 
 class DescriptiveItem(BaseModel):
     id: str
-    kind: str                 # "essay" | "letter"
+    kind: str                 # essay | letter | email | situation | report | precis | comprehension
     prompt: str
     answer: str = ""
     maxMarks: float
@@ -797,7 +792,10 @@ _DESC_SYSTEM = (
     "You are an experienced examiner for the descriptive English paper of Indian bank / insurance officer "
     "Mains exams (IBPS PO, SBI PO, LIC AAO). Mark each typed answer the way that paper is marked: "
     "relevance and depth of content, structure (an essay needs introduction, body, conclusion; a letter needs "
-    "the correct formal format — sender, date, receiver, subject, salutation, body, closing), grammar and "
+    "the correct formal format — sender, date, receiver, subject, salutation, body, closing; an email needs subject, "
+    "greeting, clear purpose and sign-off; a situation analysis must identify the issue, weigh options and justify one "
+    "action; a report needs title, findings and recommendations; a precis must keep every key point, in own words, near "
+    "the limit and without copying sentences; a comprehension answer must be correct to the passage in the prompt), grammar and "
     "vocabulary, and staying close to the word limit. Be strict but fair: an average answer earns about half "
     "marks; full marks only for an excellent answer. Off-topic or copied-prompt answers earn very little.\n"
     "Reply with ONLY a JSON array, one object per item, in the same order:\n"

@@ -142,4 +142,5 @@ export const historical = (value, note, max) => ({ value, provenance: "HISTORICA
 export const estimated = (value, max, note) => ({ value, provenance: "ESTIMATED", ...(max != null && { max }), ...(note && { note }) });
 export const notAnnounced = (note) => ({ value: null, provenance: "NOT_ANNOUNCED", ...(note && { note }) });
 
-export const SCHEMA_VERSION = 2;
+// 3: exams may carry `cutoffs` (2026 cut-offs per stage — see cutoffs-2026.js).
+export const SCHEMA_VERSION = 3;

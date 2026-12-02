@@ -12,6 +12,7 @@ import { SCHEMA_VERSION } from "./model.js";
 import { PO_EXAMS } from "./exams-po.js";
 import { CLERK_EXAMS } from "./exams-clerk.js";
 import { OTHER_EXAMS, EXCLUDED } from "./exams-other.js";
+import { CUTOFFS_2026 } from "./cutoffs-2026.js";
 
 export const PROFILE = {
   qualification: "B.Tech — Electrical & Electronics Engineering",
@@ -35,11 +36,11 @@ export const PROFILE = {
 
 const dataset = {
   schemaVersion: SCHEMA_VERSION,
-  updated: "2026-11-24",
+  updated: "2026-12-03",
   researchNote:
-    "Compiled 24 Nov 2026 from recruiter websites and multiple exam-news outlets. Figures tagged Official were reported from the cycle's notification; the notification PDFs themselves should be checked before applying.",
+    "Compiled 24 Nov 2026 from recruiter websites and multiple exam-news outlets. Figures tagged Official were reported from the cycle's notification; the notification PDFs themselves should be checked before applying. Exam patterns and 2026 cut-offs re-checked 3 Dec 2026.",
   profile: PROFILE,
-  exams: [...PO_EXAMS, ...CLERK_EXAMS, ...OTHER_EXAMS],
+  exams: [...PO_EXAMS, ...CLERK_EXAMS, ...OTHER_EXAMS].map((e) => (CUTOFFS_2026[e.id] ? { ...e, cutoffs: CUTOFFS_2026[e.id] } : e)),
   excluded: EXCLUDED,
 };
 

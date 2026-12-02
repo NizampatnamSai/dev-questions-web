@@ -10,6 +10,7 @@
 //   2. Full records for the exams the question is about — named in the
 //      question, open in the detail view, or carried over from earlier turns.
 
+import { cutoffForStage } from "../data/recruitment/cutoffs-2026.js";
 import { STATUS, ELIGIBILITY, TABS, VACANCY_SCOPE, UNANNOUNCED_STATUSES } from "../data/recruitment/model.js";
 
 const MAX_CHARS = 17000;
@@ -59,6 +60,13 @@ function indexLine(row) {
   ].join(" | ");
 }
 
+function cutoffText(c) {
+  if (!c) return null;
+  const v = (x) => (Array.isArray(x) ? `${x[0]}-${x[1]}` : x);
+  const rows = c.rows.map((r) => `${r.label}: ${["ur", "obc", "ews", "sc", "st"].filter((k) => r[k] != null).map((k) => `${k.toUpperCase()} ${v(r[k])}`).join(", ")}`).join(" | ");
+  return `2026 cut-off (${c.status.toLowerCase()}, out of ${c.outOf}): ${rows || "none published"}. ${c.note || ""}`;
+}
+
 function patternText(exam) {
   return exam.pattern
     .map((st) => {
@@ -73,6 +81,7 @@ function patternText(exam) {
         st.overallCutoff && `overall cut-off: ${st.overallCutoff}`,
         st.qualifyingOnly && "qualifying only (not in final merit)",
         st.note,
+        cutoffText(cutoffForStage(exam.cutoffs, st.stage)),
       ].filter(Boolean).join("; ");
       return `  ${st.stage}: ${secs} — ${tot}${extra ? `; ${extra}` : ""}`;
     })

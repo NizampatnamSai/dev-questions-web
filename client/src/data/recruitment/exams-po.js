@@ -44,7 +44,7 @@ export const PO_EXAMS = [
     stages: ["Prelims", "Mains", "Phase III (Psychometric + GE + Interview)"],
     hasInterview: true,
     vacancyScope: "ALL_INDIA",
-    overlap: { pct: 90, note: "Same three Prelims subjects as IBPS PO; Mains adds a heavier Descriptive paper (50 marks) and SBI's own question mix." },
+    overlap: { pct: 90, note: "Same three Prelims subjects as IBPS PO; Mains adds a 30-mark Descriptive paper (email, situation analysis, report / précis) and SBI's own question mix." },
     officialSite: SBI_CAREERS,
     salary: {
       payScale: "₹48,480 – 2,000/7 – 62,480 – 2,340/2 – 67,160 – 2,680/7 – 85,920 (JMGS-I, 12th BPS)",
@@ -62,7 +62,7 @@ export const PO_EXAMS = [
       finalYear: "Final-year / semester students may apply provisionally if they can produce proof of passing by the date the bank specifies.",
       btech: BTECH_YES("There is no minimum percentage."),
     }),
-    patternBasis: { text: "SBI PO 2025–26 notifications as summarised by exam-prep outlets. Outlets disagree on the 2026 Prelims split (40/30/30 vs 30/35/35) — verify in the CRPD/PO/2026-27/09 notification.", confidence: "Medium" },
+    patternBasis: { text: "Read from SBI's detailed advertisement CRPD/PO/2026-27/09 (June 2026).", confidence: "High", url: "https://sbi.bank.in/documents/77530/57941/18062026_1_Detailed_Adv.2026.pdf/1f1a9532-8a2f-6e59-08a0-616d62a497b1?t=1781759726353" },
     pattern: [
       {
         stage: "Prelims (Phase I)",
@@ -80,15 +80,16 @@ export const PO_EXAMS = [
       {
         stage: "Mains (Phase II)",
         sections: [
-          { subject: "Reasoning & Computer Aptitude", questions: 40, marks: 50, minutes: 50 },
-          { subject: "Data Analysis & Interpretation", questions: 30, marks: 50, minutes: 45 },
-          { subject: "General / Economy / Banking Awareness", questions: 50, marks: 60, minutes: 45 },
-          { subject: "English Language", questions: 35, marks: 40, minutes: 40 },
-          { subject: "Descriptive English (Letter + Essay)", questions: 2, marks: 50, minutes: 30, note: "Typed; evaluated only for those who clear the objective cut-off" },
+          { subject: "Reasoning & Computer Aptitude", questions: 40, marks: 60, minutes: 50 },
+          { subject: "Data Analysis & Interpretation", questions: 30, marks: 60, minutes: 45 },
+          { subject: "General Awareness / Economy / Banking Knowledge", questions: 60, marks: 60, minutes: 45 },
+          { subject: "English Language", questions: 40, marks: 20, minutes: 40 },
+          { subject: "Descriptive — Communication Skills", questions: 3, marks: 30, minutes: 30, note: "Email (1 of 2), Situation Analysis (1 of 2), and either Report or Précis writing. Typed, right after the objective test." },
         ],
-        totalQuestions: 157, totalMarks: 250, totalMinutes: 210, sectionalTiming: true,
+        totalQuestions: 173, totalMarks: 230, totalMinutes: 210, sectionalTiming: true,
         negative: "¼ of the marks for the question (objective only)",
-        sectionalCutoff: "None prescribed in recent cycles",
+        sectionalCutoff: "Yes — a minimum in each test, including the descriptive paper",
+        note: "Changed for 2026: the objective test is 170 questions / 200 marks and the descriptive paper is 30 marks.",
         overallCutoff: "Yes — about 3× vacancies called to Phase III",
       },
       {
@@ -198,7 +199,7 @@ export const PO_EXAMS = [
       finalYear: "Must be a graduate on the date of registration and state the percentage obtained.",
       btech: BTECH_YES("No minimum percentage. Computer literacy (operating & working knowledge) is required — your experience covers it."),
     }),
-    patternBasis: { text: "Matches the IBPS PO pattern used in this app's own Pattern tab (CRP PO/MT-XV onward).", confidence: "High" },
+    patternBasis: { text: "Read from IBPS's detailed notification for CRP PO/MT-XVI (30 Jun 2026) and the Mains information handout.", confidence: "High", url: "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf" },
     pattern: [
       {
         stage: "Prelims",
@@ -216,15 +217,16 @@ export const PO_EXAMS = [
       {
         stage: "Mains",
         sections: [
-          { subject: "Reasoning & Computer Aptitude", questions: 45, marks: 60, minutes: 60 },
-          { subject: "Data Analysis & Interpretation", questions: 35, marks: 60, minutes: 45 },
-          { subject: "General / Economy / Banking Awareness", questions: 40, marks: 40, minutes: 35 },
-          { subject: "English Language", questions: 35, marks: 40, minutes: 40 },
-          { subject: "Descriptive — Essay & Letter", questions: 2, marks: 25, minutes: 30, note: "Typed, no negative marking" },
+          { subject: "Reasoning", questions: 40, marks: 60, minutes: 45 },
+          { subject: "Data Analysis & Interpretation", questions: 40, marks: 60, minutes: 45, note: "On-screen calculator allowed" },
+          { subject: "General / Economy / Banking / Digital / Financial Awareness", questions: 50, marks: 60, minutes: 35, note: "Includes RBI circulars" },
+          { subject: "English Language", questions: 40, marks: 20, minutes: 35 },
+          { subject: "Descriptive — Essay & Comprehension", questions: 2, marks: 25, minutes: 30, note: "Typed; economic & social issues, banking & technology, current events, ethics. May be auto-scored." },
         ],
-        totalQuestions: 157, totalMarks: 225, totalMinutes: 210, sectionalTiming: true,
+        totalQuestions: 172, totalMarks: 225, totalMinutes: 190, sectionalTiming: true,
         negative: "¼ of the marks assigned (objective sections)",
-        sectionalCutoff: "Yes",
+        sectionalCutoff: "Yes — a minimum in each test",
+        note: "Changed for 2026: 170 objective questions (was 155), no Computer Aptitude, and Comprehension replaces Letter writing. A non-qualifying but mandatory Personality Test comes before the interview.",
         overallCutoff: "Yes — about 3× vacancies called to interview",
       },
       {
@@ -242,7 +244,7 @@ export const PO_EXAMS = [
         { subject: "Reasoning Ability", topics: T.REASONING_CORE },
       ] },
       { stage: "Mains", subjects: [
-        { subject: "Reasoning & Computer Aptitude", topics: [...T.REASONING_CORE.slice(0, 2), ...T.REASONING_MAINS_EXTRA, ...T.COMPUTER_KNOWLEDGE] },
+        { subject: "Reasoning", topics: [...T.REASONING_CORE.slice(0, 2), ...T.REASONING_MAINS_EXTRA] },
         { subject: "Data Analysis & Interpretation", topics: T.DI_MAINS },
         { subject: "General / Economy / Banking Awareness", topics: T.BANKING_AWARENESS },
         { subject: "English Language", topics: [...T.ENGLISH_CORE, ...T.ENGLISH_MAINS_EXTRA] },
@@ -331,7 +333,7 @@ export const PO_EXAMS = [
       finalYear: "Must be a graduate on the date of registration.",
       btech: BTECH_YES("Proficiency in the local language of the RRB's state is mandatory (Hindi for Rajasthan)."),
     }),
-    patternBasis: { text: "Matches this app's RRB PO tab (CRP RRBs pattern).", confidence: "High" },
+    patternBasis: { text: "Read from IBPS's revised notification for CRP RRBs-XV (Sept 2026) — unchanged from last year.", confidence: "High", url: "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf" },
     pattern: [
       {
         stage: "Prelims",
@@ -469,7 +471,7 @@ export const PO_EXAMS = [
       btech: { verdict: "CONDITIONAL", note: "B.Tech is accepted for the General stream. The 60% graduation bar is the deciding factor for you — at approximately 60% you must confirm the exact aggregate." },
       notes: "RBI limits attempts: General / EWS candidates get 6 attempts at Grade B (DR) General.",
     }),
-    patternBasis: { text: "RBI Grade B (General) pattern of the 2023–2026 cycles.", confidence: "High" },
+    patternBasis: { text: "RBI Grade B (General): Phase I 200 marks / 120 min, Phase II 300, interview 75 — consistent with RBI Services Board's 2026 documents as quoted in search results; the PDFs sit behind a verification page and were not read directly.", confidence: "High" },
     pattern: [
       {
         stage: "Phase I",
@@ -885,6 +887,41 @@ const insuranceMains = (note) => ({
   note,
 });
 
+// NICL AO 2026-27, from NICL's own advertisement: five sections and a
+// qualifying descriptive paper.
+const NICL_MAINS = {
+  stage: "Mains",
+  sections: [
+    { subject: "Reasoning", questions: 50, marks: 50, minutes: 40 },
+    { subject: "General Awareness", questions: 50, marks: 50, minutes: 30 },
+    { subject: "Quantitative Aptitude", questions: 50, marks: 50, minutes: 40 },
+    { subject: "English Language", questions: 50, marks: 50, minutes: 40 },
+    { subject: "Computer Knowledge", questions: 50, marks: 50, minutes: 30 },
+    { subject: "Descriptive English (Essay + Précis + Comprehension)", questions: 3, marks: 30, minutes: 30, note: "10 marks each. Qualifying only — not counted for the interview shortlist." },
+  ],
+  totalQuestions: 253, totalMarks: 280, totalMinutes: 210, sectionalTiming: true,
+  negative: "¼ in objective sections",
+  sectionalCutoff: "Yes — each objective section, and separately for the descriptive paper",
+  overallCutoff: "Yes — on the 250 objective marks",
+};
+
+const UIIC_MAINS = {
+  stage: "Mains",
+  sections: [
+    { subject: "English Language", questions: 40, marks: 50, minutes: 30 },
+    { subject: "Reasoning", questions: 50, marks: 60, minutes: 40 },
+    { subject: "Quantitative Aptitude", questions: 50, marks: 60, minutes: 40 },
+    { subject: "General Awareness (financial sector)", questions: 40, marks: 60, minutes: 30 },
+    { subject: "Computer Knowledge", questions: 20, marks: 20, minutes: 10 },
+    { subject: "Descriptive English (Letter + Essay)", questions: 2, marks: 30, minutes: 30, note: "Letter 10, Essay 20. Qualifying only." },
+  ],
+  totalQuestions: 202, totalMarks: 280, totalMinutes: 180, sectionalTiming: true,
+  negative: "¼ in objective sections",
+  sectionalCutoff: "Yes",
+  overallCutoff: "Yes — on the 250 objective marks",
+  note: "As reported from the UIIC 2026 notification; UIIC's own PDF was not found.",
+};
+
 const INTERVIEW_STAGE = {
   stage: "Interview",
   sections: [{ subject: "Interview", questions: null, marks: null, minutes: null, note: "Marks as per notification" }],
@@ -930,8 +967,8 @@ PO_EXAMS.push(
     site: { url: "https://nationalinsurance.nic.co.in/", label: "nationalinsurance.nic.co.in" },
     overlap: { pct: 80, note: "Same family as NIACL AO." },
     minPct: { general: 60, reserved: 55, note: ELIG_NOTE_60 },
-    patternBasis: { text: "NICL AO recent-cycle pattern as summarised by exam-prep outlets.", confidence: "Medium" },
-    pattern: [INSURANCE_PRELIMS, insuranceMains(MAINS_SPLIT_CAVEAT), INTERVIEW_STAGE],
+    patternBasis: { text: "Read from NICL's AO Recruitment Advertisement 2026-27.", confidence: "High", url: "https://nationalinsurance.nic.co.in/sites/default/files/2026-10/NICL%20AO%20Recruitment%20Advertisment%202026-27_0.pdf" },
+    pattern: [INSURANCE_PRELIMS, NICL_MAINS, INTERVIEW_STAGE],
     history: [
       { year: 2024, vacancies: historical(274, "274 AO posts, Generalists & Specialists (notice Dec 2023, applications Jan 2024)") },
       { year: 2025, vacancies: historical(266, "266 AO posts (Jun 2025)") },
@@ -998,8 +1035,8 @@ PO_EXAMS.push(
     site: { url: "https://uiic.co.in/", label: "uiic.co.in (Recruitment)" },
     overlap: { pct: 80, note: "Same family as NIACL AO." },
     minPct: { general: 60, reserved: 55, note: ELIG_NOTE_60 },
-    patternBasis: { text: "UIIC AO 2026 runs Prelims + Mains + Interview (reported); section split assumed from recent PSU-insurer cycles.", confidence: "Low" },
-    pattern: [INSURANCE_PRELIMS, insuranceMains("Section split not captured for UIIC 2026 — indicative."), INTERVIEW_STAGE],
+    patternBasis: { text: "UIIC AO 2026 pattern as reported by an exam-news site from the notification; UIIC's own PDF was not found.", confidence: "Medium" },
+    pattern: [INSURANCE_PRELIMS, UIIC_MAINS, INTERVIEW_STAGE],
     history: [
       { year: 2023, vacancies: historical(250, "250 Generalist AOs (2023-24 drive, notice Jan 2024)") },
       { year: 2024, vacancies: historical(200, "200 AOs — 100 Generalist + 100 Specialist (Oct 2024)") },

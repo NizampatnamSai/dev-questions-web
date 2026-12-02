@@ -204,6 +204,8 @@ RCA = "Reasoning & Computer Aptitude"
 DAI = "Data Analysis & Interpretation"
 GEB = "General / Economy / Banking Awareness"
 DESC = "Descriptive — Essay & Letter"
+DESC_IBPS = "Descriptive — Essay & Comprehension"
+DESC_SBI = "Descriptive — Communication Skills"
 GA = "General Awareness"
 CK = "Computer Knowledge"
 GFA = "General / Financial Awareness"
@@ -215,7 +217,7 @@ GESS = "General / Economy / Insurance & Social Security Awareness"
 SECTION_KIND = {
     QA: "quant", DAI: "dai", RA: "llm", RCA: "llm", RCA_CLERK: "llm", EN: "llm",
     GEB: "static", GA: "static", CK: "static", GFA: "static", IFMA: "static", GKCA: "static", GESS: "static",
-    DESC: "descriptive",
+    DESC: "descriptive", DESC_IBPS: "descriptive", DESC_SBI: "descriptive",
 }
 
 MAINS_POOL = {
@@ -323,22 +325,32 @@ STATIC_RULE = (
 )
 
 
+# What each descriptive paper asks for, in order. "report|precis" draws one.
+DESC_TASKS = {
+    DESC: ["essay", "letter"],
+    DESC_IBPS: ["essay", "comprehension"],
+    DESC_SBI: ["email", "situation", "report|precis"],
+}
+
+
 def _desc(name, marks, qualifying=False):
-    """Essay + letter: two questions sharing the section marks."""
-    return (name, 2, marks, round(marks / 2, 2), 0.0, qualifying)
+    """Descriptive tasks sharing the section marks equally."""
+    n = len(DESC_TASKS[name])
+    return (name, n, marks, round(marks / n, 2), 0.0, qualifying)
 
 
 MAINS_PROFILES: dict[str, dict] = {
     "ibps": {
         "name": "IBPS PO Mains",
-        "plan": [(RCA, 45, 60, 1.33, -0.333, False), (DAI, 35, 60, 1.71, -0.429, False),
-                 (GEB, 40, 40, 1.0, -0.25, False), (EN, 35, 40, 1.14, -0.285, False), _desc(DESC, 25)],
+        # CRP PO/MT-XVI (2026).
+        "plan": [(RA, 40, 60, 1.5, -0.375, False), (DAI, 40, 60, 1.5, -0.375, False),
+                 (GEB, 50, 60, 1.2, -0.3, False), (EN, 40, 20, 0.5, -0.125, False), _desc(DESC_IBPS, 25)],
         "band": BAND_PO, "pool": MAINS_POOL, "quant_level": "po",
     },
     "sbi-po": {
         "name": "SBI PO Mains",
-        "plan": _plan((RCA, 40, 50, True, False), (DAI, 30, 50, True, False), (GEB, 50, 60, True, False), (EN, 35, 40, True, False))
-                + [_desc(DESC, 50)],
+        "plan": _plan((RCA, 40, 60, True, False), (DAI, 30, 60, True, False), (GEB, 60, 60, True, False), (EN, 40, 20, True, False))
+                + [_desc(DESC_SBI, 30)],  # CRPD/PO/2026-27/09
         "band": BAND_PO, "pool": MAINS_POOL, "quant_level": "po",
     },
     "rrb": {
@@ -353,9 +365,9 @@ MAINS_PROFILES: dict[str, dict] = {
         "band": BAND_CLERK, "pool": MAINS_POOL, "quant_level": "rrb",
     },
     "ibps-clerk": {
-        # Same shape as SBI Clerk Mains, in the order the 2024 paper prints it.
+        # CRP CSA-XVI (2026): no computer aptitude.
         "name": "IBPS Clerk Mains",
-        "plan": _plan((GFA, 50, 50, True, False), (EN, 40, 40, True, False), (RCA_CLERK, 50, 60, True, False), (QA, 50, 50, True, False)),
+        "plan": _plan((GFA, 40, 50, True, False), (EN, 40, 40, True, False), (RA, 40, 60, True, False), (QA, 40, 50, True, False)),
         "band": BAND_CLERK, "pool": MAINS_POOL, "quant_level": "rrb",
     },
     "rbi-assistant": {
@@ -419,7 +431,62 @@ LETTER_PROMPTS = [
     "Write a letter to the District Collector requesting a bank branch or banking correspondent in your village.",
     "Write a letter to a customer-care head complaining about repeated unsolicited calls selling insurance products.",
 ]
-DESC_LIMITS = {"essay": 250, "letter": 150}
+EMAIL_PROMPTS = [
+    "You are a branch manager. Write an email to your regional office requesting additional staff for the month-end rush, giving reasons.",
+    "Write an email to a customer apologising for a delayed loan disbursement and explaining the next steps.",
+    "Write an email to your team announcing a new customer-grievance procedure and what each member must do.",
+    "Write an email to the IT department reporting repeated failures of the branch passbook-printing machine and asking for a replacement.",
+    "Write an email to all customers of your branch warning them about phishing calls and listing safe-banking practices.",
+    "Write an email to a vendor declining their proposal politely and stating the reasons.",
+]
+SITUATION_PROMPTS = [
+    "A senior citizen says money was withdrawn from their account after they shared an OTP with a caller. They are distressed and blaming the branch. As the officer on duty, analyse the situation and state what you would do and why.",
+    "Your branch is short-staffed on pension day, the queue is long and a colleague wants to leave early for a personal emergency. Analyse the situation and explain your decision.",
+    "A loyal high-value customer asks you to skip a mandatory KYC step because they are in a hurry. Analyse the situation and explain how you would respond.",
+    "You find that a colleague has been sharing their system password to speed up work. Analyse the situation and explain the action you would take.",
+    "Your team is expected to meet a digital-onboarding target, but many customers in the area are not comfortable with smartphones. Analyse the situation and propose a plan.",
+]
+REPORT_PROMPTS = [
+    "Write a report for your regional manager on a financial-literacy camp held by your branch, covering participation, outcome and recommendations.",
+    "Write a report on the reasons for a fall in new savings accounts at your branch over two quarters, with recommendations.",
+    "Write a report on customer feedback about the branch's digital-banking kiosk and the improvements needed.",
+    "Write a report on a cyber-fraud awareness drive conducted for senior citizens in your area.",
+]
+# Original passages written for this app, used for comprehension and precis.
+DESC_PASSAGES = [
+    ("For many years, opening a bank account in a small village meant a day's lost wages and a long bus ride. Branches were far apart, forms were difficult, and staff had little time for customers whose deposits were tiny. Business correspondents changed part of this picture. A shopkeeper with a small device could now open an account, accept a deposit and pay out a pension in the same street where people bought their groceries. Yet access alone did not create use. Many accounts stayed idle because households saw no reason to keep money in them. Accounts came alive only when wages, subsidies and pensions began to arrive in them directly, and when people learnt that small, regular savings could protect them from a moneylender in a bad season. The lesson is that inclusion is a habit rather than an event. A bank that counts only the number of accounts opened is measuring the door, not the people who walk through it.",
+     ["Why did opening a bank account in a village once cost people a day's wages?", "What made idle accounts come alive, according to the passage?", "Explain in your own words: 'A bank that counts only the number of accounts opened is measuring the door.'"]),
+    ("Machines now read loan applications, answer customers at midnight and spot unusual payments within seconds. Banks welcome these tools because they reduce cost and error. But a decision made quickly is not always a decision made fairly. A system trained on past lending will quietly repeat past preferences: if a group was rarely given credit before, the machine may learn that it should rarely be given credit again. The customer who is refused sees no face and hears no reason. Regulators have therefore begun to ask a simple question: can the bank explain the decision in plain words? Explanation is not a burden placed on technology. It is the condition on which the public will trust it. Where a person can understand why they were refused, they can correct a mistake, challenge an injustice or improve their chances next time. Where they cannot, efficiency has been bought at the price of dignity.",
+     ["Why do banks welcome automated systems?", "How can a system trained on past lending be unfair?", "Why does the author call explanation 'the condition on which the public will trust' technology?"]),
+    ("A town that loses its lake rarely notices the day it happens. First a corner is filled for a road, then a wall rises, then the water that once spread quietly over an open field begins to enter kitchens each monsoon. Repairing the damage costs far more than protecting the lake would have done, but the two costs appear in different accounts. The profit from building is private and immediate; the cost of flooding is public and late. Green finance tries to bring the two accounts together. A lender that asks how a project treats water and waste before releasing money is not being sentimental. It is recognising that a borrower whose factory is flooded every second year will not repay on time. Environmental risk, in other words, is credit risk that has not yet presented its bill. The sooner it is priced, the smaller that bill is likely to be.",
+     ["Why does a town rarely notice the loss of its lake?", "What does the author mean by 'the two costs appear in different accounts'?", "Why is it sensible for a lender to ask about water and waste?"]),
+]
+DESC_LIMITS = {"essay": 250, "letter": 150, "email": 120, "situation": 150, "report": 180, "precis": 60, "comprehension": 150}
+DESC_TITLES = {"essay": "Essay Writing", "letter": "Letter Writing", "email": "Email Writing", "situation": "Situation Analysis",
+               "report": "Report Writing", "precis": "Précis Writing", "comprehension": "Comprehension"}
+
+
+def descriptive_items(section: str, rng) -> list[dict]:
+    """The typed questions for one descriptive paper, drawn from the lists above."""
+    out = []
+    for task in DESC_TASKS.get(section, DESC_TASKS[DESC]):
+        kind = rng.choice(task.split("|"))
+        passage = None
+        n = DESC_LIMITS[kind]
+        if kind == "essay":
+            q = f"Write an essay of about {n} words on: {rng.choice(ESSAY_TOPICS)}"
+        elif kind in ("precis", "comprehension"):
+            passage, questions = rng.choice(DESC_PASSAGES)
+            if kind == "precis":
+                q = f"Write a précis of the passage in about {n} words, with a suitable title."
+            else:
+                asks = " ".join(f"({c}) {x}" for c, x in zip("abc", questions))
+                q = f"Read the passage and answer in your own words (about {n} words in all): {asks}"
+        else:
+            pool = {"letter": LETTER_PROMPTS, "email": EMAIL_PROMPTS, "situation": SITUATION_PROMPTS, "report": REPORT_PROMPTS}[kind]
+            q = f"{rng.choice(pool)} (about {n} words)"
+        out.append({"type": "descriptive", "kind": kind, "topic": DESC_TITLES[kind], "wordLimit": n, "question": q, "passage": passage})
+    return out
 
 
 FACT_CHECK_SYSTEM = (

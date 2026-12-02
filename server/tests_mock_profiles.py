@@ -22,9 +22,9 @@ const S = (name, questions, marks, perQuestion, negative) => ({{ name, questions
 const ibps = [S("English Language", 30, 30, 1.0, -0.25), S("Quantitative Aptitude", 35, 30, 0.86, -0.215), S("Reasoning Ability", 35, 40, 1.14, -0.285)];
 const rrb = [S("Reasoning Ability", 40, 40, 1.0, -0.25), S("Quantitative Aptitude", 40, 40, 1.0, -0.25)];
 // Mirror of the page's MAINS_PLAN (IBPS PO Mains).
-const ibpsMains = [S("Reasoning & Computer Aptitude", 45, 60, 1.33, -0.333), S("Data Analysis & Interpretation", 35, 60, 1.71, -0.429),
-  S("General / Economy / Banking Awareness", 40, 40, 1.0, -0.25), S("English Language", 35, 40, 1.14, -0.285),
-  {{ ...S("Descriptive — Essay & Letter", 2, 25, 12.5, null), descriptive: true }}];
+const ibpsMains = [S("Reasoning Ability", 40, 60, 1.5, -0.375), S("Data Analysis & Interpretation", 40, 60, 1.5, -0.375),
+  S("General / Economy / Banking Awareness", 50, 60, 1.2, -0.3), S("English Language", 40, 20, 0.5, -0.125),
+  {{ ...S("Descriptive — Essay & Comprehension", 2, 25, 12.5, null), descriptive: true }}];
 const p = m.buildMockProfiles({{ ibps, rrb, ibpsMains }});
 console.log(JSON.stringify(Object.fromEntries(Object.entries(p).map(([k, v]) => [k, v.plan.map((s) => [s.name, s.questions, s.marks, s.perQuestion, s.negative ?? 0, !!s.qualifying, !!s.descriptive])]))));
 """

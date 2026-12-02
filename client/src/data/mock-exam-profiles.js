@@ -46,6 +46,7 @@ const RCA = "Reasoning & Computer Aptitude";
 const DAI = "Data Analysis & Interpretation";
 const GEB = "General / Economy / Banking Awareness";
 const DESC = "Descriptive — Essay & Letter";
+const DESC_SBI = "Descriptive — Communication Skills";
 const GA = "General Awareness";
 const CK = "Computer Knowledge";
 const GFA = "General / Financial Awareness";
@@ -56,7 +57,7 @@ const GESS = "General / Economy / Insurance & Social Security Awareness";
 
 const STATIC_NOTE =
   "Awareness and computer sections cover static facts only (definitions, institutions, established schemes) — AI-written current affairs would be unreliable, so revise current affairs separately.";
-const DESC_NOTE = "The essay and letter are typed and marked by AI after you submit — that score is an estimate.";
+const DESC_NOTE = "The descriptive answers are typed and marked by AI after you submit — that score is an estimate.";
 
 const T = {
   en: "Reading Comprehension, Cloze Test, Error Spotting, Fillers, Para Jumbles, Sentence Improvement",
@@ -76,13 +77,13 @@ export const MOCK_EXAM_GROUPS = [
  * RRB PO plans. Profile shape:
  *   { id, label, short, group, plan, note?, hasCutoffEstimate? }
  */
-export function buildMockProfiles({ ibps, rrb, ibpsMains }) {
+export function buildMockProfiles({ ibps, rrb, ibpsMains, ibpsMainsUntil2025 }) {
   const list = [
     { id: "ibps", label: "IBPS PO", short: "IBPS PO", group: "po", plan: ibps, hasCutoffEstimate: true },
     {
       id: "sbi-po", label: "SBI PO", short: "SBI PO", group: "po",
       plan: [sec(EN, 40, 40, 20, { topics: T.en }), sec(QA, 30, 30, 20, { topics: T.qa }), sec(RA, 30, 30, 20, { topics: T.ra })],
-      note: "Uses SBI's 40 / 30 / 30 split. Exam-news sites disagree on the 2026 split (some report 30 / 35 / 35), so check the notification.",
+      note: "40 / 30 / 30 split, per SBI's 2026 advertisement.",
     },
     { id: "rrb", label: "IBPS RRB PO", short: "RRB PO", group: "po", plan: rrb },
     {
@@ -110,7 +111,7 @@ export function buildMockProfiles({ ibps, rrb, ibpsMains }) {
     {
       id: "rrb-oa", label: "RRB Clerk (Office Assistant)", short: "RRB Clerk", group: "clerk",
       plan: [sec(RA, 40, 40, 25, { topics: T.ra }), sec(QA, 40, 40, 20, { topics: T.qa })],
-      note: "The real exam gives one combined 45-minute window; this mock splits it 25 + 20 minutes because the engine times each section separately.",
+      note: "Each section is separately timed (25 + 20 minutes), per the 2026 notification.",
     },
     {
       id: "rbi-assistant", label: "RBI Assistant", short: "RBI Asst.", group: "clerk",
@@ -133,11 +134,12 @@ export function buildMockProfiles({ ibps, rrb, ibpsMains }) {
   // papers. (RRB Clerk and the PSU insurers' Mains splits are not verified, so
   // they have no Mains mock.)
   const mains = [
-    { base: "ibps", plan: ibpsMains, note: `${STATIC_NOTE} ${DESC_NOTE}`, hasCutoffEstimate: false },
+    { base: "ibps", plan: ibpsMains, previousPlan: ibpsMainsUntil2025, note: `2026 pattern (CRP PO/MT-XVI). ${STATIC_NOTE} ${DESC_NOTE}`, hasCutoffEstimate: false },
     {
       base: "sbi-po",
-      plan: [sec(RCA, 40, 50, 50), sec(DAI, 30, 50, 45), sec(GEB, 50, 60, 45), sec(EN, 35, 40, 40), sec(DESC, 2, 50, 30, { descriptive: true })],
-      note: `Pattern per recent SBI notifications (medium confidence). ${STATIC_NOTE} ${DESC_NOTE}`,
+      plan: [sec(RCA, 40, 60, 50), sec(DAI, 30, 60, 45), sec(GEB, 60, 60, 45), sec(EN, 40, 20, 40), sec(DESC_SBI, 3, 30, 30, { descriptive: true })],
+      previousPlan: [sec(RCA, 40, 50, 50), sec(DAI, 30, 50, 45), sec(GEB, 50, 60, 45), sec(EN, 35, 40, 40), sec(DESC, 2, 50, 30, { descriptive: true })],
+      note: `2026 pattern (SBI advertisement CRPD/PO/2026-27/09). ${STATIC_NOTE} ${DESC_NOTE}`,
     },
     {
       base: "rrb",
@@ -147,12 +149,13 @@ export function buildMockProfiles({ ibps, rrb, ibpsMains }) {
     {
       base: "sbi-clerk",
       plan: [sec(GFA, 50, 50, 35), sec(EN, 40, 40, 35), sec(QA, 50, 50, 45), sec(RCA_CLERK, 50, 60, 45)],
-      note: `Section split per recent notifications (medium confidence). ${STATIC_NOTE}`,
+      note: `Per SBI's 2026 Junior Associate advertisement. ${STATIC_NOTE}`,
     },
     {
       base: "ibps-clerk",
-      plan: [sec(GFA, 50, 50, 35), sec(EN, 40, 40, 35), sec(RCA_CLERK, 50, 60, 45), sec(QA, 50, 50, 45)],
-      note: `Section split and order per the 2024 paper (190 questions / 200 marks, 160 minutes). ${STATIC_NOTE}`,
+      plan: [sec(GFA, 40, 50, 20), sec(EN, 40, 40, 35), sec(RA, 40, 60, 35), sec(QA, 40, 50, 35)],
+      previousPlan: [sec(GFA, 50, 50, 35), sec(EN, 40, 40, 35), sec(RCA_CLERK, 50, 60, 45), sec(QA, 50, 50, 45)],
+      note: `2026 pattern (CRP CSA-XVI): 160 questions / 200 marks, 125 minutes. ${STATIC_NOTE}`,
     },
     {
       base: "rbi-assistant",
@@ -183,7 +186,7 @@ export function buildMockProfiles({ ibps, rrb, ibpsMains }) {
     const pre = byId[m.base];
     byId[`${m.base}:mains`] = {
       id: `${m.base}:mains`, base: m.base, stage: "mains", group: pre.group,
-      label: pre.label, short: pre.short, plan: m.plan, note: m.note, hasCutoffEstimate: false,
+      label: pre.label, short: pre.short, plan: m.plan, ...(m.previousPlan && { previousPlan: m.previousPlan }), note: m.note, hasCutoffEstimate: false,
     };
   }
   return byId;

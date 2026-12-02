@@ -1,6 +1,7 @@
 import { useEffect, useRef } from "react";
 import { UNANNOUNCED_STATUSES, VACANCY_SCOPE, ELIGIBILITY } from "../../data/recruitment/model.js";
 import { SALARY_CAVEAT, DEDUCTION_MODEL } from "../../data/recruitment/common.js";
+import { cutoffForStage } from "../../data/recruitment/cutoffs-2026.js";
 import { fmtDate, mid, inr, ageCutoffFor } from "../../utils/recruitment.js";
 import { StatusBadge, EligibilityBadge, Money, Count, ExtLink, Collapsible, KV, Pill, Prov, AutoUpdatedBadge } from "./ui.jsx";
 
@@ -31,7 +32,56 @@ function bestSection(sections, subject) {
 
 const n = (v) => (v == null ? <span className="text-slate-400" title="Not published / not verified">—</span> : v);
 
-function PatternTable({ stage }) {
+const CUTOFF_STATUS = {
+  OFFICIAL: { label: "2026 cut-off — released", cls: "bg-emerald-100 text-emerald-800 dark:bg-emerald-900/50 dark:text-emerald-300" },
+  ESTIMATED: { label: "2026 expected cut-off — estimate, not released", cls: "bg-amber-100 text-amber-800 dark:bg-amber-900/50 dark:text-amber-300" },
+  HISTORICAL: { label: "Last released cut-off — nothing for 2026 yet", cls: "bg-sky-100 text-sky-800 dark:bg-sky-900/50 dark:text-sky-300" },
+  NONE: { label: "2026 cut-off — not available", cls: "bg-slate-200 text-slate-700 dark:bg-slate-700 dark:text-slate-300" },
+};
+const CUTOFF_COLS = [["ur", "General"], ["obc", "OBC"], ["ews", "EWS"], ["sc", "SC"], ["st", "ST"]];
+const cutText = (v) => (v == null ? "—" : Array.isArray(v) ? `${v[0]}–${v[1]}` : v.toFixed(2));
+
+function CutoffTable({ cut }) {
+  const st = CUTOFF_STATUS[cut.status];
+  const cols = CUTOFF_COLS.filter(([k]) => cut.rows.some((r) => r[k] != null));
+  return (
+    <div className="rounded-xl border border-slate-200 dark:border-slate-700 p-3 space-y-2">
+      <p className="flex flex-wrap items-center gap-2 text-[11.5px]">
+        <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${st.cls}`}>{st.label}</span>
+        {cut.rows.length > 0 && <span className="text-slate-500 dark:text-slate-400">out of {cut.outOf}</span>}
+      </p>
+      {cut.rows.length > 0 && (
+        <div className="overflow-x-auto">
+          <table className="w-full text-left text-[12px] min-w-[300px]">
+            <caption className="sr-only">{st.label}</caption>
+            <thead>
+              <tr className="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+                <th scope="col" className="py-1 pr-2"><span className="sr-only">Applies to</span></th>
+                {cols.map(([k, l]) => <th key={k} scope="col" className="py-1 px-2 text-right">{l}</th>)}
+              </tr>
+            </thead>
+            <tbody className="text-slate-700 dark:text-slate-200">
+              {cut.rows.map((r) => (
+                <tr key={r.label} className="border-t border-slate-100 dark:border-slate-800">
+                  <th scope="row" className="py-1 pr-2 font-semibold">{r.label}</th>
+                  {cols.map(([k]) => <td key={k} className="py-1 px-2 text-right tabular-nums whitespace-nowrap">{cutText(r[k])}</td>)}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      )}
+      {cut.note && <p className="text-[11px] text-slate-500 dark:text-slate-400">{cut.note}</p>}
+      {cut.sources?.length > 0 && (
+        <p className="text-[10.5px] text-slate-400">
+          Reported by {cut.sources.map((x, i) => <span key={x.url}>{i > 0 && ", "}<a href={x.url} target="_blank" rel="noopener noreferrer" className="underline">{x.name}</a></span>)}
+        </p>
+      )}
+    </div>
+  );
+}
+
+function PatternTable({ stage, cut }) {
   const hasMinutes = stage.sections.some((s) => s.minutes != null);
   return (
     <div className="space-y-2">
@@ -75,6 +125,7 @@ function PatternTable({ stage }) {
         {stage.qualifyingOnly && <KV k="Counts for merit?">No — qualifying only</KV>}
       </dl>
       {stage.note && <p className="text-[11px] text-slate-500 dark:text-slate-400">{stage.note}</p>}
+      {cut && <CutoffTable cut={cut} />}
     </div>
   );
 }
@@ -402,7 +453,12 @@ export default function RecruitmentDetail({ row, siblings, onSelect, onClose, on
           </Collapsible>
 
           {/* E. Pattern */}
-          <Collapsible title="E. Exam pattern" subtitle={exam.stages.join(" → ")}>
+          <Collapsible title="E. Exam pattern & cut-offs" subtitle={exam.stages.join(" → ")}>
+            {exam.patternBasis.confidence === "High" && (
+              <p className="text-[11.5px] text-slate-500 dark:text-slate-400 mb-3">
+                {exam.patternBasis.text}{exam.patternBasis.url && <> <a href={exam.patternBasis.url} target="_blank" rel="noopener noreferrer" className="underline">Open the notification</a></>}
+              </p>
+            )}
             {exam.patternBasis.confidence !== "High" && (
               <p className="text-[11.5px] text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-950/30 rounded-xl px-3 py-2 mb-3">
                 {exam.patternBasis.confidence} confidence — {exam.patternBasis.text} A dash means the figure is not published or not verified.
@@ -412,7 +468,7 @@ export default function RecruitmentDetail({ row, siblings, onSelect, onClose, on
               {exam.pattern.map((st) => (
                 <div key={st.stage} className="space-y-2">
                   <h4 className="text-[13px] font-bold text-slate-800 dark:text-slate-100">{st.stage}</h4>
-                  <PatternTable stage={st} />
+                  <PatternTable stage={st} cut={cutoffForStage(exam.cutoffs, st.stage)} />
                 </div>
               ))}
             </div>

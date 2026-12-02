@@ -169,6 +169,7 @@ const CUTOFF_CATEGORIES = [
 // `disputed` marks cells where the reported figures differ between sources, so
 // the number is shown with a dagger rather than as settled fact.
 const CUTOFF_HISTORY = [
+  { year: "2026", gen: 49.68, ews: 49.68, obc: 49.68, sc: 46.93, st: 40.72, disputed: [] },
   { year: "2025", gen: 49.21, ews: 49.21, obc: 49.21, sc: 45.96, st: 40.96, disputed: [] },
   { year: "2024", gen: 48.5,  ews: 48.5,  obc: 48.5,  sc: 48.0,  st: 41.0,  disputed: ["sc", "st"] },
   { year: "2023", gen: 54.25, ews: 54.25, obc: 54.25, sc: 49.0,  st: 43.0,  disputed: ["sc"] },
@@ -178,9 +179,10 @@ const CUTOFF_HISTORY = [
 // clean per-section figure each cycle the way it does the overall cut-off, so
 // these are coaching-reported estimates rather than confirmed numbers.
 const SECTIONAL_CUTOFF_ESTIMATE = {
-  "English Language": 13.25,
-  "Quantitative Aptitude": 6.25,
-  "Reasoning Ability": 9.75,
+  // General / EWS, as reported for 2026.
+  "English Language": 10,
+  "Quantitative Aptitude": 6.5,
+  "Reasoning Ability": 12.5,
 };
 
 // "8–10" / "20–25" / "5" -> the upper bound, used to scale the weight bars.
@@ -243,7 +245,21 @@ function shortSection(name) {
 }
 // Sections present in a given question set, in official order. Used to scope an
 // attempt to what the paper actually contains — see examPlan below.
-function planFor(questions, plan = SECTION_PLAN) {
+// Plans replaced by a newer pattern: new plan -> the one before it.
+const PREVIOUS_PLAN = new Map();
+// A paper made under the previous pattern is recognised by its sections (or by
+// the tag previous-year papers carry) and keeps that pattern's timing.
+function planOfQuestions(questions, plan) {
+  const prev = PREVIOUS_PLAN.get(plan);
+  if (!prev || !questions.length) return plan;
+  const names = new Set(plan.map((x) => x.name));
+  return questions.some((q) => q.olderPattern || (q.section && !names.has(q.section))) ? prev : plan;
+}
+// The pattern a previous-year paper was set in: everything before 2026 that has one.
+const planOfPaper = (profile, paper) => (profile?.previousPlan && !(Number(paper?.year) >= 2026) ? profile.previousPlan : profile?.plan) || SECTION_PLAN;
+
+function planFor(questions, basePlan = SECTION_PLAN) {
+  const plan = planOfQuestions(questions, basePlan);
   const present = plan.filter((s) => questions.some((q) => q.section === s.name));
   return present.length ? present : plan;
 }
@@ -252,7 +268,29 @@ function planFor(questions, plan = SECTION_PLAN) {
 // marks per question are NOT uniform inside a section here either, and the
 // Descriptive paper is typed rather than multiple-choice, so it carries no
 // negative marking at all (negative: null renders as a dash, not "-0.00").
+// CRP PO/MT-XVI (2026), from IBPS's notification of 30 Jun 2026.
 const MAINS_PLAN = [
+  { name: "Reasoning Ability", questions: 40, marks: 60, seconds: 45 * 60,
+    perQuestion: 1.5, negative: -0.375, medium: "English and Hindi",
+    topics: "Puzzles and Seating Arrangement (the bulk of it), Machine Input-Output, Data Sufficiency, Logical Reasoning, Statement & Assumption, Coding-Decoding. Computer Aptitude is no longer part of this paper." },
+  { name: "Data Analysis & Interpretation", questions: 40, marks: 60, seconds: 45 * 60,
+    perQuestion: 1.5, negative: -0.375, medium: "English and Hindi",
+    topics: "Multi-set and missing-value DI, Caselet DI, Data Sufficiency, Quantity I vs Quantity II, Probability, Permutation & Combination, Arithmetic word problems. An on-screen calculator is provided." },
+  { name: "General / Economy / Banking Awareness", questions: 50, marks: 60, seconds: 35 * 60,
+    perQuestion: 1.2, negative: -0.3, medium: "English and Hindi",
+    topics: "Banking, digital and financial awareness including RBI circulars, RBI and monetary policy, current affairs of the last 6 months, government schemes, Budget and Economic Survey, static GK" },
+  { name: "English Language", questions: 40, marks: 20, seconds: 35 * 60,
+    perQuestion: 0.5, negative: -0.125, medium: "English",
+    topics: "Reading Comprehension with inference, Cloze Test, Para Jumbles, Error Detection, Sentence Improvement, Word Usage, Connectors, Paragraph Completion" },
+  { name: "Descriptive — Essay & Comprehension", questions: 2, marks: 25, seconds: 30 * 60,
+    perQuestion: 12.5, negative: null, medium: "English",
+    descriptive: true,
+    topics: "One essay and one comprehension, on economic and social issues, banking and technology, current events or ethics. Typed, and may be scored automatically." },
+];
+
+// The pattern up to CRP PO/MT-XV. Previous-year papers and mocks saved under it
+// still run on it — their questions belong to these sections.
+const MAINS_PLAN_UNTIL_2025 = [
   { name: "Reasoning & Computer Aptitude", questions: 45, marks: 60, seconds: 60 * 60,
     perQuestion: 1.33, negative: -0.333, medium: "English and Hindi",
     topics: "Puzzles and Seating Arrangement (the bulk of it), Machine Input-Output, Data Sufficiency, Logical Reasoning, Statement & Assumption, Coding-Decoding, plus Computer Aptitude — fundamentals, MS Office, networking, security" },
@@ -275,13 +313,14 @@ const MAINS_OBJECTIVE = MAINS_PLAN.filter((s) => !s.descriptive);
 const MAINS_TOTAL_QUESTIONS = MAINS_PLAN.reduce((n, s) => n + s.questions, 0);
 const MAINS_TOTAL_MARKS = MAINS_PLAN.reduce((n, s) => n + s.marks, 0);          // 225
 const MAINS_OBJECTIVE_MARKS = MAINS_OBJECTIVE.reduce((n, s) => n + s.marks, 0); // 200
-const MAINS_TOTAL_MINUTES = MAINS_PLAN.reduce((n, s) => n + s.seconds, 0) / 60; // 210
+const MAINS_TOTAL_MINUTES = MAINS_PLAN.reduce((n, s) => n + s.seconds, 0) / 60; // 190
 
 // Mock exam profiles — Prelims and Mains. IBPS PO / RRB PO Prelims and IBPS PO
 // Mains use the plans above; every other exam (SBI PO, the clerk exams, RBI
 // Assistant, LIC AAO, PSU insurers, ESIC SSO) is defined in
 // data/mock-exam-profiles.js from the Jobs Tracker patterns.
-const EXAM_PROFILES = buildMockProfiles({ ibps: SECTION_PLAN, rrb: RRB_SECTION_PLAN, ibpsMains: MAINS_PLAN });
+const EXAM_PROFILES = buildMockProfiles({ ibps: SECTION_PLAN, rrb: RRB_SECTION_PLAN, ibpsMains: MAINS_PLAN, ibpsMainsUntil2025: MAINS_PLAN_UNTIL_2025 });
+Object.values(EXAM_PROFILES).forEach((p) => p.previousPlan && PREVIOUS_PLAN.set(p.plan, p.previousPlan));
 
 const TOTAL_QUESTIONS = SECTION_PLAN.reduce((n, s) => n + s.questions, 0);
 const TOTAL_MARKS = SECTION_PLAN.reduce((n, s) => n + s.marks, 0);
@@ -1060,7 +1099,7 @@ export default function IbpsPoPrep() {
     try {
       let questions = [];
       if (isMains) {
-        // A full Mains paper is ~155 questions. Generating it section by
+        // A full Mains paper is ~170 questions. Generating it section by
         // section keeps each request short, shows progress, and means one
         // failed section does not lose the rest.
         const failed = [];
@@ -1157,7 +1196,7 @@ export default function IbpsPoPrep() {
     if (pyqExamChips.length && !pyqExamChips.some((c) => c.base === paperExam)) setPaperExam(pyqExamChips[0].base);
   }, [pyqExamChips, paperExam]);
   const pyqProfileId = pyqExamChips.find((c) => c.base === paperExam)?.id || "ibps";
-  const pyqPlan = (EXAM_PROFILES[pyqProfileId]?.plan || SECTION_PLAN).filter((sct) => !sct.descriptive);
+  const pyqPlan = planOfPaper(EXAM_PROFILES[pyqProfileId]).filter((sct) => !sct.descriptive);
   const pyqPapers = useMemo(
     () => allPyqPapers.filter((p) => paperProfile(p).id === pyqProfileId),
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -1173,8 +1212,10 @@ export default function IbpsPoPrep() {
     if (!paper.total) return toast.error("This paper has no questions loaded yet.");
     setLoadingPaperId(paper.id);
     try {
-      const paperPlan = (EXAM_PROFILES[paper.exam || "ibps"]?.plan || SECTION_PLAN).filter((sct) => !sct.descriptive);
-      const all = await loadPaperQuestions(paper.id, paperPlan);
+      const prof = EXAM_PROFILES[paper.exam || "ibps"];
+      const paperPlan = planOfPaper(prof, paper).filter((sct) => !sct.descriptive);
+      const older = !!prof?.previousPlan && planOfPaper(prof, paper) === prof.previousPlan;
+      const all = (await loadPaperQuestions(paper.id, paperPlan)).map((q) => (older ? { ...q, olderPattern: true } : q));
       // Sectional drill on a real paper — planFor() then runs it as a single
       // 20-minute section, so the same engine covers both without a second path.
       const questions =
@@ -1233,7 +1274,7 @@ export default function IbpsPoPrep() {
   // Sections in the exam's own order — RRB and the insurance AOs open with
   // Reasoning, not English.
   const orderBySection = (questions, plan = activePlan) => {
-    const names = plan.map((s) => s.name);
+    const names = planOfQuestions(questions, plan).map((s) => s.name);
     return names.flatMap((name) => groupSets(questions.filter((q) => q.section === name))).concat(
       questions.filter((q) => !names.includes(q.section))
     );
@@ -2006,7 +2047,7 @@ export default function IbpsPoPrep() {
                         // choice above — not what the paper contains in full.
                         // The paper's own profile — an RRB card must show 25+20
                         // minutes across two sections, not the IBPS 20/20/20.
-                        const cardPlan = paperProfile(p).plan.filter((sct) => !sct.descriptive);
+                        const cardPlan = planOfPaper(paperProfile(p), p).filter((sct) => !sct.descriptive);
                         const plan = cardPlan.filter(
                           (s) => present[s.name] && (examSectionChoice === "all" || s.name === examSectionChoice),
                         );
@@ -2690,7 +2731,7 @@ export default function IbpsPoPrep() {
               {examQuestions.every((q) => q.type === "descriptive") ? (
                 <div className="bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-3xl p-6 text-center space-y-1">
                   <p className="text-[10px] text-slate-400 font-bold uppercase tracking-wider">Descriptive paper</p>
-                  <p className="text-sm text-slate-600 dark:text-slate-300">No objective questions in this drill — your essay and letter are marked by AI below.</p>
+                  <p className="text-sm text-slate-600 dark:text-slate-300">No objective questions in this drill — your answers are marked by AI below.</p>
                 </div>
               ) : (
               <div className="bg-white dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 rounded-3xl p-6 grid grid-cols-1 md:grid-cols-4 gap-6 items-center">
@@ -3742,17 +3783,17 @@ export default function IbpsPoPrep() {
                 {
                   icon: "⚖️",
                   title: "The weighting flips",
-                  body: `Marks per question are far from uniform. Data Analysis is worth ${MAINS_OBJECTIVE[1].perQuestion.toFixed(2)} a question and Reasoning ${MAINS_OBJECTIVE[0].perQuestion.toFixed(2)}, against ${MAINS_OBJECTIVE[2].perQuestion.toFixed(2)} for Awareness. Those two sections alone carry ${MAINS_OBJECTIVE[0].marks + MAINS_OBJECTIVE[1].marks} of the ${MAINS_OBJECTIVE_MARKS} objective marks — 60% of the paper from ${MAINS_OBJECTIVE[0].questions + MAINS_OBJECTIVE[1].questions} questions.`,
+                  body: `Marks per question are far from uniform. Data Analysis is worth ${MAINS_OBJECTIVE[1].perQuestion.toFixed(2)} a question and Reasoning ${MAINS_OBJECTIVE[0].perQuestion.toFixed(2)}, against ${MAINS_OBJECTIVE[2].perQuestion.toFixed(2)} for Awareness and just ${MAINS_OBJECTIVE[3].perQuestion.toFixed(2)} for English. Those first two sections alone carry ${MAINS_OBJECTIVE[0].marks + MAINS_OBJECTIVE[1].marks} of the ${MAINS_OBJECTIVE_MARKS} objective marks — 60% of the paper from ${MAINS_OBJECTIVE[0].questions + MAINS_OBJECTIVE[1].questions} questions.`,
                 },
                 {
                   icon: "⏱️",
                   title: "Sectional timing again",
-                  body: `Each section has its own window and they are attempted in order — you cannot return to a closed one. The windows are unequal here, unlike Prelims: ${MAINS_OBJECTIVE.map((x) => `${x.name.split(" ")[0]} ${x.seconds / 60}`).join(", ")} minutes.`,
+                  body: `Each section has its own window and they are attempted in order — you cannot return to a closed one. The windows are not all equal here, unlike Prelims: ${MAINS_OBJECTIVE.map((x) => `${x.name.split(" ")[0]} ${x.seconds / 60}`).join(", ")} minutes.`,
                 },
                 {
                   icon: "✍️",
                   title: "Descriptive is separate",
-                  body: `The ${MAINS_PLAN[4].marks}-mark Essay and Letter paper is typed in a ${MAINS_PLAN[4].seconds / 60}-minute window with no negative marking. It is evaluated only for candidates who clear the objective cut-off, so a strong essay cannot rescue a weak objective score.`,
+                  body: `The ${MAINS_PLAN[4].marks}-mark Essay and Comprehension paper is typed in a ${MAINS_PLAN[4].seconds / 60}-minute window with no negative marking. It is evaluated only for candidates who clear the objective cut-off, so a strong essay cannot rescue a weak objective score.`,
                 },
               ].map((c) => (
                 <div key={c.title} className="bg-slate-50 dark:bg-slate-900/40 border border-slate-200 dark:border-slate-800 rounded-2xl p-4 space-y-2">
@@ -3769,11 +3810,15 @@ export default function IbpsPoPrep() {
               <p className="text-xs leading-relaxed text-amber-900/80 dark:text-amber-200/80">
                 Say you get 25 Reasoning correct with 6 wrong, 18 Data Analysis correct with 5 wrong,
                 28 Awareness correct with 4 wrong, and 22 English correct with 5 wrong.
-                Reasoning gives {(25 * 1.33).toFixed(2)} − {(6 * 0.333).toFixed(2)} = <strong>{(25 * 1.33 - 6 * 0.333).toFixed(2)}</strong>.
-                Data Analysis gives {(18 * 1.71).toFixed(2)} − {(5 * 0.429).toFixed(2)} = <strong>{(18 * 1.71 - 5 * 0.429).toFixed(2)}</strong>.
-                Awareness gives {(28 * 1.0).toFixed(2)} − {(4 * 0.25).toFixed(2)} = <strong>{(28 * 1.0 - 4 * 0.25).toFixed(2)}</strong>.
-                English gives {(22 * 1.14).toFixed(2)} − {(5 * 0.285).toFixed(2)} = <strong>{(22 * 1.14 - 5 * 0.285).toFixed(2)}</strong>.
-                Objective total = <strong>{(25 * 1.33 - 6 * 0.333 + 18 * 1.71 - 5 * 0.429 + 28 * 1.0 - 4 * 0.25 + 22 * 1.14 - 5 * 0.285).toFixed(2)}</strong> out
+                {[["Reasoning", 0, 25, 6], ["Data Analysis", 1, 18, 5], ["Awareness", 2, 28, 4], ["English", 3, 22, 5]].map(([label, k, right, wrong]) => {
+                  const m = MAINS_OBJECTIVE[k];
+                  return (
+                    <span key={label}>
+                      {label} gives {(right * m.perQuestion).toFixed(2)} − {(wrong * -m.negative).toFixed(2)} = <strong>{(right * m.perQuestion + wrong * m.negative).toFixed(2)}</strong>.{" "}
+                    </span>
+                  );
+                })}
+                Objective total = <strong>{[[0, 25, 6], [1, 18, 5], [2, 28, 4], [3, 22, 5]].reduce((t, [k, r, w]) => t + r * MAINS_OBJECTIVE[k].perQuestion + w * MAINS_OBJECTIVE[k].negative, 0).toFixed(2)}</strong> out
                 of {MAINS_OBJECTIVE_MARKS}, before the Descriptive paper is added on top of {MAINS_TOTAL_MARKS}.
               </p>
             </div>

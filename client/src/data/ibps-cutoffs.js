@@ -22,6 +22,9 @@ export const PO_CUTOFFS = {
   mainsOutOf: 225,          // 200 objective + 25 descriptive
   finalOutOf: 100,          // Mains 80% + Interview 20%, normalised
   years: [
+    // 2026: Prelims and Mains released (two sources each); Final not released as of 3 Dec 2026.
+    { year: 2026, prelims: { ur: 49.68, obc: 49.68, ews: 49.68, sc: 46.93, st: 40.72 },
+      mains: { ur: 75.16, obc: 75.16, ews: 75.16, sc: 62.98, st: 44.36 }, final: null },
     { year: 2025, prelims: { ur: 49.21, obc: 49.21, ews: 49.21, sc: 45.96, st: 40.96 },
       mains: { ur: 75.75, obc: 75.75, ews: 72.50, sc: 59.00, st: 51.75 },
       final: { ur: 46.11, obc: 44.04, ews: 43.64, sc: 38.53, st: 36.73 } },

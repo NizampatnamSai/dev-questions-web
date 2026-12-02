@@ -55,7 +55,7 @@ export const CLERK_EXAMS = [
       btech: BTECH_YES("You must know the official language of the state you apply for (Hindi for Rajasthan)."),
       notes: "Upper age limit is 28 — with OBC-NCL relaxation, 31.",
     }),
-    patternBasis: { text: "SBI Junior Associate pattern of recent cycles; outlets disagree on the Mains section split (Prelims and totals agree).", confidence: "Medium" },
+    patternBasis: { text: "Read from SBI's Junior Associate 2026 detailed advertisement (Aug 2026) — unchanged from last year.", confidence: "High", url: "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf" },
     pattern: [
       {
         stage: "Prelims",
@@ -182,7 +182,7 @@ export const CLERK_EXAMS = [
       age: { min: 20, max: 28, cutoff: "2026-08-01", basis: "as on 1 Aug 2026 (IBPS CSA reference date in recent cycles — verify)" },
       btech: BTECH_YES("Apply for one state only — Rajasthan requires Hindi."),
     }),
-    patternBasis: { text: "Prelims and Mains totals for CSA-XVI (155 questions / 200 marks / 120 minutes) are reported; the Mains section split below is from the earlier pattern and has NOT been confirmed for 2026.", confidence: "Low" },
+    patternBasis: { text: "Read from IBPS's CRP CSA-XVI notification (2026).", confidence: "High", url: "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf" },
     pattern: [
       {
         stage: "Prelims",
@@ -200,16 +200,16 @@ export const CLERK_EXAMS = [
       {
         stage: "Mains",
         sections: [
-          { subject: "General / Financial Awareness", questions: 40, marks: 50, minutes: 20, note: "Only section confirmed for 2026 (one source)" },
-          { subject: "General English", questions: null, marks: null, minutes: null },
-          { subject: "Reasoning Ability & Computer Aptitude", questions: null, marks: null, minutes: null },
-          { subject: "Quantitative Aptitude", questions: null, marks: null, minutes: null },
+          { subject: "General / Financial Awareness", questions: 40, marks: 50, minutes: 20 },
+          { subject: "General English", questions: 40, marks: 40, minutes: 35 },
+          { subject: "Reasoning Ability", questions: 40, marks: 60, minutes: 35 },
+          { subject: "Quantitative Aptitude", questions: 40, marks: 50, minutes: 35 },
         ],
-        totalQuestions: 155, totalMarks: 200, totalMinutes: 120, sectionalTiming: true,
+        totalQuestions: 160, totalMarks: 200, totalMinutes: 125, sectionalTiming: true,
         negative: "¼ of the marks for the question",
         sectionalCutoff: "Yes",
         overallCutoff: "Yes",
-        note: "Section-wise counts not verified for CSA-XVI — see the notification.",
+        note: "Changed for 2026: 160 questions in 125 minutes, and no Computer Aptitude.",
       },
       {
         stage: "Language Proficiency Test",
@@ -226,14 +226,14 @@ export const CLERK_EXAMS = [
       { stage: "Mains", subjects: [
         { subject: "General / Financial Awareness", topics: T.BANKING_AWARENESS },
         { subject: "General English", topics: T.ENGLISH_CORE },
-        { subject: "Reasoning & Computer Aptitude", topics: [...T.REASONING_CORE, ...T.COMPUTER_KNOWLEDGE] },
+        { subject: "Reasoning Ability", topics: T.REASONING_CORE },
         { subject: "Quantitative Aptitude", topics: [...T.QUANT_CORE, ...T.DI_MAINS.slice(0, 2)] },
       ] },
     ],
     interview: NO_INTERVIEW,
     prep: {
       common: ["All of Prelims", "Mains Reasoning, Quant, English, Awareness"],
-      additional: ["Computer Aptitude"],
+      additional: ["Speed — 160 questions in 125 minutes"],
       time: "Little beyond IBPS PO preparation",
       resources: ["IBPS Clerk memory-based papers"],
       pyq: "Memory-based papers only.",
@@ -305,15 +305,15 @@ export const CLERK_EXAMS = [
       age: { min: 18, max: 28, cutoff: "2026-09-01", basis: "as on 1 Sep 2026 (verify)" },
       btech: BTECH_YES("Hindi proficiency required for Rajasthan Gramin Bank."),
     }),
-    patternBasis: { text: "IBPS RRB Office Assistant pattern of recent cycles.", confidence: "High" },
+    patternBasis: { text: "Read from IBPS's revised notification for CRP RRBs-XV (Sept 2026): every test is now separately timed.", confidence: "High", url: "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf" },
     pattern: [
       {
         stage: "Prelims",
         sections: [
-          { subject: "Reasoning", questions: 40, marks: 40, minutes: null },
-          { subject: "Numerical Ability", questions: 40, marks: 40, minutes: null },
+          { subject: "Reasoning", questions: 40, marks: 40, minutes: 25 },
+          { subject: "Numerical Ability", questions: 40, marks: 40, minutes: 20 },
         ],
-        totalQuestions: 80, totalMarks: 80, totalMinutes: 45, sectionalTiming: false,
+        totalQuestions: 80, totalMarks: 80, totalMinutes: 45, sectionalTiming: true,
         negative: "¼ mark per wrong answer",
         sectionalCutoff: "Yes",
         overallCutoff: "Yes — RRB-wise",
@@ -323,13 +323,13 @@ export const CLERK_EXAMS = [
       {
         stage: "Mains",
         sections: [
-          { subject: "Reasoning", questions: 40, marks: 50, minutes: null },
-          { subject: "Computer Knowledge", questions: 40, marks: 20, minutes: null },
-          { subject: "General Awareness", questions: 40, marks: 40, minutes: null },
-          { subject: "English OR Hindi Language", questions: 40, marks: 40, minutes: null },
-          { subject: "Numerical Ability", questions: 40, marks: 50, minutes: null },
+          { subject: "Reasoning", questions: 40, marks: 50, minutes: 30 },
+          { subject: "Computer Knowledge", questions: 40, marks: 20, minutes: 15 },
+          { subject: "General Awareness", questions: 40, marks: 40, minutes: 15 },
+          { subject: "English OR Hindi Language", questions: 40, marks: 40, minutes: 30 },
+          { subject: "Numerical Ability", questions: 40, marks: 50, minutes: 30 },
         ],
-        totalQuestions: 200, totalMarks: 200, totalMinutes: 120, sectionalTiming: false,
+        totalQuestions: 200, totalMarks: 200, totalMinutes: 120, sectionalTiming: true,
         negative: "¼ mark per wrong answer",
         sectionalCutoff: "Yes",
         overallCutoff: "Yes",
@@ -427,7 +427,7 @@ export const CLERK_EXAMS = [
       age: { min: 20, max: 28, cutoff: null, basis: "as on the date in the notification" },
       btech: BTECH_YES("Apply to one RBI office (Jaipur for Rajasthan) — you must know its local language."),
     }),
-    patternBasis: { text: "RBI Assistant pattern of recent cycles.", confidence: "High" },
+    patternBasis: { text: "RBI Assistant (Panel Year 2025, held 2026) as quoted from RBI's scheme and Mains handout in search results; the PDFs sit behind a verification page and were not read directly.", confidence: "High" },
     pattern: [
       {
         stage: "Prelims",
@@ -622,6 +622,20 @@ const ASSISTANT_MAINS_INDICATIVE = {
   note: "Indicative split from recent PSU-insurer Assistant cycles — verify in the notification.",
 };
 
+const NICL_ASSISTANT_MAINS = {
+  stage: "Mains",
+  sections: [
+    { subject: "Test of Reasoning", questions: 40, marks: 40, minutes: 30 },
+    { subject: "Test of English Language", questions: 40, marks: 40, minutes: 30 },
+    { subject: "Test of Numerical Ability", questions: 40, marks: 40, minutes: 30 },
+    { subject: "Test of General Awareness", questions: 40, marks: 40, minutes: 15 },
+    { subject: "Test of Computer Knowledge", questions: 40, marks: 40, minutes: 15 },
+  ],
+  totalQuestions: 200, totalMarks: 200, totalMinutes: 120, sectionalTiming: true,
+  negative: "¼ of the marks for the question",
+  overallCutoff: "Yes — a minimum total score",
+};
+
 CLERK_EXAMS.push(
   insuranceAssistant({
     id: "niacl-assistant",
@@ -652,8 +666,8 @@ CLERK_EXAMS.push(
     company: "National Insurance Co. Ltd.",
     orgShort: "NICL",
     site: { url: "https://nationalinsurance.nic.co.in/", label: "nationalinsurance.nic.co.in" },
-    patternBasis: { text: "Indicative PSU-insurer Assistant pattern; NICL 2026 section split not verified.", confidence: "Low" },
-    mains: ASSISTANT_MAINS_INDICATIVE,
+    patternBasis: { text: "Read from NICL's Assistant Recruitment Advertisement 2026-27.", confidence: "High", url: "https://nationalinsurance.nic.co.in/sites/default/files/2026-07/NICL%20ASSISTANT%20-%20Recuritment%20Advertisment%202026-27%20%28Final%29.pdf" },
+    mains: NICL_ASSISTANT_MAINS,
     history: [],
     cycles: [
       {

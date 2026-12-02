@@ -1,7 +1,7 @@
 {
- "schemaVersion": 2,
- "updated": "2026-11-24",
- "researchNote": "Compiled 24 Nov 2026 from recruiter websites and multiple exam-news outlets. Figures tagged Official were reported from the cycle's notification; the notification PDFs themselves should be checked before applying.",
+ "schemaVersion": 3,
+ "updated": "2026-12-03",
+ "researchNote": "Compiled 24 Nov 2026 from recruiter websites and multiple exam-news outlets. Figures tagged Official were reported from the cycle's notification; the notification PDFs themselves should be checked before applying. Exam patterns and 2026 cut-offs re-checked 3 Dec 2026.",
  "profile": {
   "qualification": "B.Tech — Electrical & Electronics Engineering",
   "graduationPct": 60,
@@ -46,7 +46,7 @@
    "vacancyScope": "ALL_INDIA",
    "overlap": {
     "pct": 90,
-    "note": "Same three Prelims subjects as IBPS PO; Mains adds a heavier Descriptive paper (50 marks) and SBI's own question mix."
+    "note": "Same three Prelims subjects as IBPS PO; Mains adds a 30-mark Descriptive paper (email, situation analysis, report / précis) and SBI's own question mix."
    },
    "officialSite": {
     "url": "https://sbi.bank.in/web/careers",
@@ -134,8 +134,9 @@
     "confirmed": true
    },
    "patternBasis": {
-    "text": "SBI PO 2025–26 notifications as summarised by exam-prep outlets. Outlets disagree on the 2026 Prelims split (40/30/30 vs 30/35/35) — verify in the CRPD/PO/2026-27/09 notification.",
-    "confidence": "Medium"
+    "text": "Read from SBI's detailed advertisement CRPD/PO/2026-27/09 (June 2026).",
+    "confidence": "High",
+    "url": "https://sbi.bank.in/documents/77530/57941/18062026_1_Detailed_Adv.2026.pdf/1f1a9532-8a2f-6e59-08a0-616d62a497b1?t=1781759726353"
    },
    "pattern": [
     {
@@ -175,41 +176,42 @@
       {
        "subject": "Reasoning & Computer Aptitude",
        "questions": 40,
-       "marks": 50,
+       "marks": 60,
        "minutes": 50
       },
       {
        "subject": "Data Analysis & Interpretation",
        "questions": 30,
-       "marks": 50,
+       "marks": 60,
        "minutes": 45
       },
       {
-       "subject": "General / Economy / Banking Awareness",
-       "questions": 50,
+       "subject": "General Awareness / Economy / Banking Knowledge",
+       "questions": 60,
        "marks": 60,
        "minutes": 45
       },
       {
        "subject": "English Language",
-       "questions": 35,
-       "marks": 40,
+       "questions": 40,
+       "marks": 20,
        "minutes": 40
       },
       {
-       "subject": "Descriptive English (Letter + Essay)",
-       "questions": 2,
-       "marks": 50,
+       "subject": "Descriptive — Communication Skills",
+       "questions": 3,
+       "marks": 30,
        "minutes": 30,
-       "note": "Typed; evaluated only for those who clear the objective cut-off"
+       "note": "Email (1 of 2), Situation Analysis (1 of 2), and either Report or Précis writing. Typed, right after the objective test."
       }
      ],
-     "totalQuestions": 157,
-     "totalMarks": 250,
+     "totalQuestions": 173,
+     "totalMarks": 230,
      "totalMinutes": 210,
      "sectionalTiming": true,
      "negative": "¼ of the marks for the question (objective only)",
-     "sectionalCutoff": "None prescribed in recent cycles",
+     "sectionalCutoff": "Yes — a minimum in each test, including the descriptive paper",
+     "note": "Changed for 2026: the objective test is 170 questions / 200 marks and the descriptive paper is 30 marks.",
      "overallCutoff": "Yes — about 3× vacancies called to Phase III"
     },
     {
@@ -743,7 +745,74 @@
       "basis": "SBI has notified PO every year; the last two notifications came in June 2025 and June 2026."
      }
     }
-   ]
+   ],
+   "cutoffs": {
+    "Prelims": {
+     "status": "OFFICIAL",
+     "outOf": 100,
+     "rows": [
+      {
+       "label": "All India",
+       "ur": 66.25,
+       "obc": 66,
+       "ews": 64.75,
+       "sc": 58.75,
+       "st": 52.75
+      }
+     ],
+     "note": "Released 1 Sep 2026. No sectional cut-off in Prelims. One site lists EWS as 45.50 — an outlier.",
+     "sources": [
+      {
+       "name": "BookOfExams",
+       "url": "https://www.bookofexams.in/notes/sbi-po-cut-off-2026/"
+      },
+      {
+       "name": "AIR Gurukul",
+       "url": "https://www.airgurukul.com/exams/sbi-po/cut-off"
+      }
+     ]
+    },
+    "Mains": {
+     "status": "ESTIMATED",
+     "outOf": 230,
+     "rows": [
+      {
+       "label": "All India",
+       "ur": [
+        75,
+        88
+       ],
+       "obc": [
+        68,
+        83
+       ],
+       "ews": [
+        75,
+        86
+       ],
+       "sc": [
+        60,
+        78
+       ],
+       "st": [
+        58,
+        74
+       ]
+      }
+     ],
+     "note": "Result declared mid-October; no released cut-off found. Estimates differ widely, so the range covers all of them.",
+     "sources": [
+      {
+       "name": "KollegeApply",
+       "url": "https://www.kollegeapply.com/exams/sbi-po-exam-cutoff"
+      },
+      {
+       "name": "PracticeMock",
+       "url": "https://www.practicemock.com/blog/sbi-po-mains-cut-off/"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "ibps-po",
@@ -854,8 +923,9 @@
     "confirmed": true
    },
    "patternBasis": {
-    "text": "Matches the IBPS PO pattern used in this app's own Pattern tab (CRP PO/MT-XV onward).",
-    "confidence": "High"
+    "text": "Read from IBPS's detailed notification for CRP PO/MT-XVI (30 Jun 2026) and the Mains information handout.",
+    "confidence": "High",
+    "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf"
    },
    "pattern": [
     {
@@ -893,43 +963,46 @@
      "stage": "Mains",
      "sections": [
       {
-       "subject": "Reasoning & Computer Aptitude",
-       "questions": 45,
-       "marks": 60,
-       "minutes": 60
-      },
-      {
-       "subject": "Data Analysis & Interpretation",
-       "questions": 35,
+       "subject": "Reasoning",
+       "questions": 40,
        "marks": 60,
        "minutes": 45
       },
       {
-       "subject": "General / Economy / Banking Awareness",
+       "subject": "Data Analysis & Interpretation",
        "questions": 40,
-       "marks": 40,
-       "minutes": 35
+       "marks": 60,
+       "minutes": 45,
+       "note": "On-screen calculator allowed"
+      },
+      {
+       "subject": "General / Economy / Banking / Digital / Financial Awareness",
+       "questions": 50,
+       "marks": 60,
+       "minutes": 35,
+       "note": "Includes RBI circulars"
       },
       {
        "subject": "English Language",
-       "questions": 35,
-       "marks": 40,
-       "minutes": 40
+       "questions": 40,
+       "marks": 20,
+       "minutes": 35
       },
       {
-       "subject": "Descriptive — Essay & Letter",
+       "subject": "Descriptive — Essay & Comprehension",
        "questions": 2,
        "marks": 25,
        "minutes": 30,
-       "note": "Typed, no negative marking"
+       "note": "Typed; economic & social issues, banking & technology, current events, ethics. May be auto-scored."
       }
      ],
-     "totalQuestions": 157,
+     "totalQuestions": 172,
      "totalMarks": 225,
-     "totalMinutes": 210,
+     "totalMinutes": 190,
      "sectionalTiming": true,
      "negative": "¼ of the marks assigned (objective sections)",
-     "sectionalCutoff": "Yes",
+     "sectionalCutoff": "Yes — a minimum in each test",
+     "note": "Changed for 2026: 170 objective questions (was 155), no Computer Aptitude, and Comprehension replaces Letter writing. A non-qualifying but mandatory Personality Test comes before the interview.",
      "overallCutoff": "Yes — about 3× vacancies called to interview"
     },
     {
@@ -1092,7 +1165,7 @@
      "stage": "Mains",
      "subjects": [
       {
-       "subject": "Reasoning & Computer Aptitude",
+       "subject": "Reasoning",
        "topics": [
         {
          "topic": "Puzzles",
@@ -1133,36 +1206,6 @@
         },
         {
          "topic": "High-level & variable-based puzzles"
-        },
-        {
-         "topic": "Computer fundamentals",
-         "sub": [
-          "Generations, hardware & software",
-          "Memory & storage",
-          "Input / output devices"
-         ]
-        },
-        {
-         "topic": "Operating systems & file management"
-        },
-        {
-         "topic": "MS Office — Word, Excel, PowerPoint"
-        },
-        {
-         "topic": "Internet & networking",
-         "sub": [
-          "Protocols, IP, DNS",
-          "Network types & topologies"
-         ]
-        },
-        {
-         "topic": "Cyber security",
-         "sub": [
-          "Malware, phishing, firewalls"
-         ]
-        },
-        {
-         "topic": "DBMS basics, shortcuts & abbreviations"
         }
        ]
       },
@@ -1445,7 +1488,59 @@
       "basis": "IBPS runs CRP PO/MT every year and publishes a tentative calendar in advance; notifications came in Jul 2025 and Jul 2026."
      }
     }
-   ]
+   ],
+   "cutoffs": {
+    "Prelims": {
+     "status": "OFFICIAL",
+     "outOf": 100,
+     "rows": [
+      {
+       "label": "All India",
+       "ur": 49.68,
+       "obc": 49.68,
+       "ews": 49.68,
+       "sc": 46.93,
+       "st": 40.72
+      }
+     ],
+     "note": "Sectional minimum — General/EWS: English 10, Quant 6.50, Reasoning 12.50; SC/ST/OBC/PwBD: 7, 4, 7.75.",
+     "sources": [
+      {
+       "name": "Career Power",
+       "url": "https://www.careerpower.in/ibps-po-cut-off.html"
+      },
+      {
+       "name": "Guidely",
+       "url": "https://guidely.in/exams/bank-insurance/ibps-po-cut-off"
+      }
+     ]
+    },
+    "Mains": {
+     "status": "OFFICIAL",
+     "outOf": 225,
+     "rows": [
+      {
+       "label": "All India",
+       "ur": 75.16,
+       "obc": 75.16,
+       "ews": 75.16,
+       "sc": 62.98,
+       "st": 44.36
+      }
+     ],
+     "note": "Released 27 Nov 2026. Final (Mains + Interview) cut-off not released yet.",
+     "sources": [
+      {
+       "name": "Career Power",
+       "url": "https://www.careerpower.in/ibps-po-cut-off.html"
+      },
+      {
+       "name": "Guidely",
+       "url": "https://guidely.in/exams/bank-insurance/ibps-po-cut-off"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "rrb-po",
@@ -1552,8 +1647,9 @@
     "confirmed": true
    },
    "patternBasis": {
-    "text": "Matches this app's RRB PO tab (CRP RRBs pattern).",
-    "confidence": "High"
+    "text": "Read from IBPS's revised notification for CRP RRBs-XV (Sept 2026) — unchanged from last year.",
+    "confidence": "High",
+    "url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf"
    },
    "pattern": [
     {
@@ -2114,7 +2210,66 @@
       "basis": "CRP RRBs runs every year on the IBPS calendar; the 2026 cycle opened in September."
      }
     }
-   ]
+   ],
+   "cutoffs": {
+    "Prelims": {
+     "status": "ESTIMATED",
+     "outOf": 80,
+     "rows": [
+      {
+       "label": "Rajasthan",
+       "ur": [
+        52,
+        56
+       ],
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      },
+      {
+       "label": "Range across states",
+       "ur": [
+        35,
+        65
+       ],
+       "obc": [
+        34,
+        65
+       ],
+       "ews": [
+        35,
+        65
+       ],
+       "sc": [
+        30,
+        58
+       ],
+       "st": [
+        26,
+        53
+       ]
+      }
+     ],
+     "note": "Held 21–22 Nov 2026; not released. Last year's General: Rajasthan 55.25. No published 2026 estimate for Andhra Pradesh — see the Cut-offs tab for its past years.",
+     "sources": [
+      {
+       "name": "BankersAdda",
+       "url": "https://www.bankersadda.com/ibps-rrb-po-prelims-expected-cut-off-2026/"
+      },
+      {
+       "name": "Oliveboard",
+       "url": "https://www.oliveboard.in/ibps-rrb-po-cut-off/"
+      }
+     ]
+    },
+    "Mains": {
+     "status": "NONE",
+     "outOf": 200,
+     "rows": [],
+     "note": "Mains not held yet, and no state-wise 2026 estimate is published. Past years are in the Cut-offs tab."
+    }
+   }
   },
   {
    "id": "rbi-grade-b",
@@ -2227,7 +2382,7 @@
     "notes": "RBI limits attempts: General / EWS candidates get 6 attempts at Grade B (DR) General."
    },
    "patternBasis": {
-    "text": "RBI Grade B (General) pattern of the 2023–2026 cycles.",
+    "text": "RBI Grade B (General): Phase I 200 marks / 120 min, Phase II 300, interview 75 — consistent with RBI Services Board's 2026 documents as quoted in search results; the PDFs sit behind a verification page and were not read directly.",
     "confidence": "High"
    },
    "pattern": [
@@ -2761,7 +2916,59 @@
       "basis": "RBI has recruited Grade B (DR) every year; timing has moved between April and September."
      }
     }
-   ]
+   ],
+   "cutoffs": {
+    "Phase I ": {
+     "status": "OFFICIAL",
+     "outOf": 200,
+     "rows": [
+      {
+       "label": "All India",
+       "ur": 108.75,
+       "obc": 99,
+       "ews": 86,
+       "sc": 88.75,
+       "st": 86.75
+      }
+     ],
+     "note": "General sectional minimum: General Awareness 39, English 14.50, Quant 14.50, Reasoning 29.25. Reported by exam-news sites from RBI's scorecard; RBI's own page was not readable.",
+     "sources": [
+      {
+       "name": "Mockmentor",
+       "url": "https://www.mockmentor.in/rbi-grade-b/cut-off"
+      },
+      {
+       "name": "IndiaJobAlerts",
+       "url": "https://www.indiajobalerts.com/rbi-grade-b-phase-1-result-2026/"
+      }
+     ]
+    },
+    "Phase II": {
+     "status": "OFFICIAL",
+     "outOf": 300,
+     "rows": [
+      {
+       "label": "All India",
+       "ur": 186,
+       "obc": 177.5,
+       "ews": 168.75,
+       "sc": 175.75,
+       "st": 172.5
+      }
+     ],
+     "note": "Released 29 Oct 2026. Final (out of 375): UR 241.25, OBC 229.75, EWS 217.50, SC 224.00, ST 226.25.",
+     "sources": [
+      {
+       "name": "BankersAdda",
+       "url": "https://www.bankersadda.com/rbi-grade-b-cut-off/"
+      },
+      {
+       "name": "Brajesh Mohan",
+       "url": "https://www.brajeshmohan.in/2026/10/rbi-grade-b-2026-final-cut-off-and-past.html"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "nabard-grade-a",
@@ -4757,8 +4964,9 @@
     "confirmed": true
    },
    "patternBasis": {
-    "text": "NICL AO recent-cycle pattern as summarised by exam-prep outlets.",
-    "confidence": "Medium"
+    "text": "Read from NICL's AO Recruitment Advertisement 2026-27.",
+    "confidence": "High",
+    "url": "https://nationalinsurance.nic.co.in/sites/default/files/2026-10/NICL%20AO%20Recruitment%20Advertisment%202026-27_0.pdf"
    },
    "pattern": [
     {
@@ -4802,13 +5010,7 @@
        "minutes": 40
       },
       {
-       "subject": "English Language",
-       "questions": 50,
-       "marks": 50,
-       "minutes": 40
-      },
-      {
-       "subject": "General Awareness (insurance focus)",
+       "subject": "General Awareness",
        "questions": 50,
        "marks": 50,
        "minutes": 30
@@ -4820,20 +5022,32 @@
        "minutes": 40
       },
       {
-       "subject": "Descriptive English (Letter + Essay)",
-       "questions": 2,
-       "marks": 30,
+       "subject": "English Language",
+       "questions": 50,
+       "marks": 50,
+       "minutes": 40
+      },
+      {
+       "subject": "Computer Knowledge",
+       "questions": 50,
+       "marks": 50,
        "minutes": 30
+      },
+      {
+       "subject": "Descriptive English (Essay + Précis + Comprehension)",
+       "questions": 3,
+       "marks": 30,
+       "minutes": 30,
+       "note": "10 marks each. Qualifying only — not counted for the interview shortlist."
       }
      ],
-     "totalQuestions": 202,
-     "totalMarks": 230,
-     "totalMinutes": 180,
+     "totalQuestions": 253,
+     "totalMarks": 280,
+     "totalMinutes": 210,
      "sectionalTiming": true,
      "negative": "¼ in objective sections",
-     "sectionalCutoff": "Yes",
-     "overallCutoff": "Yes",
-     "note": "Section split as reported for recent cycles; outlets disagree (some list Computer Knowledge instead of Quant) — verify in the notification."
+     "sectionalCutoff": "Yes — each objective section, and separately for the descriptive paper",
+     "overallCutoff": "Yes — on the 250 objective marks"
     },
     {
      "stage": "Interview",
@@ -5310,7 +5524,74 @@
       "basis": "NICL notified AO in 2024, Jun 2025 and Oct 2026 — annual for three cycles."
      }
     }
-   ]
+   ],
+   "cutoffs": {
+    "Prelims": {
+     "status": "ESTIMATED",
+     "outOf": 100,
+     "rows": [
+      {
+       "label": "All India",
+       "ur": [
+        70,
+        80
+       ],
+       "obc": [
+        68,
+        74
+       ],
+       "ews": [
+        65,
+        73
+       ],
+       "sc": [
+        62,
+        69
+       ],
+       "st": [
+        53,
+        63
+       ]
+      }
+     ],
+     "note": "Held 17 Nov 2026; no released cut-off found. Last cycle: UR 70.75, OBC 70.50, EWS 69.50, SC 64.75, ST 58.25.",
+     "sources": [
+      {
+       "name": "Oliveboard",
+       "url": "https://www.oliveboard.in/nicl-ao-cut-off/"
+      },
+      {
+       "name": "BankersAdda",
+       "url": "https://www.bankersadda.com/nicl-ao-cut-off/"
+      },
+      {
+       "name": "Testbook",
+       "url": "https://testbook.com/nicl-ao/cut-off"
+      }
+     ]
+    },
+    "Mains": {
+     "status": "HISTORICAL",
+     "outOf": 250,
+     "rows": [
+      {
+       "label": "2024 cycle",
+       "ur": 141,
+       "obc": 141,
+       "ews": 138,
+       "sc": 128.25,
+       "st": 116.25
+      }
+     ],
+     "note": "Mains is on 22 Dec 2026; no 2026 estimate is published.",
+     "sources": [
+      {
+       "name": "Oliveboard",
+       "url": "https://www.oliveboard.in/nicl-ao-cut-off/"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "oicl-ao",
@@ -6039,8 +6320,8 @@
     "confirmed": true
    },
    "patternBasis": {
-    "text": "UIIC AO 2026 runs Prelims + Mains + Interview (reported); section split assumed from recent PSU-insurer cycles.",
-    "confidence": "Low"
+    "text": "UIIC AO 2026 pattern as reported by an exam-news site from the notification; UIIC's own PDF was not found.",
+    "confidence": "Medium"
    },
    "pattern": [
     {
@@ -6078,44 +6359,51 @@
      "stage": "Mains",
      "sections": [
       {
-       "subject": "Reasoning",
-       "questions": 50,
-       "marks": 50,
-       "minutes": 40
-      },
-      {
        "subject": "English Language",
-       "questions": 50,
-       "marks": 50,
-       "minutes": 40
-      },
-      {
-       "subject": "General Awareness (insurance focus)",
-       "questions": 50,
+       "questions": 40,
        "marks": 50,
        "minutes": 30
       },
       {
+       "subject": "Reasoning",
+       "questions": 50,
+       "marks": 60,
+       "minutes": 40
+      },
+      {
        "subject": "Quantitative Aptitude",
        "questions": 50,
-       "marks": 50,
+       "marks": 60,
        "minutes": 40
+      },
+      {
+       "subject": "General Awareness (financial sector)",
+       "questions": 40,
+       "marks": 60,
+       "minutes": 30
+      },
+      {
+       "subject": "Computer Knowledge",
+       "questions": 20,
+       "marks": 20,
+       "minutes": 10
       },
       {
        "subject": "Descriptive English (Letter + Essay)",
        "questions": 2,
        "marks": 30,
-       "minutes": 30
+       "minutes": 30,
+       "note": "Letter 10, Essay 20. Qualifying only."
       }
      ],
      "totalQuestions": 202,
-     "totalMarks": 230,
+     "totalMarks": 280,
      "totalMinutes": 180,
      "sectionalTiming": true,
      "negative": "¼ in objective sections",
      "sectionalCutoff": "Yes",
-     "overallCutoff": "Yes",
-     "note": "Section split not captured for UIIC 2026 — indicative."
+     "overallCutoff": "Yes — on the 250 objective marks",
+     "note": "As reported from the UIIC 2026 notification; UIIC's own PDF was not found."
     },
     {
      "stage": "Interview",
@@ -6584,7 +6872,36 @@
       "basis": "UIIC's AO drives have been irregular (2024, then Sep 2026). A 2027 drive is possible but not patterned."
      }
     }
-   ]
+   ],
+   "cutoffs": {
+    "Prelims": {
+     "status": "OFFICIAL",
+     "outOf": 100,
+     "rows": [
+      {
+       "label": "All India",
+       "ur": 71.25,
+       "obc": 66.25,
+       "ews": 64.5,
+       "sc": 62,
+       "st": 54.5
+      }
+     ],
+     "note": "Generalist. Released 13 Nov 2026. At least 5 marks needed in each section.",
+     "sources": [
+      {
+       "name": "BankersAdda",
+       "url": "https://www.bankersadda.com/uiic-ao-cut-off/"
+      }
+     ]
+    },
+    "Mains": {
+     "status": "NONE",
+     "outOf": 250,
+     "rows": [],
+     "note": "Mains was scheduled for 30 Nov 2026; no figure or estimate is published."
+    }
+   }
   },
   {
    "id": "sbi-clerk",
@@ -6694,8 +7011,9 @@
     "notes": "Upper age limit is 28 — with OBC-NCL relaxation, 31."
    },
    "patternBasis": {
-    "text": "SBI Junior Associate pattern of recent cycles; outlets disagree on the Mains section split (Prelims and totals agree).",
-    "confidence": "Medium"
+    "text": "Read from SBI's Junior Associate 2026 detailed advertisement (Aug 2026) — unchanged from last year.",
+    "confidence": "High",
+    "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf"
    },
    "pattern": [
     {
@@ -7295,7 +7613,87 @@
       "basis": "SBI has notified Junior Associates every year (Nov 2023, Dec 2024, Aug 2025, Aug 2026)."
      }
     }
-   ]
+   ],
+   "cutoffs": {
+    "Prelims": {
+     "status": "OFFICIAL",
+     "outOf": 100,
+     "rows": [
+      {
+       "label": "Rajasthan",
+       "ur": 85.5,
+       "obc": 85.5,
+       "ews": 85.5,
+       "sc": 78.75,
+       "st": 67.25
+      },
+      {
+       "label": "Lowest–highest state (General)",
+       "ur": [
+        17.25,
+        92.5
+       ],
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      }
+     ],
+     "note": "Released 18 Nov 2026. No Andhra Pradesh figure appears in the published state list.",
+     "sources": [
+      {
+       "name": "BankersAdda",
+       "url": "https://www.bankersadda.com/sbi-clerk-prelims-cut-off-2026/"
+      }
+     ]
+    },
+    "Mains": {
+     "status": "ESTIMATED",
+     "outOf": 200,
+     "rows": [
+      {
+       "label": "Rajasthan",
+       "ur": [
+        83,
+        94
+       ],
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      },
+      {
+       "label": "Andhra Pradesh",
+       "ur": [
+        89,
+        100
+       ],
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      },
+      {
+       "label": "Range across states",
+       "ur": [
+        74,
+        103
+       ],
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      }
+     ],
+     "note": "General only — no category-wise estimate is published.",
+     "sources": [
+      {
+       "name": "Mahendras",
+       "url": "https://www.mahendras.org/blogs/sbi-clerk-2026-expected-cut-off"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "ibps-clerk",
@@ -7398,8 +7796,9 @@
     "confirmed": true
    },
    "patternBasis": {
-    "text": "Prelims and Mains totals for CSA-XVI (155 questions / 200 marks / 120 minutes) are reported; the Mains section split below is from the earlier pattern and has NOT been confirmed for 2026.",
-    "confidence": "Low"
+    "text": "Read from IBPS's CRP CSA-XVI notification (2026).",
+    "confidence": "High",
+    "url": "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf"
    },
    "pattern": [
     {
@@ -7440,36 +7839,35 @@
        "subject": "General / Financial Awareness",
        "questions": 40,
        "marks": 50,
-       "minutes": 20,
-       "note": "Only section confirmed for 2026 (one source)"
+       "minutes": 20
       },
       {
        "subject": "General English",
-       "questions": null,
-       "marks": null,
-       "minutes": null
+       "questions": 40,
+       "marks": 40,
+       "minutes": 35
       },
       {
-       "subject": "Reasoning Ability & Computer Aptitude",
-       "questions": null,
-       "marks": null,
-       "minutes": null
+       "subject": "Reasoning Ability",
+       "questions": 40,
+       "marks": 60,
+       "minutes": 35
       },
       {
        "subject": "Quantitative Aptitude",
-       "questions": null,
-       "marks": null,
-       "minutes": null
+       "questions": 40,
+       "marks": 50,
+       "minutes": 35
       }
      ],
-     "totalQuestions": 155,
+     "totalQuestions": 160,
      "totalMarks": 200,
-     "totalMinutes": 120,
+     "totalMinutes": 125,
      "sectionalTiming": true,
      "negative": "¼ of the marks for the question",
      "sectionalCutoff": "Yes",
      "overallCutoff": "Yes",
-     "note": "Section-wise counts not verified for CSA-XVI — see the notification."
+     "note": "Changed for 2026: 160 questions in 125 minutes, and no Computer Aptitude."
     },
     {
      "stage": "Language Proficiency Test",
@@ -7703,7 +8101,7 @@
        ]
       },
       {
-       "subject": "Reasoning & Computer Aptitude",
+       "subject": "Reasoning Ability",
        "topics": [
         {
          "topic": "Puzzles",
@@ -7756,36 +8154,6 @@
         },
         {
          "topic": "Alphanumeric & Symbol Series"
-        },
-        {
-         "topic": "Computer fundamentals",
-         "sub": [
-          "Generations, hardware & software",
-          "Memory & storage",
-          "Input / output devices"
-         ]
-        },
-        {
-         "topic": "Operating systems & file management"
-        },
-        {
-         "topic": "MS Office — Word, Excel, PowerPoint"
-        },
-        {
-         "topic": "Internet & networking",
-         "sub": [
-          "Protocols, IP, DNS",
-          "Network types & topologies"
-         ]
-        },
-        {
-         "topic": "Cyber security",
-         "sub": [
-          "Malware, phishing, firewalls"
-         ]
-        },
-        {
-         "topic": "DBMS basics, shortcuts & abbreviations"
         }
        ]
       },
@@ -7859,7 +8227,7 @@
      "Mains Reasoning, Quant, English, Awareness"
     ],
     "additional": [
-     "Computer Aptitude"
+     "Speed — 160 questions in 125 minutes"
     ],
     "time": "Little beyond IBPS PO preparation",
     "resources": [
@@ -7955,7 +8323,73 @@
       "basis": "CRP CSA runs every year on the IBPS calendar."
      }
     }
-   ]
+   ],
+   "cutoffs": {
+    "Prelims": {
+     "status": "ESTIMATED",
+     "outOf": 100,
+     "rows": [
+      {
+       "label": "Rajasthan",
+       "ur": [
+        72,
+        84
+       ],
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      },
+      {
+       "label": "Andhra Pradesh",
+       "ur": [
+        64,
+        75
+       ],
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      },
+      {
+       "label": "Range across states",
+       "ur": [
+        40,
+        88
+       ],
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      }
+     ],
+     "note": "Held 10–11 Oct 2026; no released cut-off found. General only.",
+     "sources": [
+      {
+       "name": "BankersAdda",
+       "url": "https://www.bankersadda.com/ibps-clerk-prelims-expected-cut-off-2026/"
+      },
+      {
+       "name": "Testbook",
+       "url": "https://testbook.com/news/ibps-clerk-expected-cut-off-2026/"
+      },
+      {
+       "name": "Oliveboard",
+       "url": "https://www.oliveboard.in/ibps-clerk-cut-off/"
+      },
+      {
+       "name": "PracticeMock",
+       "url": "https://www.practicemock.com/blog/ibps-clerk-expected-cut-off-2026/"
+      }
+     ]
+    },
+    "Mains": {
+     "status": "NONE",
+     "outOf": 200,
+     "rows": [],
+     "note": "Mains is on 27 Dec 2026. Published estimates use different scales (some out of 100, some out of 200) and contradict each other, so none is shown."
+    }
+   }
   },
   {
    "id": "rrb-oa",
@@ -8058,8 +8492,9 @@
     "confirmed": true
    },
    "patternBasis": {
-    "text": "IBPS RRB Office Assistant pattern of recent cycles.",
-    "confidence": "High"
+    "text": "Read from IBPS's revised notification for CRP RRBs-XV (Sept 2026): every test is now separately timed.",
+    "confidence": "High",
+    "url": "https://www.ibps.in/wp-content/uploads/CRP-RRBs-XV-notification_Revised.pdf"
    },
    "pattern": [
     {
@@ -8069,19 +8504,19 @@
        "subject": "Reasoning",
        "questions": 40,
        "marks": 40,
-       "minutes": null
+       "minutes": 25
       },
       {
        "subject": "Numerical Ability",
        "questions": 40,
        "marks": 40,
-       "minutes": null
+       "minutes": 20
       }
      ],
      "totalQuestions": 80,
      "totalMarks": 80,
      "totalMinutes": 45,
-     "sectionalTiming": false,
+     "sectionalTiming": true,
      "negative": "¼ mark per wrong answer",
      "sectionalCutoff": "Yes",
      "overallCutoff": "Yes — RRB-wise",
@@ -8095,37 +8530,37 @@
        "subject": "Reasoning",
        "questions": 40,
        "marks": 50,
-       "minutes": null
+       "minutes": 30
       },
       {
        "subject": "Computer Knowledge",
        "questions": 40,
        "marks": 20,
-       "minutes": null
+       "minutes": 15
       },
       {
        "subject": "General Awareness",
        "questions": 40,
        "marks": 40,
-       "minutes": null
+       "minutes": 15
       },
       {
        "subject": "English OR Hindi Language",
        "questions": 40,
        "marks": 40,
-       "minutes": null
+       "minutes": 30
       },
       {
        "subject": "Numerical Ability",
        "questions": 40,
        "marks": 50,
-       "minutes": null
+       "minutes": 30
       }
      ],
      "totalQuestions": 200,
      "totalMarks": 200,
      "totalMinutes": 120,
-     "sectionalTiming": false,
+     "sectionalTiming": true,
      "negative": "¼ mark per wrong answer",
      "sectionalCutoff": "Yes",
      "overallCutoff": "Yes",
@@ -8581,7 +9016,63 @@
       "basis": "Annual on the IBPS calendar."
      }
     }
-   ]
+   ],
+   "cutoffs": {
+    "Prelims": {
+     "status": "HISTORICAL",
+     "outOf": 80,
+     "rows": [
+      {
+       "label": "Rajasthan (2025)",
+       "ur": 64.25,
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      },
+      {
+       "label": "Andhra Pradesh (2025)",
+       "ur": 69.25,
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      }
+     ],
+     "note": "2026 Prelims is on 6, 12 and 13 Dec, so there is no estimate based on the paper yet.",
+     "sources": [
+      {
+       "name": "Prepp",
+       "url": "https://prepp.in/ibps-rrb-clerk-exam/cutoff"
+      },
+      {
+       "name": "Mockmentor",
+       "url": "https://www.mockmentor.in/rrb-clerk/cut-off"
+      }
+     ]
+    },
+    "Mains": {
+     "status": "HISTORICAL",
+     "outOf": 100,
+     "rows": [
+      {
+       "label": "Andhra Pradesh (2025)",
+       "ur": 53.44,
+       "obc": 49.13,
+       "ews": 59.69,
+       "sc": 57.88,
+       "st": 61.07
+      }
+     ],
+     "note": "On a 100-mark normalised scale, though the paper is 200 marks. No Rajasthan figure found.",
+     "sources": [
+      {
+       "name": "EduTap",
+       "url": "https://edutap.in/rrb-clerk/cut-off/"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "rbi-assistant",
@@ -8686,7 +9177,7 @@
     "confirmed": true
    },
    "patternBasis": {
-    "text": "RBI Assistant pattern of recent cycles.",
+    "text": "RBI Assistant (Panel Year 2025, held 2026) as quoted from RBI's scheme and Mains handout in search results; the PDFs sit behind a verification page and were not read directly.",
     "confidence": "High"
    },
    "pattern": [
@@ -9267,7 +9758,77 @@
       "basis": "Gaps between drives have been 2–3 years (2023 → Feb 2026). A 2027 drive is possible but not the pattern."
      }
     }
-   ]
+   ],
+   "cutoffs": {
+    "Prelims": {
+     "status": "OFFICIAL",
+     "outOf": 100,
+     "rows": [
+      {
+       "label": "Jaipur",
+       "ur": 96,
+       "obc": 94.75,
+       "ews": 93.75,
+       "sc": 90.75,
+       "st": 89
+      },
+      {
+       "label": "Hyderabad",
+       "ur": 96.25,
+       "obc": 95,
+       "ews": 93.5,
+       "sc": 93,
+       "st": null
+      },
+      {
+       "label": "Lowest–highest office (General)",
+       "ur": [
+        90.25,
+        96.75
+       ],
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      }
+     ],
+     "note": "General/EWS sectional minimum: English 12, Numerical 14, Reasoning 14.",
+     "sources": [
+      {
+       "name": "Career Power",
+       "url": "https://www.careerpower.in/rbi-assistant-cut-off.html"
+      },
+      {
+       "name": "KollegeApply",
+       "url": "https://www.kollegeapply.com/exams/rbi-assistant"
+      }
+     ]
+    },
+    "Mains": {
+     "status": "ESTIMATED",
+     "outOf": 200,
+     "rows": [
+      {
+       "label": "All India",
+       "ur": [
+        109,
+        129
+       ],
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      }
+     ],
+     "note": "Result declared 24 Sep 2026; no released office-wise cut-off found. General only.",
+     "sources": [
+      {
+       "name": "BankersAdda",
+       "url": "https://www.bankersadda.com/rbi-assistant-mains-expected-cut-off-2026/"
+      }
+     ]
+    }
+   }
   },
   {
    "id": "niacl-assistant",
@@ -9987,8 +10548,9 @@
     "confirmed": true
    },
    "patternBasis": {
-    "text": "Indicative PSU-insurer Assistant pattern; NICL 2026 section split not verified.",
-    "confidence": "Low"
+    "text": "Read from NICL's Assistant Recruitment Advertisement 2026-27.",
+    "confidence": "High",
+    "url": "https://nationalinsurance.nic.co.in/sites/default/files/2026-07/NICL%20ASSISTANT%20-%20Recuritment%20Advertisment%202026-27%20%28Final%29.pdf"
    },
    "pattern": [
     {
@@ -10028,42 +10590,40 @@
       {
        "subject": "Test of Reasoning",
        "questions": 40,
-       "marks": 50,
+       "marks": 40,
        "minutes": 30
       },
       {
        "subject": "Test of English Language",
        "questions": 40,
-       "marks": 50,
+       "marks": 40,
        "minutes": 30
       },
       {
-       "subject": "Test of Quantitative Aptitude",
+       "subject": "Test of Numerical Ability",
        "questions": 40,
-       "marks": 50,
+       "marks": 40,
        "minutes": 30
       },
       {
        "subject": "Test of General Awareness",
        "questions": 40,
-       "marks": 50,
-       "minutes": 20
+       "marks": 40,
+       "minutes": 15
       },
       {
        "subject": "Test of Computer Knowledge",
        "questions": 40,
-       "marks": 50,
-       "minutes": 20
+       "marks": 40,
+       "minutes": 15
       }
      ],
      "totalQuestions": 200,
-     "totalMarks": 250,
-     "totalMinutes": 130,
+     "totalMarks": 200,
+     "totalMinutes": 120,
      "sectionalTiming": true,
      "negative": "¼ of the marks for the question",
-     "sectionalCutoff": "Yes",
-     "overallCutoff": "Yes — state-wise",
-     "note": "Indicative split from recent PSU-insurer Assistant cycles — verify in the notification."
+     "overallCutoff": "Yes — a minimum total score"
     },
     {
      "stage": "Regional Language Test",
@@ -10542,7 +11102,54 @@
       "basis": "The 2026 drive (500 posts, notified Jul 2026) is still finishing; NICL recruits Assistants on requirement rather than every year."
      }
     }
-   ]
+   ],
+   "cutoffs": {
+    "Prelims": {
+     "status": "ESTIMATED",
+     "outOf": 100,
+     "rows": [
+      {
+       "label": "Rajasthan",
+       "ur": [
+        81,
+        85
+       ],
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      },
+      {
+       "label": "Andhra Pradesh",
+       "ur": [
+        78,
+        86
+       ],
+       "obc": null,
+       "ews": null,
+       "sc": null,
+       "st": null
+      }
+     ],
+     "note": "Result is out, but no released cut-off was found. General only. Last cycle: Rajasthan 82.50, Andhra Pradesh 82.00.",
+     "sources": [
+      {
+       "name": "Testbook",
+       "url": "https://testbook.com/news/nicl-assistant-expected-cut-off-2026/"
+      },
+      {
+       "name": "Career Power",
+       "url": "https://www.careerpower.in/blog/nicl-assistant-cut-off"
+      }
+     ]
+    },
+    "Mains": {
+     "status": "NONE",
+     "outOf": 200,
+     "rows": [],
+     "note": "No figure or estimate is published for the 2026 Mains."
+    }
+   }
   },
   {
    "id": "oicl-assistant",
@@ -14412,7 +15019,7 @@
     "confirmed": false
    },
    "patternBasis": {
-    "text": "Not verified.",
+    "text": "PFRDA Grade A 2026 as reported by one exam-prep site; PFRDA's own notification was not found.",
     "confidence": "Low"
    },
    "pattern": [
@@ -14420,45 +15027,49 @@
      "stage": "Phase I",
      "sections": [
       {
-       "subject": "Paper 1 — GA, English, Quant, Reasoning",
-       "questions": null,
-       "marks": null,
-       "minutes": null
+       "subject": "Paper 1 — English, Quant, Reasoning, General Awareness",
+       "questions": 80,
+       "marks": 100,
+       "minutes": 60
       },
       {
        "subject": "Paper 2 — Stream-specific",
-       "questions": null,
-       "marks": null,
-       "minutes": null
+       "questions": 50,
+       "marks": 100,
+       "minutes": 40
       }
      ],
-     "totalQuestions": null,
-     "totalMarks": null,
-     "totalMinutes": null,
-     "sectionalTiming": null,
-     "negative": "Verify in notification"
+     "totalQuestions": 130,
+     "totalMarks": 200,
+     "totalMinutes": 100,
+     "sectionalTiming": true,
+     "negative": "¼ of the marks for the question",
+     "qualifyingOnly": true
     },
     {
      "stage": "Phase II",
      "sections": [
       {
-       "subject": "English (descriptive)",
-       "questions": null,
-       "marks": null,
-       "minutes": null
+       "subject": "Paper 1 — English (descriptive)",
+       "questions": 3,
+       "marks": 100,
+       "minutes": 60,
+       "note": "Weight one-third"
       },
       {
-       "subject": "Stream-specific",
-       "questions": null,
-       "marks": null,
-       "minutes": null
+       "subject": "Paper 2 — Stream-specific",
+       "questions": 50,
+       "marks": 100,
+       "minutes": 40,
+       "note": "Weight two-thirds"
       }
      ],
-     "totalQuestions": null,
-     "totalMarks": null,
-     "totalMinutes": null,
-     "sectionalTiming": null,
-     "negative": "Verify in notification"
+     "totalQuestions": 53,
+     "totalMarks": 200,
+     "totalMinutes": 100,
+     "sectionalTiming": true,
+     "negative": "¼ in the objective paper",
+     "note": "Final merit: Phase II 85% + Interview 15% (reported)."
     },
     {
      "stage": "Interview",
