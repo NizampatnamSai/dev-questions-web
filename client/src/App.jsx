@@ -67,6 +67,7 @@ const JsCodingQuestions = lazy(() => import("./pages/JsCodingQuestions"));
 const ResumeAnalyzer = lazy(() => import("./pages/ResumeAnalyzer"));
 const BackgroundRemover = lazy(() => import("./pages/BackgroundRemover"));
 const Notes = lazy(() => import("./pages/Notes"));
+const GrammarWords = lazy(() => import("./pages/GrammarWords"));
 const WorkBoard = lazy(() => import("./pages/WorkBoard"));
 const MyAnswers = lazy(() => import("./pages/MyAnswers"));
 const Notifications = lazy(() => import("./pages/Notifications"));
@@ -892,6 +893,14 @@ function AppInner() {
           element={
             <ProtectedPage path="/notes">
               <Notes />
+            </ProtectedPage>
+          }
+        />
+        <Route
+          path="/grammar-words"
+          element={
+            <ProtectedPage path="/grammar-words">
+              <GrammarWords />
             </ProtectedPage>
           }
         />

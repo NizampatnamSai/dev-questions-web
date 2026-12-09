@@ -14,6 +14,7 @@ from routers import vacancies
 from routers import govt_exams
 from routers import unfurl
 from routers import ga
+from routers import grammar_words
 from utils.ga_storage import ensure_ga_indexes
 
 app = FastAPI(title="Dev Life API")
@@ -186,6 +187,7 @@ app.include_router(leaves.router,            prefix="/api/leaves")
 app.include_router(travel.router,            prefix="/api/travel")
 app.include_router(game.router,              prefix="/api/game")
 app.include_router(ga.router,                prefix="/api/ga")
+app.include_router(grammar_words.router,     prefix="/api/grammar-words")
 
 
 @app.get("/")

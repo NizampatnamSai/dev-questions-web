@@ -129,6 +129,7 @@ def col_admin_chat_messages():  return mdb()["admin_chat_messages"]
 def col_user_leaves():          return mdb()["user_leaves"]
 def col_geocode_cache():        return mdb()["geocode_cache"]
 def col_mock_tests():           return mdb()["mock_tests"]
+def col_grammar_words():        return mdb()["grammar_words"]
 
 
 
@@ -213,6 +214,11 @@ async def init_mongo():
     await db["user_leaves"].create_index([("userId", 1), ("startDate", 1)])
     await db["user_leaves"].create_index([("startDate", 1), ("endDate", 1)])
     await db["geocode_cache"].create_index("query", unique=True)
+
+    # Grammar Words Manager — one doc per word per user; the unique index is
+    # what makes duplicate prevention case-insensitive and race-proof.
+    await db["grammar_words"].create_index([("userId", 1), ("wordKey", 1)], unique=True)
+    await db["grammar_words"].create_index([("userId", 1), ("dateAdded", -1), ("createdAt", -1)])
 
     # One-time migration: old 3-stage task status -> new Jira-style 4-stage workflow.
     # Idempotent — only touches docs still on an old value, safe to run every startup.

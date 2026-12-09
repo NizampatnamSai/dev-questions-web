@@ -14,6 +14,7 @@ const TITLES = [
   ["/cron-builder", "Cron Builder"],
   ["/drafts", "Drafts"],
   ["/flashcards", "Flashcards"],
+  ["/grammar-words", "Grammar Words"],
   ["/generate", "AI Generator"],
   ["/guide", "Project Guide"],
   ["/js-coding", "JS Coding"],

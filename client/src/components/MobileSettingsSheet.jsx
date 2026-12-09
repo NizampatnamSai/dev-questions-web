@@ -125,6 +125,7 @@ const FEATURE_LINKS = [
   { to: "/my-answers", icon: "🗒️", label: "My Answers", sub: "Your saved answers, AI-graded" },
   { to: "/my-feedback", icon: "💬", label: "My Feedback", sub: "Feedback you've submitted" },
   { to: "/notes", icon: "🔒", label: "Notes", sub: "Zero-knowledge encrypted notes" },
+  { to: "/grammar-words", icon: "📖", label: "Grammar Words", sub: "Your daily vocabulary & meanings" },
   { to: "/snippets", icon: "📚", label: "Snippet Library", sub: "Save reusable code snippets" },
   { to: "/study", icon: "📖", label: "Study Hub", sub: "Structured learning guide" },
   { to: "/study-advanced", icon: "🚀", label: "Advanced Study Hub", sub: "Deeper topic breakdowns" },

@@ -363,6 +363,12 @@ const PAGES = [
     keywords: "notes personal encrypted private quill google keep",
   },
   {
+    to: "/grammar-words",
+    label: "Grammar Words Manager",
+    icon: "📖",
+    keywords: "grammar words vocabulary english meaning dictionary synonyms antonyms import csv",
+  },
+  {
     to: "/devtools?tool=mock-api",
     label: "Mock API Generator",
     icon: "🎲",
