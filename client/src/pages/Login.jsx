@@ -271,6 +271,13 @@ export default function Login() {
             </span>
           </button>
         )}
+
+        <p className="text-center text-xs text-slate-500 mt-4">
+          📴 Offline or no account? Read what's saved on this device:{" "}
+          <Link to="/grammar-words" className="text-cyan-400 hover:underline">Grammar &amp; English Rules</Link>
+          {" · "}
+          <Link to="/general-awareness" className="text-cyan-400 hover:underline">General Awareness</Link>
+        </p>
       </motion.div>
       <div className="w-full mt-4">
         <Footer />

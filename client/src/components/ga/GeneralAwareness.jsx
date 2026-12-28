@@ -1,8 +1,10 @@
 import { Suspense, lazy, useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import toast from "react-hot-toast";
-import { useAuth } from "../../context/AuthContext";
-import { ga } from "./gaApi";
+import { ga, serverPdfUrl } from "./gaApi";
+import { offlineInfo, saveGaForOffline } from "./gaOffline";
+import { hasSession } from "../../utils/offlineStore";
+import useOnline from "../../hooks/useOnline";
 import { COLORS, apiError, periodText, sourceLabel } from "./gaModel";
 import Library from "./Library";
 import UploadDialog from "./UploadDialog";
@@ -12,7 +14,7 @@ import HighlightsView from "./HighlightsView";
 import BookmarksView from "./BookmarksView";
 import AiAssistant from "./AiAssistant";
 import SearchResults from "./SearchResults";
-import { EmptyState, StatusPill, TypeBadge, btn, inputCls, useDebounced } from "./ui";
+import { StatusPill, TypeBadge, btn, inputCls, useDebounced } from "./ui";
 
 // pdf.js is ~1 MB — only load it when a PDF is actually opened.
 const PdfReader = lazy(() => import("./PdfReader"));
@@ -23,6 +25,10 @@ const PdfReader = lazy(() => import("./PdfReader"));
 // Exam-agnostic: `examLabel` only changes the copy, so the same module can be
 // mounted on the SBI PO / RBI Grade B pages later. Uploads, highlights and
 // bookmarks belong to the signed-in user and are shared across those pages.
+//
+// Offline and signed out it is read-only, from the copy on this device
+// (gaOffline.js): whatever was opened online, plus everything once
+// "Save for offline" has run.
 
 const TABS = [
   { id: "overview", label: "Overview", icon: "🏠" },
@@ -47,8 +53,61 @@ function StatCard({ icon, label, value, sub, tone, onClick }) {
   );
 }
 
+function fmtBytes(n) {
+  if (!n) return "0 MB";
+  return n > 1024 * 1024 * 1024 ? `${(n / 1024 ** 3).toFixed(1)} GB` : `${Math.max(0.1, n / 1024 ** 2).toFixed(1)} MB`;
+}
+
+/** "Save for offline" button + what's saved, in the header. */
+function OfflineBar({ signedIn, online, onSaved }) {
+  const [info, setInfo] = useState(undefined);
+  const [progress, setProgress] = useState(null);
+  const refresh = useCallback(() => { offlineInfo().then(setInfo); }, []);
+  useEffect(() => { refresh(); }, [refresh]);
+
+  const run = async () => {
+    setProgress({ step: "Starting" });
+    try {
+      const r = await saveGaForOffline(setProgress, { fileUrl: serverPdfUrl });
+      toast.success(`Saved for offline — ${r.files} of ${r.pdfs} PDFs${r.bytes ? ` (${fmtBytes(r.bytes)} downloaded)` : ""}`);
+      onSaved?.();
+    } catch (err) {
+      toast.error(apiError(err, "Couldn't finish saving for offline."));
+    } finally {
+      setProgress(null);
+      refresh();
+    }
+  };
+
+  const when = info?.savedAt && new Date(info.savedAt).toLocaleString(undefined, { day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+  return (
+    <div className="flex flex-wrap items-center gap-2 text-[12px]">
+      {!online || !signedIn ? (
+        <span className="rounded-lg px-2.5 py-1 bg-amber-100 text-amber-800 dark:bg-amber-500/15 dark:text-amber-200 font-semibold" role="status">
+          {!online ? "📴 Offline" : "🔓 Not signed in"} — {when
+            ? `reading the copy on this device (saved ${when}). Changes are off.`
+            : "nothing is saved on this device yet. Sign in while online and press “📥 Save for offline” once."}
+        </span>
+      ) : progress ? (
+        <span className="text-indigo-700 dark:text-indigo-300 font-semibold" role="status">
+          ⏳ Saving for offline: {progress.step}{progress.total ? ` ${progress.done}/${progress.total}` : ""}…
+        </span>
+      ) : (
+        <>
+          <button type="button" className={btn.secondary} onClick={run} title="Download your whole library — PDFs, highlights, bookmarks and topics — to read offline, even signed out">
+            📥 {info ? "Update offline copy" : "Save for offline"}
+          </button>
+          {info && <span className="text-slate-500 dark:text-slate-400">Saved {when} · {info.files} PDF{info.files === 1 ? "" : "s"} on this device</span>}
+        </>
+      )}
+    </div>
+  );
+}
+
 export default function GeneralAwareness({ examLabel = "IBPS PO" }) {
-  const { user } = useAuth();
+  const signedIn = hasSession();
+  const online = useOnline();
+  const readOnly = !signedIn || !online;
   const [tab, setTab] = useState("overview");
   const [stats, setStats] = useState(null);
   const [statsKey, setStatsKey] = useState(0);
@@ -69,15 +128,15 @@ export default function GeneralAwareness({ examLabel = "IBPS PO" }) {
   const bumpAll = useCallback(() => { setStatsKey((k) => k + 1); setDataKey((k) => k + 1); }, []);
 
   useEffect(() => {
-    if (user?.isGuest) return;
-    ga.stats().then(setStats).catch(() => {});
-  }, [statsKey, user?.isGuest]);
+    // Offline with nothing saved: show zeros, not loading placeholders forever.
+    ga.stats().then(setStats).catch(() => { if (readOnly) setStats({ monthly: 0, weekly: 0, topics: 0, highlights: 0, bookmarks: 0, images: 0 }); });
+  }, [statsKey, online, readOnly]);
 
   useEffect(() => {
-    if (user?.isGuest || (tab !== "overview" && years.length)) return;
+    if (tab !== "overview" && years.length) return;
     ga.list({ limit: 5, sort: "latest" }).then((d) => { setRecent(d.items); setYears(d.years || []); }).catch(() => setRecent([]));
     ga.highlights({ limit: 3 }).then((d) => setRecentHl(d.items)).catch(() => setRecentHl([]));
-  }, [tab, statsKey, dataKey, user?.isGuest]);
+  }, [tab, statsKey, dataKey, online]);
 
   // Poll stats while something is still being extracted.
   useEffect(() => {
@@ -106,14 +165,6 @@ export default function GeneralAwareness({ examLabel = "IBPS PO" }) {
 
   const openUpload = (preset) => setDialog({ mode: "upload", preset });
 
-  if (user?.isGuest) {
-    return (
-      <EmptyState icon="🔒" title="Sign in to use General Awareness">
-        Upload your current-affairs PDFs, highlight them and ask AI about them — everything is saved to your account, so you need to be signed in.
-      </EmptyState>
-    );
-  }
-
   const searching = dq.length >= 2;
 
   return (
@@ -125,8 +176,9 @@ export default function GeneralAwareness({ examLabel = "IBPS PO" }) {
             <h2 className="text-lg sm:text-xl font-black text-slate-800 dark:text-slate-100">📰 General Awareness</h2>
             <p className="text-[13px] text-slate-500 dark:text-slate-400">Your weekly & monthly current affairs for {examLabel} — organised, searchable, highlighted and AI-ready.</p>
           </div>
-          <button type="button" className={btn.primary} onClick={() => openUpload()}>⬆️ Upload PDF</button>
+          {!readOnly && <button type="button" className={btn.primary} onClick={() => openUpload()}>⬆️ Upload PDF</button>}
         </div>
+        <OfflineBar signedIn={signedIn} online={online} onSaved={bumpAll} />
         <label className="relative block">
           <span className="sr-only">Search all current affairs</span>
           <span className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" aria-hidden="true">🔍</span>
@@ -180,7 +232,7 @@ export default function GeneralAwareness({ examLabel = "IBPS PO" }) {
 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
                 {[
-                  { icon: "⬆️", label: "Upload Current Affairs PDF", onClick: () => openUpload() },
+                  ...(readOnly ? [] : [{ icon: "⬆️", label: "Upload Current Affairs PDF", onClick: () => openUpload() }]),
                   { icon: "🖍", label: "View Highlights", onClick: () => setTab("highlights") },
                   { icon: "✨", label: "Ask AI", onClick: () => setTab("ai") },
                   { icon: "🔍", label: "Search Current Affairs", onClick: () => { searchRef.current?.focus(); searchRef.current?.scrollIntoView({ block: "center", behavior: "smooth" }); } },
@@ -198,7 +250,7 @@ export default function GeneralAwareness({ examLabel = "IBPS PO" }) {
                     <button type="button" className={`${btn.ghost} ml-auto`} onClick={() => setTab("library")}>Open library →</button>
                   </div>
                   {recent === null ? <div className="h-24 rounded-xl bg-slate-100 dark:bg-slate-800 animate-pulse" /> : recent.length === 0 ? (
-                    <p className="text-[13px] text-slate-500 py-6 text-center">No PDFs yet — upload your first weekly or monthly compilation.</p>
+                    <p className="text-[13px] text-slate-500 py-6 text-center">{readOnly ? "No PDFs saved on this device." : "No PDFs yet — upload your first weekly or monthly compilation."}</p>
                   ) : (
                     <ul className="divide-y divide-slate-100 dark:divide-slate-800">
                       {recent.map((p) => (

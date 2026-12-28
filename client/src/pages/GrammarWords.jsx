@@ -9,38 +9,67 @@ import WordForm from "../components/grammar/WordForm";
 import CsvImport from "../components/grammar/CsvImport";
 import BulkPaste from "../components/grammar/BulkPaste";
 import WordsList from "../components/grammar/WordsList";
+import RulesReader from "../components/grammar/RulesReader";
 import { apiError } from "../utils/grammarParse";
+import { hasSession } from "../utils/offlineStore";
+import { getWordsCopy, refreshWordsCopy, wordStats } from "../utils/grammarWordsOffline";
+import useOnline from "../hooks/useOnline";
 
 const TABS = [
+  { id: "rules", label: "English Rules", short: "Rules", icon: "📘" },
   { id: "single", label: "Add One Word", short: "Add One", icon: "✍️" },
   { id: "csv", label: "CSV Import", short: "CSV", icon: "📄" },
   { id: "paste", label: "Bulk Paste", short: "Paste", icon: "📋" },
 ];
 const TAB_KEY = "devquiz_grammar_tab";
 
+// Tabs that need the server; the English Rules tab works offline and signed out.
+const ONLINE_TABS = new Set(["single", "csv", "paste"]);
+
 export default function GrammarWords() {
+  const signedIn = hasSession();
+  const online = useOnline();
   const [tab, setTab] = useState(() => {
+    if (!hasSession()) return "rules";
     try {
       return localStorage.getItem(TAB_KEY) || "paste";
     } catch {
       return "paste";
     }
   });
+  const [source, setSource] = useState("server"); // where the words list is showing from
   const [stats, setStats] = useState(null);
   const [refreshKey, setRefreshKey] = useState(0);
   const { confirm, confirmProps } = useConfirm();
   const searchRef = useRef(null);
 
+  const statsFromCopy = useCallback(async () => {
+    const copy = await getWordsCopy();
+    setStats(wordStats(copy?.items || []));
+  }, []);
+
   const loadStats = useCallback(async () => {
+    if (!hasSession()) { statsFromCopy(); return; }
     try {
       const { data } = await api.get("/grammar-words/stats");
       setStats(data);
     } catch {
       /* stats are non-critical; the list shows its own error */
+      statsFromCopy();
     }
-  }, []);
+  }, [statsFromCopy]);
 
   useEffect(() => { loadStats(); }, [loadStats]);
+
+  // Keep the on-device copy of the words current, for offline / signed-out
+  // reading, and reload the list and stats when the connection comes or goes.
+  const firstOnline = useRef(true);
+  useEffect(() => {
+    if (online) refreshWordsCopy();
+    if (firstOnline.current) { firstOnline.current = false; return; }
+    setRefreshKey((k) => k + 1);
+    loadStats();
+  }, [online, loadStats]);
 
   // "/" focuses search, like most search-first tools.
   useEffect(() => {
@@ -63,7 +92,15 @@ export default function GrammarWords() {
   const refreshAll = useCallback(() => {
     setRefreshKey((k) => k + 1);
     loadStats();
+    refreshWordsCopy({ force: true });
   }, [loadStats]);
+
+  const changedHere = useCallback(() => {
+    loadStats();
+    refreshWordsCopy({ force: true });
+  }, [loadStats]);
+
+  const canEditWords = signedIn && online && source === "server";
 
   const addOne = async (values) => {
     try {
@@ -85,8 +122,15 @@ export default function GrammarWords() {
         <h1 className="text-2xl font-bold text-slate-800 dark:text-slate-100">📖 Grammar Words Manager</h1>
         <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
           Your permanent vocabulary — add the words you learn each day, then search them by word or by meaning.
+          Your English Rules notes and a copy of your words stay on this device, so you can read them offline too.
         </p>
       </div>
+
+      {(!signedIn || !online) && (
+        <p className="text-[13px] rounded-xl px-3 py-2 bg-amber-50 text-amber-800 dark:bg-amber-500/10 dark:text-amber-200" role="status">
+          {!online ? "📴 You're offline." : "🔓 You're not signed in."} English Rules works fully here; your words show from the copy saved on this device.
+        </p>
+      )}
 
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
         <StatsCard icon="📚" label="Total Words" value={fmt(stats?.total ?? 0)} accent="from-indigo-400 to-purple-500" />
@@ -117,18 +161,29 @@ export default function GrammarWords() {
         </div>
 
         {/* Kept mounted (just hidden) so switching tabs never loses a half-edited preview. */}
-        <div hidden={tab !== "single"}>
+        <div hidden={tab !== "rules"}>
+          <RulesReader confirm={confirm} />
+        </div>
+        {ONLINE_TABS.has(tab) && !canEditWords && (
+          <div className="text-center py-8 text-sm text-slate-500 dark:text-slate-400">
+            <p className="text-3xl mb-2">{signedIn ? "📴" : "🔐"}</p>
+            {signedIn ? "Adding words needs an internet connection." : "Sign in to add words to your vocabulary."}
+            <br />
+            <button type="button" onClick={() => chooseTab("rules")} className="mt-2 text-indigo-500 hover:underline text-xs">Read your English Rules instead →</button>
+          </div>
+        )}
+        <div hidden={tab !== "single" || !canEditWords}>
           <WordForm onSubmit={addOne} resetOnSuccess />
         </div>
-        <div hidden={tab !== "csv"}>
+        <div hidden={tab !== "csv" || !canEditWords}>
           <CsvImport onImported={refreshAll} />
         </div>
-        <div hidden={tab !== "paste"}>
+        <div hidden={tab !== "paste" || !canEditWords}>
           <BulkPaste onImported={refreshAll} />
         </div>
       </div>
 
-      <WordsList ref={searchRef} refreshKey={refreshKey} onChanged={loadStats} confirm={confirm} />
+      <WordsList ref={searchRef} refreshKey={refreshKey} onChanged={changedHere} confirm={confirm} onSourceChange={setSource} />
 
       <ConfirmModal {...confirmProps} />
     </motion.div>

@@ -7,6 +7,7 @@ import {
   onForegroundMessage,
 } from "../firebase";
 import { forgetSessionKey } from "../utils/noteCrypto";
+import { claimOfflineData } from "../utils/offlineStore";
 
 const AuthContext = createContext(null);
 
@@ -41,6 +42,7 @@ export function AuthProvider({ children }) {
       .then(({ data }) => {
         setUser(data.user);
         localStorage.setItem("devquiz_user", JSON.stringify(data.user));
+        claimOfflineData(data.user.id);
         if (Notification.permission === "granted") {
           requestAndRegisterToken(api).catch(() => {});
         }
@@ -49,7 +51,11 @@ export function AuthProvider({ children }) {
           .then((r) => setProfile(r.data))
           .catch(() => {});
       })
-      .catch(() => {
+      .catch((err) => {
+        // Offline (no response): keep the stored session so the app — and the
+        // pages that read from this device's copy — still work. Only a real
+        // answer from the server (401 etc.) ends the session.
+        if (!err?.response) return;
         setUser(null);
         localStorage.removeItem("devquiz_token");
         localStorage.removeItem("devquiz_user");
@@ -66,6 +72,7 @@ export function AuthProvider({ children }) {
     localStorage.setItem("devquiz_user", JSON.stringify(data.user));
     localStorage.removeItem("devquiz_guest");
     setUser(data.user);
+    claimOfflineData(data.user.id);
     requestAndRegisterToken(api).catch(() => {});
     api
       .get("/profile/my/profile")

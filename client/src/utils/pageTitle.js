@@ -15,6 +15,7 @@ const TITLES = [
   ["/drafts", "Drafts"],
   ["/flashcards", "Flashcards"],
   ["/grammar-words", "Grammar Words"],
+  ["/general-awareness", "General Awareness"],
   ["/generate", "AI Generator"],
   ["/guide", "Project Guide"],
   ["/js-coding", "JS Coding"],

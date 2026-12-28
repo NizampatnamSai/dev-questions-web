@@ -159,6 +159,7 @@ export function statusInfo(p) {
 }
 
 export function apiError(err, fallback = "Something went wrong — try again.") {
+  if (err?.offlineMessage) return err.offlineMessage;
   const s = err?.response?.status;
   const d = err?.response?.data?.detail;
   if (typeof d === "string") return d;

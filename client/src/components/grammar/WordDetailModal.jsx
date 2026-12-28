@@ -27,7 +27,7 @@ function Chips({ items, tone }) {
  * Detail view for one word, switching in place to an edit form.
  * onSave(values) → Promise<boolean>; onDelete() asks for confirmation itself.
  */
-export default function WordDetailModal({ word, startInEdit = false, query = "", onClose, onSave, onDelete }) {
+export default function WordDetailModal({ word, startInEdit = false, query = "", onClose, onSave, onDelete, readOnly = false }) {
   const [editing, setEditing] = useState(startInEdit);
 
   useEffect(() => { setEditing(startInEdit); }, [word?.id, startInEdit]);
@@ -128,6 +128,7 @@ export default function WordDetailModal({ word, startInEdit = false, query = "",
                   <p className="text-sm text-slate-600 dark:text-slate-300">{formatDate(word.dateAdded)}</p>
                 </Section>
 
+                {!readOnly && (
                 <div className="flex justify-end gap-2 pt-2 border-t border-slate-100 dark:border-white/5">
                   <button
                     onClick={onDelete}
@@ -137,6 +138,7 @@ export default function WordDetailModal({ word, startInEdit = false, query = "",
                   </button>
                   <button onClick={() => setEditing(true)} className="btn-primary">✏️ Edit</button>
                 </div>
+                )}
               </div>
             )}
           </motion.div>

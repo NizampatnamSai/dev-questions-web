@@ -366,7 +366,13 @@ const PAGES = [
     to: "/grammar-words",
     label: "Grammar Words Manager",
     icon: "📖",
-    keywords: "grammar words vocabulary english meaning dictionary synonyms antonyms import csv",
+    keywords: "grammar words vocabulary english meaning dictionary synonyms antonyms import csv rules notes offline",
+  },
+  {
+    to: "/general-awareness",
+    label: "General Awareness",
+    icon: "📰",
+    keywords: "general awareness current affairs ga pdf highlights banking news offline",
   },
   {
     to: "/devtools?tool=mock-api",

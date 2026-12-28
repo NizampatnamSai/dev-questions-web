@@ -41,6 +41,7 @@ const BASE_LINKS = [
   { to: "/background-remover", label: "Background Remover", icon: "🖼️" },
   { to: "/notes", label: "Notes", icon: "📝" },
   { to: "/grammar-words", label: "Grammar Words", icon: "📖" },
+  { to: "/general-awareness", label: "General Awareness", icon: "📰" },
   { to: "/challenge", label: "JS Challenge", icon: "🧩" },
   { to: "/progress", label: "My Progress", icon: "📈" },
   // Remaining, in previous relative order

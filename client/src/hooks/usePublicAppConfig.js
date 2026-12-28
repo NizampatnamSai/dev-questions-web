@@ -4,11 +4,17 @@ import { useSyncExternalStore } from "react";
 // every navigation and on a 30s poll — it pushes the result in here so
 // Sidebar, GlobalSearch and page gates can read the same flags without each
 // running their own fetch/poll. null until the first response arrives.
-let current = null;
+// The last answer is kept in localStorage so gates that wait for it (e.g. the
+// IBPS PO page) still open offline instead of rendering nothing.
+const STORE_KEY = "devquiz_public_config";
+let current = (() => {
+  try { return JSON.parse(localStorage.getItem(STORE_KEY)) || null; } catch { return null; }
+})();
 const listeners = new Set();
 
 export function setPublicAppConfig(config) {
   current = config;
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(config)); } catch { /* ignore */ }
   listeners.forEach((l) => l());
 }
 

@@ -33,7 +33,11 @@ api.interceptors.response.use(
 
     const isFcmCall = url.includes("/admin/fcm-token");
 
-    if (status === 401 && !isAuthCall && !isFcmCall) {
+    // Only an expired session sends you to the login page. A request made
+    // without one (signed out, reading the offline copy) just fails.
+    const hadSession = !!err.config?.headers?.Authorization;
+
+    if (status === 401 && hadSession && !isAuthCall && !isFcmCall) {
       localStorage.removeItem("devquiz_token");
       localStorage.removeItem("devquiz_user");
       window.location.href = "/login";

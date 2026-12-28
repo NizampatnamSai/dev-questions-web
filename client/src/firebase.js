@@ -30,9 +30,9 @@ export async function requestAndRegisterToken(apiClient) {
     if (permission !== "granted") return null;
 
     // Register SW then wait for it to become active — getToken fails if SW isn't active yet
-    const registration = await navigator.serviceWorker.register(
-      "/firebase-messaging-sw.js",
-    );
+    // sw.js is the app's one service worker; it loads the Firebase
+    // messaging worker itself (one worker per scope — see public/sw.js).
+    const registration = await navigator.serviceWorker.register("/sw.js");
     await navigator.serviceWorker.ready;
     const token = await getToken(messaging, {
       vapidKey: VAPID_KEY,

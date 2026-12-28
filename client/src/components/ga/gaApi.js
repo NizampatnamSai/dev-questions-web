@@ -8,17 +8,23 @@
 // small enough, and handed to the browser directly when large.
 
 import api from "../../api/axios";
+import { hasSession } from "../../utils/offlineStore";
+import { needsSession, readThrough, savedPdfUrl, storeMediaToken, storedMediaToken } from "./gaOffline";
 
 let tokenCache = null; // { token, exp }
 let tokenPromise = null;
 
 export async function mediaToken() {
   if (tokenCache && tokenCache.exp - Date.now() > 5 * 60 * 1000) return tokenCache.token;
+  // Offline or signed out: any token string works — the service worker
+  // answers media URLs from its cache, which ignores the token.
+  if (!hasSession() || navigator.onLine === false) return storedMediaToken();
   if (!tokenPromise) {
     tokenPromise = api.get("/ga/media-token").then(({ data }) => {
       tokenCache = { token: data.token, exp: new Date(data.expiresAt).getTime() };
+      storeMediaToken(data.token);
       return data.token;
-    }).finally(() => { tokenPromise = null; });
+    }).catch(() => storedMediaToken()).finally(() => { tokenPromise = null; });
   }
   return tokenPromise;
 }
@@ -28,7 +34,18 @@ function apiBase() {
   return b.endsWith("/") ? b.slice(0, -1) : b;
 }
 
+/** The PDF's URL on the server, for fetching it to save offline. */
+export async function serverPdfUrl(id) {
+  const t = await mediaToken();
+  return `${apiBase()}/ga/pdfs/${id}/file?t=${encodeURIComponent(t)}`;
+}
+
 export async function pdfFileUrl(id, { download = false } = {}) {
+  // A PDF saved on this device opens from there when there's no session or network.
+  if (!hasSession() || navigator.onLine === false) {
+    const local = await savedPdfUrl(id);
+    if (local) return local;
+  }
   const t = await mediaToken();
   return `${apiBase()}/ga/pdfs/${id}/file?t=${encodeURIComponent(t)}${download ? "&dl=1" : ""}`;
 }
@@ -91,34 +108,37 @@ export async function downloadZip(pdfs, name, onProgress) {
 }
 
 // Thin wrappers — keep components free of URL strings.
+// Reads go through the device copy (gaOffline.readThrough) so they also work
+// offline and signed out; changes need a session and a connection.
+const w = needsSession;
 export const ga = {
-  stats: () => api.get("/ga/stats").then((r) => r.data),
-  list: (params) => api.get("/ga/pdfs", { params }).then((r) => r.data),
-  get: (id) => api.get(`/ga/pdfs/${id}`).then((r) => r.data),
-  upload: (form, onUploadProgress) => api.post("/ga/pdfs", form, { onUploadProgress }).then((r) => r.data),
-  edit: (id, body) => api.patch(`/ga/pdfs/${id}`, body).then((r) => r.data),
-  replaceFile: (id, form, onUploadProgress) => api.put(`/ga/pdfs/${id}/file`, form, { onUploadProgress }).then((r) => r.data),
-  reprocess: (id, mode = "ocr") => api.post(`/ga/pdfs/${id}/reprocess`, null, { params: { mode } }).then((r) => r.data),
-  remove: (id) => api.delete(`/ga/pdfs/${id}`).then((r) => r.data),
-  searchIn: (id, q) => api.get(`/ga/pdfs/${id}/search`, { params: { q } }).then((r) => r.data),
-  images: (id) => api.get(`/ga/pdfs/${id}/images`).then((r) => r.data),
-  records: (params) => api.get("/ga/records", { params }).then((r) => r.data),
-  editRecord: (id, body) => api.patch(`/ga/records/${id}`, body).then((r) => r.data),
-  highlightRecord: (id, body = {}) => api.post(`/ga/records/${id}/highlight`, body).then((r) => r.data),
-  pages: (id) => api.get(`/ga/pdfs/${id}/pages`).then((r) => r.data),
-  page: (id, n) => api.get(`/ga/pdfs/${id}/pages/${n}`).then((r) => r.data),
-  search: (q, skip = 0) => api.get("/ga/search", { params: { q, skip } }).then((r) => r.data),
-  highlights: (params) => api.get("/ga/highlights", { params }).then((r) => r.data),
-  addHighlight: (body) => api.post("/ga/highlights", body).then((r) => r.data),
-  editHighlight: (id, body) => api.patch(`/ga/highlights/${id}`, body).then((r) => r.data),
-  removeHighlight: (id) => api.delete(`/ga/highlights/${id}`).then((r) => r.data),
-  bookmarks: (params) => api.get("/ga/bookmarks", { params }).then((r) => r.data),
-  addBookmark: (body) => api.post("/ga/bookmarks", body).then((r) => r.data),
-  editBookmark: (id, body) => api.patch(`/ga/bookmarks/${id}`, body).then((r) => r.data),
-  removeBookmark: (id) => api.delete(`/ga/bookmarks/${id}`).then((r) => r.data),
-  ask: (body) => api.post("/ga/ai/ask", body).then((r) => r.data),
-  mcq: (body) => api.post("/ga/ai/mcq", body, { timeout: 120000 }).then((r) => r.data),
-  saved: (params) => api.get("/ga/ai/saved", { params }).then((r) => r.data),
-  save: (body) => api.post("/ga/ai/saved", body).then((r) => r.data),
-  removeSaved: (id) => api.delete(`/ga/ai/saved/${id}`).then((r) => r.data),
+  stats: () => readThrough("/ga/stats"),
+  list: (params) => readThrough("/ga/pdfs", params),
+  get: (id) => readThrough(`/ga/pdfs/${id}`),
+  upload: w((form, onUploadProgress) => api.post("/ga/pdfs", form, { onUploadProgress }).then((r) => r.data)),
+  edit: w((id, body) => api.patch(`/ga/pdfs/${id}`, body).then((r) => r.data)),
+  replaceFile: w((id, form, onUploadProgress) => api.put(`/ga/pdfs/${id}/file`, form, { onUploadProgress }).then((r) => r.data)),
+  reprocess: w((id, mode = "ocr") => api.post(`/ga/pdfs/${id}/reprocess`, null, { params: { mode } }).then((r) => r.data)),
+  remove: w((id) => api.delete(`/ga/pdfs/${id}`).then((r) => r.data)),
+  searchIn: (id, q) => readThrough(`/ga/pdfs/${id}/search`, { q }),
+  images: (id) => readThrough(`/ga/pdfs/${id}/images`),
+  records: (params) => readThrough("/ga/records", params),
+  editRecord: w((id, body) => api.patch(`/ga/records/${id}`, body).then((r) => r.data)),
+  highlightRecord: w((id, body = {}) => api.post(`/ga/records/${id}/highlight`, body).then((r) => r.data)),
+  pages: (id) => readThrough(`/ga/pdfs/${id}/pages`),
+  page: (id, n) => readThrough(`/ga/pdfs/${id}/pages/${n}`),
+  search: (q, skip = 0) => readThrough("/ga/search", { q, skip }),
+  highlights: (params) => readThrough("/ga/highlights", params),
+  addHighlight: w((body) => api.post("/ga/highlights", body).then((r) => r.data)),
+  editHighlight: w((id, body) => api.patch(`/ga/highlights/${id}`, body).then((r) => r.data)),
+  removeHighlight: w((id) => api.delete(`/ga/highlights/${id}`).then((r) => r.data)),
+  bookmarks: (params) => readThrough("/ga/bookmarks", params),
+  addBookmark: w((body) => api.post("/ga/bookmarks", body).then((r) => r.data)),
+  editBookmark: w((id, body) => api.patch(`/ga/bookmarks/${id}`, body).then((r) => r.data)),
+  removeBookmark: w((id) => api.delete(`/ga/bookmarks/${id}`).then((r) => r.data)),
+  ask: w((body) => api.post("/ga/ai/ask", body).then((r) => r.data)),
+  mcq: w((body) => api.post("/ga/ai/mcq", body, { timeout: 120000 }).then((r) => r.data)),
+  saved: (params) => readThrough("/ga/ai/saved", params),
+  save: w((body) => api.post("/ga/ai/saved", body).then((r) => r.data)),
+  removeSaved: w((id) => api.delete(`/ga/ai/saved/${id}`).then((r) => r.data)),
 };

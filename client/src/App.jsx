@@ -11,6 +11,7 @@ import UserMenu from "./components/UserMenu";
 import FeedbackModal from "./components/FeedbackModal";
 import ErrorBoundary from "./components/ErrorBoundary";
 import ProtectedRoute from "./components/ProtectedRoute";
+import ReaderShell from "./components/ReaderShell";
 import Snowfall from "./components/Snowfall";
 import Rain from "./components/Rain";
 import GuestBanner from "./components/GuestBanner";
@@ -68,6 +69,7 @@ const ResumeAnalyzer = lazy(() => import("./pages/ResumeAnalyzer"));
 const BackgroundRemover = lazy(() => import("./pages/BackgroundRemover"));
 const Notes = lazy(() => import("./pages/Notes"));
 const GrammarWords = lazy(() => import("./pages/GrammarWords"));
+const GeneralAwarenessPage = lazy(() => import("./pages/GeneralAwarenessPage"));
 const WorkBoard = lazy(() => import("./pages/WorkBoard"));
 const MyAnswers = lazy(() => import("./pages/MyAnswers"));
 const Notifications = lazy(() => import("./pages/Notifications"));
@@ -247,8 +249,14 @@ function AppLayout({ children, fullWidth = false, hideFooter = false }) {
 }
 
 function ProtectedPage({ children, path, fullWidth = false, adminOnly = false, hideFooter = false }) {
+  // Pages in LOCAL_READ open signed out too, in a bare frame (see ReaderShell).
+  const signedOut = (
+    <ReaderShell>
+      <PageWrapper>{children}</PageWrapper>
+    </ReaderShell>
+  );
   return (
-    <ProtectedRoute path={path} adminOnly={adminOnly}>
+    <ProtectedRoute path={path} adminOnly={adminOnly} signedOut={signedOut}>
       <AppLayout fullWidth={fullWidth} hideFooter={hideFooter}>
         <PageWrapper fillHeight={hideFooter}>{children}</PageWrapper>
       </AppLayout>
@@ -901,6 +909,14 @@ function AppInner() {
           element={
             <ProtectedPage path="/grammar-words">
               <GrammarWords />
+            </ProtectedPage>
+          }
+        />
+        <Route
+          path="/general-awareness"
+          element={
+            <ProtectedPage path="/general-awareness">
+              <GeneralAwarenessPage />
             </ProtectedPage>
           }
         />

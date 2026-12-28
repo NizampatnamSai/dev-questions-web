@@ -219,6 +219,8 @@ async def init_mongo():
     # what makes duplicate prevention case-insensitive and race-proof.
     await db["grammar_words"].create_index([("userId", 1), ("wordKey", 1)], unique=True)
     await db["grammar_words"].create_index([("userId", 1), ("dateAdded", -1), ("createdAt", -1)])
+    # English Rules notes — synced from the device by client-generated id.
+    await db["grammar_notes"].create_index([("userId", 1), ("clientId", 1)], unique=True)
 
     # One-time migration: old 3-stage task status -> new Jira-style 4-stage workflow.
     # Idempotent — only touches docs still on an old value, safe to run every startup.

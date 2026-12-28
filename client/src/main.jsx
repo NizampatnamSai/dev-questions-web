@@ -25,6 +25,14 @@ if ("PerformanceObserver" in window) {
   }
 }
 
+// Offline support: public/sw.js caches the app so it opens without internet.
+// Production builds only — in dev, Vite serves unbundled modules on the fly.
+if (import.meta.env.PROD && "serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js").catch((e) => console.warn("Service worker registration failed:", e));
+  });
+}
+
 ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
     <BrowserRouter future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
