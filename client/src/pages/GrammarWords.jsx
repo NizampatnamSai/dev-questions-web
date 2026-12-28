@@ -10,6 +10,7 @@ import CsvImport from "../components/grammar/CsvImport";
 import BulkPaste from "../components/grammar/BulkPaste";
 import WordsList from "../components/grammar/WordsList";
 import RulesReader from "../components/grammar/RulesReader";
+import WordLookup from "../components/grammar/WordLookup";
 import { apiError } from "../utils/grammarParse";
 import { hasSession } from "../utils/offlineStore";
 import { getWordsCopy, refreshWordsCopy, wordStats } from "../utils/grammarWordsOffline";
@@ -17,6 +18,7 @@ import useOnline from "../hooks/useOnline";
 
 const TABS = [
   { id: "rules", label: "English Rules", short: "Rules", icon: "📘" },
+  { id: "lookup", label: "Look Up Meaning", short: "Look Up", icon: "🔎" },
   { id: "single", label: "Add One Word", short: "Add One", icon: "✍️" },
   { id: "csv", label: "CSV Import", short: "CSV", icon: "📄" },
   { id: "paste", label: "Bulk Paste", short: "Paste", icon: "📋" },
@@ -24,7 +26,7 @@ const TABS = [
 const TAB_KEY = "devquiz_grammar_tab";
 
 // Tabs that need the server; the English Rules tab works offline and signed out.
-const ONLINE_TABS = new Set(["single", "csv", "paste"]);
+const ONLINE_TABS = new Set(["lookup", "single", "csv", "paste"]);
 
 export default function GrammarWords() {
   const signedIn = hasSession();
@@ -32,9 +34,9 @@ export default function GrammarWords() {
   const [tab, setTab] = useState(() => {
     if (!hasSession()) return "rules";
     try {
-      return localStorage.getItem(TAB_KEY) || "paste";
+      return localStorage.getItem(TAB_KEY) || "lookup";
     } catch {
-      return "paste";
+      return "lookup";
     }
   });
   const [source, setSource] = useState("server"); // where the words list is showing from
@@ -167,11 +169,14 @@ export default function GrammarWords() {
         {ONLINE_TABS.has(tab) && !canEditWords && (
           <div className="text-center py-8 text-sm text-slate-500 dark:text-slate-400">
             <p className="text-3xl mb-2">{signedIn ? "📴" : "🔐"}</p>
-            {signedIn ? "Adding words needs an internet connection." : "Sign in to add words to your vocabulary."}
+            {signedIn ? (tab === "lookup" ? "Looking up meanings needs an internet connection." : "Adding words needs an internet connection.") : "Sign in to look up and add words to your vocabulary."}
             <br />
             <button type="button" onClick={() => chooseTab("rules")} className="mt-2 text-indigo-500 hover:underline text-xs">Read your English Rules instead →</button>
           </div>
         )}
+        <div hidden={tab !== "lookup" || !canEditWords}>
+          <WordLookup onSave={addOne} />
+        </div>
         <div hidden={tab !== "single" || !canEditWords}>
           <WordForm onSubmit={addOne} resetOnSuccess />
         </div>

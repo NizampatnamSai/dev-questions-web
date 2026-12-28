@@ -271,6 +271,154 @@ async def stats(user=Depends(current_user)):
     }
 
 
+# ── Look up a word's meanings (dictionary + AI) ──────────────────────────────
+#
+# Must stay above GET /{word_id}, or "lookup" would be taken as a word id.
+#
+# Two sources, asked at the same time:
+#  * dictionaryapi.dev — free, no key; precise dictionary senses, but often
+#    only one or two and few synonyms.
+#  * Groq — 4-5 simple, exam-style meanings (how the word is used in bank-exam
+#    reading comprehension), each with an example, synonyms and antonyms.
+# AI options come first; dictionary senses that add something follow.
+
+DICT_URL = "https://api.dictionaryapi.dev/api/v2/entries/en/"
+LOOKUP_WORD_RE = re.compile(r"^[A-Za-z][A-Za-z '\-]{0,59}$")
+LOOKUP_DAILY_LIMIT = 300            # per user — only the AI half costs anything
+_lookup_cache: dict[str, dict] = {}  # word -> result; small LRU via dict order
+_lookup_usage: dict[str, tuple[str, int]] = {}  # userId -> (IST day, count)
+
+
+def _clip_list(v, n=6) -> list[str]:
+    out = []
+    for x in v if isinstance(v, list) else []:
+        x = _clean(str(x))[:MAX_LIST_ITEM_LEN]
+        if x and x.lower() not in (o.lower() for o in out):
+            out.append(x)
+    return out[:n]
+
+
+async def _dictionary_senses(word: str) -> list[dict]:
+    import httpx
+    try:
+        async with httpx.AsyncClient(timeout=8) as c:
+            r = await c.get(DICT_URL + word)
+        if r.status_code != 200:
+            return []
+        data = r.json()
+    except Exception:
+        return []
+    out = []
+    for entry in data if isinstance(data, list) else []:
+        for m in entry.get("meanings", []):
+            pos = normalize_pos(m.get("partOfSpeech"))
+            for d in m.get("definitions", [])[:3]:
+                meaning = _clean(d.get("definition", ""))
+                if not meaning:
+                    continue
+                out.append({
+                    "source": "dictionary",
+                    "partOfSpeech": pos,
+                    "meaning": meaning[:MAX_MEANING],
+                    "example": _clean(d.get("example") or "")[:MAX_EXAMPLE],
+                    "synonyms": _clip_list((d.get("synonyms") or []) + (m.get("synonyms") or [])),
+                    "antonyms": _clip_list((d.get("antonyms") or []) + (m.get("antonyms") or [])),
+                })
+    return out[:6]
+
+
+async def _ai_senses(word: str) -> tuple[list[dict], str]:
+    from utils.ai import _groq_call, _extract_object, GROQ_API_KEY
+    if not GROQ_API_KEY:
+        return [], ""
+    prompt = (
+        f'English word or phrase: "{word}"\n'
+        "Give its 4-5 most useful, distinct meanings for an Indian bank-exam aspirant (SBI PO, IBPS PO "
+        "reading comprehension, cloze test, vocabulary questions). Simple English, at most 20 words per meaning. "
+        "If it is an inflected form (eroding, eroded), explain the meaning of the word as used, and give the base form.\n"
+        'Return ONLY JSON: {"baseForm": "erode", "options": [{"partOfSpeech": "verb", "meaning": "...", '
+        '"example": "one natural sentence using the word", "synonyms": ["3-5 words"], "antonyms": ["0-3 words"]}]}\n'
+        'If it is not a real English word, return {"baseForm": "", "options": [], "didYouMean": "closest real word"}.'
+    )
+    obj = None
+    for attempt in range(2):  # one retry: a transient rate limit or a malformed reply
+        try:
+            r = await _groq_call({
+                "messages": [
+                    {"role": "system", "content": "You are a precise English dictionary for exam preparation. Output only raw JSON."},
+                    {"role": "user", "content": prompt},
+                ],
+                "temperature": 0.3,
+            })
+            obj = _extract_object(r.json()["choices"][0]["message"]["content"])
+            break
+        except Exception as e:
+            print(f"[grammar lookup] AI attempt {attempt + 1} failed for {word!r}: {e}")
+    if not obj:
+        return [], ""
+    out = []
+    for o in obj.get("options", [])[:6]:
+        if not isinstance(o, dict):
+            continue
+        meaning = _clean(str(o.get("meaning", "")))
+        if not meaning:
+            continue
+        out.append({
+            "source": "ai",
+            "partOfSpeech": normalize_pos(o.get("partOfSpeech")),
+            "meaning": meaning[:MAX_MEANING],
+            "example": _clean(str(o.get("example") or ""))[:MAX_EXAMPLE],
+            "synonyms": _clip_list(o.get("synonyms")),
+            "antonyms": _clip_list(o.get("antonyms")),
+        })
+    hint = _clean(str(obj.get("baseForm") or obj.get("didYouMean") or ""))[:MAX_WORD]
+    return out, hint
+
+
+def _same_sense(a: str, b: str) -> bool:
+    wa, wb = set(re.findall(r"[a-z]+", a.lower())), set(re.findall(r"[a-z]+", b.lower()))
+    return bool(wa and wb) and len(wa & wb) / min(len(wa), len(wb)) > 0.7
+
+
+@router.get("/lookup")
+async def lookup(word: str = Query(..., min_length=1, max_length=60), user=Depends(current_user)):
+    import asyncio
+    w = re.sub(r"\s+", " ", word).strip()
+    if not LOOKUP_WORD_RE.match(w):
+        raise HTTPException(422, "Type a single English word or short phrase (letters only).")
+    key = w.lower()
+
+    existing = await col_grammar_words().find_one({"userId": user["id"], "wordKey": word_key(w)}, {"word": 1})
+    already = {"id": str(existing["_id"]), "word": existing["word"]} if existing else None
+
+    if key in _lookup_cache:
+        _lookup_cache[key] = _lookup_cache.pop(key)  # mark as recently used
+        return {**_lookup_cache[key], "alreadySaved": already}
+
+    day = ist_today()
+    used_day, used = _lookup_usage.get(user["id"], (day, 0))
+    if used_day != day:
+        used = 0
+    if used >= LOOKUP_DAILY_LIMIT:
+        raise HTTPException(429, f"You've looked up {LOOKUP_DAILY_LIMIT} words today — try again tomorrow.")
+    _lookup_usage[user["id"]] = (day, used + 1)
+
+    (ai, hint), dic = await asyncio.gather(_ai_senses(w), _dictionary_senses(w))
+    options = list(ai)
+    for d in dic:
+        if len(options) >= 7:
+            break
+        if not any(_same_sense(d["meaning"], o["meaning"]) for o in options):
+            options.append(d)
+
+    result = {"word": w, "baseForm": hint if hint.lower() != key else "", "options": options}
+    if options:
+        _lookup_cache[key] = result
+        while len(_lookup_cache) > 500:
+            _lookup_cache.pop(next(iter(_lookup_cache)))
+    return {**result, "alreadySaved": already}
+
+
 # ── List + search ─────────────────────────────────────────────────────────────
 
 SORTS = {

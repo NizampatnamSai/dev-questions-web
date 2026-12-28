@@ -79,6 +79,7 @@ export default function ImportPreview({ items, setItems, onImported, onClear }) 
   const [summary, setSummary] = useState(null);
   const [recheck, setRecheck] = useState(0);
   const cancelRef = useRef(false);
+  const summaryRef = useRef(null);
 
   // ── Per-row status ────────────────────────────────────────────────────────
   const infos = useMemo(() => {
@@ -231,14 +232,31 @@ export default function ImportPreview({ items, setItems, onImported, onClear }) 
 
   const pct = progress.total ? Math.round((progress.done / progress.total) * 100) : 0;
 
+  // The result shows at the top of the preview; Save All may have been pressed
+  // at the bottom of a long table, so bring it into view.
+  useEffect(() => {
+    if (summary) summaryRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [summary]);
+
   if (!items.length && !summary) return null;
 
   return (
     <div className="space-y-3">
-      {summary && <ImportSummary summary={summary} onClose={() => setSummary(null)} />}
+      {summary && <div ref={summaryRef} className="scroll-mt-24"><ImportSummary summary={summary} onClose={() => setSummary(null)} /></div>}
 
       {items.length > 0 && (
         <>
+          {/* Nothing is saved until Save All — make that obvious, with the button up here too. */}
+          {!importing && toSend.length > 0 && (
+            <div className="flex flex-wrap items-center gap-3 rounded-xl px-3 py-2.5 bg-amber-50 text-amber-800 border border-amber-200 dark:bg-amber-500/10 dark:text-amber-200 dark:border-amber-500/20" role="status">
+              <span className="text-sm flex-1 min-w-[200px]">
+                ⚠️ <b>Not saved yet.</b> Review the {toSend.length} word{toSend.length === 1 ? "" : "s"} below, then save them to your vocabulary.
+              </span>
+              <button type="button" className="btn-primary text-sm" onClick={runImport}>
+                💾 Save All ({toSend.length})
+              </button>
+            </div>
+          )}
           {/* Toolbar */}
           <div className="flex flex-wrap items-center gap-2">
             {[

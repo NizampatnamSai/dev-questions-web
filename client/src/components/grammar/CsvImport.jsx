@@ -41,6 +41,8 @@ export default function CsvImport({ onImported }) {
       bits.push(hasHeader ? "Columns matched by header row." : "No header row — assumed order word, meaning, part_of_speech, example, synonyms, antonyms, notes.");
       if (unknownColumns.length) bits.push(`Ignored column(s): ${unknownColumns.join(", ")}.`);
       setNote(bits.join(" "));
+      // Reading the file doesn't save anything — say so, or it looks like nothing happened.
+      toast.success(`Read ${parsed.length} word${parsed.length === 1 ? "" : "s"} from ${f.name} — review them, then press “Save All”`, { duration: 5000 });
     } catch (err) {
       console.error(err);
       toast.error("Couldn't read that file — is it a valid UTF-8 CSV?");
