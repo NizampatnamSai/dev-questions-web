@@ -289,6 +289,17 @@ _lookup_cache: dict[str, dict] = {}  # word -> result; small LRU via dict order
 _lookup_usage: dict[str, tuple[str, int]] = {}  # userId -> (IST day, count)
 
 
+def _safe_pos(value) -> str:
+    """normalize_pos for outside data: "adverb (informal)" → "adverb", unknown → ""."""
+    v = _clean(str(value or "")).lower()
+    for cand in (v, re.sub(r"\(.*?\)", "", v).strip(), v.split(" ")[0] if v else ""):
+        try:
+            return normalize_pos(cand)
+        except ValueError:
+            continue
+    return ""
+
+
 def _clip_list(v, n=6) -> list[str]:
     out = []
     for x in v if isinstance(v, list) else []:
@@ -311,7 +322,7 @@ async def _dictionary_senses(word: str) -> list[dict]:
     out = []
     for entry in data if isinstance(data, list) else []:
         for m in entry.get("meanings", []):
-            pos = normalize_pos(m.get("partOfSpeech"))
+            pos = _safe_pos(m.get("partOfSpeech"))
             for d in m.get("definitions", [])[:3]:
                 meaning = _clean(d.get("definition", ""))
                 if not meaning:
@@ -327,18 +338,23 @@ async def _dictionary_senses(word: str) -> list[dict]:
     return out[:6]
 
 
-async def _ai_senses(word: str) -> tuple[list[dict], str]:
+async def _ai_senses(word: str) -> tuple[list[dict], str, dict | None]:
     from utils.ai import _groq_call, _extract_object, GROQ_API_KEY
     if not GROQ_API_KEY:
-        return [], ""
+        return [], "", None
     prompt = (
         f'English word or phrase: "{word}"\n'
-        "Give its 4-5 most useful, distinct meanings for an Indian bank-exam aspirant (SBI PO, IBPS PO "
-        "reading comprehension, cloze test, vocabulary questions). Simple English, at most 20 words per meaning. "
-        "If it is an inflected form (eroding, eroded), explain the meaning of the word as used, and give the base form.\n"
-        'Return ONLY JSON: {"baseForm": "erode", "options": [{"partOfSpeech": "verb", "meaning": "...", '
-        '"example": "one natural sentence using the word", "synonyms": ["3-5 words"], "antonyms": ["0-3 words"]}]}\n'
-        'If it is not a real English word, return {"baseForm": "", "options": [], "didYouMean": "closest real word"}.'
+        "You are helping an Indian bank-exam aspirant (SBI PO, IBPS PO: reading comprehension, cloze test, "
+        "vocabulary). Explain the word exactly as typed (eroding = slowly wearing away…, not 'to erode').\n"
+        "1. summary: ONE plain-English line a student remembers, like a good search-engine answer "
+        "(e.g. eroding → \"slowly wearing away, damaging, or weakening something over time\"), with its Hindi meaning "
+        "in Devanagari, two short examples (one literal, one figurative/everyday if the word has both) and 5 common synonyms.\n"
+        "2. options: its 4-5 most useful DISTINCT senses, simplest and most common first, each in simple English "
+        "(max 18 words), with a Hindi meaning, one natural example sentence using the word as typed, 3-5 synonyms, 0-3 antonyms.\n"
+        'Return ONLY JSON: {"baseForm": "erode", "summary": {"partOfSpeech": "verb", "meaning": "...", "hindi": "...", '
+        '"examples": ["...", "..."], "synonyms": ["..."], "antonyms": ["..."]}, "options": [{"partOfSpeech": "verb", '
+        '"meaning": "...", "hindi": "...", "example": "...", "synonyms": ["..."], "antonyms": ["..."]}]}\n'
+        'If it is not a real English word: {"baseForm": "", "summary": null, "options": [], "didYouMean": "closest real word"}.'
     )
     obj = None
     for attempt in range(2):  # one retry: a transient rate limit or a malformed reply
@@ -355,7 +371,7 @@ async def _ai_senses(word: str) -> tuple[list[dict], str]:
         except Exception as e:
             print(f"[grammar lookup] AI attempt {attempt + 1} failed for {word!r}: {e}")
     if not obj:
-        return [], ""
+        return [], "", None
     out = []
     for o in obj.get("options", [])[:6]:
         if not isinstance(o, dict):
@@ -365,14 +381,29 @@ async def _ai_senses(word: str) -> tuple[list[dict], str]:
             continue
         out.append({
             "source": "ai",
-            "partOfSpeech": normalize_pos(o.get("partOfSpeech")),
+            "partOfSpeech": _safe_pos(o.get("partOfSpeech")),
             "meaning": meaning[:MAX_MEANING],
             "example": _clean(str(o.get("example") or ""))[:MAX_EXAMPLE],
+            "hindi": _clean(str(o.get("hindi") or ""))[:300],
             "synonyms": _clip_list(o.get("synonyms")),
             "antonyms": _clip_list(o.get("antonyms")),
         })
+    summary = None
+    sm = obj.get("summary")
+    if isinstance(sm, dict) and _clean(str(sm.get("meaning", ""))):
+        examples = [_clean(str(x))[:MAX_EXAMPLE] for x in (sm.get("examples") or []) if _clean(str(x))][:3]
+        summary = {
+            "source": "summary",
+            "partOfSpeech": _safe_pos(sm.get("partOfSpeech")),
+            "meaning": _clean(str(sm["meaning"]))[:MAX_MEANING],
+            "hindi": _clean(str(sm.get("hindi") or ""))[:300],
+            "example": "\n".join(examples),
+            "examples": examples,
+            "synonyms": _clip_list(sm.get("synonyms"), 8),
+            "antonyms": _clip_list(sm.get("antonyms")),
+        }
     hint = _clean(str(obj.get("baseForm") or obj.get("didYouMean") or ""))[:MAX_WORD]
-    return out, hint
+    return out, hint, summary
 
 
 def _same_sense(a: str, b: str) -> bool:
@@ -403,7 +434,7 @@ async def lookup(word: str = Query(..., min_length=1, max_length=60), user=Depen
         raise HTTPException(429, f"You've looked up {LOOKUP_DAILY_LIMIT} words today — try again tomorrow.")
     _lookup_usage[user["id"]] = (day, used + 1)
 
-    (ai, hint), dic = await asyncio.gather(_ai_senses(w), _dictionary_senses(w))
+    (ai, hint, summary), dic = await asyncio.gather(_ai_senses(w), _dictionary_senses(w))
     options = list(ai)
     for d in dic:
         if len(options) >= 7:
@@ -411,8 +442,8 @@ async def lookup(word: str = Query(..., min_length=1, max_length=60), user=Depen
         if not any(_same_sense(d["meaning"], o["meaning"]) for o in options):
             options.append(d)
 
-    result = {"word": w, "baseForm": hint if hint.lower() != key else "", "options": options}
-    if options:
+    result = {"word": w, "baseForm": hint if hint.lower() != key else "", "summary": summary, "options": options}
+    if options or summary:
         _lookup_cache[key] = result
         while len(_lookup_cache) > 500:
             _lookup_cache.pop(next(iter(_lookup_cache)))

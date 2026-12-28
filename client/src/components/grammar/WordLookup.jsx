@@ -31,7 +31,7 @@ async function dictionaryOnly(word) {
       }
     }
   }
-  return { word, baseForm: "", options: options.slice(0, 7) };
+  return { word, baseForm: "", options: options.slice(0, 7), limited: true };
 }
 
 const union = (lists) => [...new Map(lists.flat().map((x) => [x.toLowerCase(), x])).values()].slice(0, 10);
@@ -46,7 +46,7 @@ function combine(word, chosen) {
     example: chosen.map((o) => o.example).filter(Boolean).slice(0, 2).join("\n"),
     synonyms: union(chosen.map((o) => o.synonyms || [])),
     antonyms: union(chosen.map((o) => o.antonyms || [])),
-    notes: "",
+    notes: [...new Set(chosen.map((o) => o.hindi).filter(Boolean))].map((h) => `Hindi: ${h}`).join("\n"),
   };
 }
 
@@ -82,7 +82,7 @@ export default function WordLookup({ onSave }) {
       }
       setResult(data);
       setSaveAs(data.word || w);
-      if (!data.options?.length) toast.error(`No meanings found for “${w}”${data.baseForm ? ` — did you mean “${data.baseForm}”?` : ""}`);
+      if (!data.options?.length && !data.summary) toast.error(`No meanings found for “${w}”${data.baseForm ? ` — did you mean “${data.baseForm}”?` : ""}`);
     } catch (err) {
       toast.error(apiError(err, "Couldn't look that up — check your connection"));
     } finally {
@@ -95,7 +95,9 @@ export default function WordLookup({ onSave }) {
     setFormKey((k) => k + 1);
   };
 
-  const chosen = result ? picked.map((i) => result.options[i]) : [];
+  // The summary (Google-style main meaning) is card 0 when the server sends one.
+  const cards = result ? [...(result.summary ? [result.summary] : []), ...(result.options || [])] : [];
+  const chosen = picked.map((i) => cards[i]).filter(Boolean);
   const draft = chosen.length ? combine(saveAs, chosen) : null;
 
   const save = async (values) => {
@@ -149,7 +151,13 @@ export default function WordLookup({ onSave }) {
             </p>
           )}
 
-          {result.options?.length > 0 ? (
+          {result.limited && (
+            <p className="text-[12px] rounded-xl px-3 py-2 bg-slate-100 text-slate-600 dark:bg-white/5 dark:text-slate-300" role="status">
+              📕 Dictionary meanings only — the server you're connected to hasn't been updated yet. Once the latest backend is deployed you'll also get a simple main meaning, Hindi, examples and synonyms.
+            </p>
+          )}
+
+          {cards.length > 0 ? (
             <>
               <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
                 <h3 className="text-xl font-black text-slate-800 dark:text-slate-100">{result.word}</h3>
@@ -167,8 +175,47 @@ export default function WordLookup({ onSave }) {
               </div>
 
               <div className="grid sm:grid-cols-2 gap-2" role="listbox" aria-multiselectable="true" aria-label="Meanings">
-                {result.options.map((o, i) => {
+                {cards.map((o, i) => {
                   const on = picked.includes(i);
+                  if (o.source === "summary") {
+                    return (
+                      <button
+                        key="summary"
+                        type="button"
+                        role="option"
+                        aria-selected={on}
+                        onClick={() => toggle(i)}
+                        className={`sm:col-span-2 text-left rounded-2xl border p-4 transition ${
+                          on
+                            ? "border-indigo-400 bg-indigo-50 ring-2 ring-indigo-300 dark:border-indigo-400/60 dark:bg-indigo-500/10 dark:ring-indigo-500/30"
+                            : "border-indigo-200 bg-gradient-to-br from-indigo-50/70 to-white hover:border-indigo-300 dark:border-indigo-500/25 dark:from-indigo-500/10 dark:to-transparent"
+                        }`}
+                      >
+                        <span className="flex items-center gap-1.5 mb-2">
+                          <span className={`w-5 h-5 rounded-full border-2 flex items-center justify-center text-[11px] font-black ${on ? "bg-indigo-500 border-indigo-500 text-white" : "border-slate-300 dark:border-white/20 text-transparent"}`} aria-hidden="true">
+                            {on ? picked.indexOf(i) + 1 : "·"}
+                          </span>
+                          <span className="text-[11px] font-bold text-indigo-600 dark:text-indigo-300">✨ Main meaning</span>
+                          {o.partOfSpeech && <span className={`text-[10px] font-bold uppercase px-1.5 py-0.5 rounded ${POS_TONE[o.partOfSpeech] || "bg-slate-100 text-slate-600 dark:bg-white/10 dark:text-slate-300"}`}>{o.partOfSpeech}</span>}
+                        </span>
+                        <span className="block text-[17px] leading-snug text-slate-800 dark:text-slate-100">
+                          <b>{result.word}</b> means <span className="font-semibold text-indigo-700 dark:text-indigo-200">{o.meaning}</span>.
+                        </span>
+                        {o.hindi && <span className="block mt-1.5 text-[15px] text-slate-700 dark:text-slate-200"><b>हिंदी:</b> {o.hindi}</span>}
+                        {o.examples?.length > 0 && (
+                          <span className="block mt-2 space-y-0.5">
+                            {o.examples.map((ex, j) => <span key={j} className="block text-[13px] italic text-slate-600 dark:text-slate-300">• {ex}</span>)}
+                          </span>
+                        )}
+                        {o.synonyms?.length > 0 && (
+                          <span className="flex flex-wrap gap-1 mt-2">
+                            <b className="text-[11px] text-emerald-600 dark:text-emerald-400 mr-1 self-center">Synonyms</b>
+                            {o.synonyms.map((x) => <span key={x} className="text-[11px] px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300">{x}</span>)}
+                          </span>
+                        )}
+                      </button>
+                    );
+                  }
                   return (
                     <button
                       key={i}
@@ -190,6 +237,7 @@ export default function WordLookup({ onSave }) {
                         <span className="text-[10px] text-slate-400 ml-auto">{o.source === "ai" ? "✨ simple" : "📕 dictionary"}</span>
                       </span>
                       <span className="block text-[14px] text-slate-800 dark:text-slate-100 font-medium">{o.meaning}</span>
+                      {o.hindi && <span className="block text-[13px] text-slate-600 dark:text-slate-300 mt-0.5">हिंदी: {o.hindi}</span>}
                       {o.example && <span className="block text-xs italic text-slate-500 dark:text-slate-400 mt-1">“{o.example}”</span>}
                       {(o.synonyms?.length > 0 || o.antonyms?.length > 0) && (
                         <span className="block text-[11px] mt-1.5 text-slate-500 dark:text-slate-400">
